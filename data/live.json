@@ -155,6 +155,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Corrientes lanzó dos canastas navideñas con descuentos de hasta el 48,6%",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSEdqa1ppZXZnS2JTWmt2b21yQjhMWjdhckJtNFRuSWNZbmRELUlsbEl3LXF2UWd1Rl9yOEI4NEVXaTFYMHJyS3Y0RkRsdGZhRzNDTzJuR1BSM240M19fYnRSSmJqQml3NHFjRFEweWlVOWlreU1uMkJYTEx3a1RaRFFsZkdYVWN1UGNsQzd5eE1fMlppajJfakQwSDRiYzBUNHdldzRpQnp0VHFiQmt1OUNVRXdHVHc2TmVTbURFaDAyQTRKbWdod2F30gHKAUFVX3lxTFBIR2prWmlldmdLYlNaa3ZvbXJCOExaN2FyQm00VG5JY1luZEQtSWxsSXctcXZRZ3VGX3I4Qjg0RVdpMVgwcnJLdjRGRGx0ZmFHM0NPMm5HUFIzbjQzX19idFJKYmpCaXc0cWNEUTB5aVU5aWt5TW4yQlhMTHdrVFpEUWxmR1hVY3VQY2xDN3l4TV8yWmlqMl9qRDBINGJjMFQ0d2V3NGlCenRUcWJCa3U5Q1VFd0dUdzZOZVNtREVoMDJBNEptZ2h3YXc?oc=5",
+   "fecha": "Sun, 29 Nov 2026 15:14:26 GMT",
+   "fuente": "Radio Sudamericana"
+  },
+  {
    "titulo": "Corrientes celebra el día Internacional del Yaguareté",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORTljdklQWmIxc0RmbVg5aElaem9FVzB0ZEZOLThLZ0NQWGZoekVwM3dPNGQxLTFEUW5xZkUwOG1Ga0k2QUtjRkZFQ1F5cWs3ekVZbjI0QWw0VHZGR1lOcnVxOFdKcG0zLThmQlJNNEl0aHBZemJ2d0hUSUJsMmZLS2xsMWxMU3kyczc0bDhqZVF0bHc5MmQtUmZPVGV3NXY2LVE?oc=5",
    "fecha": "Sun, 29 Nov 2026 20:15:42 GMT",
@@ -179,12 +185,6 @@
    "fuente": "Diario Época Corrientes"
   },
   {
-   "titulo": "Violento asalto en un campo de Corrientes: se llevan $3 millones, armas y una camioneta",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGwxQUFFMGNRZVAyTm4yWV8zWDg4UUtYZHNkUlp2WF9XZFFzYkhSTXczLWpSOS1BTUNhaHhVemZBZXh1Zm40YWhyem0tQnlGeEVJc0xPMHdqaUtWNGh5aFBLYnBsWGYxWVAtbEx5TmFQV3JqUW9TaTVUMzRaTmIxck54Y0NhUHpZV1p0NFBkSk8tMV9DU2Y4eWJiYjB3MVg1aFo5NlVKNlVvd2FwRFdJQXJFRmNjUmI2cWZV?oc=5",
-   "fecha": "Sun, 29 Nov 2026 21:41:23 GMT",
-   "fuente": "Radio Dos Corrientes"
-  },
-  {
    "titulo": "Gustavo Valdés continuará conduciendo a la UCR de Corrientes",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE5sdDQ5aXJSemthd1VlVUxNWlZnMEY1TmpoSVR6LUp6QXJwT2NiRU5KWlNwcU1ibEs0T1JBN2ZPbWFLX2ttMGk5SnAtWERIS01kUWR2Zi0zdG54Wm5DQkkxRHlFSFdIUnU3Wm02aUVneDR1ZmdiMDhhTklUMkNtSWNOOXVyT09CTVhveWdEUzFRdk1GS2l6LTE5UW80ay1vOFk1b1FkTQ?oc=5",
    "fecha": "Sun, 29 Nov 2026 13:49:23 GMT",
@@ -197,22 +197,28 @@
    "fuente": "Cadena de Radios"
   },
   {
+   "titulo": "Violento asalto en un campo de Corrientes: se llevan $3 millones, armas y una camioneta",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGwxQUFFMGNRZVAyTm4yWV8zWDg4UUtYZHNkUlp2WF9XZFFzYkhSTXczLWpSOS1BTUNhaHhVemZBZXh1Zm40YWhyem0tQnlGeEVJc0xPMHdqaUtWNGh5aFBLYnBsWGYxWVAtbEx5TmFQV3JqUW9TaTVUMzRaTmIxck54Y0NhUHpZV1p0NFBkSk8tMV9DU2Y4eWJiYjB3MVg1aFo5NlVKNlVvd2FwRFdJQXJFRmNjUmI2cWZV?oc=5",
+   "fecha": "Sun, 29 Nov 2026 21:41:23 GMT",
+   "fuente": "Radio Dos Corrientes"
+  },
+  {
    "titulo": "La Legislatura conmemoró anivrrssrio del Líbano",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGh0TnkyTGluR2tOa3pkQi12ZmxTSldoNXNrQXlZaDZQLW5EeW1rM0w3SVRVR2NPMU1kRmI3MlNwMU81VnZVLV9QdEdJanE0aVVoRGViM1VhMDl4TVBrdU5KUUZKX3ROOExZV3Q2QVM1ZXE1eFotVkNTU2xyVUIwcU5zZDBhMmZua2JldWxSUmRYZl9RQTdTLXBSNW0?oc=5",
    "fecha": "Sun, 29 Nov 2026 16:38:20 GMT",
    "fuente": "Momarandu Corrientes"
   },
   {
-   "titulo": "Compraron una estancia ganadera de 11.400 hectáreas en Corrientes y, 21 años después, allí nacieron las primeras dos yaguaretés del siglo en la provincia",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNaVVSa2JIb0loZ3E4RVZEbmpTeWRKSEdNa3FZNXpQa1VhS1FJQ08xSXdnQV9RLW11eklEd2RkM0hhQjRNYXJnOENqanZqQ0ZkVnI5NHR5WmN1aFI2YVB5cjFRRXJkNzV6U3czc3N1TXpqQ205NUJFYWUwRHR2MkVPdkRmelZCZlI4dmVtbVRJSTI1Z2FTdVIzQ1FmZmRTZjNKajIzazJqX2J5Q2VNN3VIYS0xdUIwQTBINzAxVGVZVVQzWVdUSkZmX2NSTjJvLXE3WDFpMFRob21WZW1mbkVnUnN2MUZ2V2pyQTNjeEdBUzB5NXF4bU9RQzIyWl9uTjBWczdTNTFVNG9nQzFaT0tHSjF4RWJUT0VaUTRSNQ?oc=5",
-   "fecha": "Sun, 29 Nov 2026 14:30:00 GMT",
-   "fuente": "Los Andes"
-  },
-  {
    "titulo": "Este Lunes 30 finaliza el pago de sueldos a trabajadores estatales de Corrientes",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSDVGYmZaQml5LVB4MktTVFNSUlI5RzZPMTc2cXBYWWZ0MUx4Nk5UaktFQ0tNaENvSDhxbEN2UjZsWVBfeHhCbEFzOG81Z2VjYkdaVDdXOGVINFc3VkRoV19zbklndUZNakpTVWVKVFBJWk5rZEpIUTRUR19UeGZWS1JpS0hRN0MxLURVSWo0bEp4QS1icER6VU5nckxVNmxSeEFaSTFDdU01am9YbGVyRWZyNHBiWkRxMmZOMGtlckdTQ2lmYWc?oc=5",
    "fecha": "Sun, 29 Nov 2026 19:40:45 GMT",
    "fuente": "Corrientes Hoy"
+  },
+  {
+   "titulo": "El Gobierno de Corrientes lanzó dos canastas navideñas con descuentos de hasta el 48,6%",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVExISUQyTkRyVUYxUDNwb0c4TUFhdEhwRk1TVmc1QWo2NDZTal9rM1hVTUV3NnJxRkxlcW1QQmUtQnlpLUNCYk4tWG9yak1reXVoa1NTc1ZNVVNHUk03Y1otc3VyeFhTd0paaXFMc05HeG5LbDh2Vk53SzVGMTlnUkU4YzVnTnBlbDU0SkwxTHFxVUx2ekRqWEo3LVBqMldBM19pQ2htTE5udnpMZU1fRjN5WkJSa3lmNjFXYS1IQUdTZVVqeTBuZFFIQ3pmdU5saEtKTjJtQ09tamtMcldBWno1NDNGekNHM2c?oc=5",
+   "fecha": "Sun, 29 Nov 2026 23:04:06 GMT",
+   "fuente": "Impacto Corrientes"
   },
   {
    "titulo": "Lunes de calor en Chaco y Corrientes: las máximas llegarán a los 35°C",
@@ -227,18 +233,6 @@
    "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
-   "titulo": "Torneo Provincial de Deportes Escolares Sub 19,",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQemRZbVdpNmVCQUk5ZVM2R0g0UUpQN3FKRTJ0ZkM5MlJVWV9qWHNCQ3FqUnFGWU4tUDVneWN2RFFJT2lscm9FYjlQV0xDNzRWdE1mSEtteXFjMjBOdndNSE5wVFdiNHpTNllEWmsxR1pidlI3QThFbjhNaDhRckEzNUV3NDlsTEpU?oc=5",
-   "fecha": "Sun, 29 Nov 2026 16:18:13 GMT",
-   "fuente": "Radio Dos Corrientes"
-  },
-  {
-   "titulo": "Corrientes lanzó las canastas navideñas con precios promocionales",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPajZsUVMwVFk0bnRBWnNlWGZPY1Z0V3ZmYUFKVm5NRUVGcGIzaGpFMWZ5dVZDN0RaZFlDalZPdERlWk5qTmpQRXlBdTFjNG5rVk5UWkFhNjlNdHNMd0w0MWxEcTQ1bHNxellXLXdmRHV1XzFvYlU3OGdhcGtEQkZCQ2wyT1h6YXdTUXhfcEFnOGEzR3U0ZGdCeklvOU0wQktSeEpIUU1MU09hcHFlZ2g5VmxRNA?oc=5",
-   "fecha": "Sun, 29 Nov 2026 18:59:11 GMT",
-   "fuente": "Corrientes Hoy"
-  },
-  {
    "titulo": "La UCR de Corrientes apuesta la continuidad de Gustavo Valdés",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUZaVDBYbFNDUFJKS3RUTGt3cVNMeTZTeUlEM2tJbXVaU1pKQ1lWS19VcWFQd0dGc1MxWnB3U2xJOVFMRGVpcWRiN0pjNDVGbDF2b053UFRtZjFmRFM0YTdJQTJNVlJqT09PM0NRcHZQZWhhSy1JdEwzQ3VMUkJDTWxPQzBhNzNpOUZ4VWFQaW8xWWw2Z1V1NGlLejBQZw?oc=5",
    "fecha": "Sun, 29 Nov 2026 13:35:04 GMT",
@@ -246,14 +240,14 @@
   },
   {
    "titulo": "Juan Pablo Valdés confirmó que evalúan un bono navideño para estatales de Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTnh4eHZORGNtVXdqQjJqRlVvUDlNNGlBMmp4T1RaMXhidy0tX1RiWG0tR05oazdYM29sSDYybjEzSGl2MDhZR2w2SVBIeHE3Y0pLQmtNUDNiM2IyelhjYmRDUnItQ2x3eGdzYklYc2kzX1o2bDVJNzNvRzZmajRSR1l6X3Q3MldkRHJMVWxxRDVOV2gwSWNDWFRxcnMzamhTbnNudFAtcFNoamVtMzJUcHowaUllTWV2VDlkYlpwTS1oUXhjUVVOeV93cWFNRXZhRi10MXFSSWluUQ?oc=5",
-   "fecha": "Sun, 29 Nov 2026 11:53:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSHVOZmFzVEN5SjNHNG9uWWZrUGFjZnJQRWVoODBrZlMxcXRkQWxreV9QeHA2SEQ0WVFhYVZTbVB6cXZHLUN4UDZQcFVMTFFGMnpFZ3hlZVQ5eVBUSGhzck1UZnUxR1NwTTI0T0JGVmhTZzBHQlhWZGRsYnBLQmFVM3JUczVRUFRER04wZDlKNWNmMk5PR1puRVBmZmp4TTdyaUtSTU9idWlFTGlWSjFOYXJ3U0pDUmZwb2doeTJRUFJfMmdnTERJMlg1Y0taZkZuRnVQd0lkZGFNWDhNUDdYdFZKeU5uT1ZUOUdsZVFHMlFZTWFWY3c?oc=5",
+   "fecha": "Sun, 29 Nov 2026 22:54:06 GMT",
+   "fuente": "Impacto Corrientes"
   },
   {
    "titulo": "Llamamiento a gobernadores y diputados para frenar desregulación de la Ley de Cabotaje",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZWFfM2tvamgzWmU0ZkVteW9DMFp0LXp5eEpMR1Fxb2IzbE5UQnBDQ084Ym8zWkpuM3NmR3dXX1R4ekNKeF9WMVBjLU9LdnZRX25oX3dwUmw5UWpGSkhjZ1dEMFhaN0NxeDBLZHB1TWJQOXhnbVJaTTZLZmJJMzBudkFxRzhSZms5OFlhM1c4WG9XUUhiQzRDV0FjRThxN25sdmtBQXVPdmdTQUQxRjR0dDVnLUdIOF9ON2JRSlVzUURpN196b0N2MS0zMVNtMVRBNEZr?oc=5",
-   "fecha": "Sun, 29 Nov 2026 17:08:53 GMT",
+   "fecha": "Sun, 29 Nov 2026 17:10:33 GMT",
    "fuente": "Momarandu Corrientes"
   },
   {
@@ -273,6 +267,12 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGxadUVaaE1OdWhVRVpYRnFZZm9pS0xKdXpjY29iRk10aXlfdkE2VDBvYWN3cldJd1pGOU9kSTEzOUswY2ZCVFY5aExtdGZpSk1KWXIwSjFQWnJjRVQ4M0xiOFFXYU5iU215SDVtYVhmYzJsRTZaZjc5WlN4LTUzM0ktODFSLVNN?oc=5",
    "fecha": "Sun, 29 Nov 2026 13:37:53 GMT",
    "fuente": "Diario El Libertador de Corrientes"
+  },
+  {
+   "titulo": "Gustavo Valdés: \"Vamos por un mandato de continuidad\"",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcXNFR3lJSVFOclMzZS1YQUgwZWtJUm1VOEtkNWZlenhJWE9lM2VHdEpvYjZVS1BGanBwT3ZkMEhMVVcxdlpwVzFaWXFRQTlHdGtaN2JiT3haY1lLQnd2dzJsWXF4RllKS2pVUFJFX2pvZ1YtTHp2SmtneFZ0XzRsWEVNdXRhRlNOSmI2SEh3?oc=5",
+   "fecha": "Sat, 28 Nov 2026 23:18:11 GMT",
+   "fuente": "Radio Dos Corrientes"
   }
  ],
  "expedientes": {
@@ -505,9 +505,21 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-11-29T19:46-03:00",
+ "actualizado": "2026-11-29T20:12-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Javier Milei celebró los resultados en España: \"Ganó la libertad, perdió el socialismo\"",
+    "link": "https://derechadiario.com.ar/politica/javier-milei-celebro-resultados-en-espana-gano-libertad-perdio-socialismo",
+    "fecha": "Sun, 29 Nov 2026 23:03:54 GMT",
+    "fuente": "La Derecha Diario"
+   },
+   {
+    "titulo": "Todos los medios, periodistas y tuiteros que dijeron que la derecha iba a perder en España por culpa de Milei",
+    "link": "https://derechadiario.com.ar/politica/medios-periodistas-tuiteros-que-dijeron-que-derecha-iba-perder-en-espana-por-culpa-milei",
+    "fecha": "Sun, 29 Nov 2026 22:47:18 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "Trump celebró la derrota de Pedro Sánchez en España: \"Hizo un trabajo terrible y merecía perder\"",
     "link": "https://derechadiario.com.ar/politica/trump-celebro-derrota-pedro-sanchez-en-espana-hizo-trabajo-terrible-merecia-perder",
@@ -543,18 +555,6 @@
     "link": "https://derechadiario.com.ar/politica/tribunal-mar-reconocio-disputa-soberania-por-islas-malvinas-continuara-arbitraje-internacional",
     "fecha": "Sat, 28 Nov 2026 12:54:50 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "Fallo clave por Malvinas: este sábado el Tribunal del Mar se pronunciará sobre el reclamo de Milei contra el Reino Unido",
-    "link": "https://derechadiario.com.ar/politica/fallo-clave-por-malvinas-sabado-tribunal-mar-pronunciara-reclamo-milei-reino-unido",
-    "fecha": "Sat, 28 Nov 2026 02:00:32 GMT",
-    "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "Quiebre en la UCR: el Comité Nacional busca quitarles el sello a los diputados que respaldaron el Presupuesto de Milei",
-    "link": "https://derechadiario.com.ar/politica/quiebre-en-ucr-comite-nacional-busca-quitarles-sello-diputados-que-respaldaron-presupuesto-milei",
-    "fecha": "Sat, 28 Nov 2026 00:17:35 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -566,10 +566,10 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Javier Milei respondió a las críticas de Pedro Sánchez: \"Los jefes de Estado son aves de paso\"",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTRyclFZSXNuSmM5RmFla2Z3WFE2cDJteXJIcDFnQl9oeXB3ZUtCaENkNmpZS2s0NnVtUXFUOExuRGlmUGgzX3dXejQteVI4eGU0UTNON0dsSzIwQkRJQzBONGlMdUZMUXJTRW1VRDI1OUQyMkFNQmFmWjZ1cWRFcklQd0c4eWNudm9vSTBjdWU3MlBkcTRQam13S3hGQ01LbUxENFg1aEFwQ2JRX1E0b3U0MmNXR01lTTZDZy1R0gHDAUFVX3lxTE1SQnVqMC0zZVBYaG9kZzZPWXN1aHhzcmVBdGhHX2g1V01YcW5UQ0RsWHAzblNIdTNHYm4xQ09uVEJ5MUxNbzhoTlpfZzd2WkdlOUNaSlJzUXppQTJPSlZyLXItMWJuVy1weUxBdzlpb28tZkxhWVdid2V4d25CTXBqUnRlSFZodl9XRzZ1YXQzUnZZSjJQckFjdEdpTTRBTC1aUmNmU05WR0I3Rlg5RTdNellBdkRtS19ycEZxZ0xZZzBMaw?oc=5",
-   "fecha": "Sat, 28 Nov 2026 21:58:00 GMT",
-   "fuente": "Ambito"
+   "titulo": "Elecciones 2027: desde el espacio de Kicillof plantean que sin PASO solo hay dos opciones para definir un candidato",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU0M4ZkdzbnJTbEp1My1hTHFCMlV4cE9yU1ZoM0toMlRxd2Z0VnFSTFUtV3Vpb1B4SkZ5RUhGY0lGNHlRQnNRQXhFNXRaQXlZWDBDbmpaeHUxUGZtQUthbGRIUTl2MEpGdGVQRVh4XzV1Y2ZaYkR5UG84T0JXdXJ6VTF3OGZmTTJtWllrRGFXWk02U1FEZ1VSRkwtT08zTThUMEI2Wk5FSC10MnlXVlIxeHhKTHV0Y0RCaXpURnQta181eFRwVVlJ?oc=5",
+   "fecha": "Sun, 29 Nov 2026 13:28:14 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "José Mayans apuntó contra Quirno tras el fallo en contra en el Tribunal del Mar: “Es un desastre, no entiende nada”",
@@ -614,10 +614,16 @@
    "fuente": "Rosario3"
   },
   {
-   "titulo": "Santa Cruz: un nene de 9 años se bajó del auto para pedirle ayuda a la Policía y su madre lo ahorcó con una campera",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMXBfSV9meGNxWmtaNHUzcnFmTEZoUmlNQnVDbDk4WnJ1WGM0S1JEU3JZOHBjaDkwQ2ZkSmNJbDY3Nnd5endPNk4yUTgxTnpNUVRCa0xibURLM01oaHkxNWVHTlFBMk9tNmZVcTNnQU9EUlVsSVBUQnE5a2piZnotTW13TXplb21yZy16Y0ktUHNjRDU4cEpFd2d2LXZaOXN5Q0JnMTRubEs1cHhrUEFwX2hhQjR2NnJ4aU5JbVF6R1E0ZllRU081TjNPMGZSSXY1dVg4T1dRc1hmelZYYjZZUmphcVJVZTF3RGVB0gH_AUFVX3lxTE52VVpLODFQc2VkQzFWSGxucnNNTzRaVjVsR3dSNkNDWERuRUh3aUFHckQ0b3BYNEdFRFgyUXAycGFTVTFKRWs5WnFpVTN4eFZoaEt5TnMyTlJPa0FlM0NWdGZGZEtWVVRySUZOMUFPcmRkVzFIMGx3LXg4YVNJWGRQSnpjMzlaMXNmNE5iYzAyd2tOaGNCaTc2X051ampYMmlmeXhjOHdHcFBBbTVaUkV4eEFZS1pOTUVoQUpVNFVJSktGYWJaOFNueXJQcTJoV3Axb1ZIY01sQmdMM095M2FVV1FMQzY0TzBlRW1lbzhud0lSakY0aThsamxqbWlJcw?oc=5",
-   "fecha": "Sun, 29 Nov 2026 14:39:34 GMT",
-   "fuente": "TN"
+   "titulo": "Santa Cruz: un nene de 9 años se bajó del auto para pedir ayuda y su madre lo ahorcó con una campera",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEk5b0J5WWZWWUl3cHhFdnl3V3JzM0RTLWduS2dmNXN5MGpxaVFkdHMwSVU2VFhSMmQ4NVo4RFNiZ2JBWVdzRW8wLWlQbDZYSjZRcUNnOFRBbzFENjlvRHU1MnVObHNmTGVYZnI2bEV6S2psbC1XNlNIVWlTa2VBU3BSWDBuMDdBbXpaWGc3U1FxdURmWEZ3bnZRUm56Ynh3bnVETHZEaTlPamJRLVQzZg?oc=5",
+   "fecha": "Sun, 29 Nov 2026 16:21:36 GMT",
+   "fuente": "La Voz del Interior"
+  },
+  {
+   "titulo": "Un adolescente conducía una 4x4, perdió el control cerca del Mercado Central y volcó: murió una chica de 15 años",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNVN3TWpneVJXT3JTYnBjY05fU29XVW8xNzNkQTllbHB2LUgtaXFCZjgyWWVTN1lUejRuLVdxdHp4dkJiMzRfcHlmdGpwUjhETEhadnBpSzBqMmFIVjZYYlk4SWxCTUtMMlFaV1B2UnFyOGxsQm5LaUVFNUJVLXJ5bGNqUFlFSTNrOW5QUzhHRi1CRmNKS3ZmalI3X2tCQVMxM19xZW5nZDN1eTl4R2sxM2V5UnNrdUNoRXV1bDNTNlp2aEpVeGRIWWY1UHl3VElER2Q5VHhGeml2Tnl5dExEeFhzem8?oc=5",
+   "fecha": "Sun, 29 Nov 2026 19:12:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "La semana que Milei vivió en peligro y una estampita ajada de León",
@@ -626,16 +632,10 @@
    "fuente": "Cenital"
   },
   {
-   "titulo": "Con las PASO a punto de caer, el peronismo baraja alternativas para administrar su interna y evitar la fractura",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWGxYTlgwUDNCUzJvWk9TSHg0dlVzb0NmcjEzaFlDUjMxdGU4cnpzckU3V1RkVTBULVBDdFh3QUhjMEFDVDJ3bGJfUGRVZUpWTmZTTW5BQjlkTUctaXJiRjdhQlBia1U0UzlHWTdBZWJuTkhhdXF6S2ZITWYzYmNPdnJUUHdYRTROLXJqRnhpMlkyaFBwVTBlbGJMd0R5ZHVWRVVPUng2Njd0c09VQWJOMlUtaWlfc2RjTmJzYVUzemdub25IZUYtSFJobVZMSG1DODlDcEl0dEVIUGZVZjBPYUVB?oc=5",
-   "fecha": "Sun, 29 Nov 2026 19:40:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Un adolescente conducía una 4x4, perdió el control cerca del Mercado Central y volcó: murió una chica de 15 años",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNVN3TWpneVJXT3JTYnBjY05fU29XVW8xNzNkQTllbHB2LUgtaXFCZjgyWWVTN1lUejRuLVdxdHp4dkJiMzRfcHlmdGpwUjhETEhadnBpSzBqMmFIVjZYYlk4SWxCTUtMMlFaV1B2UnFyOGxsQm5LaUVFNUJVLXJ5bGNqUFlFSTNrOW5QUzhHRi1CRmNKS3ZmalI3X2tCQVMxM19xZW5nZDN1eTl4R2sxM2V5UnNrdUNoRXV1bDNTNlp2aEpVeGRIWWY1UHl3VElER2Q5VHhGeml2Tnl5dExEeFhzem8?oc=5",
-   "fecha": "Sun, 29 Nov 2026 19:12:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Eran dos mecánicos de pueblo y los fusilaron por error: el asesino se confundió de Fiat 147",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDF6Zmx4UE9UYm1jNEJELVVwcUtjSWVEX3hnaTkwSXJydkc3WEs3dFFCZW8zeWNkWGdGRUJlYkVrNU1kVkpXN0owMjRBbmt0YVc0T1FmNnI5X3pWaF9vb1lOU1lINVBUcEVTRjlQcGh4U1lCWG9XeU5Gb2dhamwyblZyU2pNNHh2RldTTjNvVEZvRlgwb1BsbndsUXY1T005c3piR1V3QkxDYlVkX2htaNIBtgFBVV95cUxNWEZFaElVbGFfMVdJeDVLdkI0VDBzOF9zY09xQmRmdlZjbk1yQnFiLXFvYWdQR2hrbUhyRnJlbHN3ODk4VThmZEQ2azlBazhieVFZb25LSDJoSjVYbkFEaGZOWXlhajd2dVFHSXkzSEVvczY5YUxEaVBWVDU1aktrYUp1NUNnNDBTR3hkOUxGdWo4akIyX2FSVEE5Ym4zUWNrby1QOUc1MVgxaXB1R0lHaWFKZl9yQQ?oc=5",
+   "fecha": "Sun, 29 Nov 2026 19:58:05 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "Música, baile y una plaza llena: así festejó Dina Huapi sus 40 años",
@@ -650,10 +650,10 @@
    "fuente": "El Litoral"
   },
   {
-   "titulo": "Eran dos mecánicos de pueblo y los fusilaron por error: el asesino se confundió de Fiat 147",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDF6Zmx4UE9UYm1jNEJELVVwcUtjSWVEX3hnaTkwSXJydkc3WEs3dFFCZW8zeWNkWGdGRUJlYkVrNU1kVkpXN0owMjRBbmt0YVc0T1FmNnI5X3pWaF9vb1lOU1lINVBUcEVTRjlQcGh4U1lCWG9XeU5Gb2dhamwyblZyU2pNNHh2RldTTjNvVEZvRlgwb1BsbndsUXY1T005c3piR1V3QkxDYlVkX2htaNIBtgFBVV95cUxNWEZFaElVbGFfMVdJeDVLdkI0VDBzOF9zY09xQmRmdlZjbk1yQnFiLXFvYWdQR2hrbUhyRnJlbHN3ODk4VThmZEQ2azlBazhieVFZb25LSDJoSjVYbkFEaGZOWXlhajd2dVFHSXkzSEVvczY5YUxEaVBWVDU1aktrYUp1NUNnNDBTR3hkOUxGdWo4akIyX2FSVEE5Ym4zUWNrby1QOUc1MVgxaXB1R0lHaWFKZl9yQQ?oc=5",
-   "fecha": "Sun, 29 Nov 2026 19:58:05 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Seis de cada diez pesos ya tienen dueño: la política se grita y se pelea por lo poco que queda del presupuesto",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa1p4SlNpSWpoNDV3c0ZnaVVJZF9Ob096X0NiSkg5eUo1RFIta0I4S1owaXZ1NmVoZjJTTnJzZkx4NndGV1NwVlNoWXhJN2FJTmtjcmtEUzlMWk1vaENZYUVhZWY4N2Vwd2lxYVpPWFFrdUE2OXlPVVdsWk9KbnliVktOSndPbWZVWVJQZnJhVkw0aUxoUk0wb0VRaVpXdUhvMUZZMmE1WGlaUnVNZmlUVkpORlBhS0tSa1gwdHducC1CbHB2UWFGX081UkVRZmo0N2pfZWFRMTBJdUxuWlUtaw?oc=5",
+   "fecha": "Sun, 29 Nov 2026 04:05:00 GMT",
+   "fuente": "La Nación"
   }
  ],
  "finanzas_argy": [
