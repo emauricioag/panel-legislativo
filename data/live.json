@@ -197,16 +197,16 @@
    "fuente": "Norte Corrientes"
   },
   {
-   "titulo": "Yataytí Calle celebró sus 146 años con nuevas viviendas y más obras",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUh1dEExbndmT29WOFlXd3Z1Rmd3a1d6NG1USVFhLW1VN1RBcVdnTms3X05TOEtESngxUVdJYUJTM3BTazJiekRTTUxIaE53NTVUcWIxNy1iRDBPV1ZiM2RMbXJiQl93TmgxYjZUaWVOd2tNRElwQy1mSlJJLXlqOFVJTzk4MUhjdEFSRk9lWkM4UnF1UVZYWUY3bVdqZDJwM0FYMGQxT2U0YVZocF9J?oc=5",
-   "fecha": "Sat, 28 Nov 2026 22:44:08 GMT",
-   "fuente": "Corrientes en el aire"
-  },
-  {
    "titulo": "Dramático hecho en Corrientes: un pequeño de 2 años sufrió fracturas en el rostro tras recibir una patada de un caballo",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdHN0bjRPY2ZhU05HaDM0a2hJeGFrSFU0TkxJLVhBUlVDV1NqelNJVkhwOHp1WDlOZDMzWnBOaHQ0cXhlT0hxZEpma2Z0dzJZenpvemxvTndxVlRXVVQ0M2ZCTzluNUFRQ1NmVXBHT3NZeDFObnBrLUtOQUdqMzhYdlFIcHJ2dWVSQkpHNkdLZ2I1blJ0MVMwdm54NTM3T3AxZ3g5RWVoUko0TFZlNXBaU0JzaURNYlpTYlNjZ0JwbDlpRkdHdlJtbDg1aEgxYVNrMjlEUUp2OGt2Tk5T?oc=5",
    "fecha": "Sun, 29 Nov 2026 00:46:55 GMT",
    "fuente": "TN24.com.ar"
+  },
+  {
+   "titulo": "Yataytí Calle celebró sus 146 años con nuevas viviendas y más obras",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUh1dEExbndmT29WOFlXd3Z1Rmd3a1d6NG1USVFhLW1VN1RBcVdnTms3X05TOEtESngxUVdJYUJTM3BTazJiekRTTUxIaE53NTVUcWIxNy1iRDBPV1ZiM2RMbXJiQl93TmgxYjZUaWVOd2tNRElwQy1mSlJJLXlqOFVJTzk4MUhjdEFSRk9lWkM4UnF1UVZYWUY3bVdqZDJwM0FYMGQxT2U0YVZocF9J?oc=5",
+   "fecha": "Sat, 28 Nov 2026 22:44:08 GMT",
+   "fuente": "Corrientes en el aire"
   },
   {
    "titulo": "Una estancia ganadera de Corrientes tenía 11.400 hectáreas en 1997: 21 años después, es un refugio para especies en extinción",
@@ -227,10 +227,10 @@
    "fuente": "Actualidad Esquina"
   },
   {
-   "titulo": "El Torneo Provincial Escolar Sub 19 reúne a 650 estudiantes en Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTUpzS2RibmFkMlk0Rzk2NEhtR3l5MzBIdFZieTd6VUw2eVZCS2VkTlJnYm16bzFOVzlWMkgwZnVuTnJiZlFjMGVtU2V5UjctZDFfajZQMll3aXZTTER1LVlOaUlnOExsZ1EwSVY2RFpGRGVUYkJGdk1Tc0k5dHNkWVRiT0U5WC04aERDSGdrMkpJTkZzVi1lclNWUlMyNVNYNEtFUUdOT2F4Zkh1OFNsSU55ZWw?oc=5",
-   "fecha": "Sat, 28 Nov 2026 15:12:03 GMT",
-   "fuente": "Corrientes al Día"
+   "titulo": "Hace 58 años comenzaba la construcción del Puente Chaco-Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSDVvYk90N2tYdmxjZTFZZG1ZQlA0YUR3a1lXeEFtcHZlU05CVzU1aUo0d1RJTDdJTGd6SG01MjV4aVVXUE1VRmtjcUJkUGJDdWRZS3IzWThuNW5rcktSY00zQkVSQ2ZWMnhwVVViMFkteFYxX2p4VkVkR18zWG5lSTBlZGJHWFptZHhNeHZfdDFFVW10QVJFZnl0b1FRa0VsNzVN?oc=5",
+   "fecha": "Sat, 28 Nov 2026 14:15:38 GMT",
+   "fuente": "Diario Norte"
   },
   {
    "titulo": "Coparticipación a Corrientes: en una semana ingresaron casi $100 mil millones",
@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-11-28T23:57-03:00",
+ "actualizado": "2026-11-29T00:54-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -560,28 +560,34 @@
  },
  "nacionales": [
   {
-   "titulo": "Tras el fallo del Tribunal del Mar, el Gobierno destacó el reconocimiento de la disputa de soberanía de Malvinas",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVjVtN09XajhEdG1UaXlZZ3AtTjVWR2pfbG1tcjNFXzlaQk4zdVByNVQ4b1FBTXFzWXE4YzJMSl9BRFRtYmN2VTNSTWMydEdmRlVTc2xKTGJoYVpleTFOeDVIR0VzMnU0eFMxNGl0QnY3VUt4X25FUnotdE50QkdwZWMyZHhlTUM4d29xRFpQcndHaGxPdXV6Nmt3X1hLaUxOTkhLUnhaWS1MYnc2X1AyMXlqMm9GZk5PbnQ1S2pqdEYybUItRFdZTHB1WUNCdThGLVNCaHBTVkpsYlpkbWJGLS1ReURFUQ?oc=5",
-   "fecha": "Sat, 28 Nov 2026 13:52:58 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "Una buena noticia, pero insuficiente: cómo impacta en los más jóvenes la nueva ley de Ludopatía",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGI5cGdLV0hvcnNhTDlqb2xqemNvdVpxVUJMQS0zZU9LeWRVSGVCSVhXaG1fblVBajVhZlBpSW5Ba0JocTFmc1Fya2ZxTXRGZS1WandCTW52ZndmNTBPejRHT015SHR1a2lpLU45RVBJaURaTFFxcW1GVkU3dC1PSnFnQ19hUUw2YWhUdVdabHJOdjBxVGRFVzhUZjVfUmp1RkFBSEx1elhnZmtkNlZZTkdB?oc=5",
-   "fecha": "Sat, 28 Nov 2026 09:00:40 GMT",
+   "titulo": "El Gobierno de Milei anunció más sanciones por la explotación petrolera en Malvinas luego del fallo adverso en Hamburgo",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQUxYWkkyaGlSWWo5MTNLcnNSUHpxa1dpUHhoUXJpRTNJUzYtRkhBWlpoMERSME1vYjJjcE1CRHZHWUh0MkZ0cXNOWEx2ajhJb2ZqUXFTWTJ1VThLNG5XYWRqaVYwMWQyUEJWdjNRUzhhSjdvUFFZQzB5aHptbzloX0FBay1NWkVHTGpGTldWOTZUOFdGX2JRQUctMWp4d2RWcUFoQjZ2UEtnV1lvVjd5OGh6dXNLMm4xLWwyMm1wbW9QQm9XRk5hQ1dPejJMdDd3OGJyRlFKazhRalZuZ1lZ?oc=5",
+   "fecha": "Sat, 28 Nov 2026 20:38:16 GMT",
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "El allanamiento en la nueva mansión vinculada a la AFA duró más de cinco horas y la Justicia ya analiza el material secuestrado",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemRuem1oTERIaU1XMWd5aW41b3RpN2hmRk1KNlNjaFJUQlB4Q01jUGEwb2lITmxESW5FS241YklUT2ZRVjZjaXA0X0J0cDIwcktIVXIydFZ6ZkxKak5lT2hmYTJwYkJkejNJZ01TXzJfWEFsd2NvNlhLQXZBOVlGWGQ0dUNtMFgzRXZ3U1NheklSTFVsLXVqTTVRb09tSDFvZzFSaHRVdExjZ3R0eThqUWo1MmVZUTBvSVlBNEVXWmFydWYxMnJobEdTQ0NCMDBCOGdfNHVnYl9VVFJ6Tnc?oc=5",
-   "fecha": "Sat, 28 Nov 2026 23:00:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Daniel Hadad no será candidato",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pNUZ2T01jRmIxSFJGS3JtTEkzNUlwMS12a0RGbXlka3ljV0VBVzFia3VQTVdOMU9KdEtlSV9jWmxDN1I1NnhtQkFMa2J4SElKdzZmbVJpeldXeXBkdEdMdVFYUmcwZlNTaGx2QW1TcDdQclZUbDM0QUxn?oc=5",
+   "fecha": "Sat, 28 Nov 2026 20:50:00 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "Ludopatía. La Provincia adherirá a la ley nacional que regirá a las apuestas online",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMk9DUnlfSFZYajBRMEJIUHhnaWpCVWg1WmxBT0p1aVhZYml3TXpxdndIcUFEbmxRZ25qTkpnRUh3SzVwWjVkMDVac1ZnUzR5XzhSUG9PbDFNOFY0XzAydExqMkdrMHZnSTNVdEoxM0dGaHZzU05zMlpRd1BMczdzNVFSRVJYbDNMZS0wNmNGblh6V1VlNjhya2VvN2NmZ01SUXd2eWE2RzU4OGZ2LWNENnln?oc=5",
+   "fecha": "Fri, 27 Nov 2026 21:30:14 GMT",
+   "fuente": "La Voz del Interior"
   },
   {
    "titulo": "La Justicia entregó al gobernador Vidal la administración de dos estancias de Lázaro Báez en Santa Cruz",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVGREaEhObml4MW5VV1N2WklfeUp0QTcwd2ZkWVY1QmpHb1FmekNHQlZFQ1c0WkpLams2NWI4cHpDVDRlelZJLTZ1U3FsczJoMW1JcC1HbGN5MXlxOXlQVXJiOXBjLUg3UzhNVFUyUXl4Y1M4OGRYTUt0Y2xKUGhUbFJUZUNGQ0lsb0JRbnZuVUlyUUN5R04xcmkwYnNpNWQteldFRGktUHVoczZRbFJCTmhNR091RGFXdE1VQ0o1SUNqZFBCcmd2UEUyZ2swNHZ6N2xDVTdJY2d3aFZJa1BLemZCbjXSAf8BQVVfeXFMUGUteHhYR3Jnc3BOSFRwZy04bXBsWlJDdmNQYWVMM3BNOGdLRm5LMDhScnRFc05XVUdkT3E2dTV5VnZOcG93Z1NRU2ZHNm5hY0ZwNGRJN3FKLUx5dFBnMVdPUFl0WFVNZG5SRGVKOWp5b1N1NjFIRGs0cHFKbndxU2tpY1FGVVBaSEVOUGhndm5yVXZvN1JadTNnaWZpOThxcUZEZjhTcjFzVGR5LXFxN2xZbUNZbHRFSjc3b1o4OTBiakZzcnVqRDNKTWtEWHJZVy1vZndCWVZyUGR1VFhpc1BSamZhbnpCSW1wbXhuS2tVVWJ2XzFnVEVuV09XVWlr?oc=5",
    "fecha": "Fri, 27 Nov 2026 17:56:00 GMT",
    "fuente": "Infobae"
+  },
+  {
+   "titulo": "Llegó el calor y Marta Fort mostró su tarde de relax en bikini desde una terraza porteña",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQekVBTUVwYlZqR1MxMmQ1aUh3N0VxWkpTOEFfVXJIYzNtTlozczBuVmNGUHBEblpPMkxHWUg0VmNPNjhYcS1kYjVUS2lhVzk4RFB6V1FqYXFwVkRDeDZUekxBTlJsZ1EybWtkWXpPT2pXc2tkNWdVeWJVR0VFdGRWeGQ4VHZjLVZVVF9QWDVZcWxnbWFtN0UzeHZtMFVHMWVUZzd0MW0wWk95eFpuNmFWRGlfR3ZRS3BmZVBMRFJ5MWVPZ9IBwgFBVV95cUxQekVBTUVwYlZqR1MxMmQ1aUh3N0VxWkpTOEFfVXJIYzNtTlozczBuVmNGUHBEblpPMkxHWUg0VmNPNjhYcS1kYjVUS2lhVzk4RFB6V1FqYXFwVkRDeDZUekxBTlJsZ1EybWtkWXpPT2pXc2tkNWdVeWJVR0VFdGRWeGQ4VHZjLVZVVF9QWDVZcWxnbWFtN0UzeHZtMFVHMWVUZzd0MW0wWk95eFpuNmFWRGlfR3ZRS3BmZVBMRFJ5MWVPZw?oc=5",
+   "fecha": "Sun, 29 Nov 2026 01:55:24 GMT",
+   "fuente": "MinutoUno"
   },
   {
    "titulo": "Verano 2027 en Entre Ríos: más de 30 bodegas ofrecerán propuestas de enoturismo",
@@ -602,16 +608,22 @@
    "fuente": "Página|12"
   },
   {
+   "titulo": "Buscan a un joven de 18 años en el río Negro en Roca: imputaron a un instructor náutico",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0hDWHdRNnpwbnR4aURQcWVWNmN0ZzM3UWFZbi16S3pNNDRrS2pJcFhod1BVdEpIYUhVb1F5UmMwTFNOZV9OaTRDTzd0VWc1dFgzMWlhN0J2VllRVXJuVEJqYnJ1ZmoyaXB2T2REVmhwbzEzRmRYMmlaTkgxMVpwR1ZPSllqTmwyazRpUzdfN3hFMVBuU2Q0bFAzS1YxZGlCZXJSWndHQzhNWlRhVk13VVJ4YTdUNUJFNEZndzdR0gHGAUFVX3lxTE8xbG9hWkVYRjJ2bFhyRHZzVlhwa05UM25LWmlvT2pBV29wQzdOWHFlRDhVSEh4cmhYV0pDaXVJcVN3ME4wSzRoalROUnFzR0xqelExSXBPT3htNW5KcDZCVF9HVlYzbVpfVzB6QjVUSkMyUlhEUnVNZVQ3QjI0LThyY0dSaDFidEd3THlaTG5jUzkyMWRVcFllazNqNGNpSG1sOUxWVDA4VFA5UFVWakpZR3l3SFdnbDlXb05hdTVWV2pIMU9qZw?oc=5",
+   "fecha": "Sat, 28 Nov 2026 22:09:09 GMT",
+   "fuente": "Diario Río Negro"
+  },
+  {
    "titulo": "Prisión perpetua para 15 represores por delitos de lesa humanidad en el juicio Subzona 15 III",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkZkQ25LaXFBTDl4RFNyU0tqM2RjdUVrU2U5M2wtUW42NUtXYVp5MU1LdU4xNVhxWWNYaGhiSUdNOExURHg1SkNIWG5ZNnlLYnJJVkxIdm9Hc0JTNlFvSkd2SjZEMnFaTVE1bGk4MC1YZVZ1aGUyQ0RHVEp3blYtOE42UGlXa0dpeVJIUTNrVGQxMm55c29QeGRsUEtXRE11Nko0dG5MUFhpRDNqVXQ0Y3VQQTJrb1dobWVNX0g5Mk8?oc=5",
    "fecha": "Fri, 27 Nov 2026 20:29:36 GMT",
    "fuente": "Diario La Capital de Mar del Plata"
   },
   {
-   "titulo": "Buscan a un joven en el río Negro en Roca: imputaron a un instructor náutico",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0hDWHdRNnpwbnR4aURQcWVWNmN0ZzM3UWFZbi16S3pNNDRrS2pJcFhod1BVdEpIYUhVb1F5UmMwTFNOZV9OaTRDTzd0VWc1dFgzMWlhN0J2VllRVXJuVEJqYnJ1ZmoyaXB2T2REVmhwbzEzRmRYMmlaTkgxMVpwR1ZPSllqTmwyazRpUzdfN3hFMVBuU2Q0bFAzS1YxZGlCZXJSWndHQzhNWlRhVk13VVJ4YTdUNUJFNEZndzdR0gHGAUFVX3lxTE8xbG9hWkVYRjJ2bFhyRHZzVlhwa05UM25LWmlvT2pBV29wQzdOWHFlRDhVSEh4cmhYV0pDaXVJcVN3ME4wSzRoalROUnFzR0xqelExSXBPT3htNW5KcDZCVF9HVlYzbVpfVzB6QjVUSkMyUlhEUnVNZVQ3QjI0LThyY0dSaDFidEd3THlaTG5jUzkyMWRVcFllazNqNGNpSG1sOUxWVDA4VFA5UFVWakpZR3l3SFdnbDlXb05hdTVWV2pIMU9qZw?oc=5",
-   "fecha": "Sat, 28 Nov 2026 22:09:09 GMT",
-   "fuente": "Diario Río Negro"
+   "titulo": "Murió una mujer de 72 años tras ser atropellada por una camioneta en avenida Roca",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUmFzRXVOWG5YbGFpZC1JVHFSN25RQmVJV0VlY09hRG9EU0JzdGJoS0drMDExTXg3cFJVLS1nZEdwZFdSWmNlTnkxbGFveDZZZnQ4Q1dpVjgwanNQWHBlTEIzeDRwZ0FWdmlFZEUwcy1PYm5tNFhoN2l3REZCQmFXSXRsaldQdVM1NHlBYXlmYm1TUm1TaktFbzljUkFmUmFyektKNzNxcS1RX3Rra0E?oc=5",
+   "fecha": "Sun, 29 Nov 2026 03:00:40 GMT",
+   "fuente": "Diario Panorama"
   },
   {
    "titulo": "Fuerte crítica a las políticas pesquera y naval del gobierno en la botadura de un buque en Mar del Plata",
@@ -632,28 +644,16 @@
    "fuente": "El Litoral"
   },
   {
+   "titulo": "Benjamín Alfonso, de galán de series a albañil por necesidad: “Tenemos que rebuscárnola”",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZW9HbUwtRThMN25UeTBBaEx2SE12WVpqMnNha2xfcHV0YXBINnl5WmhuX3A3SXRFRmlQbGVtclBBUmlhdldTTEFxb2JfTm9mMUNhVGFsSjRNRTRBa2g3aDZpRHhTTThEUHdxTzRxSzczcnFndzhKd1BuU05lYWdtbVBVR25sZU5zbDhVMk42U1RLV0RpSllXQk1XeFc5SEhHTUIxbTJyS1VLWGNzREZKRFhMOFZCZmxjNnkxY2hVV3ZQY0tiT2tqejJIcVVJQWJI0gHkAUFVX3lxTE9CRkdGcmZLcVJDQUt6UlI0aDctVnJSZnBlT09mV0NuVHh2b2Rhb2pZOTA0dFBxVHE2cFVvODVMTXRVbk1JUU45b1owVGNaUTF1bkYyUWNXaDNPOE5mZUxweS1DZi1NQ2REdzAyRC1ycEI2SG9wbmxNQnFlRWxTWDNGc2VmdDNsZWhHNDktOXJXM25qbkJRYnVNMlR4eUxzTmFFbFgzQWZRNk5vZ0JaM01teDJiU3V5WEw5VWpkNHBQWDkyUmJNZ2xIWmpXTEROTUd1NFlqcHJlZTBYbkxUbW5IZTVvSA?oc=5",
+   "fecha": "Sun, 29 Nov 2026 00:30:00 GMT",
+   "fuente": "Ciudad Magazine"
+  },
+  {
    "titulo": "Emiliano Pinsón anunció que el tratamiento contra el Parkinson \"no va bien\" y volverá a la Argentina",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVlhpYUZvdHJzOG5rbElTamdydzhZUUJySkplNHVEc2RfWHZYSTZTS1puSGJSRHlYUGYyVUlvcEZaTnk0YmplbWt0bVhqWmFVbmlJbi1kVzFVQ00tbmNyblNkZ1dSemFTQ3hBRGJTbjFsbHZLUEhydmRWaUs5THBkVlRUNFB4QlZVRGxEOUYtMGdVNlFpTjZpZGx3MUhOSm11Y2haeVAtMHg4OF9UZVJxXzdubEJZOXMydzhROE9YNTR1THJPZTA0VHdvZVRfYS1XTDYzX1QtQjZ1ODdRM24zb193?oc=5",
    "fecha": "Sat, 28 Nov 2026 17:15:00 GMT",
    "fuente": "La Nación"
-  },
-  {
-   "titulo": "Pronóstico: así estará el tiempo este domingo 29 de noviembre",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTExTOGluOFNYWUc3d05wOWVScUFrdXh6QXJRLWFwVm9lZTBDOXB3YVJIQTk4Ri0taGdkWUtvc0VkQ2ZCUUU1Zy1QV1VZSFBQUVZGV2ZfV2otaU5jcEliSTVDS1FOZWoya3duQkxkMXlVS2dVemZWODFqT3c1cGFUZVhucHVzUm1IMWQ1LWdyWWRXNGh2NFlaSVQ2WjlwVFRzVTR0d21PUWtHTktn?oc=5",
-   "fecha": "Sat, 28 Nov 2026 20:48:45 GMT",
-   "fuente": "La Nueva Provincia"
-  },
-  {
-   "titulo": "Hadad se bajó de la carrera presidencial por la suspensión de las PASO: “Cambiaron las reglas de juego”",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON1RDR1o0dkxFQzNsUkZLaUVkeFk5TzROdHB0U1ZxYlhhT3JILWJfT002eU9rSDNQbjFITktQY1lUX0ZZZGNZeVNGRmdlck8xLW1LbUVGLU9jX1M1RDRETnA2dXVudjVhbmVQMmJISENXRV9DNkZQZTNrV1c1QTV1VHhteFpvQl9ScElIN3FDemFKMnplcmctZFV6dXNFM0twTV8zV0MzN0IyalY1bXF0YUFBTUZfdnRYbEhXZDFFX1RjV04wR0xqc19DLWRtN3F2d2M5cmpqOEpmSjg0VWpaREtrX0c?oc=5",
-   "fecha": "Sat, 28 Nov 2026 22:41:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Milei habló tras el desplante de Lula para la jura en Brasil y anticipó que no felicitará a Pedro Sánchez si gana en España",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTJtVWtwSjRaUzZXRXk3Ry1ldkxpVV9TLWk3Nks2WWVVZ1pLQklkMWk1WUZmeV9tUkNiclI1VHV5dVNOVmVVRmxrd0FhMjl2ZFRsOUlqVXRkbzhEWllqbnJqSXloaXdTd1hWTk1HSWlUWW1GZ0dRN0JGNTF6UXAtU1p3OFNzMUxDOTFuU0l1V1BnNHZIYXM5YVJ2dlI5ZmpUMVZ3MnJn?oc=5",
-   "fecha": "Sat, 28 Nov 2026 19:38:20 GMT",
-   "fuente": "Clarin.com"
   }
  ],
  "finanzas_argy": [
