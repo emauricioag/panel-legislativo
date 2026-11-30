@@ -518,5 +518,10 @@
         }
       ]
     }
+  },
+  "reparto": {
+    "piso": 3,
+    "texto": "Reparto: D'Hondt con la provincia como distrito único. El piso de 3% es un valor de referencia (el del Código Electoral Nacional para Diputados de la Nación); no pudimos confirmar el piso provincial en el Decreto-Ley 135/2001, así que podés cambiarlo.",
+    "fuente": "https://argentina.justia.com/provinciales/corrientes/codigos/ley-135-jul-12-2001/gdoc"
   }
 }
