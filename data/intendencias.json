@@ -1,0 +1,393 @@
+{
+ "_ayuda": "Intendentes elegidos el 31/8/2025, por nombre de municipio del IGN. 'fuerza' agrupa para colorear; 'partido' es partido / alianza tal como lo da la fuente.",
+ "actualizado": "2026-11-30",
+ "mandato": "2025–2029 (según Municipios de Argentina; asumen el 10/12/2025)",
+ "fuente": "Wikipedia: Elecciones provinciales de Corrientes de 2025",
+ "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Corrientes_de_2025",
+ "tipo": "medio",
+ "resumen": "Conteo de La Voz del Chaco por alianza provincial (incluye frentes locales aliados): 62 Vamos Corrientes, 6 Limpiar Corrientes, 4 Encuentro por Corrientes y 1 La Libertad Avanza, sobre 73 municipios. En el mapa, los frentes locales se colorean aparte porque la fuente no dice a qué alianza provincial adhieren.",
+ "otras_fuentes": [
+  "https://municipiosdeargentina.com/elecciones-provinciales-y-municipales-2025-en-corrientes/",
+  "https://www.diariolavozdelchaco.com/2025/09/02/vamos-corrientes-domino-las-urnas-municipales-en-toda-la-provincia/"
+ ],
+ "municipios": {
+  "Corrientes": {
+   "intendente": "Osvaldo Claudio Polich",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Riachuelo": {
+   "intendente": "Nicolás Esteban Tejo Wroblewski",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Popular Correntino / Tenemos Futuro"
+  },
+  "Bella Vista": {
+   "intendente": "Noelia Lucrecia Bazzi Vitarello",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes",
+   "duda": "Otra fuente (Municipios de Argentina) nombra a Nancy Sand, también de Vamos Corrientes. Dato a confirmar."
+  },
+  "Tres de Abril": {
+   "intendente": "Diego Ernesto Soto",
+   "fuerza": "Encuentro por Corrientes",
+   "partido": "Cambio, Austeridad y Progreso / Encuentro por Corrientes"
+  },
+  "San Antonio de Itatí": {
+   "intendente": "Graciela Beatriz \"Tate\" González",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes",
+   "duda": "En la fuente figura como municipio de Berón de Astrada (su cabecera también se llama San Antonio de Itatí)."
+  },
+  "Concepción del Yaguareté Corá": {
+   "intendente": "Olegario Gastón \"Tito\" Ramírez",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Popular Correntino / Cambio y Futuro"
+  },
+  "Tabay": {
+   "intendente": "Roberto David Pereyra",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Ciudadanos Comprometidos / Por un Tabay Mejor"
+  },
+  "Tatacuá": {
+   "intendente": "Rodolfo Ramón Maciel",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Ciudadanos Comprometidos / Tatacuá Renace"
+  },
+  "Colonia Santa Rosa": {
+   "intendente": "José Dardo Ignacio",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Ciudadanos Comprometidos / Santa Rosa Merece Más"
+  },
+  "Cazadores Correntinos": {
+   "intendente": "Dante Gustavo Romero",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Curuzú Cuatiá": {
+   "intendente": "Verónica Inés Espíndola",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes",
+   "duda": "Otra fuente (Municipios de Argentina) nombra a Mariel Méndez Ribeiro, también de Vamos Corrientes. Dato a confirmar."
+  },
+  "Perugorría": {
+   "intendente": "Ubaldo Ramón Leiva",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Empedrado": {
+   "intendente": "Rubén Fernando \"Chara\" Echeverría",
+   "fuerza": "PJ (frente local)",
+   "partido": "Partido Justicialista / Primero Empedrado"
+  },
+  "El Sombrero": {
+   "intendente": "Araceli \"Ara\" Aponte",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Vamos Corrientes / Vamos con Ara"
+  },
+  "Esquina": {
+   "intendente": "Cristian Gastón Olivetti",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Frente Renovador / Esquina Crece"
+  },
+  "Pueblo Libertador": {
+   "intendente": "Raúl Antonio Cañete",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Nuevo / Frente Unidos por Libertador"
+  },
+  "Alvear": {
+   "intendente": "Martín Ademar Vera",
+   "fuerza": "Vamos Corrientes",
+   "partido": "Vamos Corrientes / Vamos Corrientes"
+  },
+  "Estación Torrent": {
+   "intendente": "Paola Soledad Gómez",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Caá Catí": {
+   "intendente": "José Selmar Meza",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Nuevo / Frente Guazú"
+  },
+  "Lomas de Vallejos": {
+   "intendente": "Roberto Oreste Vallejos",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Nuevo / Frente Unidos por Lomas Pora"
+  },
+  "Palmar Grande": {
+   "intendente": "Roxana Noemí Cabrera",
+   "fuerza": "Vamos Corrientes",
+   "partido": "Partido Nuevo / Unidos por Palmar - Vamos Corrientes"
+  },
+  "Itá Ibaté": {
+   "intendente": "Rolando Riveros Longoni",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Popular Correntino / Alianza Itaibateña por el Cambio"
+  },
+  "Goya": {
+   "intendente": "Mariano Hormaechea",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Carolina": {
+   "intendente": "Andrea Elisabeth Alarcón",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Liberal / Vamos Carolina"
+  },
+  "San Isidro": {
+   "intendente": "Vilma Itatí Ojeda",
+   "fuerza": "PJ (frente local)",
+   "partido": "Partido Justicialista / Unidad y Lealtad por San Isidro"
+  },
+  "Itatí": {
+   "intendente": "Francisco Ramón \"Gato\" Romero",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Liberal / Vamos Itatí"
+  },
+  "Ramada Paso": {
+   "intendente": "Salvador Arturo Puyol",
+   "fuerza": "Vamos Corrientes",
+   "partido": "Vamos Corrientes / Vamos Corrientes"
+  },
+  "Ituzaingó": {
+   "intendente": "José Emilio Nicolás",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "San Antonio Isla Apipé Grande": {
+   "intendente": "Gustavo Rolando \"Kunta\" Figueredo",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Unión Popular / Unidos por Apipé"
+  },
+  "San Carlos": {
+   "intendente": "Emiliano Alejandro Costaganna",
+   "fuerza": "Frente local u otro partido",
+   "partido": "UCR / Yo Voto San Carlos"
+  },
+  "Colonia Liebig": {
+   "intendente": "Lorena Soledad Kowacz",
+   "fuerza": "Frente local u otro partido",
+   "partido": "UCR / Frente Vecinal"
+  },
+  "Villa Olivari": {
+   "intendente": "Esther Anastacia Ayala",
+   "fuerza": "Encuentro por Corrientes",
+   "partido": "Nuevo País / Encuentro por Corrientes"
+  },
+  "Cecilio Echavarría": {
+   "intendente": "Aníbal Rafael Pozzer",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Santa Lucía": {
+   "intendente": "Norberto Javier Villordo",
+   "fuerza": "PJ (frente local)",
+   "partido": "Partido Justicialista / Santa Lucía Unida"
+  },
+  "Lavalle": {
+   "intendente": "Hugo Ramón Perrotta",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Cruz de los Milagros": {
+   "intendente": "Alberto Itatí Quiroz",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Gobernador Martínez": {
+   "intendente": "Gerardo Roque Pérez",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Liberal / Frente Unidos por Gobernador Martínez"
+  },
+  "Yatay Ti Calle": {
+   "intendente": "Héctor Javier Sandoval",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Popular Correntino / Frente Sigamos Creciendo Yatay Tí Calle"
+  },
+  "Mburucuyá": {
+   "intendente": "Edgar Antonio Galarza Florentín",
+   "fuerza": "Encuentro por Corrientes",
+   "partido": "Nuevo Encuentro / Encuentro por Corrientes"
+  },
+  "Mercedes": {
+   "intendente": "Víctor Manuel Cemborain",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Vamos Corrientes / Vamos Mercedes",
+   "duda": "Wikipedia y La Voz del Chaco coinciden: Vamos Mercedes, 43,19%."
+  },
+  "Mariano I. Loza": {
+   "intendente": "María Cristina Ovelar Gauna",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Felipe Yofré": {
+   "intendente": "Cristian Ignacio Ledesma",
+   "fuerza": "Limpiar Corrientes",
+   "partido": "Partido Justicialista / Limpiar Corrientes"
+  },
+  "Monte Caseros": {
+   "intendente": "Juan Carlos Álvarez",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Colonia Libertad": {
+   "intendente": "Pedro Alcides Tribbia",
+   "fuerza": "Frente local u otro partido",
+   "partido": "UCR / Vamos Libertad"
+  },
+  "Juan Pujol": {
+   "intendente": "Raúl Dalpra",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Encuentro Liberal (ELI)",
+   "duda": "La Voz del Chaco atribuye el triunfo a La Libertad Avanza; Wikipedia lo anota como Encuentro Liberal."
+  },
+  "Mocoretá": {
+   "intendente": "Marcelo Roberto Tisocco",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Paso de los Libres": {
+   "intendente": "Agustín Guillermo Faraldo",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Tapebicuá": {
+   "intendente": "Hermes Javier Méndez Ribeiro",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Parada Pucheta": {
+   "intendente": "Juan Domingo Pérez",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Nuevo / Unidos por Pucheta"
+  },
+  "Bonpland": {
+   "intendente": "Paola Noemí Pérez",
+   "fuerza": "Limpiar Corrientes",
+   "partido": "Partido Justicialista / Limpiar Corrientes"
+  },
+  "Saladas": {
+   "intendente": "Noel Benito Oscar Gómez",
+   "fuerza": "Vamos Corrientes",
+   "partido": "Vamos Corrientes / Vamos Corrientes"
+  },
+  "San Lorenzo": {
+   "intendente": "Nelson Matías Acevedo",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Pago de los Deseos": {
+   "intendente": "Alejandro Agustín Magaldi",
+   "fuerza": "Frente local u otro partido",
+   "partido": "UCR / El Pago Hacia Adelante"
+  },
+  "San Cosme": {
+   "intendente": "Verónica Natalia Andrea Morales Maciel",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Liberal / Vamos San Cosme"
+  },
+  "Santa Ana de los Guácaras": {
+   "intendente": "María Silvana Almirón",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Paso de la Patria": {
+   "intendente": "Oscar Armando \"Chino\" García",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Nuevo / Volvamos a ser Paso"
+  },
+  "San Luis del Palmar": {
+   "intendente": "Néstor Renée \"Reni\" Buján",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Herlitzka": {
+   "intendente": "Javier Andrés Cuenca",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "San Miguel": {
+   "intendente": "Braulio Manuel Esquivel",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Liberal / Unidos por el Pueblo"
+  },
+  "Loreto": {
+   "intendente": "Orlando David Maidana",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "La Cruz": {
+   "intendente": "Luis Alberto Calomarde",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Colonia Carlos Pellegrini": {
+   "intendente": "Juan de la Cruz \"Tato\" Fraga",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Partido Liberal / Vamos Pellegrini"
+  },
+  "Yapeyú": {
+   "intendente": "Ramón Barrios",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Guaviraví": {
+   "intendente": "Cristian Tomás Méndez Ribeiro",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Vamos Corrientes / Guaviraví con Todos"
+  },
+  "San Roque": {
+   "intendente": "Orlando Raúl Pelozo",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Vamos Corrientes / Vamos San Roque"
+  },
+  "Pedro R. Fernández": {
+   "intendente": "Juan Marcelo Insaurralde",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "9 de Julio": {
+   "intendente": "Nelly Yanina Ibarrola",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Unión Popular / Sumemos"
+  },
+  "Chavarría": {
+   "intendente": "Roberto Eduardo Dieringer",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Unión Popular / Volvemos por Chavarría"
+  },
+  "Colonia Pando": {
+   "intendente": "Ricardo Darío Romero",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Santo Tomé": {
+   "intendente": "José Augusto Suaid Cortés",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes",
+   "duda": "Otra fuente (Municipios de Argentina) nombra a Miguel Ángel Garay, también de Vamos Corrientes. Dato a confirmar."
+  },
+  "Garaví": {
+   "intendente": "Rabi Jeroban Márquez",
+   "fuerza": "Frente local u otro partido",
+   "partido": "Acción por la República / Garaví Unido"
+  },
+  "Garruchos": {
+   "intendente": "Marcelo Fabián Scotto",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes"
+  },
+  "Gobernador Virasoro": {
+   "intendente": "José Guillermo de la Cruz",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes",
+   "duda": "La Voz del Chaco da como ganador al Frente Renovador Virasoreño (42,02% contra 41,96% de Vamos Corrientes). Dato a confirmar."
+  },
+  "Sauce": {
+   "intendente": "Carlos Raúl Romano",
+   "fuerza": "Vamos Corrientes",
+   "partido": "UCR / Vamos Corrientes",
+   "duda": "La Voz del Chaco dice que ganó Limpiar Corrientes por diferencia mínima. Dato a confirmar."
+  }
+ }
+}

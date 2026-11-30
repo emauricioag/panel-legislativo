@@ -1,0 +1,146 @@
+{
+ "_ayuda": "Encuestas 2027 con consultora identificada, cargadas a mano desde la nota que las publica. 'fecha' = fin del campo o, si no se informa, fecha de la nota. alcance: nacional | corrientes. tipo: primera vuelta | balotaje | gestion.",
+ "actualizado": "2026-11-30",
+ "encuestas": [
+  {
+   "consultora": "PoliTech (Panel360)",
+   "fecha": "2026-11-05",
+   "alcance": "nacional",
+   "tipo": "primera vuelta",
+   "pregunta": "Primera vuelta presidencial 2027 (escenario con 5 candidatos)",
+   "resultados": [
+    {
+     "n": "Javier Milei",
+     "p": 32
+    },
+    {
+     "n": "Axel Kicillof",
+     "p": 30.7
+    },
+    {
+     "n": "Patricia Bullrich",
+     "p": 9.7
+    },
+    {
+     "n": "Myriam Bregman",
+     "p": 9.6
+    },
+    {
+     "n": "Sergio Massa",
+     "p": 7.4
+    }
+   ],
+   "muestra": "online, 1.552 casos, campo 31/10 al 4/11",
+   "url": "https://www.eldestapeweb.com/politica/encuesta-2027-milei-kicillof-separados-1-3-puntos-incognita-balotaje-2026115125726"
+  },
+  {
+   "consultora": "Tendencias",
+   "fecha": "2026-11-02",
+   "alcance": "nacional",
+   "tipo": "primera vuelta",
+   "pregunta": "Primera vuelta presidencial 2027",
+   "resultados": [
+    {
+     "n": "Axel Kicillof",
+     "p": 34
+    },
+    {
+     "n": "Javier Milei",
+     "p": 33.8
+    },
+    {
+     "n": "Myriam Bregman",
+     "p": 10.4
+    },
+    {
+     "n": "Juan Schiaretti",
+     "p": 7.1
+    }
+   ],
+   "muestra": "online, 5.578 casos, campo 26/10 al 2/11",
+   "url": "https://andigital.com.ar/nota/145102/que-dice-la-ultima-encuesta-sobre-milei-kicillof-y-el-escenario-electoral-de-2027/"
+  },
+  {
+   "consultora": "Tendencias",
+   "fecha": "2026-11-02",
+   "alcance": "nacional",
+   "tipo": "balotaje",
+   "pregunta": "Balotaje Kicillof contra Milei",
+   "resultados": [
+    {
+     "n": "Axel Kicillof",
+     "p": 47.4
+    },
+    {
+     "n": "Javier Milei",
+     "p": 36.9
+    }
+   ],
+   "muestra": "online, 5.578 casos, campo 26/10 al 2/11",
+   "url": "https://andigital.com.ar/nota/145102/que-dice-la-ultima-encuesta-sobre-milei-kicillof-y-el-escenario-electoral-de-2027/"
+  },
+  {
+   "consultora": "Analogías",
+   "fecha": "2026-11-20",
+   "alcance": "nacional",
+   "tipo": "balotaje",
+   "pregunta": "Balotaje Kicillof contra Milei (fecha de la nota; el campo no se informa)",
+   "resultados": [
+    {
+     "n": "Axel Kicillof",
+     "p": 41.7
+    },
+    {
+     "n": "Javier Milei",
+     "p": 35.7
+    }
+   ],
+   "url": "https://andigital.com.ar/nota/145102/que-dice-la-ultima-encuesta-sobre-milei-kicillof-y-el-escenario-electoral-de-2027/"
+  },
+  {
+   "consultora": "Reale Dalla Torre",
+   "fecha": "2026-10-28",
+   "alcance": "nacional",
+   "tipo": "balotaje",
+   "pregunta": "Balotaje Kicillof contra Milei (citada por El Destape)",
+   "resultados": [
+    {
+     "n": "Axel Kicillof",
+     "p": 37.2
+    },
+    {
+     "n": "Javier Milei",
+     "p": 36.2
+    }
+   ],
+   "muestra": "campo 22 al 28/10",
+   "url": "https://www.eldestapeweb.com/politica/encuesta-2027-milei-kicillof-separados-1-3-puntos-incognita-balotaje-2026115125726"
+  },
+  {
+   "consultora": "Zuban Córdoba y Asociados",
+   "fecha": "2026-08-03",
+   "alcance": "nacional",
+   "tipo": "gestion",
+   "pregunta": "Aprobación de la gestión nacional e imagen de Milei",
+   "resultados": [
+    {
+     "n": "Desaprueba la gestión",
+     "p": 65.3
+    },
+    {
+     "n": "Aprueba la gestión",
+     "p": 33.4
+    },
+    {
+     "n": "Imagen negativa de Milei",
+     "p": 61.3
+    },
+    {
+     "n": "Imagen positiva de Milei",
+     "p": 33.4
+    }
+   ],
+   "url": "https://www.corrientesglobal.com.ar/inicio/noticia/2090/Ms-del-60-votara-por-un-cambio-en-2027-segn-nueva-encuesta.html"
+  }
+ ]
+}
