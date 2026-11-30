@@ -761,5 +761,108 @@
    "preside": "",
    "leconte": false
   }
- ]
+ ],
+ "senadores": {
+  "fuente": "Cámara de Senadores de Corrientes, página Senadores (30/11/2026)",
+  "url": "https://www.senadoctes.gov.ar/senadores.php",
+  "colores": {
+   "Unión Cívica Radical": "#e5484d",
+   "Partido Justicialista": "#2f6fdb",
+   "PRO": "#f2c94c",
+   "Partido Liberal": "#3b4bb0",
+   "Partido Autonomista": "#f2994a"
+  },
+  "lista": [
+   {
+    "nombre": "Celeste",
+    "apellido": "Ascúa",
+    "mandato": "2023-2029",
+    "partido": "Partido Justicialista"
+   },
+   {
+    "nombre": "Noel Eugenio",
+    "apellido": "Breard",
+    "mandato": "2021-2027",
+    "partido": "Unión Cívica Radical"
+   },
+   {
+    "nombre": "Carlota",
+    "apellido": "Carballo",
+    "mandato": "2025-2027",
+    "partido": "PRO"
+   },
+   {
+    "nombre": "Horacio Ricardo",
+    "apellido": "Colombi",
+    "mandato": "2023-2029",
+    "partido": "Unión Cívica Radical"
+   },
+   {
+    "nombre": "Henry",
+    "apellido": "Fick",
+    "mandato": "2025-2031",
+    "partido": "Unión Cívica Radical"
+   },
+   {
+    "nombre": "Sergio Moisés",
+    "apellido": "Flinta",
+    "mandato": "2023-2029",
+    "partido": "Unión Cívica Radical"
+   },
+   {
+    "nombre": "Silvia",
+    "apellido": "Galarza",
+    "mandato": "2025-2031",
+    "partido": "Partido Autonomista"
+   },
+   {
+    "nombre": "Lucrecia",
+    "apellido": "Lértora",
+    "mandato": "2023-2029",
+    "partido": "Partido Liberal"
+   },
+   {
+    "nombre": "Román",
+    "apellido": "Naya",
+    "mandato": "2025-2031",
+    "partido": "Partido Justicialista"
+   },
+   {
+    "nombre": "Ignacio Francisco",
+    "apellido": "Osella",
+    "mandato": "2021-2027",
+    "partido": "Unión Cívica Radical"
+   },
+   {
+    "nombre": "Diego Martín",
+    "apellido": "Pellegrini",
+    "mandato": "2021-2027",
+    "partido": "Unión Cívica Radical"
+   },
+   {
+    "nombre": "Sonia",
+    "apellido": "Quintana",
+    "mandato": "2023-2029",
+    "partido": "Unión Cívica Radical"
+   },
+   {
+    "nombre": "José",
+    "apellido": "Ruiz Aragón",
+    "mandato": "2021-2027",
+    "partido": "Partido Justicialista"
+   },
+   {
+    "nombre": "Gustavo",
+    "apellido": "Valdés",
+    "mandato": "2025-2031",
+    "partido": "Unión Cívica Radical"
+   },
+   {
+    "nombre": "José Enrique",
+    "apellido": "Vaz Torres",
+    "mandato": "2025-2031",
+    "partido": "Unión Cívica Radical"
+   }
+  ]
+ }
 }
