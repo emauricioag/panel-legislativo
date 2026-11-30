@@ -7,23 +7,23 @@
   },
   {
    "casa": "Blue",
-   "compra": 1655,
-   "venta": 1675
+   "compra": 1660,
+   "venta": 1680
   },
   {
    "casa": "Bolsa",
-   "compra": 1657.6,
-   "venta": 1659.1
+   "compra": 1653.1,
+   "venta": 1656.8
   },
   {
    "casa": "Contado con liquidación",
-   "compra": 1753.6,
-   "venta": 1754
+   "compra": 1749.4,
+   "venta": 1750.4
   },
   {
    "casa": "Mayorista",
-   "compra": 1598,
-   "venta": 1607
+   "compra": 1600,
+   "venta": 1609
   }
  ],
  "riesgo_pais": {
@@ -173,16 +173,16 @@
    "fuente": "La Red Corrientes"
   },
   {
-   "titulo": "El Paraná vuelve a crecer en Corrientes y prevén más lluvias",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSFRuamxsX3A0WXY5OWR1UVNrcEVFYWVUYUhaem5uZUVpSzA0TzVzajhLSGgtRGNNMFNxY3E0dUwzaVh6Y04zZWl4U21udWNQSTU0M2VmUlNVS1Q4WWg1RDRaWXd3ZlFQMy0yVndhS2NjN1c5NUotaVRnaWNjcVBGcWxzY0xZV19VdHhoTVNSbWZKYjJGXzVRYjdUV2J4ZG5WR19PWlNkcFRxSmxwRTBDZXJJTWlFV1Z6eHfSAboBQVVfeXFMTkhUbmpsbF9wNFl2OTlkdVFTa3BFRWFlVGFIWnpubmVFaUswNE81c2o4S0hoLURjTTBTcWNxNHVMM2lYemNOM2VpeFNtbnVjUEk1NDNlZlJTVUtUOFloNUQ0Wll3d2ZRUDMtMlZ3YUtjYzdXOTVKLWlUZ2ljY3FQRnFsc2NMWVdfVXR4aE1TUm1mSmIyRl81UWI3VFdieGRuVkdfT1pTZHBUcUpscEUwQ2VySU1pRVdWenh3?oc=5",
-   "fecha": "Mon, 30 Nov 2026 12:55:26 GMT",
-   "fuente": "Radio Sudamericana"
-  },
-  {
    "titulo": "Advierten que la creciente de los ríos podría extenderse hasta el otoño de 2027",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZFI1SkhfdkNmZjVWYTNyaFM4SUg2YTd6SUZjTThYMlViZllRSG1wRWJ4dE4tS3FoUERJak1VNXhJMVhnaEZ6ano2MzVNYWlEeVloeHUwQjhaU19ySVdMZU1pbU1WaHl4OFRyQkVNVkZUVkx0RlJ6THcySTdVbG9xaU5JdGtBa0hDNFZXNF9XdWNLbVZGS0hHYnRFeFZwOHRtcElHYmtadEE0QmlEanlPbUZwUFVuaENHdXV3SEY5aw?oc=5",
    "fecha": "Mon, 30 Nov 2026 13:34:10 GMT",
    "fuente": "Corrientes en el aire"
+  },
+  {
+   "titulo": "Cómo funcionará el Registro Civil durante diciembre en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3ZFOHMzQ3lGcG1hUXRpOTMzMlhXLUgzbjhxcmYxa2NXLUR3SlczMHFnLU5BUHh0VXJvOVlJZl9YU2Y1UlJYVEZYd3ZPMU9zdkM0alJncDB2UEZWYm80cXhOamFZWGg1X2RELVMtX01VZTlMbHVKUXltdlh1Y3NIeWRFM195TTZ1cjBEb3lCUllTY3l0RHJfZDktMkNaclhva28wNURDSGYyb0kxZDJLalplbkRLcG5xVVZMWDN0M0bSAcABQVVfeXFMTW92RThzM0N5RnBtYVF0aTkzMzJYVy1IM244cXJmMWtjVy1Ed0pXMzBxZy1OQVB4dFVybzlZSWZfWFNmNVJSWFRGWHd2TzFPc3ZDNGpSZ3AwdlBGVmJvNHF4TmphWVhoNV9kRC1TLV9NVWU5TGx1SlF5bXZYdWNzSHlkRTNfeU02dXIwRG95QlJZU2N5dERyX2Q5LTJDWnJYb2tvMDVEQ0hmMm9JMWQyS2paZW5ES3BucVVWTFgzdDNG?oc=5",
+   "fecha": "Mon, 30 Nov 2026 11:25:11 GMT",
+   "fuente": "Radio Sudamericana"
   },
   {
    "titulo": "Noviembre se despide con máximas de 35 °C en Chaco y Corrientes",
@@ -195,12 +195,6 @@
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYTdURHdQV1c4T251d3FhYlJuOEphQ3E5cHJQQXAwYzhBTmMzcU1FN1V1c3NNUTFybG5mbnZYTXluSDZTQ2dfM3Ixc21zSWpuZERoNXlmU3hza0JkTWdvNkJXcXZQa2RUcFhscDc2Nkg4YU0yV0d1ejdiME9zaS1lbWR4U3JNMV84VmdFVTF2VjNaZ0l6cEpHYkFaWmdUMGdUQjBzcF84MHVFMDdGSkVhalUyemlCUEZpdzd1bC1pSF9WRmcyM1RzNWh1cC0zemVtZEpoWldhYUU1ZEdZSjlhMWgzUldDMlZkZGF1NU9R0gHzAUFVX3lxTE1NNW1JZVdSWGg3X1FlT2JhS3Rqb3UxTXVsQ2N0U2VmbUJMUHd4SERKUkJ2VUp3Q255XzVnSVkzRmtsenQycVZNd2tHeXdNOUpjdHM1N2RycDFWYk5hLU9ZOWVGNnJIWW9tQUV4dWRIRTJ3eDZId2pvdTJjMGFaU1plbERuNWI3SFNYaHREbmtqcUVkMlNVbEV5QkZ3cFFhTC05QW5WU1BxeEVUYVJCRi1qbTVfY1NKc3hjamNRV2Vpcl8wQ0JOblFuOHRCa0cwZ2ZpbFk3MHpVX2JmRHlfdWRXWmsxSUMyTFFadlZUZHY5RlNSYw?oc=5",
    "fecha": "Mon, 30 Nov 2026 14:45:23 GMT",
    "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Canasta Navideña y Canasta Porá 2026 en Corrientes: precios y productos incluidos",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRm9ac0F6bjc4dUZlLUhNVGFId0E4RkZvLWFMalNoZzNPMFhDbHdHQ3VRS0JtbW5CdHkzTDVWeExycFJPNk9neWFWQjJVRF9WNkVodkx0U3RMcG1jVWRCeVhlMlkweHQwRnJNd1dVZkFiZExYaHpPTTFpZWVCOFpza0VHekJBWFg4WmZjdlpWeXY4VzdIbjFBM0hqdlp1MTJrUURseHlHOU52U0RsRG1NbV9EMFpvN2ZJeVVhTTVpTVVDNC1CZWttdE9RcHJJZw?oc=5",
-   "fecha": "Mon, 30 Nov 2026 14:17:59 GMT",
-   "fuente": "Noticias \"d\""
   },
   {
    "titulo": "Juan Pablo Valdés impulsa el desarrollo de Pago de los Deseos",
@@ -221,28 +215,22 @@
    "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
+   "titulo": "El Servicio Penitenciario de Corrientes abrió inscripciones para médicos",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObUYzVWI2OEg1aEVISDhTMnlPRGxBQkF1Z00taWwwdkFaaUt0WXRGS242MU5ia3h5TTN1N20zS1ZJNllabm9TcGdUNzQxY0VDMjNEZEdvMU9IbERiZkFVZzZKU1I5cktpczBFeGdwQzg4YUxBX3Q3TmFsQmdwU0IxODYxaGdvcG9MMl85N1NQbDJ0dUdXeko3dEZqcjhfbERPSS12V3hBbWI4S3VZYWd2SUR1RG5MNEkwSGREenEwVQ?oc=5",
+   "fecha": "Mon, 30 Nov 2026 15:48:33 GMT",
+   "fuente": "Cadena de Radios"
+  },
+  {
    "titulo": "Siete Puntas Digital",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlIzOWJCcFFwTFY2ellneTAwM1NyaWEtSTFXdkJTQWZpaFQxblVFSllCTmNWTmhoQ3lNRWM5NDFOVXlSMU9CQ3lNLU4xRzI5WjVHWTRkWHZLdjBUMS1JN0JSd1BnNzRENGNHV2tsaDZSallTRGJraGJvcjl6WkZRblhFU0lyR2xsWW1YRzZ3ekhFM0k1QlVteGtOV05IcE5GSHFlU0tIcTZNM2Nab1pFZ2FxbVpQaVZq?oc=5",
    "fecha": "Mon, 30 Nov 2026 15:11:19 GMT",
    "fuente": "Siete Puntas Digital"
   },
   {
-   "titulo": "Quiróz gestiona nuevas obras ante el Gobierno provincial",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkNUM3ZPOUZaa0RDTk11bkZtZklYRTh3dGY5X3g1bWJfSDBmY2w3YmdjZ0wwa0ZOWUtpZDVlQzM0cjIwbEFOZHFJemlCYUJOTGV0S0pfSzFqaDJFd3FhTUV3RFN3UWdRalpHbmt3dFR6VjZBN01udDV3bVEycnBfR0tsX3prWl9CcmNubVJmb1VhaFRiNGNYT3FKbEFKemdQYUUtbFlwUjdXT2c?oc=5",
-   "fecha": "Mon, 30 Nov 2026 12:54:04 GMT",
-   "fuente": "Cadena de Radios"
-  },
-  {
-   "titulo": "El gobernador de Corrientes confirmó otra caída de coparticipación, pero ratificó que proyecta pagar un bono navideño",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR0lpN25GS2xYQ1ZQd3hHeWRKcEg0SmlCY21JUk9SVlFPZnJXMWZCOXM1aTg0VzVSTUhIaDlwc2dSeG9uVDNYWU9NMDd5WVJhSkhuNWVyNzJ3V1ozU3ZnS1prSFRuN19FSzFLS0lSemNTb1lic3U0eXh6SUk3NnJkZXBucHlpUUJ6ZWNUX0t2SmQzWjhKSVVrMDBCdXAtU3hBMnNGY1FRY3Nmd2FpdHZIUU5GSUVTTUhzOHh6bzFDOU5WNlFrYzI4bnpjdnphTXdScWM1NkRndUpURmJXRHY3bm1WcENGZW94Nkc2OA?oc=5",
-   "fecha": "Mon, 30 Nov 2026 14:20:41 GMT",
+   "titulo": "El gobernador de Corrientes confirmó otra caída de coparticipación, pero proyecta pagar un bono navideño",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb0hNZUNjNUxQTURGZHk5VEpqSHNFc0dyRXhnOEx3Smk4SVBEa0NfSzJWOG52Y19PaUk0ZHl5MFZaS3ZnNjlHTlkxQS12bkc1N1Jfdll2TWxNTnl5Smg5bXI3bjJ6ajgwaTRFT0Etd05BU0RHaXVXU1ZSYmF0ODR3QzF0eEJ1TXBYejFvczhQZEx3Wkxud2FZcXpuT0lQTjQtaUMyNUlOMDRVcVp0RVVIOU8xWlZmLWU5NHIwNWFpZUk1OVVNclJJQkw3LTV2U2lDMGZUekRYSmhaMEE?oc=5",
+   "fecha": "Mon, 30 Nov 2026 14:04:50 GMT",
    "fuente": "Perfil"
-  },
-  {
-   "titulo": "Cómo funcionará el Registro Civil durante diciembre en Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3ZFOHMzQ3lGcG1hUXRpOTMzMlhXLUgzbjhxcmYxa2NXLUR3SlczMHFnLU5BUHh0VXJvOVlJZl9YU2Y1UlJYVEZYd3ZPMU9zdkM0alJncDB2UEZWYm80cXhOamFZWGg1X2RELVMtX01VZTlMbHVKUXltdlh1Y3NIeWRFM195TTZ1cjBEb3lCUllTY3l0RHJfZDktMkNaclhva28wNURDSGYyb0kxZDJLalplbkRLcG5xVVZMWDN0M0bSAcABQVVfeXFMTW92RThzM0N5RnBtYVF0aTkzMzJYVy1IM244cXJmMWtjVy1Ed0pXMzBxZy1OQVB4dFVybzlZSWZfWFNmNVJSWFRGWHd2TzFPc3ZDNGpSZ3AwdlBGVmJvNHF4TmphWVhoNV9kRC1TLV9NVWU5TGx1SlF5bXZYdWNzSHlkRTNfeU02dXIwRG95QlJZU2N5dERyX2Q5LTJDWnJYb2tvMDVEQ0hmMm9JMWQyS2paZW5ES3BucVVWTFgzdDNG?oc=5",
-   "fecha": "Mon, 30 Nov 2026 11:25:11 GMT",
-   "fuente": "Radio Sudamericana"
   },
   {
    "titulo": "Gustavo Valdés: “Los partidos políticos tienen que superar a los hombres”",
@@ -273,6 +261,18 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPamM3SF90ODBoM29WX1BrbjU0dWFCZWltZnN1TVlpYzZUNXZBNElLV3M3X25YTWVfUC1Ybl9VMXhTa1F6RTFXMmtwUWlGaXBRX0pPd2x3YllDX0dIcDlUZGpwY0tUMzZ1UDVnd25ucXozZ2EzdTRMbEpNTWxDZ0NKTHVRQVN2ZG80MVJjUDljRDN4QVloZVNIOXdwcDhIeFJKNzVr?oc=5",
    "fecha": "Mon, 30 Nov 2026 13:19:44 GMT",
    "fuente": "Corrientes en el aire"
+  },
+  {
+   "titulo": "La UCR de Corrientes apuesta la continuidad de Gustavo Valdés",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUZaVDBYbFNDUFJKS3RUTGt3cVNMeTZTeUlEM2tJbXVaU1pKQ1lWS19VcWFQd0dGc1MxWnB3U2xJOVFMRGVpcWRiN0pjNDVGbDF2b053UFRtZjFmRFM0YTdJQTJNVlJqT09PM0NRcHZQZWhhSy1JdEwzQ3VMUkJDTWxPQzBhNzNpOUZ4VWFQaW8xWWw2Z1V1NGlLejBQZw?oc=5",
+   "fecha": "Sun, 29 Nov 2026 13:35:04 GMT",
+   "fuente": "https://www.noticiero9.com.ar/"
+  },
+  {
+   "titulo": "Gustavo Valdés continuará conduciendo la UCR de Corrientes con una lista de unidad",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamVNYjJ5YkJOVkx4Y0Y1Wjd3TUVJZVRnWUhTTGl5RjNnb3d2dEJXNlRyVmhabHY0WlpCQ0JLQWFHMTZ2bFItSDdIaC15SnJ4dkdUT3FVZ3FCaFBGQk5hclJwRkh2MzdXTDdlV0V2TURWelJIT08yTDdzTl9oWExQTHdpT1BLRmgyaE5uSVoxNEJCTlFlaUs5UHJ2VWY0NUUya0hDRjJOenRJSlNEb3JEbElsN0VVUllpV1E?oc=5",
+   "fecha": "Sun, 29 Nov 2026 12:59:04 GMT",
+   "fuente": "Diario Época Corrientes"
   }
  ],
  "expedientes": {
@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-11-30T12:36-03:00",
+ "actualizado": "2026-11-30T13:03-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -560,21 +560,27 @@
  },
  "nacionales": [
   {
-   "titulo": "Alerta meteorológica por tormentas fuertes",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDBEN09ONkFBc0h0VnJob0RKUERZR2xKMDF1YWxCSmRTM0lvOXU0RmpWY28xc21YUnl3S2cySWllNDNiNHZVS3E5Q0pVMVRFZHprVjVEOVZzcXpUUFFOelRuazVab0wwaFJfLTJILURWa1daaHpOMU5nUXVVdTE5dnBnWDhZMjRXWDB1NVlCV3VBYVpZRE9B?oc=5",
-   "fecha": "Mon, 30 Nov 2026 10:42:13 GMT",
-   "fuente": "La Arena"
+   "titulo": "Otro alerta por tormentas: cómo seguirá el clima en la semana",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdUZjWG1qa2ZfeEpUaFc1Uk1nMUdtWm5ZWUZIcDNSeElTZUFhdjFFLUM3Q3dTR3FvRFZMNENOR1AzQ25uQUtpYU4zNDlFcDNqMGVWdDhBYi16bTgtRVhsUHdBdndUSmRsRzVvZmxfVEtZcnBGbnhIZjEtb1FMTE45S1ZwdEp4VmljSmphR2tLcWJQZDNjYWxROUxKQTVZRTVPTXZiSWFaazJaa29GaXdsNUs2UQ?oc=5",
+   "fecha": "Mon, 30 Nov 2026 10:45:00 GMT",
+   "fuente": "El Diario de la Pampa"
   },
   {
-   "titulo": "Macri se mostrará con Karina Milei, Bullrich y Santilli, en una señal política en plena volatilidad financiera",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNEpCdldFNU8teEc4Zi1RV2tPN1BIb3RjZFZLMFd3TXpVdFlXZHlEd0I1U3BEY0g5TTAtd0ZNQ0VqSWthZ01aSUtJbnQyY1F5RnFpN1Y3bWZVeUs1aUZTYkgwQ1lLSnRNOFZYNnpQb3dWSlVVZEgtdDA3XzNDbE1LVno4YXhBbjJOcmt2bGlBMGt0N0Y3RUVDWFBFcVpncENlQzhJb0lVcW56empleGhlb1kxUUJuZUJNbDJyRkpZZUtOQkwyYjJWNXl5QWg3cUxmUkFqdnR3bzl0VDUtODhzYlk4Wlc1Z2Z2?oc=5",
-   "fecha": "Mon, 30 Nov 2026 06:11:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Javier Milei y sus medidas, EN VIVO: el Presidente celebró el triunfo del PP en las elecciones de España",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLXB2Y0NFcmFqc3NrT211cGdOaVgwZFJXNEdfS0cwSHI5WTJ1eDNnbkNXQ281OHBuZ3VfQWxnUDJDY2s3Q3ZqeTRoS1paQkREeGpINWUxVTVIYV8yN25HU3FDblYxMUVGMGIzN3JVa1Y0cFVOM1ZvTWJXbHpCa3YyZFJQU0MwV0wwdEZjbEdQMjVlZERXQ3VMSGl5Wk1CLXNDak50Y1g4M0s2bnlxTEtSWXRJNE9lOXZWZU9MU0laOW5EUHRRaE13NVdjLWZDai02TkNhWmxLcVNRWHdsYUJRY0pJelI?oc=5",
+   "fecha": "Mon, 30 Nov 2026 15:48:00 GMT",
+   "fuente": "La Nación"
   },
   {
-   "titulo": "Se firmó el histórico acuerdo de inversión privada Argentina LNG entre YPF y dos empresas extranjeras",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbVEyd3FZV2pYcUFEbkNFZGtOSEZuTHJ4RGo5UjdGcmhIdHZvc3hiWU9TbXpFVmVTZVNpN0x0dG1ETHlFRGZBVWxrR2JUQ2lfaUdoVGZ6WlBKaVhMbG5jbnY1ZFR3Y0RyOU0ycmhZVVF4UlNYUjR0WmF2enRQZFhHMnFrY3p1LVh3TzhmTHVOMHNuVGJoWGQtdWZqaEJpSWwwOEtLb2JidjBGaUtXUHFBRExCbUx0T1E5UVhUcEI3b21nUXFMQktqZjhLbWp3WDFOa1pELVJR?oc=5",
-   "fecha": "Mon, 30 Nov 2026 14:23:00 GMT",
+   "titulo": "Se firmó el histórico acuerdo de Argentina LNG: con casi u$s51.000 millones será la inversión privada más grande la historia del país",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ1JzdC1vdUlpMzBfY3M1Z1Z6elREMHFqZzRaOWxuNE83ZEIwU21RYXZKbkxXdkxMZmRHVFFmYllJVDhtMm5QRU5IMUFxYUxHeVJvbTlVbTlmSHJEQk8xMHRZUk1LaGQ5bUtkcVBrNnM4SEFzVU9abnBiMXVnaVlzM1ZsTFBUSWU0RmFrM29oNllWM2JEeXFWNWtsemtjZWI1V0VnV21JMkc2SmFZQ2pVck15WFlaZXh5SnUwSjR3X1JqWnlMLVhnWjJwcjU1ZVVRR3M0bzEwWVQzbzNOTmJneWdiX0c5dw?oc=5",
+   "fecha": "Mon, 30 Nov 2026 15:19:17 GMT",
+   "fuente": "Ambito"
+  },
+  {
+   "titulo": "Pablo Quirno: “Las ideas de la libertad prenden en España y en Europa”",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnhURFYyNzM2aXRZSi1QcThEazZnXzB3NGdsNkxoYkcwUndsbmJqVWFwX0xVQVNQVkVrOHRmX1Zod3owTDQ0bU9IVXY3b2pTbE9JRmxkQXZVNEFoX1JlZWxUOFlnRnBEalg5SnFBUDhuMVFZRWQ0cG9oQzNRNTExZDQ3T0o2ZV9DNDkzdVRTR0lNMnd2RXJlU1pzN1VqZm1MRTl2V3JJX0s4Z0gxVXVGU2poc3M?oc=5",
+   "fecha": "Mon, 30 Nov 2026 09:43:00 GMT",
    "fuente": "La Nación"
   },
   {
@@ -584,22 +590,16 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Javier Milei y sus medidas, EN VIVO: el Presidente celebró el triunfo del PP en las elecciones de España",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLXB2Y0NFcmFqc3NrT211cGdOaVgwZFJXNEdfS0cwSHI5WTJ1eDNnbkNXQ281OHBuZ3VfQWxnUDJDY2s3Q3ZqeTRoS1paQkREeGpINWUxVTVIYV8yN25HU3FDblYxMUVGMGIzN3JVa1Y0cFVOM1ZvTWJXbHpCa3YyZFJQU0MwV0wwdEZjbEdQMjVlZERXQ3VMSGl5Wk1CLXNDak50Y1g4M0s2bnlxTEtSWXRJNE9lOXZWZU9MU0laOW5EUHRRaE13NVdjLWZDai02TkNhWmxLcVNRWHdsYUJRY0pJelI?oc=5",
-   "fecha": "Mon, 30 Nov 2026 15:30:00 GMT",
+   "titulo": "Despegó el primer vuelo directo de Tel Aviv a Buenos Aires y se inaugura la ruta",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORE9jeFh0STgzMGZNcF9YYUZxeC1FeGF3VngxcE82OUVSOTNRQklzcmZHWVZHaWptSEkyeHhaTmx5b3BQbWtLMTBLUHpMenYwcHBVTFgxdGQ1Y2Q1dFRKOWxuWnBTUWFobjcwZ3V1bTdEU29VanJZYWd2ZFExTUgwYzdNeHoxczh2UEMwRXRVSkZVaGRQVF9FQWpWS2tacUIzTjBSelBWTURFb2hrdHZzR2M0aGpvQndtRGVnVHdJdzBTdkVXVHBoQVRB?oc=5",
+   "fecha": "Mon, 30 Nov 2026 09:25:00 GMT",
    "fuente": "La Nación"
   },
   {
-   "titulo": "Llega el primer vuelo directo entre Israel y Argentina, un viejo plan concretado por la alianza de Milei con Netanyahu",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVpMUXZTX19KNURUb3RoZlh4MzQtWUtEZG9IUlZZTmRXdkFBUWdJanpiRTdfdVdoQXFOUEhObzM3aXBwSWtFMVdNaWNLczVxU0xCVWtDdk1vd2d3cF8xSFpwdWNSQlNlZGd3TnBtQWptSjhVeWtrdDd5bWwxS2ctVkF1eTZvQnN0Q3JJbnlPTkFSbmVOS1gwczR0bEJPZTE5b1ptcWFNMWdXZEdCM1AxZE5QRlcyTUVWOEdNNTZBNkdCQ01kM2hkQ1o0enBNVXN3emF3bmJn?oc=5",
-   "fecha": "Mon, 30 Nov 2026 12:02:27 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Pablo Quirno: “Las ideas de la libertad prenden en España y en Europa”",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnhURFYyNzM2aXRZSi1QcThEazZnXzB3NGdsNkxoYkcwUndsbmJqVWFwX0xVQVNQVkVrOHRmX1Zod3owTDQ0bU9IVXY3b2pTbE9JRmxkQXZVNEFoX1JlZWxUOFlnRnBEalg5SnFBUDhuMVFZRWQ0cG9oQzNRNTExZDQ3T0o2ZV9DNDkzdVRTR0lNMnd2RXJlU1pzN1VqZm1MRTl2V3JJX0s4Z0gxVXVGU2poc3M?oc=5",
-   "fecha": "Mon, 30 Nov 2026 09:43:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Tras el fallo adverso por Malvinas, el Gobierno busca acelerar la sanción de la ley de Defensa de la Soberanía Nacional",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSUJtbS1WaGtHcVZpdE9wRmpSeFpaTjFxNGlpRGp3X1VIWjNGZTAzWHk0UHpEVFZvOE5IVmpUSzQ5X1EzRU1mZ2Q3TlRlLUk2UWdTbF91cURuLThXdC1WdF9WcWtnS1FaaGRzZEJRei0wRjkyeHY2b1JpSllVV1lPcVNTRVhaU2kxM2psbG5DNFlUY3Etd1hHeHFTMHhmeF9HblpCckJTODgtZXhsR0dnQXJGWEd6VjQ2eEdOc3huS3V5RWE5YkFGSnd0Q3AzdmdFMGFZNjlGdlJheUZ0ekJr0gHkAUFVX3lxTE1pTENrNUZjZnJNa25aTVFKSGE0a01oczJBOW13aGtwdzRJMS0zSE1xVVFpNE1KekhXSVo1SWRDc0JESzlVZXZTYk81cUppSXFhaHB0QXA5aXgxQndKMEQ1THY4UUZOSGNGVVNsTnYzQk1rWVlzQjM0REN1UXhMajcyV183QlZEZXZHQkhpUUNOODhXbVcxdkRoWWVvU2VwMVY3U1JUZjZLV0htUkMzOFhhSkc5alprODhCcUFnRjQ0eGpzNXpFUkdMUERXclZFalRpUGhaSmtndDBzaWhCTGkyOXJrTA?oc=5",
+   "fecha": "Sun, 29 Nov 2026 18:36:14 GMT",
+   "fuente": "Ambito"
   },
   {
    "titulo": "Del Súper Niño a La Niña: qué puede pasar en Argentina",
@@ -620,40 +620,40 @@
    "fuente": "Infobae"
   },
   {
+   "titulo": "Macri se mostrará con Karina Milei, Bullrich y Santilli, en una señal política en plena volatilidad financiera",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNEpCdldFNU8teEc4Zi1RV2tPN1BIb3RjZFZLMFd3TXpVdFlXZHlEd0I1U3BEY0g5TTAtd0ZNQ0VqSWthZ01aSUtJbnQyY1F5RnFpN1Y3bWZVeUs1aUZTYkgwQ1lLSnRNOFZYNnpQb3dWSlVVZEgtdDA3XzNDbE1LVno4YXhBbjJOcmt2bGlBMGt0N0Y3RUVDWFBFcVpncENlQzhJb0lVcW56empleGhlb1kxUUJuZUJNbDJyRkpZZUtOQkwyYjJWNXl5QWg3cUxmUkFqdnR3bzl0VDUtODhzYlk4Wlc1Z2Z2?oc=5",
+   "fecha": "Mon, 30 Nov 2026 06:11:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "Anticipan máximas de 36 grados, tormentas para el martes y leve descenso de la temperatura",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHIwZDdGaE51bWxpRjRiLVRubkpJd0FpRlZlakd1a3dzaVhaemJISWV1WUtIRl9aQk9MMTVjX1NrS0c2NkF2eHJORGhiRlRXaUNCcTk5ekpMei1RUzFUQndYeEJuM1RwVktHRDJPX1FXTmttd2psUHRHTldFNTNwdnZEekhhNk5qQUxnRHkxM1JuczBTSHhCV3B30gGTAUFVX3lxTFA4TFRMU2ZjV2J5RjFWeDVGTS1aLWFWV3FYaWxGOG1Hd0pfeS1lVWFDN2JYeU1HWTNqTF9TdzFGd2ctU1FsRElOclR5WFlsM0V1SWhXWEdrS2UzZkxwRC1hc002UDZJZ0tJUFVIWU5GLTE5bFJjYlNMLTNISjF0U2tqZWN5cGhPb1NxWDU5RnNzQjV2aw?oc=5",
+   "fecha": "Mon, 30 Nov 2026 07:47:36 GMT",
+   "fuente": "Elonce.com"
+  },
+  {
+   "titulo": "Alerta Meteorológica N° 67/26 - Tormentas",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHdtRUN3NmVYbFBMY2xBbEQ1ckFNemFWN2xIemRpOEhQRGx6dGNHbnFwRk9KMWNTQ2pVeU96U1gzb0FISjRVdEZZOUxCU3o3VDFKZGNyMFpWbE8wVlg1d0Jwd2FtdU1aWXk3eDlhWnY3dkQ1MmZTTE1vNElsR1lMY3VVVE5lR0RwWFA5OTFhUU5oeG5EaG9RRm1lR0dlUjNSbnVUUmhST3AzZ9IBrwFBVV95cUxQWUNlMnRtR0pyYzl4TENCSUtBV3QtWERkQlVkUU9Uc2ttTjFCel9RR2VBV3ZEQzNiXzFOOFBPSXNDWnZZQkdMdUVtM3VsYXVNVGtIM3dmQXpxVXB0djRnWEh4ZWpIYXpkN2pGLWhMT0lSRWZVNWRweWZWYWdjUDVzVnJ2cHJHajY5djFKcFVFWUhUZDJWc0Z4YWNrM0poN2RFWW5wV0plTFNEajRINlJJ?oc=5",
+   "fecha": "Mon, 30 Nov 2026 09:57:00 GMT",
+   "fuente": "SI SAN JUAN"
+  },
+  {
    "titulo": "Cómo cebar un mate perfecto: la temperatura del agua y los errores que hay que evitar",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOS1BdXZFb0c0SnpGWWY1VXdQS05nMTh4RUZROFNmS3lNNDN2Sk9VQlRoRmVlbkU0OUJsREs5UTZvdFNaRXlnRnpaOTlBdkNWQ0RMTFkyYUFBRVowdXBrNjVZQWFZT3M5VFVQTGlmMVFoTl9aZ0FsTUdNUTJnLVQwQU9VZWd5STE5RkZacVBKQnFMVURmX3VGZ0RQMDlGSkZJU3hOb3dldU9KLTBxa3RkcHN6enpFNDhWWnBUVUgtemZfLWxLNThPTTRPMNIB5gFBVV95cUxNMXI4aG1pdHZvT1psU0VLM0RkYVNMcjhzTGdoSHZWLU5vNDJNWEdwVzJDUjFfbWtrT0dqZkhfTDhGX3NuZkZvdjMwOUhMZ2VQX2EyR1VGWm9OdThFb2Z0UzNsYmswSVJ1OG5aczF1bl94c1c2MkxfcVFqZHhNWkJYMXF1N0dDS0k2UFg5Qm94Rll0TXlCOHZBWXFvUlhIemdObE1sc1g5UFhjM2dLVTFiOFdsV2hLQjBfanRxcy1wSDJFTXlwc29MVE9uRUlTN2FHUWw5SjBxNkF3eHVnZTNLSXV0TlJ1dw?oc=5",
    "fecha": "Mon, 30 Nov 2026 05:00:00 GMT",
    "fuente": "Infobae"
   },
   {
-   "titulo": "Santilli dijo que el Gobierno tiene los votos para aprobar la suspensión de las PASO en Diputados: “Va a salir”",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdkhrR1FheWtmcnUzLUViQ0pCdEtvVG9Yck1CU2drYXcwNHZzUW15WmFJcXJlbmJNS2EtWHIxdDkxM29uNEdtVHdZQ0UyRzJ6dzhqVUpReVUzVWt0WWhEV0VCT0g1RTA4LVlhaGs4LS1oZnd6QUdNZVpJR20tRkZZeXp2YzhGeEpMRkFXMW1HNTNQeTFUUmlvVVlaSGJ1aU1Ra1RJenJNYnI5alpnOTFMXzM2QkJsM2JxYXJXejZzRG1Gd0laMzk5Yl9pUGFjT0hDdG9tcG1jSVpGVVdpUmU1QWxlRzVwMXBX?oc=5",
-   "fecha": "Mon, 30 Nov 2026 00:44:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Caso Micaela García: condenaron a Néstor Pavón a prisión perpetua",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXNnT1lZc1JZek5kYlRBSy1sMmJjV1dQdXNlMjNYbWVUNmZVRnQyS3VWQ3R4YlVWUWJEQlJZZmM1akM2RTl3UTFYM3ZFR1FRUWpCSm8wR2l6YTF1Y3p1UkswdkdDR0RucFRVdnNvQkliVm9jZE5BampuSGVBNzViVXVyeTBWTFZJMXZwdGppMTNKbGl1U0JUdUZ3WHJQVHhrTTFpZkZmRQ?oc=5",
+   "fecha": "Mon, 30 Nov 2026 12:41:23 GMT",
+   "fuente": "Página|12"
   },
   {
-   "titulo": "José Mayans apuntó contra Quirno tras el fallo en contra en el Tribunal del Mar: “Es un desastre, no entiende nada”",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFl1YmtMU2t5b3JheHZjdDdyLXBadDZQZXVWb3RqYmZaZ21RY1VhWjFHT18wNzdBZXBHTTMwTTBxbUprcS1hTDZhWl9qbXJNSzhlaER4Y25hdXl0T1JXVXI4QU1XckJLS2lES2xUUWcxNk1ZMFFmVVMzTmpIUGNkVUtRV0k3czJxVWY2dUNLeHpnNERweHI0S1JLRUhyRlplTmxFOXRGbTFjZ1hjNzBIa3hR?oc=5",
-   "fecha": "Sun, 29 Nov 2026 13:36:59 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Emitieron alerta amarilla por tormentas en Entre Ríos: prevén granizo y ráfagas de 90 km/h",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaW53aGlfejdRcGRDR0FTRmxOYzNHZ19EWDhweUkwQWIzT3Z4eDNLa0l5aDFweG5qUWYtTmpZckFZUnNSZlpLTVZYSGhWaDh5MUVVLWpqaGl3N0NGeVNoTTFtWk5CVDEySFd3WHdHanU4S0N2OUxzZXAtY202eGswN1hncC1oNTExNVBGdDFsd0taRnFsYXNLU3pFUG5UTnJaempBWUtBbGIwcVVIbkNuLXYza0hYOUtTVzJvdkhINjRNeEnSAbwBQVVfeXFMUHg4cE9qOW5kV1pLTk9PUy1fcDJRX1pyNThXdkdKbUQ2dFlKQUU3amZRVkZYdWViVVNETTNKbkxvS1I1dEc5dWxLQVRVYlpsbXJweVA1VXlPYjhtdnN2dENuLVVKNXg1cWc0UU96YWlZcVRnQWNxRklORTFQVW9tTV8tRG80eDd5TVBYTXV1NHllYVBzaWVtVUJ4OVpSZjhIVVNvYm1LNG1UMHl2VlM4Y0VhNngyQ1FpMzNBZlA?oc=5",
-   "fecha": "Sun, 29 Nov 2026 21:51:00 GMT",
-   "fuente": "Elonce.com"
-  },
-  {
-   "titulo": "Del norte al sur de Argentina, dónde llovería más y dónde menos de lo habitual durante la primera semana de diciembre",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYTNvQmdsV3RTdEt3WkNYQUgxSFVNYnZJTWNfTDliemNleXVfQUZ6LVJXd19qRlBsV29xRGlnOWJYYTJsZ1ZUdU13NVFEVDJtN0NKODFESjluOHFZOFFPZ1EtVzJabnpyanE1Wkd4WUdHZXd2dFlxUW5GLTlBT2d6TnBnTjNvN2t1OXRjXzNaejc3WXc0WDZuMUY2TTRyejYxOG1RRXc2dXpHWFpISzFIRWpvdVJaRTZpek5fczY1YUVfaUgtMFZ4V2JEb0JCYzlBZXRyd00xVlJ2SzZfT3NXbjdORTd2YmZoRVI4MlZ6UERodjlDQW1vLUhHbWxWQQ?oc=5",
-   "fecha": "Sun, 29 Nov 2026 17:08:00 GMT",
-   "fuente": "Meteored Argentina"
-  },
-  {
-   "titulo": "Cayó una banda narco familiar en Córdoba: el insólito escondite donde guardaban las drogas",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUlYaWdUaWVVT3hob0EwamtrOVVsTzNlWE5xNVp6NVpZVFk4VUNoTmhFWVEybS1jU3pyRlVQZUExdjhDOUZmbjJ4UGl6MTdzQUprVl9ISDUzVm55NkhMNjhfeDdVYWVYeV9PV21mdnJnUGMyczhYMzU3emVrbUFXeWJ0akVja2xmOFVGS1VhamU3S2VYTjNQVEl1aDZRRXE1RHVzV3ZyUl9kOVlCUTM4di0tSF9fdEJIX0NnYXc5cTZqcGR4Vm83b2VB0gHeAUFVX3lxTE93cWlMVGJNd0tGX2tqV1EtZVhYZGZ4bFVlMFVDRUdXZmpPQUhkaUR0djY1RzZhdDM2WERDR0xxWUpCQzdoTUVnLWtyc1pQN3NJV2FhQ3RScmtyelRiV0wxTUVRYVgzekJDNlR3OXQ0ajZ5NUtaSlYycEJsVUF3OFhlUGtIMElGQW4zZ2tVYnRONFhyNWxxWnZFcTVDRmItajF0dTlDVG1WQ2hNS09YTWtxeDY3UnR4OFYxYThqOTBvWWIzMWN2WkRfT1pBZXV1VGdQWVJZd0MtM1JiTzZzQQ?oc=5",
-   "fecha": "Mon, 30 Nov 2026 10:51:17 GMT",
-   "fuente": "eldoce"
+   "titulo": "El Niño: del calor agobiante a las heladas, advierten sobre fenómenos extremos",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWml5U1lNQURkSlc5NUcyeEFUbl9jdFAxbjIxc1pDNXdDQk4zSEJGcGhNSldzQlNpT2N5Z1UzSDBkQm1BMWpMUFd5MFFQeHhfdlJRRnR0UVcwRU9DTWN3OVNZYzU1UG13aVYyOFpJcV9zekNBc0xYZHE2NnRjVzRwUHg5WWNqVXVOU0FEVVBieW9lWEJiUkE0czV3WEFuMUR5dWsxM2YtMTdOeXQwMjlxcG5FYjkzVUZPLTA4ZW5nbG9PN2hHNFVybzFQemk?oc=5",
+   "fecha": "Sun, 29 Nov 2026 12:01:00 GMT",
+   "fuente": "La Nación"
   }
  ],
  "finanzas_argy": [
