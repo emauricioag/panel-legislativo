@@ -297,6 +297,7 @@ header,footer{background:#080e1ad9}
 .bancas .puntos i{width:2.2em;height:2.2em;border-radius:50%;background:var(--c)}
 .bancas .puntos i.hueco{background:transparent;border:.35em solid var(--c)}
 .bancas .fte{color:var(--suave);font-size:.78em;margin-top:1vw}
+.bancas .t-senado{font-size:1.4em;color:var(--texto);margin:2vw 0 .4vw;padding-top:1.2vw;border-top:1px solid var(--borde)}
 .widget .cuenta b{font-size:2.4em;line-height:1;display:block}
 .widget .cuenta span{color:var(--suave);font-size:.85em}
 /* mapa electoral: provincias pintadas según el estado de su calendario 2027 */
@@ -668,7 +669,7 @@ function mapaElectoral() {
 }
 const esLLA = n => /libertad avanza|\bLLA\b/i.test(n || '');
 const COLOR_PARTIDO = [[/libertad avanza|\bLLA\b/i, '#753BBD'], [/uni[oó]n por la patria|fuerza patria|frente de todos|justicialista|\bPJ\b/i, '#009CDE'],
-  [/juntos por el cambio|\bPRO\b|juntos/i, '#FEDD00'], [/vamos corrientes/i, '#e2483d'], [/limpiar corrientes|es ahora|merece m[aá]s/i, '#009CDE'], [/buenos aires primero/i, '#FEDD00'], [/unidos para cambiar/i, '#f28c28'], [/frente c[ií]vico/i, '#2fb36b'], [/encuentro por corrientes/i, '#8fd3ff'], [/hacemos/i, '#43488f'], [/izquierda/i, '#F95461'], [/provincias unidas/i, '#f28c28']];
+  [/juntos por el cambio|\bPRO\b|juntos/i, '#FEDD00'], [/vamos corrientes/i, '#e2483d'], [/limpiar corrientes|es ahora|merece m[aá]s/i, '#009CDE'], [/buenos aires primero/i, '#FEDD00'], [/unidos para cambiar/i, '#f28c28'], [/frente c[ií]vico/i, '#2fb36b'], [/encuentro por corrientes/i, '#8fd3ff'], [/renovador de la concordia/i, '#1aa3a3'], [/por la vida/i, '#b0855b'], [/frente de la victoria/i, '#009CDE'], [/fuerzas del cielo/i, '#753BBD'], [/hacemos/i, '#43488f'], [/izquierda/i, '#F95461'], [/provincias unidas/i, '#f28c28']];
 const colorDe = (n, c) => (COLOR_PARTIDO.find(([r]) => r.test(n || '')) || [])[1] || c || '#7d8aa8';
 const pct = v => v == null ? '–' : v.toLocaleString('es-AR', {minimumFractionDigits: 1, maximumFractionDigits: 1}) + '%';
 const nomPartido = n => (n || '').toLowerCase().replace(/(^|[\s(/-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(Por|La|El|De|Del|Y|Las|Los|En)\b/g, w => w.toLowerCase()).replace(/^./, c => c.toUpperCase());
@@ -793,8 +794,24 @@ function bancasEnJuego() {
     <div class="hemi"><div><h2>Siguen hasta 2029 (${siguen.length})</h2><div class="puntos">${puntos(siguen)}</div></div><div><h2>En juego en 2027 (${juego.length})</h2><div class="puntos">${puntos(juego, true)}</div></div></div>
     <div class="dos"><div class="col"><h2>Bancas que vencen, por bloque</h2><div class="leyenda lat">${tabla(juego)}</div></div>
     <div class="col"><h2>Bancas que siguen, por bloque</h2><div class="leyenda lat">${tabla(siguen)}</div></div></div>
-    <div class="dos" style="margin-top:1.2vw">${esc2}<div class="col"><h2>Senado provincial</h2><p class="nota-mapa">Todavía no está cargada la lista de senadores con sus mandatos. Cuando se sume a base.json, aparece acá igual que Diputados.</p></div></div>
-    <div class="fte">Fuente: mandatos de cada diputado en la ficha de la Cámara (base.json del panel).</div></div>`;
+    <div class="dos" style="margin-top:1.2vw">${esc2}</div>
+    <div class="fte">Fuente: mandatos de cada diputado en la ficha de la Cámara (base.json del panel).</div>${senadoEnJuego()}</div>`;
+}
+// Senado de Corrientes: mismos cálculos con la lista de senadores de base.json (fuente: senadoctes.gov.ar).
+function senadoEnJuego() {
+  const S = BASE.senadores; if (!S?.lista?.length) return '';
+  const color = S.colores || {}, vence = x => /-2027$/.test(x.mandato || '');
+  const juego = S.lista.filter(vence), siguen = S.lista.filter(x => !vence(x));
+  const puntos = (xs, hueco) => xs.slice().sort((a, b) => a.partido.localeCompare(b.partido))
+    .map(d => `<i class="${hueco ? 'hueco' : ''}" style="--c:${color[d.partido] || '#666'}" title="${esc(d.nombre + ' ' + d.apellido + ' · ' + d.partido)}"></i>`).join('');
+  const tabla = xs => Object.entries(xs.reduce((a, d) => (a[d.partido] = (a[d.partido] || 0) + 1, a), {})).sort((a, b) => b[1] - a[1])
+    .map(([p, n]) => `<div><i style="background:${color[p] || '#666'}"></i><b>${esc(p)} (${n})</b> <span>${xs.filter(d => d.partido === p).map(d => `${esc(d.apellido)} (${esc(d.mandato.replace('-', '–'))})`).join(', ')}</span></div>`).join('');
+  return `<h2 class="t-senado">Senado de Corrientes</h2>
+    <div class="sub">${S.lista.length} bancas. En 2027 vencen ${juego.length} mandatos; las otras ${siguen.length} siguen hasta 2029 o 2031.</div>
+    <div class="hemi"><div><h2>Siguen (${siguen.length})</h2><div class="puntos">${puntos(siguen)}</div></div><div><h2>En juego en 2027 (${juego.length})</h2><div class="puntos">${puntos(juego, true)}</div></div></div>
+    <div class="dos"><div class="col"><h2>Bancas que vencen, por partido</h2><div class="leyenda lat">${tabla(juego)}</div></div>
+    <div class="col"><h2>Bancas que siguen, por partido</h2><div class="leyenda lat">${tabla(siguen)}</div></div></div>
+    <div class="fte">Fuente: <a href="${esc(S.url)}" target="_blank" rel="noopener">${esc(S.fuente)}</a>.</div>`;
 }
 function repintarElec() {
   armarCola();
