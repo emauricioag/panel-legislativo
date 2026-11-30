@@ -185,16 +185,16 @@
    "fuente": "Norte Corrientes"
   },
   {
-   "titulo": "Día Nacional del Teatro",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nS3NhdlZUMUM4SHZPQ0dnbUk5TFdZc3RFQnFfUlAxMk1mbUYxMERhVDhGSElWUzY3MWt4ZzFqUTQtNEpYY3NZbndYRDQtOTEwSHI5Nko1c21lOHhCQ1AydmtSZUg?oc=5",
-   "fecha": "Mon, 30 Nov 2026 03:04:19 GMT",
-   "fuente": "Instituto de Cultura de Corrientes"
-  },
-  {
    "titulo": "Corrientes: Apenas el uno por ciento de los palmares de yatay se encuentra en buen estado de conservación",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0FsNWkzUy05aDF3RXpBRWNqMTlaUVRTUmt3ek5ZRXhIRjRmeG1KOER0X3VpamRfLVNLOFFMUHpOeEVoUC1oRkZuQUhGQVRHTU16QzBQSVRwU29oWGdEMGdWYklKbVRrNnJoS1NPZEdJMXNJYkk1SFZtTm1aa0xHRlJOQU5mWjMxUWZCeXp4UlZ3UHJuTkU0MWNwbzBpQXIxY19LR054OUUzOF9hblFYWWJkWUc1Q2xxVDlpaTJUOGFVZU9ObGdaV1lfUVoxRXU3TTAzc3d3eGswYnc2dUY2MHp3?oc=5",
    "fecha": "Mon, 30 Nov 2026 06:00:35 GMT",
    "fuente": "AIM Digital"
+  },
+  {
+   "titulo": "Día Nacional del Teatro",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nS3NhdlZUMUM4SHZPQ0dnbUk5TFdZc3RFQnFfUlAxMk1mbUYxMERhVDhGSElWUzY3MWt4ZzFqUTQtNEpYY3NZbndYRDQtOTEwSHI5Nko1c21lOHhCQ1AydmtSZUg?oc=5",
+   "fecha": "Mon, 30 Nov 2026 03:04:19 GMT",
+   "fuente": "Instituto de Cultura de Corrientes"
   },
   {
    "titulo": "Corrientes consiguió avales nacionales por US$ 150 millones para el puerto de El Sombrero y obras energéticas",
@@ -257,16 +257,16 @@
    "fuente": "https://www.noticiero9.com.ar/"
   },
   {
-   "titulo": "Gustavo Valdés continuará conduciendo la UCR de Corrientes con una lista de unidad",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamVNYjJ5YkJOVkx4Y0Y1Wjd3TUVJZVRnWUhTTGl5RjNnb3d2dEJXNlRyVmhabHY0WlpCQ0JLQWFHMTZ2bFItSDdIaC15SnJ4dkdUT3FVZ3FCaFBGQk5hclJwRkh2MzdXTDdlV0V2TURWelJIT08yTDdzTl9oWExQTHdpT1BLRmgyaE5uSVoxNEJCTlFlaUs5UHJ2VWY0NUUya0hDRjJOenRJSlNEb3JEbElsN0VVUllpV1E?oc=5",
-   "fecha": "Sun, 29 Nov 2026 12:59:04 GMT",
-   "fuente": "Diario Época Corrientes"
-  },
-  {
    "titulo": "Llamamiento a gobernadores y diputados para frenar desregulación de la Ley de Cabotaje",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZWFfM2tvamgzWmU0ZkVteW9DMFp0LXp5eEpMR1Fxb2IzbE5UQnBDQ084Ym8zWkpuM3NmR3dXX1R4ekNKeF9WMVBjLU9LdnZRX25oX3dwUmw5UWpGSkhjZ1dEMFhaN0NxeDBLZHB1TWJQOXhnbVJaTTZLZmJJMzBudkFxRzhSZms5OFlhM1c4WG9XUUhiQzRDV0FjRThxN25sdmtBQXVPdmdTQUQxRjR0dDVnLUdIOF9ON2JRSlVzUURpN196b0N2MS0zMVNtMVRBNEZr?oc=5",
    "fecha": "Sun, 29 Nov 2026 17:10:33 GMT",
    "fuente": "Momarandu Corrientes"
+  },
+  {
+   "titulo": "Gustavo Valdés continuará conduciendo la UCR de Corrientes con una lista de unidad",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamVNYjJ5YkJOVkx4Y0Y1Wjd3TUVJZVRnWUhTTGl5RjNnb3d2dEJXNlRyVmhabHY0WlpCQ0JLQWFHMTZ2bFItSDdIaC15SnJ4dkdUT3FVZ3FCaFBGQk5hclJwRkh2MzdXTDdlV0V2TURWelJIT08yTDdzTl9oWExQTHdpT1BLRmgyaE5uSVoxNEJCTlFlaUs5UHJ2VWY0NUUya0hDRjJOenRJSlNEb3JEbElsN0VVUllpV1E?oc=5",
+   "fecha": "Sun, 29 Nov 2026 12:59:04 GMT",
+   "fuente": "Diario Época Corrientes"
   },
   {
    "titulo": "Gustavo Valdés seguirá al frente de la UCR de Corrientes",
@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-11-30T03:03-03:00",
+ "actualizado": "2026-11-30T04:00-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -578,34 +578,28 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "El río Paraná registró leves variaciones: las alturas en cada ciudad entrerriana",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0E4a1c5Z2lVV3U5cUxZazhXRGZocVp2cXdTNnYxbml2MURGa1dJMFBVY2pxMG1fb2x0RTAwVEZMS3ZUb2ZqQlFkb3Jsbk9pM0NiRzBaa3d4YjVQS0ZTb19SM3hGdlhYRjU5WHF6cDNVVnJ5bGJLVVVpWDdYd0xYYU1wUDM3alBMdkUyODk4YnFhQmlNU3IwOGdYYl9wc1o2VTlfWlcwM3F6cllpY1NyaF91T2QxZ9IBrwFBVV95cUxPWnF6RXFEdWRvanVsQldzNDZHckNSTzVsclJweFpOQXltR1ludUxmaVZFejlIVUJpTHQ4UklsN0FqNklrMkhjWkp0Z2RUM2NWendXU04yNV9xdzBJV1VMN1hEckJmMktBMnE2Y2pQRkgwMF9WSXZWLXJsdklTeFFHYWlvVXhfRWNkOWk3UXEtWExPWjIwNGZKbnVxc2ZQdVZkU2NQamx1WnpfcmVYU09F?oc=5",
-   "fecha": "Sun, 29 Nov 2026 20:07:31 GMT",
-   "fuente": "Elonce.com"
-  },
-  {
-   "titulo": "José Mayans apuntó contra Quirno tras el fallo en contra en el Tribunal del Mar: “Es un desastre, no entiende nada”",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFl1YmtMU2t5b3JheHZjdDdyLXBadDZQZXVWb3RqYmZaZ21RY1VhWjFHT18wNzdBZXBHTTMwTTBxbUprcS1hTDZhWl9qbXJNSzhlaER4Y25hdXl0T1JXVXI4QU1XckJLS2lES2xUUWcxNk1ZMFFmVVMzTmpIUGNkVUtRV0k3czJxVWY2dUNLeHpnNERweHI0S1JLRUhyRlplTmxFOXRGbTFjZ1hjNzBIa3hR?oc=5",
-   "fecha": "Sun, 29 Nov 2026 13:36:59 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
    "titulo": "Alerta por tormentas en Salta: las zonas donde podría llover fuerte este domingo",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3JPbUVoSktFcEx1N1dLU0lIdW5zSVBkOWdaMWRsYm5oV3E5dzQwWHZMLVlDSXZRTTlxb0dRVDFEQlViSkR6SlYzWk5TTmsyclJyUzdTaHM5dzlrUmV2bXBjT3BDMnlmZmt3TnVkU3pGVWswOFF5dlJobTZ3QTd2a0VBMjBhT2J0bC1iOUtWb3E3bWpOamJrcTVrNXFxcUpMVVM4dQ?oc=5",
    "fecha": "Sun, 29 Nov 2026 14:16:14 GMT",
    "fuente": "Que Pasa Salta"
   },
   {
-   "titulo": "Antártida: el Irízar abre la campaña y detrás del hielo se juega otra batalla por el poder",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTTJQV3V5NkQxYldGTGRVQ2p1Y3I5OUdtaWVVaVdabmhoZVZUbjhTTmlDMEdJeWRoengxRVF0X0prRV9oVHdmeHFKQVZQdFFBTFg1YXJnN0t4TWFsVV9wSkFGLXdyaURnMTJCZF9QTFAtOXU4Vlg5dEN1dEZDUFJ1U3hxTmx1cGhtMFZENUdMeU83YjBWQnd4NnRQVGxYbDhvTHJIVklYajZhTHBZZFZ1bnRuSHRvb29vZXY5eVFfcHZvem9R0gHKAUFVX3lxTFB2ampPQmxlVFNFOHpPaGtsZFBzbzBWVENVa1IxZG5BVy1XT3Zad1J1MklYVklDQzI2UGVKMEQwNW5tOTFBbUxCUmNLaE9WRmQtSEFVQTh3SE43MnNqU2pCMmFCR3JrSEpaMHpLSmV0UmYzckk2aUstd3lOMEV6d21HQzliV2xmT0dUbWRDODdvbTNQb091N0xVMDNwdlhTeEhiaVBQNl96TERLc1VmYUZ1X3hBY2ZqRXdXWndKMVhaV2dCMUhMTkY4Qnc?oc=5",
-   "fecha": "Sun, 29 Nov 2026 15:39:00 GMT",
-   "fuente": "Ambito"
+   "titulo": "El río Paraná registró leves variaciones: las alturas en cada ciudad entrerriana",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0E4a1c5Z2lVV3U5cUxZazhXRGZocVp2cXdTNnYxbml2MURGa1dJMFBVY2pxMG1fb2x0RTAwVEZMS3ZUb2ZqQlFkb3Jsbk9pM0NiRzBaa3d4YjVQS0ZTb19SM3hGdlhYRjU5WHF6cDNVVnJ5bGJLVVVpWDdYd0xYYU1wUDM3alBMdkUyODk4YnFhQmlNU3IwOGdYYl9wc1o2VTlfWlcwM3F6cllpY1NyaF91T2QxZ9IBrwFBVV95cUxPWnF6RXFEdWRvanVsQldzNDZHckNSTzVsclJweFpOQXltR1ludUxmaVZFejlIVUJpTHQ4UklsN0FqNklrMkhjWkp0Z2RUM2NWendXU04yNV9xdzBJV1VMN1hEckJmMktBMnE2Y2pQRkgwMF9WSXZWLXJsdklTeFFHYWlvVXhfRWNkOWk3UXEtWExPWjIwNGZKbnVxc2ZQdVZkU2NQamx1WnpfcmVYU09F?oc=5",
+   "fecha": "Sun, 29 Nov 2026 20:07:31 GMT",
+   "fuente": "Elonce.com"
   },
   {
    "titulo": "El acceso al crédito se convirtió en un sello neuquino",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1dTTnF2YzFrOFRpYWFJZHpiMC1YVTlaQy1HZFFZTHg5ZFlNRmlsRVZEc2lGeW04dGtwdFJXRzhJYU84TjU1N1BwaHl2UTdhc3Q2dnJDMFpzUzBrUlByaEVNTkdKSzJBTllqWVpSbHJhSEZMWDVYaEN3VExtV2w1Unpya0tPQnpGMjlid2pHdXdDRGJEUlBRVUdR0gGfAUFVX3lxTE1BS2NYcWo3REZWMlg1MGo3TXE2clUzbzQ2M00tWWV1djEwZHlJX2Z6aGpQUWRkMWV3Yy1kc2hjSlBNa1M5a0VIbVFEclNKTkh4LWR1OVF1SU83M2hvWTVPaTkwY1ZQN3NxMEkzQ0RERGhJLWV0dmpjS3JTZ3gxTWpGUC00TENlOXVHR3dIZV9hYTZFMG9fX1N3dV9MRWJ3QQ?oc=5",
    "fecha": "Sun, 29 Nov 2026 03:06:00 GMT",
    "fuente": "Lmneuquen.com"
+  },
+  {
+   "titulo": "José Mayans apuntó contra Quirno tras el fallo en contra en el Tribunal del Mar: “Es un desastre, no entiende nada”",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFl1YmtMU2t5b3JheHZjdDdyLXBadDZQZXVWb3RqYmZaZ21RY1VhWjFHT18wNzdBZXBHTTMwTTBxbUprcS1hTDZhWl9qbXJNSzhlaER4Y25hdXl0T1JXVXI4QU1XckJLS2lES2xUUWcxNk1ZMFFmVVMzTmpIUGNkVUtRV0k3czJxVWY2dUNLeHpnNERweHI0S1JLRUhyRlplTmxFOXRGbTFjZ1hjNzBIa3hR?oc=5",
+   "fecha": "Sun, 29 Nov 2026 13:36:59 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "Todos los ganadores del Salón Nacional de Artes Visuales",
@@ -626,10 +620,10 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "ASUETO EN MISIONES ESTE LUNES: SUS ALCANCES Y QUÉ ESTARÁ CERRAD0",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaC1PTzE3QTR4b19JcDloeER4Qjh1b3dNMUlvXzRDbU1DeVJ6ZzlDbEtFd2toZ09Idldlanc5cnFjb1ZnQlczdVBORk1uRDJzYlJfenBCV1RyMG9ueExOMEhhZEg5NXVDMTZoZ0pfYjVTQkJMTE5IeFE4NDhzd2l6TG9weGtTNjZFWkJEYWlYRlg?oc=5",
-   "fecha": "Sun, 29 Nov 2026 21:47:57 GMT",
-   "fuente": "MisionesOnline"
+   "titulo": "Desde este lunes habrá un corte total de tránsito en zona sur: cuáles serán los desvíos",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORUZaYmpleF9KWDYzWFptVDJKYVY0aVp0S0FxOGZmSm1EX2F1eTNJU25aQ0VwS1N4Y3cybDNtUVk3Y08tT1JoNnRfZmUtc1NndEg1YVdxZUFIelQ5QlFleklGM0pHMzBkN1dNWWpCQmxrbTNERWpqSEFuR2pyNVhmRUdxMNIBgwFBVV95cUxORUZaYmpleF9KWDYzWFptVDJKYVY0aVp0S0FxOGZmSm1EX2F1eTNJU25aQ0VwS1N4Y3cybDNtUVk3Y08tT1JoNnRfZmUtc1NndEg1YVdxZUFIelQ5QlFleklGM0pHMzBkN1dNWWpCQmxrbTNERWpqSEFuR2pyNVhmRUdxMA?oc=5",
+   "fecha": "Sun, 29 Nov 2026 20:59:29 GMT",
+   "fuente": "Que Pasa Salta"
   },
   {
    "titulo": "El oficialismo se encamina a una derrota por el financiamiento universitario y el Gobierno amenaza con un veto",
@@ -638,22 +632,28 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Una joven murió en una comisaría de Barracas: la familia denuncia que la mataron pero la autopsia descartó lesiones",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV0t0RVk5WW95S2dWejEtZEVmZUZKZjE4LTJiM1Q4SVJJUk5zWUpOcFEyU1puSUE5ajlaelFxQ3REckx3VXNKUk5kN2NLNnlBSTJPLUY0ajM2b29qTEJBQ2ZGYmd5LVQ5QjU0OVdxYTdJcHlTVmtlbWp1N0RORnFpTVl1Mm1QMXpxV3E2UTdKbmxmU09JX3kyZ0xkbEhuYWZiUWZQZl9TQWo4ZEpaSVozUTBhNGlGS09WYWM5Nl9wYmliSVnSAcgBQVVfeXFMTzFkQ2RyejRjZnYwQVRXMkFyTkk2NllfdG1mYUVMQkNFZ0RveVVSUWtwZVBrOVA4QjBJY1dHMjA1LUxQMmoyN0VybmtQaUZ2am00MmhmdklybXQybU9GbHBoZzdoNmNicGlsZ3RsejhtMjZ2QjBWMjlHR0Y3ZTVnRnJGbFhwdW44d1h0RXllWEVpN3JsT3o0X1Q1MWVHZlFxem5NX1J0MjRFd21lWTVTMmZ5M0lKMWU2cjd3U2xZR2RTeXhZX0ZtVnc?oc=5",
-   "fecha": "Sun, 29 Nov 2026 14:10:53 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
    "titulo": "Quini 6: estos son los números favorecidos",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVHdjV0RGeDJlN3RvT3lOd2JXUXZ4anNHdGo0Y3JaM1FoYkJkTTlWbUEyUG03TmdxazcwNmpBMUJtenB1dkJvUUVhdWhNcmducE9jb0JYTzlWeVJVWU5UTkJoZ2VrTGE3dy1QM1V0WDZfZmw4Ny1kRnZmTVAwYmpBNDFMeFJmNWFUeXhLdjI0akJRR0V6MkJobkVmYTA3N1RGZkZQNFB0NUdHZElDTldzamhaOVd0Znc2d28tZnRlSnBRSTdsR0o3a0dqYXVPSkE?oc=5",
    "fecha": "Sun, 29 Nov 2026 23:59:17 GMT",
    "fuente": "El Litoral"
   },
   {
-   "titulo": "El tiempo no da respiro: se mantiene el alerta por tormentas y vientos para Bahía Blanca y la zona",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXc1d0lsd3ZacHdwUmprcklUNWNlRFdZQVc0cFNyNlVLblFQMGpqQkxGb1pTRnEtZmE1aFpQb044WllvRWR3azJxdUdHVWxacVhZVFNJSnMyQThoeUE1YXFTanVsbEZ0VFBKNGxnWXpEekc4dnd5X25tdmRQajBKT3lJNW9ONDRwelFyRk1Yd1huUGs1dUxzNEZIdm50dE5VcDlnQ1NuSkpGSWllVld3djFhMENjY3NjQWdF?oc=5",
-   "fecha": "Mon, 30 Nov 2026 03:19:04 GMT",
-   "fuente": "La Nueva Provincia"
+   "titulo": "Una joven murió en una comisaría de Barracas: la familia denuncia que la mataron pero la autopsia descartó lesiones",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV0t0RVk5WW95S2dWejEtZEVmZUZKZjE4LTJiM1Q4SVJJUk5zWUpOcFEyU1puSUE5ajlaelFxQ3REckx3VXNKUk5kN2NLNnlBSTJPLUY0ajM2b29qTEJBQ2ZGYmd5LVQ5QjU0OVdxYTdJcHlTVmtlbWp1N0RORnFpTVl1Mm1QMXpxV3E2UTdKbmxmU09JX3kyZ0xkbEhuYWZiUWZQZl9TQWo4ZEpaSVozUTBhNGlGS09WYWM5Nl9wYmliSVnSAcgBQVVfeXFMTzFkQ2RyejRjZnYwQVRXMkFyTkk2NllfdG1mYUVMQkNFZ0RveVVSUWtwZVBrOVA4QjBJY1dHMjA1LUxQMmoyN0VybmtQaUZ2am00MmhmdklybXQybU9GbHBoZzdoNmNicGlsZ3RsejhtMjZ2QjBWMjlHR0Y3ZTVnRnJGbFhwdW44d1h0RXllWEVpN3JsT3o0X1Q1MWVHZlFxem5NX1J0MjRFd21lWTVTMmZ5M0lKMWU2cjd3U2xZR2RTeXhZX0ZtVnc?oc=5",
+   "fecha": "Sun, 29 Nov 2026 14:10:53 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Mirá el resultado del sorteo del Tuqui 10 de este domingo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjdiNXk0ZHJ1amxLeEFySlVTcHRmbGF6Qkh2OVJOOFpZZkNEMnAzeVRPeHhmUGdvRnpTU3dJMk9LTWRHNWF2MlBQRno0c2p6NXhHR2ZMemp5dFJDWlJnOTZ2Nmc1WTA4bE53c1VTOHN5bmFxN1p1WEh1SlB5SkdTRjBycW8yMmwySDRhRC1ycDlrVFU?oc=5",
+   "fecha": "Sun, 29 Nov 2026 23:57:50 GMT",
+   "fuente": "Tucumán Despierta"
+  },
+  {
+   "titulo": "ASUETO EN MISIONES ESTE LUNES: SUS ALCANCES Y QUÉ ESTARÁ CERRAD0",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaC1PTzE3QTR4b19JcDloeER4Qjh1b3dNMUlvXzRDbU1DeVJ6ZzlDbEtFd2toZ09Idldlanc5cnFjb1ZnQlczdVBORk1uRDJzYlJfenBCV1RyMG9ueExOMEhhZEg5NXVDMTZoZ0pfYjVTQkJMTE5IeFE4NDhzd2l6TG9weGtTNjZFWkJEYWlYRlg?oc=5",
+   "fecha": "Sun, 29 Nov 2026 21:47:57 GMT",
+   "fuente": "MisionesOnline"
   }
  ],
  "finanzas_argy": [
