@@ -155,12 +155,6 @@
  ],
  "noticias": [
   {
-   "titulo": "Corrientes lanzó dos canastas navideñas con descuentos de hasta el 48,6%",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSEdqa1ppZXZnS2JTWmt2b21yQjhMWjdhckJtNFRuSWNZbmRELUlsbEl3LXF2UWd1Rl9yOEI4NEVXaTFYMHJyS3Y0RkRsdGZhRzNDTzJuR1BSM240M19fYnRSSmJqQml3NHFjRFEweWlVOWlreU1uMkJYTEx3a1RaRFFsZkdYVWN1UGNsQzd5eE1fMlppajJfakQwSDRiYzBUNHdldzRpQnp0VHFiQmt1OUNVRXdHVHc2TmVTbURFaDAyQTRKbWdod2F30gHKAUFVX3lxTFBIR2prWmlldmdLYlNaa3ZvbXJCOExaN2FyQm00VG5JY1luZEQtSWxsSXctcXZRZ3VGX3I4Qjg0RVdpMVgwcnJLdjRGRGx0ZmFHM0NPMm5HUFIzbjQzX19idFJKYmpCaXc0cWNEUTB5aVU5aWt5TW4yQlhMTHdrVFpEUWxmR1hVY3VQY2xDN3l4TV8yWmlqMl9qRDBINGJjMFQ0d2V3NGlCenRUcWJCa3U5Q1VFd0dUdzZOZVNtREVoMDJBNEptZ2h3YXc?oc=5",
-   "fecha": "Sun, 29 Nov 2026 15:14:26 GMT",
-   "fuente": "Radio Sudamericana"
-  },
-  {
    "titulo": "Corrientes consiguió avales nacionales por US$ 150 millones para el puerto de El Sombrero y obras energéticas",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWkh3aWdueEVsQnRoc1g3elRnT242dGFKYVpwS3prWWxQR0l1Vkl3RkduWkMzWG1kVURSUUl0WDNzVTBuQWxJVGNINDdRdV9nekJEV3pid28wZ3NyQzBFMURPVW85Y2F6TVdsWXViano3a2Nic1RrT3AxaENSTDh6Z2FPQlg2ZGdnTUk4MDFCMTJpdkYxVzdYanZhaUNsalc1UlY1ZEJMQVZtYzBWN0kwNE5hY2hobjRKeU8weWdzb3oxcjJtal9XQV8wWHN1ODZISmd2Zm8wSE0wZWN6UTdWRmtKV1dVbGZvdmhWMkw5Tnhpc01pM2hGLWFNT2paY2h5ZU5hSHY2S0tYU0k?oc=5",
    "fecha": "Sun, 29 Nov 2026 22:54:06 GMT",
@@ -243,6 +237,12 @@
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVExISUQyTkRyVUYxUDNwb0c4TUFhdEhwRk1TVmc1QWo2NDZTal9rM1hVTUV3NnJxRkxlcW1QQmUtQnlpLUNCYk4tWG9yak1reXVoa1NTc1ZNVVNHUk03Y1otc3VyeFhTd0paaXFMc05HeG5LbDh2Vk53SzVGMTlnUkU4YzVnTnBlbDU0SkwxTHFxVUx2ekRqWEo3LVBqMldBM19pQ2htTE5udnpMZU1fRjN5WkJSa3lmNjFXYS1IQUdTZVVqeTBuZFFIQ3pmdU5saEtKTjJtQ09tamtMcldBWno1NDNGekNHM2c?oc=5",
    "fecha": "Sun, 29 Nov 2026 23:04:06 GMT",
    "fuente": "Impacto Corrientes"
+  },
+  {
+   "titulo": "Nación avalará créditos para obras en Corrientes, pero el segundo puente sigue sin fondos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWTIyUUhkXzJyamc5VnAzOXpoU3Fob1dHbk9BeldwV1NFT1d1QVNKM0g3azh1ZUJtNnVqWGdpU2lrdXp6OHViVVRwR016cXoxX1c3Wjl4dXhfbmxrRTlLX0RuSGJId0tTc3cwbTBkUkNyNW1sbFZNMUZ3UEZqRnJCQ0E2OE9DU2JYdUMtNl9WNE9hTU0zalpWN2xyck80NFBOMVRfTXZVbW1qczBWblNVUUlrLUtJZDhNOVRLUkswM2dIUQ?oc=5",
+   "fecha": "Sun, 29 Nov 2026 13:20:03 GMT",
+   "fuente": "https://www.noticiero9.com.ar/"
   },
   {
    "titulo": "Llamamiento a gobernadores y diputados para frenar desregulación de la Ley de Cabotaje",
@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-11-29T22:50-03:00",
+ "actualizado": "2026-11-29T23:16-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -560,10 +560,16 @@
  },
  "nacionales": [
   {
-   "titulo": "José Mayans apuntó contra Quirno tras el fallo en contra en el Tribunal del Mar: “Es un desastre, no entiende nada”",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFl1YmtMU2t5b3JheHZjdDdyLXBadDZQZXVWb3RqYmZaZ21RY1VhWjFHT18wNzdBZXBHTTMwTTBxbUprcS1hTDZhWl9qbXJNSzhlaER4Y25hdXl0T1JXVXI4QU1XckJLS2lES2xUUWcxNk1ZMFFmVVMzTmpIUGNkVUtRV0k3czJxVWY2dUNLeHpnNERweHI0S1JLRUhyRlplTmxFOXRGbTFjZ1hjNzBIa3hR?oc=5",
-   "fecha": "Sun, 29 Nov 2026 13:36:59 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "El fallo del Tribunal del Mar: una derrota en la causa Malvinas, de la mano de la improvisación y agravios contraproducentes",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTE9hbTFLb2J3aVZpQTlFczZJc2lPakZ6ZmpLaWRWQzUyUXY0NEd6ZHZNNk1Oczk3S29UOXo4a0xPSFVHdmJSVlBVOG5RaWhMMnVPVFJtVVBsOEN0N2FCaUVnMmlRRHdweWVOR3M4TmRTSDJuRmpXOG85dkVzWFM1Qll6UVlRS19jTE1KLUgwMWptdGRpYUktSUZFSzBjNjdtUzk2QjdlYmdSeFk4NXcwaGg2Ull0WDFFLUF6eGxDZHZlUWNzNS1RaFVSNlN6alNoUGo2eWhHSXJYZ0xlT1E?oc=5",
+   "fecha": "Sat, 28 Nov 2026 23:56:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Seis de cada diez pesos ya tienen dueño: la política se grita y se pelea por lo poco que queda del presupuesto",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa1p4SlNpSWpoNDV3c0ZnaVVJZF9Ob096X0NiSkg5eUo1RFIta0I4S1owaXZ1NmVoZjJTTnJzZkx4NndGV1NwVlNoWXhJN2FJTmtjcmtEUzlMWk1vaENZYUVhZWY4N2Vwd2lxYVpPWFFrdUE2OXlPVVdsWk9KbnliVktOSndPbWZVWVJQZnJhVkw0aUxoUk0wb0VRaVpXdUhvMUZZMmE1WGlaUnVNZmlUVkpORlBhS0tSa1gwdHducC1CbHB2UWFGX081UkVRZmo0N2pfZWFRMTBJdUxuWlUtaw?oc=5",
+   "fecha": "Sun, 29 Nov 2026 04:05:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "Con un voto cordobés, la cúpula de la UCR resolvió quitarle el sello partidario a su bloque de Diputados",
@@ -572,10 +578,16 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Seis de cada diez pesos ya tienen dueño: la política se grita y se pelea por lo poco que queda del presupuesto",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa1p4SlNpSWpoNDV3c0ZnaVVJZF9Ob096X0NiSkg5eUo1RFIta0I4S1owaXZ1NmVoZjJTTnJzZkx4NndGV1NwVlNoWXhJN2FJTmtjcmtEUzlMWk1vaENZYUVhZWY4N2Vwd2lxYVpPWFFrdUE2OXlPVVdsWk9KbnliVktOSndPbWZVWVJQZnJhVkw0aUxoUk0wb0VRaVpXdUhvMUZZMmE1WGlaUnVNZmlUVkpORlBhS0tSa1gwdHducC1CbHB2UWFGX081UkVRZmo0N2pfZWFRMTBJdUxuWlUtaw?oc=5",
-   "fecha": "Sun, 29 Nov 2026 04:05:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Brinco, sorteo hoy domingo 29 de noviembre",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrYl91R3hCZloxVEx6RFZQcEJOUkd3RFNvVjF1QktxZjNyN1ZlcmRGUU1hcjgxdzJGT2ZtVVlUM202a2YzUnpTc2FPSS04ekJEd1B3a2Q1anFDcjdHSGROUmo2eTM3R2I3WnNta0JNcHJEbGZhT2c5UA?oc=5",
+   "fecha": "Sun, 29 Nov 2026 23:32:17 GMT",
+   "fuente": "entreriosya"
+  },
+  {
+   "titulo": "El río Paraná registró leves variaciones: las alturas en cada ciudad entrerriana",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0E4a1c5Z2lVV3U5cUxZazhXRGZocVp2cXdTNnYxbml2MURGa1dJMFBVY2pxMG1fb2x0RTAwVEZMS3ZUb2ZqQlFkb3Jsbk9pM0NiRzBaa3d4YjVQS0ZTb19SM3hGdlhYRjU5WHF6cDNVVnJ5bGJLVVVpWDdYd0xYYU1wUDM3alBMdkUyODk4YnFhQmlNU3IwOGdYYl9wc1o2VTlfWlcwM3F6cllpY1NyaF91T2QxZ9IBrwFBVV95cUxPWnF6RXFEdWRvanVsQldzNDZHckNSTzVsclJweFpOQXltR1ludUxmaVZFejlIVUJpTHQ4UklsN0FqNklrMkhjWkp0Z2RUM2NWendXU04yNV9xdzBJV1VMN1hEckJmMktBMnE2Y2pQRkgwMF9WSXZWLXJsdklTeFFHYWlvVXhfRWNkOWk3UXEtWExPWjIwNGZKbnVxc2ZQdVZkU2NQamx1WnpfcmVYU09F?oc=5",
+   "fecha": "Sun, 29 Nov 2026 20:07:31 GMT",
+   "fuente": "Elonce.com"
   },
   {
    "titulo": "El gobernador de Santa Cruz anunció que convertirá las estancias de Lázaro Báez en un polo productivo y educativo",
@@ -590,22 +602,10 @@
    "fuente": "Que Pasa Salta"
   },
   {
-   "titulo": "Daniel Hadad anunció que no será candidato a presidente en 2027 y explicó por qué descartó competir",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVUNOLXlUTG9vMnAtRUY3b3MwWk9HOW4tN0hsV0RiMUp3UEw4ZGgxZGc5VkM3OW9SelVKZEM2bmxfOFU2dzZoT1UtR1VwdVNuX2FrTy01dlo3dEZJUjlXMG9KSWN2dFJMZTJRZEVWUFduSEdLbjUzTHhGY1Y0dkJvZHI4UDBwRVlTdzJ1MTU3ZHBsTmZ2OEVBbGVWRTFYTG1xTklWUHYwdEZOX1VpZk1uZUY5MU1rYXM4VloxYmx4MEUyOXFvajhPYlI2bVR5V1ptOTRHQ1pTS3ZnMnFt?oc=5",
-   "fecha": "Sat, 28 Nov 2026 22:31:05 GMT",
-   "fuente": "Perfil"
-  },
-  {
    "titulo": "El acceso al crédito se convirtió en un sello neuquino",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1dTTnF2YzFrOFRpYWFJZHpiMC1YVTlaQy1HZFFZTHg5ZFlNRmlsRVZEc2lGeW04dGtwdFJXRzhJYU84TjU1N1BwaHl2UTdhc3Q2dnJDMFpzUzBrUlByaEVNTkdKSzJBTllqWVpSbHJhSEZMWDVYaEN3VExtV2w1Unpya0tPQnpGMjlid2pHdXdDRGJEUlBRVUdR0gGfAUFVX3lxTE1BS2NYcWo3REZWMlg1MGo3TXE2clUzbzQ2M00tWWV1djEwZHlJX2Z6aGpQUWRkMWV3Yy1kc2hjSlBNa1M5a0VIbVFEclNKTkh4LWR1OVF1SU83M2hvWTVPaTkwY1ZQN3NxMEkzQ0RERGhJLWV0dmpjS3JTZ3gxTWpGUC00TENlOXVHR3dIZV9hYTZFMG9fX1N3dV9MRWJ3QQ?oc=5",
    "fecha": "Sun, 29 Nov 2026 03:06:00 GMT",
    "fuente": "Lmneuquen.com"
-  },
-  {
-   "titulo": "Una joven murió en una comisaría porteña y la familia denuncia un “femicidio policial”",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVE8tMjY3MlFhX3JXYzZkSTdiemdLU2g4Mml0MVJ6RlJvSUlkTG9nTWFYWXQ5Y05IVnVTemc0X2Q3ZHRNbm1NRDFfZHprRFI0SG0xN1NPTm5aQW8xT2d4cU96RVdGNTBCNFRCR0ZEWF8wZEZCRHlWcXUtaGdmMUdxUmNZSHVobjktTFlZVGdiVHNwSHFUdzVacUZxOXFpTF9OeTctTnZGRllBbHJfMXJ2TmFZMjlIeEx3RnpmTXVJLUkzQQ?oc=5",
-   "fecha": "Sun, 29 Nov 2026 13:14:19 GMT",
-   "fuente": "Página|12"
   },
   {
    "titulo": "Las apuestas que regula la ley de ludopatía: un negocio de US$1300 millones al año que se reparten siete grandes empresas",
@@ -614,34 +614,22 @@
    "fuente": "La Nación"
   },
   {
+   "titulo": "Una joven murió en una comisaría porteña y la familia denuncia un “femicidio policial”",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVE8tMjY3MlFhX3JXYzZkSTdiemdLU2g4Mml0MVJ6RlJvSUlkTG9nTWFYWXQ5Y05IVnVTemc0X2Q3ZHRNbm1NRDFfZHprRFI0SG0xN1NPTm5aQW8xT2d4cU96RVdGNTBCNFRCR0ZEWF8wZEZCRHlWcXUtaGdmMUdxUmNZSHVobjktTFlZVGdiVHNwSHFUdzVacUZxOXFpTF9OeTctTnZGRllBbHJfMXJ2TmFZMjlIeEx3RnpmTXVJLUkzQQ?oc=5",
+   "fecha": "Sun, 29 Nov 2026 13:14:19 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "Daniel Hadad anunció que no será candidato a presidente en 2027 y explicó por qué descartó competir",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVUNOLXlUTG9vMnAtRUY3b3MwWk9HOW4tN0hsV0RiMUp3UEw4ZGgxZGc5VkM3OW9SelVKZEM2bmxfOFU2dzZoT1UtR1VwdVNuX2FrTy01dlo3dEZJUjlXMG9KSWN2dFJMZTJRZEVWUFduSEdLbjUzTHhGY1Y0dkJvZHI4UDBwRVlTdzJ1MTU3ZHBsTmZ2OEVBbGVWRTFYTG1xTklWUHYwdEZOX1VpZk1uZUY5MU1rYXM4VloxYmx4MEUyOXFvajhPYlI2bVR5V1ptOTRHQ1pTS3ZnMnFt?oc=5",
+   "fecha": "Sat, 28 Nov 2026 22:31:05 GMT",
+   "fuente": "Perfil"
+  },
+  {
    "titulo": "Quién es Facundo Becerra, el joven de 18 años de Roca que buscan en el río Negro: rastrillajes por agua, cielo y tierra",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUHhTOUZLT1JKRXpOZExUY2FiTmZuWWRsVFZ2X2JBQVFHYWFnTjlVQmtINm90S0xXZDdFMXByY2J1UDlpLUMya0Q5T2ZmVUl3YndrNl93RDlXRU1lTXp2a2J4UTBCOGpSb2VzRHQySkh3VEwza1h2Sm04WXAwUVM5allMZk9xMTJkbjJoUFpKNncyZkxlWlNwRnREcDU5Q19jTTZuMlZCMEg3Zi1vWUtXZTZJYVQ2N2dqMC1RVThWVWIyc05ZRXV5eVM5Nmd3cVh5ZEYtX25mV0xoSUlNRXVncjUxVFRUWDV1dTR6Tm1XRU9HQlc00gH8AUFVX3lxTE5RUjFaenpfQUx6R3lrZVE2dERhbmo1TmxlNkI4TmxNSkRvdUJFdnFJdXFfMVI1OW9sdDMwamFvdTYwSmd0Nm1Rei1vMlRUUmV0cmJRYmhjeHdCeDVMRlQ0RlNaTWpZdW04VUhGckdtWVBuSE5VUTFxRG9WX2djTExZV1dBajFFanAxSGpCMjR2ejhzbDRpX3hUZ1VXTWtVNTVEWGhVeTViU0hkcG9LR1BwR1JFcnBybG9KRERWMUFJaGF3MXpNTnhsRUZmMkdiLW1CQzNsZGlUYTVQX0VyRnlfbUFoSmQxanNDNEt4VzJ0Z0s0aGRZaEl1YWY4ZA?oc=5",
    "fecha": "Sun, 29 Nov 2026 13:14:12 GMT",
    "fuente": "Diario Río Negro"
-  },
-  {
-   "titulo": "Eran dos mecánicos de pueblo y los fusilaron por error: el asesino se confundió de Fiat 147",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDF6Zmx4UE9UYm1jNEJELVVwcUtjSWVEX3hnaTkwSXJydkc3WEs3dFFCZW8zeWNkWGdGRUJlYkVrNU1kVkpXN0owMjRBbmt0YVc0T1FmNnI5X3pWaF9vb1lOU1lINVBUcEVTRjlQcGh4U1lCWG9XeU5Gb2dhamwyblZyU2pNNHh2RldTTjNvVEZvRlgwb1BsbndsUXY1T005c3piR1V3QkxDYlVkX2htaNIBtgFBVV95cUxNWEZFaElVbGFfMVdJeDVLdkI0VDBzOF9zY09xQmRmdlZjbk1yQnFiLXFvYWdQR2hrbUhyRnJlbHN3ODk4VThmZEQ2azlBazhieVFZb25LSDJoSjVYbkFEaGZOWXlhajd2dVFHSXkzSEVvczY5YUxEaVBWVDU1aktrYUp1NUNnNDBTR3hkOUxGdWo4akIyX2FSVEE5Ym4zUWNrby1QOUc1MVgxaXB1R0lHaWFKZl9yQQ?oc=5",
-   "fecha": "Sun, 29 Nov 2026 19:58:05 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Un chico de 17 años manejaba una camioneta, perdió el control y volcó: una adolescente de 15 murió en el accidente",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa01WQktUMllSTHFxU0lDQ0RYX015Vm1TVFVwZngzNm1Zdm5GM3FleU05Vm11RkV2dkphb3M0T1NITk0xZVJOR24xVW1RcWdzcktvV3ExLVhyTkNRU2FTT0g2S2JfaVZTZDUxb29GLUwyU0RBeUpaeFFONzVMUUNuRFQ5YXZ4cW1VRzhMLXhYc3QzTDNIaFlHZmItajN1el9QdWdnNnkwZUlnYUpRRmZRMDRnT3JodW9YXzhKdnk1MkNnaU53d2RvdkRKOEVOd2dXa1BHdGNZSWhtTFRwT2dNWnNiVjRlejl20gH8AUFVX3lxTFBveUZjMEUzQUJNanJBZHVfckxLcU1LdDA2YVNfU0VxV1pWUmc0amdZOGhTaGlKOVBUc1NabmJibEpqc0VqWjE3aUkyeXVOcHk3SGN0cnZ6ZkZLdWlZQVZfcm4yc3d0T0xTamZ4SXlhWlpTSjRqRWljSnk0X1dMMEhjSU1DbmhwSDZxWmVjeVU2TnIzc0VpWjFsM2tLVW1fUk5IQ3Y3MHpYc1kzYnZBVXhrRUNhUDRHeWwyU2lBRURic2w1YWNoS1kzeHFpSWhFdTZJOHl1RG42dGZzZW1xRDRnUnRXQzBwa3ptSHBBRXFWTkdFSXcxd0JmU3VkNA?oc=5",
-   "fecha": "Mon, 30 Nov 2026 00:33:00 GMT",
-   "fuente": "TN"
-  },
-  {
-   "titulo": "Conmoción por la muerte de un nene de 2 años en un complejo de cabañas de Calingasta: se habría ahogado en una pileta",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdHYyeDFmdlJsRUdJMUdOUFBSUEpfY3B5UHJLU04taE55bmRMXzAyLThteGQ3STV2RmhodUhIVzF4QVpZUnRRNEtLUDl6X0JRZF84RHdvRkhwU2Q3N2RTX1RGbTVLOUdVb1pwRHZyZ3g2dllMMjVmLUJDY20yb1VOVHBWdy1HSXZVZDdkRnk0c21jMFB4X2otZzBFR0laMmxCWndOY2RFUlhxQmlpOGo3UEt5Uk82S25TdjloajNORTJ3R1FvN2dfZXZHU0xYandTNXRWUUQ2djc2aEFDY29kYkZuNFR5bTVjbUhtLWRsV3lRSXJZWllnazBfa1RtdXc?oc=5",
-   "fecha": "Sun, 29 Nov 2026 21:45:00 GMT",
-   "fuente": "Tiempo de San Juan"
-  },
-  {
-   "titulo": "El tiempo no da respiro: triple alerta por tormentas y viento para Bahía y la zona",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXc1d0lsd3ZacHdwUmprcklUNWNlRFdZQVc0cFNyNlVLblFQMGpqQkxGb1pTRnEtZmE1aFpQb044WllvRWR3azJxdUdHVWxacVhZVFNJSnMyQThoeUE1YXFTanVsbEZ0VFBKNGxnWXpEekc4dnd5X25tdmRQajBKT3lJNW9ONDRwelFyRk1Yd1huUGs1dUxzNEZIdm50dE5VcDlnQ1NuSkpGSWllVld3djFhMENjY3NjQWdF?oc=5",
-   "fecha": "Mon, 30 Nov 2026 00:33:45 GMT",
-   "fuente": "La Nueva Provincia"
   },
   {
    "titulo": "Quini 6: estos son los números favorecidos",
@@ -650,10 +638,22 @@
    "fuente": "El Litoral"
   },
   {
-   "titulo": "Con las PASO a punto de caer, el peronismo baraja alternativas para administrar su interna y evitar la fractura",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWGxYTlgwUDNCUzJvWk9TSHg0dlVzb0NmcjEzaFlDUjMxdGU4cnpzckU3V1RkVTBULVBDdFh3QUhjMEFDVDJ3bGJfUGRVZUpWTmZTTW5BQjlkTUctaXJiRjdhQlBia1U0UzlHWTdBZWJuTkhhdXF6S2ZITWYzYmNPdnJUUHdYRTROLXJqRnhpMlkyaFBwVTBlbGJMd0R5ZHVWRVVPUng2Njd0c09VQWJOMlUtaWlfc2RjTmJzYVUzemdub25IZUYtSFJobVZMSG1DODlDcEl0dEVIUGZVZjBPYUVB?oc=5",
-   "fecha": "Sun, 29 Nov 2026 19:40:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Un chico de 17 años manejaba una camioneta, perdió el control y volcó: una adolescente de 15 murió en el accidente",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa01WQktUMllSTHFxU0lDQ0RYX015Vm1TVFVwZngzNm1Zdm5GM3FleU05Vm11RkV2dkphb3M0T1NITk0xZVJOR24xVW1RcWdzcktvV3ExLVhyTkNRU2FTT0g2S2JfaVZTZDUxb29GLUwyU0RBeUpaeFFONzVMUUNuRFQ5YXZ4cW1VRzhMLXhYc3QzTDNIaFlHZmItajN1el9QdWdnNnkwZUlnYUpRRmZRMDRnT3JodW9YXzhKdnk1MkNnaU53d2RvdkRKOEVOd2dXa1BHdGNZSWhtTFRwT2dNWnNiVjRlejl20gH8AUFVX3lxTFBveUZjMEUzQUJNanJBZHVfckxLcU1LdDA2YVNfU0VxV1pWUmc0amdZOGhTaGlKOVBUc1NabmJibEpqc0VqWjE3aUkyeXVOcHk3SGN0cnZ6ZkZLdWlZQVZfcm4yc3d0T0xTamZ4SXlhWlpTSjRqRWljSnk0X1dMMEhjSU1DbmhwSDZxWmVjeVU2TnIzc0VpWjFsM2tLVW1fUk5IQ3Y3MHpYc1kzYnZBVXhrRUNhUDRHeWwyU2lBRURic2w1YWNoS1kzeHFpSWhFdTZJOHl1RG42dGZzZW1xRDRnUnRXQzBwa3ptSHBBRXFWTkdFSXcxd0JmU3VkNA?oc=5",
+   "fecha": "Mon, 30 Nov 2026 00:33:00 GMT",
+   "fuente": "TN"
+  },
+  {
+   "titulo": "Eran dos mecánicos de pueblo y los fusilaron por error: el asesino se confundió de Fiat 147",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDF6Zmx4UE9UYm1jNEJELVVwcUtjSWVEX3hnaTkwSXJydkc3WEs3dFFCZW8zeWNkWGdGRUJlYkVrNU1kVkpXN0owMjRBbmt0YVc0T1FmNnI5X3pWaF9vb1lOU1lINVBUcEVTRjlQcGh4U1lCWG9XeU5Gb2dhamwyblZyU2pNNHh2RldTTjNvVEZvRlgwb1BsbndsUXY1T005c3piR1V3QkxDYlVkX2htaNIBtgFBVV95cUxNWEZFaElVbGFfMVdJeDVLdkI0VDBzOF9zY09xQmRmdlZjbk1yQnFiLXFvYWdQR2hrbUhyRnJlbHN3ODk4VThmZEQ2azlBazhieVFZb25LSDJoSjVYbkFEaGZOWXlhajd2dVFHSXkzSEVvczY5YUxEaVBWVDU1aktrYUp1NUNnNDBTR3hkOUxGdWo4akIyX2FSVEE5Ym4zUWNrby1QOUc1MVgxaXB1R0lHaWFKZl9yQQ?oc=5",
+   "fecha": "Sun, 29 Nov 2026 19:58:05 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Mirá el resultado del sorteo del Tuqui 10 de este domingo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjdiNXk0ZHJ1amxLeEFySlVTcHRmbGF6Qkh2OVJOOFpZZkNEMnAzeVRPeHhmUGdvRnpTU3dJMk9LTWRHNWF2MlBQRno0c2p6NXhHR2ZMemp5dFJDWlJnOTZ2Nmc1WTA4bE53c1VTOHN5bmFxN1p1WEh1SlB5SkdTRjBycW8yMmwySDRhRC1ycDlrVFU?oc=5",
+   "fecha": "Sun, 29 Nov 2026 23:57:50 GMT",
+   "fuente": "Tucumán Despierta"
   }
  ],
  "finanzas_argy": [
