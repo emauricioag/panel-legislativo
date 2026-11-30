@@ -261,6 +261,49 @@ header,footer{background:#080e1ad9}
 .widget .mini b{background:linear-gradient(180deg,#fff,#c9b6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .widget .mini b small{-webkit-text-fill-color:var(--suave)}
 
+/* mapa electoral: provincias pintadas según el estado de su calendario 2027 */
+.elec{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:2.2vw;min-height:100%}
+.elec-mapa{display:flex;flex-direction:column;align-items:center;gap:.8vw;min-width:0}
+.elec-mapa svg{display:block;width:100%;height:calc(100vh - 26vw);min-height:340px}
+.elec .prov{stroke:var(--fondo);stroke-width:1.6;cursor:pointer;outline:none;transition:filter .15s}
+.elec .prov:hover,.elec .caba:hover circle{filter:brightness(1.25)}
+.elec .prov.propia{stroke:#fff;stroke-width:3}
+.elec .prov.sel,.elec .prov:focus-visible{stroke:var(--alerta);stroke-width:6}
+.elec .caba{cursor:pointer;outline:none}
+.elec .caba line{stroke:var(--suave);stroke-width:1.5}
+.elec .caba circle{stroke:var(--fondo);stroke-width:2}
+.elec .caba.sel circle,.elec .caba:focus-visible circle{stroke:var(--alerta);stroke-width:5}
+.elec .caba text{font-size:34px;font-weight:700;fill:var(--texto);paint-order:stroke;stroke:var(--fondo);stroke-width:4px}
+.elec .nac{font:inherit;font-weight:700;color:var(--texto);background:var(--panel);border:1px solid var(--borde);border-radius:99px;padding:.35em 1.1em;cursor:pointer}
+.elec .nac.on{background:var(--activo);border-color:var(--acento);color:#fff}
+.elec .nac:focus-visible,.elec .volver:focus-visible{outline:3px solid var(--alerta);outline-offset:2px}
+.elec .leyenda{grid-template-columns:repeat(2,minmax(0,1fr));font-size:.8em;gap:.3vw 1.2vw}
+.elec .leyenda i{border-radius:.2em}
+.elec-det{min-width:0}
+.elec-det .cab{display:flex;gap:.8em;align-items:center;margin-bottom:.5vw}
+.elec-det .cab i{width:1.1em;height:1.1em;border-radius:.25em;flex:none}
+.elec-det h2{font-size:1.7em;line-height:1.1}
+.elec-det .est{color:var(--suave);font-size:.9em;font-weight:600}
+.elec-det .res{font-size:1.05em;line-height:1.35;margin:.4vw 0}
+.elec-det .cargos{color:var(--suave);font-size:.9em;line-height:1.3;margin-bottom:.8vw}
+.elec-det .cargos b{color:var(--texto);font-weight:600}
+.elec-det .etapa{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:1vw;background:var(--panel);border:1px solid var(--borde);border-radius:.6vw;padding:.6vw 1vw;margin-bottom:.45vw}
+.elec-det h3{font-size:.85em;font-weight:700;color:var(--acento);text-transform:uppercase;letter-spacing:.03em;padding-top:.15em}
+.elec-det .hito+.hito{margin-top:.45vw;padding-top:.45vw;border-top:1px dashed var(--borde)}
+.elec-det .cuando{font-weight:600;line-height:1.3}
+.elec-det .cuando.sd{color:var(--suave);font-weight:500;font-style:italic}
+.elec-det .cuando .chip{margin-left:.35em;font-size:.72em;vertical-align:.12em}
+.elec-det .fte{color:var(--suave);font-size:.78em;line-height:1.3;margin-top:.15em}
+.elec-det .fte a{color:var(--suave)}
+.elec-det .volver{font:inherit;font-size:.85em;font-weight:600;color:var(--texto);background:var(--panel2);border:1px solid var(--borde);border-radius:99px;padding:.3em 1em;cursor:pointer;margin-top:.4vw}
+.chip.of{background:#123d2c;color:var(--ok)}
+.chip.md{background:#45330f;color:var(--alerta)}
+.widget .fecha-e{all:unset;cursor:pointer;display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:.6em;font-size:.88em;line-height:1.25;padding:.15vw 0}
+.widget .fecha-e:hover .t,.widget .fecha-e:focus-visible .t{text-decoration:underline}
+.widget .fecha-e:focus-visible{outline:3px solid var(--alerta)}
+.widget .fecha-e .h{font-weight:700;font-variant-numeric:tabular-nums}
+.widget .fecha-e .chip{font-size:.75em;margin-left:.3em}
+.widget .fecha-e .t small{display:block;color:var(--suave);font-size:.9em}
 @media (prefers-reduced-motion: reduce){
   .pagina{transition:none}
   .hora .dp{animation:none}
@@ -284,7 +327,7 @@ header,footer{background:#080e1ad9}
   header .camara{font-size:.8em}
   .cuerpo{display:flex;flex-direction:column;gap:14px;padding:12px 16px}
   .lateral{display:grid;grid-template-columns:1fr;gap:10px;order:-1}   /* primero el resumen y después la sección */
-  body[data-s="mapa"] .lateral{order:0}   /* en el mapa, primero el hemiciclo y después la lista o la ficha */
+  body[data-s="mapa"] .lateral,body[data-s="electoral"] .lateral{order:0}   /* en el mapa, primero el hemiciclo y después la lista o la ficha */
   .widget{flex:none;border-radius:12px;padding:12px 14px;gap:6px}
   .widget .mini span{font-size:.75em}
   .principal{border-radius:12px;overflow:visible}
@@ -319,6 +362,12 @@ header,footer{background:#080e1ad9}
   .leyenda i{display:inline-block;margin-right:6px;transform:none}
   .leyenda b{margin-right:6px}
   .mapa .nom,.mapa .rol{display:none}
+  .elec{grid-template-columns:1fr;gap:14px}
+  .elec-mapa svg{height:auto;max-height:70vh;min-height:0}
+  .elec .leyenda{grid-template-columns:1fr 1fr;gap:4px 10px}
+  .elec-det .etapa{grid-template-columns:1fr;gap:4px;border-radius:10px;padding:10px 12px;margin-bottom:8px}
+  .elec-det h2{font-size:1.4em}
+  .widget .fecha-e{padding:4px 0}
   .sub{margin-bottom:10px}
   footer{position:sticky;bottom:0;gap:14px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));overflow:hidden;background:#080e1a}
   /* cotizaciones como cinta que se desliza sola; el contenido va dos veces para que el giro no tenga cortes */
@@ -525,7 +574,75 @@ const SECCIONES = [
   }},
 
   {id:'mapa', corto:'Mapa', titulo:'Cámara de Diputados de Corrientes', paginas() { return [mapa()]; }},
+
+  {id:'electoral', corto:'Mapa electoral', titulo:'Mapa electoral 2027', paginas() { return [mapaElectoral()]; }},
 ];
+
+// ---------------------------------------------------------------- mapa electoral 2027
+// Datos a mano en data/elecciones.json; contornos del IGN en data/mapa-argentina.json.
+// Tocar una provincia muestra sus fechas; tocarla otra vez (o "Nación") vuelve a la elección nacional.
+let ELEC = null, GEO = null, jurElegida = 'nacional';
+const ESTADOS_ELEC = {
+  oficial: {t: 'Fecha oficial', c: '#3ccf91'}, anunciada: {t: 'Fecha anunciada (medios)', c: '#ffb547'},
+  nacional: {t: 'Vota con la nacional', c: '#5aa9ff'}, desdobla: {t: 'Desdobla, sin fecha', c: '#a77bff'},
+  sin: {t: 'Sin definir', c: '#3a4766'}, ninguna: {t: 'Sin elección provincial', c: 'url(#rayas)', m: 'repeating-linear-gradient(45deg,#5a6684 0 2px,#1d2539 2px 5px)'},
+};
+const insignia = t => t === 'oficial' ? '<span class="chip of">Oficial</span>' : t === 'medio' ? '<span class="chip md">Medio</span>' : '';
+const fechaElec = iso => { const [a, m, d] = iso.split('-'); return `${+d}/${+m}/${a.slice(2)}`; };
+const fuenteElec = (f, u) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(f)}</a>` : esc(f);
+function mapaElectoral() {
+  if (!ELEC || !GEO) return ESQUELETOS.electoral();
+  const J = ELEC.jurisdicciones;
+  const estado = k => ESTADOS_ELEC[(J[k] || {}).estado] || ESTADOS_ELEC.sin;
+  const nombre = k => (J[k] || {}).nombre || k;
+  const provs = Object.entries(GEO.provincias).filter(([k]) => k !== '02').map(([k, d]) =>
+    `<path class="prov${k === '18' ? ' propia' : ''}${k === jurElegida ? ' sel' : ''}" data-j="${k}" d="${d}" fill="${estado(k).c}" tabindex="0" role="button" aria-label="${esc(nombre(k))}: ${esc(estado(k).t)}"><title>${esc(nombre(k))} · ${esc(estado(k).t)}</title></path>`).join('');
+  // La Ciudad es un punto en el mapa: va con un círculo más grande al costado, sobre el mar.
+  const n = GEO.provincias['02'].match(/-?\d+(?:\.\d+)?/g).map(Number);
+  const xs = n.filter((_, i) => i % 2 === 0), ys = n.filter((_, i) => i % 2);
+  const cx = xs.reduce((a, b) => a + b) / xs.length, cy = ys.reduce((a, b) => a + b) / ys.length, bx = cx + 95, by = cy - 40;
+  const caba = `<g class="caba${jurElegida === '02' ? ' sel' : ''}" data-j="02" tabindex="0" role="button" aria-label="${esc(nombre('02'))}: ${esc(estado('02').t)}"><title>${esc(nombre('02'))} · ${esc(estado('02').t)}</title>
+    <line x1="${cx.toFixed(1)}" y1="${cy.toFixed(1)}" x2="${bx.toFixed(1)}" y2="${by.toFixed(1)}"/><circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="4" fill="${estado('02').c}"/>
+    <circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="24" fill="${estado('02').c}"/><text x="${(bx + 32).toFixed(1)}" y="${(by + 12).toFixed(1)}">CABA</text></g>`;
+  const usados = new Set(Object.values(J).map(j => j.estado));
+  const ley = Object.entries(ESTADOS_ELEC).filter(([k]) => usados.has(k)).map(([, e]) => `<div><i style="background:${e.m || e.c}"></i><span>${e.t}</span></div>`).join('');
+  const nac = J.nacional;
+  const gen = (nac?.hitos || []).find(h => h.etapa === 'generales' && h.fecha);
+  return `<div class="elec"><div class="elec-mapa">
+      <button type="button" class="nac${jurElegida === 'nacional' ? ' on' : ''}" data-j="nacional" aria-pressed="${jurElegida === 'nacional'}">Nación${gen ? ' · generales ' + fechaElec(gen.fecha) : ''}</button>
+      <svg viewBox="${GEO.viewBox}" role="img" aria-label="Mapa de la Argentina por provincia, pintado según el calendario electoral 2027"><defs><pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#1d2539"/><rect width="3" height="8" fill="#5a6684"/></pattern></defs>${provs}${caba}</svg>
+      <div class="leyenda">${ley}</div></div>
+    <div class="elec-det" aria-live="polite">${detalleElectoral(jurElegida)}</div></div>`;
+}
+function detalleElectoral(k) {
+  const j = ELEC.jurisdicciones[k]; if (!j) return '';
+  const e = ESTADOS_ELEC[j.estado] || ESTADOS_ELEC.sin;
+  const etapas = ELEC.etapas.map(et => {
+    const hs = (j.hitos || []).filter(h => h.etapa === et.id);
+    if (!hs.length && et.id === 'ballotage') return '';   // ballotage: solo donde hay dato
+    const cuerpo = hs.length ? hs.map(h => `<div class="hito"><div class="cuando">${esc(h.texto)}${insignia(h.tipo)}</div>
+      <div class="fte">${fuenteElec(h.fuente, h.url)}${h.nota ? ' · ' + esc(h.nota) : ''}</div></div>`).join('')
+      : '<div class="hito"><div class="cuando sd">Sin definir</div></div>';
+    return `<div class="etapa"><h3>${esc(et.nombre)}</h3><div>${cuerpo}</div></div>`;
+  }).join('');
+  const fg = j.fuenteGeneral ? `<div class="fte">Fuente: ${fuenteElec(j.fuenteGeneral.fuente, j.fuenteGeneral.url)} ${insignia('medio')}</div>` : '';
+  return `<div class="cab"><i style="background:${e.m || e.c}"></i><div><h2>${esc(j.nombre)}</h2><div class="est">${esc(e.t)}</div></div></div>
+    <p class="res">${esc(j.resumen)}</p><p class="cargos"><b>Qué se elige:</b> ${esc(j.cargos)}</p>${etapas}${fg}
+    ${k !== 'nacional' ? '<button type="button" class="volver" data-j="nacional">Ver la elección nacional</button>' : ''}`;
+}
+function elegirJur(e) {
+  const t = e.target.closest?.('[data-j]'); if (!t || (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ')) return;
+  e.preventDefault();
+  const k = t.dataset.j;
+  jurElegida = k === jurElegida ? 'nacional' : k;
+  armarCola();
+  document.querySelectorAll('.elec').forEach(el => {
+    el.querySelector('.elec-det').innerHTML = detalleElectoral(jurElegida);
+    el.querySelectorAll('[data-j]').forEach(x => x.classList.toggle(x.matches('.nac') ? 'on' : 'sel', x.dataset.j === jurElegida));
+  });
+  if (MOVIL.matches) document.querySelector('.elec-det')?.scrollIntoView({block: 'start', behavior: 'smooth'});
+}
+['click', 'keydown'].forEach(ev => document.getElementById('main').addEventListener(ev, elegirJur));
 
 function paginasBO(bo, fuente) {
   if (!bo || !bo.items?.length) return [`<div class="vacio">Sin publicaciones disponibles.</div>`];
@@ -628,6 +745,7 @@ const ESQUELETOS = {
   boctes: () => `<div class="sub"><span class="esq w5"></span></div><div class="lista">${veces(8, () => `<div class="item"><span class="esq w3"></span><span class="esq w7"></span></div>`)}</div>`,
   noticias: () => `<div class="lista">${veces(10, () => eItem('<span class="medio"><span class="esq" style="width:5em;height:.8em"></span></span>', 'noti'))}</div>`,
   mapa: eMapa,
+  electoral: () => `<div class="elec"><div class="elec-mapa"><span class="esq" style="width:12em;height:1.6em"></span><span class="esq" style="width:70%;height:calc(100vh - 24vw);min-height:300px;border-radius:1vw"></span></div><div>${veces(5, () => eItem())}</div></div>`,
 };
 const ESQ_LATERAL = {
   proyectos: () => [eWidget(eMini(4)), eWidget(eMini(3)), eWidget(veces(6, () => eRenglon()), '')],
@@ -635,6 +753,7 @@ const ESQ_LATERAL = {
   comisiones: () => [eWidget(veces(5, () => eRenglon()), ''), eWidget(veces(3, () => eRenglon('w7'))), eWidget(eMini(4))],
   boctes: () => [eWidget('<span class="esq w7" style="height:1.3em"></span><span class="esq w5"></span>'), eWidget(veces(6, () => eRenglon()), ''), eWidget(veces(3, () => eRenglon('w5')))],
   noticias: () => [],
+  electoral: () => [eWidget(veces(8, () => eRenglon()), ''), eWidget(eMini(4))],
   mapa: () => [eWidget(veces(16, i => `<div class="renglon"><span class="esq" style="width:.85em;height:.85em;border-radius:50%;flex:none"></span><span class="t"><span class="esq ${['w7', 'w9', 'w5'][i % 3]}"></span></span></div>`), '')],
 };
 // Antes de que llegue cualquier dato: pestañas, título y esqueleto de la sección que se va a mostrar.
@@ -853,6 +972,23 @@ const LATERALES = {
       sen.length ? W('Senado', 'órdenes del día', sen.slice(0, 3).map(o => renglon(fechaCorta(o.fecha), 'Orden del día N.º ' + o.numero, o.pdf)).join(''), 'fija') : '',
     ];
   },
+  electoral() {
+    if (!ELEC) return ESQ_LATERAL.electoral();
+    const J = ELEC.jurisdicciones, hoy = hoyISO();
+    const prox = Object.entries(J).flatMap(([k, j]) => (j.hitos || []).filter(h => h.fecha && h.fecha >= hoy).map(h => ({k, j, h})))
+      .sort((a, b) => a.h.fecha.localeCompare(b.h.fecha));
+    const etapa = id => (ELEC.etapas.find(e => e.id === id) || {}).nombre || id;
+    const fila = ({k, j, h}) => `<button type="button" class="fecha-e" data-j="${esc(k)}"><span class="h">${fechaElec(h.fecha)}</span><span class="t">${esc(j.nombre)} · ${esc(etapa(h.etapa))}${insignia(h.tipo)}<small>${esc(h.texto)}</small></span></button>`;
+    const cuenta = e => Object.entries(J).filter(([k, j]) => k !== 'nacional' && j.estado === e).length;
+    const actualizado = ELEC.actualizado ? fechaElec(ELEC.actualizado) : '';
+    return [
+      W('Próximas fechas', 'con día cierto', prox.slice(0, 9).map(fila).join('') || '<div class="nota">Ninguna fecha cargada.</div>'),
+      W('Las 24 jurisdicciones', '', `<div class="mini">
+        <div><b>${cuenta('oficial')}</b><span>fecha oficial</span></div><div><b>${cuenta('anunciada') + cuenta('nacional')}</b><span>fecha anunciada</span></div>
+        <div><b>${cuenta('desdobla')}</b><span>desdoblan sin fecha</span></div><div><b>${cuenta('sin')}</b><span>sin definir</span></div></div>`, 'fija'),
+      `<div class="fuente">Cargado a mano${actualizado ? ' al ' + actualizado : ''}. Oficial: ley, decreto o cronograma de un tribunal. Medio: nota periodística, anuncio o trascendido. Mapa: IGN.</div>`,
+    ];
+  },
   mapa() {
     const d = (BASE.diputados || []).find(x => x.apellido + '|' + x.nombre === elegido);
     if (!d) {   // vista inicial: la lista de bloques
@@ -912,6 +1048,7 @@ function elegirBanca(e) {
   if (MOVIL.matches) document.getElementById('lateral').scrollIntoView({block: 'start', behavior: 'smooth'});
 }
 ['click', 'keydown'].forEach(ev => document.getElementById('main').addEventListener(ev, elegirBanca));
+document.getElementById('lateral').addEventListener('click', e => { if (e.target.closest?.('.fecha-e')) elegirJur(e); });
 // Tocar un número de "Proyectos de Leconte" o "Por tipo" filtra la sección; "presentados" vuelve a mostrar todos.
 document.getElementById('lateral').addEventListener('click', e => {
   const b = e.target.closest?.('[data-filtro]'); if (!b) return;
@@ -1001,6 +1138,12 @@ async function cargar() {
   const pBase = leer('data/base.json'), pLive = leer('data/live.json');
   pLive.catch(() => {});   // si falla base.json primero, el error de live.json no queda suelto
   leer('data/diputados.json').then(d => { DIPS = d; if (cola[pos]?.s.id === 'mapa') lateral(); }).catch(() => {});
+  // Mapa electoral: los contornos se piden una sola vez; las fechas, en cada actualización.
+  Promise.all([leer('data/elecciones.json'), GEO ? GEO : leer('data/mapa-argentina.json')]).then(([e, g]) => {
+    const cambio = JSON.stringify(e) !== JSON.stringify(ELEC) || !GEO;
+    ELEC = e; GEO = g;
+    if (cambio && cola.length) { armarCola(); if (cola[pos]?.s.id === 'electoral') { sinFundido = true; mostrar(0); } }
+  }).catch(err => console.error('Mapa electoral', err));
   try {
     if (primeraVez) {
       BASE = await pBase;

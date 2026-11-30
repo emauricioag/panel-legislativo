@@ -7,7 +7,7 @@ Panel para proyectar en una TV del despacho del Dip. Leconte (HCD Corrientes). P
 Abrir la página en el navegador de la TV y ponerla en pantalla completa. Las tarjetas de arriba dejan fija una sección; "Rotar" vuelve al modo automático. En el teléfono la página no rota: cada tarjeta muestra la sección completa.
 
 - `?t=30` cambia los segundos por pantalla.
-- `?s=mapa` deja fija una sección (`proyectos`, `od`, `comisiones`, `congreso`, `bo`, `boctes`, `presidente`, `noticias`, `mapa`).
+- `?s=mapa` deja fija una sección (`proyectos`, `od`, `comisiones`, `congreso`, `bo`, `boctes`, `presidente`, `noticias`, `mapa`, `electoral`).
 - Con teclado o control remoto, las flechas izquierda y derecha pasan de pantalla.
 
 ## Cómo se actualiza
@@ -24,6 +24,8 @@ Para forzar una actualización: pestaña **Actions** → "Actualizar datos del p
 - `diputados` y `partidos`: el mapa de la Cámara (orden de izquierda a derecha y color de cada partido).
 - `comisiones`: días y horarios de las comisiones permanentes.
 
+`data/elecciones.json` tiene el calendario electoral 2027 de la sección **Mapa electoral**: por jurisdicción, las fechas de cierre de alianzas, cierre de listas, primarias, generales y ballotage, cada una con su fuente y la etiqueta `oficial` (ley, decreto o cronograma de un tribunal) o `medio` (nota periodística). Lo que no está cargado se muestra como "Sin definir". `estado` pinta la provincia en el mapa. Los contornos (`data/mapa-argentina.json`) salen del Instituto Geográfico Nacional y no hace falta tocarlos.
+
 ## Fuentes
 
 | Sección | Fuente |
@@ -35,4 +37,5 @@ Para forzar una actualización: pestaña **Actions** → "Actualizar datos del p
 | Boletines oficiales | boletinoficial.gob.ar y boletinoficial.corrientes.gob.ar; si no responden, noticias sobre normas publicadas |
 | Presidente | Noticias sobre sus publicaciones en X y discursos de Casa Rosada |
 | Noticias | Google News (Corrientes), La Derecha Diario (política y economía) y canal de YouTube de Carajo |
+| Mapa electoral | Carga manual con fuentes oficiales y de medios; contornos del IGN |
 | Dólar y riesgo país | dolarapi.com y argentinadatos.com |
