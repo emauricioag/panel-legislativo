@@ -1,12 +1,27 @@
 {
-  "_ayuda": "Se edita a mano. Cada jurisdicción tiene 'hitos' por etapa (alianzas, listas, primarias, generales, ballotage). tipo: 'oficial' (ley, decreto, cronograma de un tribunal) o 'medio' (nota periodística, anuncio o trascendido). Etapa sin hito = 'Sin definir'. 'fecha' en AAAA-MM-DD cuando hay día cierto; 'texto' es lo que se muestra. 'estado' pinta el mapa: oficial, anunciada, desdobla, nacional, sin, ninguna.",
+  "_ayuda": "Se edita a mano. Cada jurisdicción tiene 'hitos' por etapa (alianzas, listas, primarias, generales, ballotage). tipo: 'oficial' (ley, decreto, cronograma de un tribunal) o 'medio' (nota periodística, anuncio o trascendido). Etapa sin hito = 'Sin definir'. 'fecha' en AAAA-MM-DD cuando hay día cierto; 'texto' es lo que se muestra. 'estado' pinta el mapa: oficial, anunciada, desdobla, nacional, sin, ninguna. Al cargar una fecha nueva, sumar \"alta\": \"AAAA-MM-DD\" (el día de carga): se marca como Nuevo durante 7 días en la cuenta regresiva.",
   "actualizado": "2026-11-30",
   "etapas": [
-    {"id": "alianzas", "nombre": "Cierre de alianzas"},
-    {"id": "listas", "nombre": "Cierre de listas"},
-    {"id": "primarias", "nombre": "Primarias"},
-    {"id": "generales", "nombre": "Generales"},
-    {"id": "ballotage", "nombre": "Ballotage"}
+    {
+      "id": "alianzas",
+      "nombre": "Cierre de alianzas"
+    },
+    {
+      "id": "listas",
+      "nombre": "Cierre de listas"
+    },
+    {
+      "id": "primarias",
+      "nombre": "Primarias"
+    },
+    {
+      "id": "generales",
+      "nombre": "Generales"
+    },
+    {
+      "id": "ballotage",
+      "nombre": "Ballotage"
+    }
   ],
   "jurisdicciones": {
     "nacional": {
@@ -15,118 +30,493 @@
       "estado": "oficial",
       "resumen": "Generales el 24 de octubre de 2027. Las PASO siguen en la ley, pero hay un proyecto para suspenderlas solo en 2027.",
       "hitos": [
-        {"etapa": "alianzas", "fecha": "2027-06-09", "texto": "9 de junio de 2027", "tipo": "oficial", "fuente": "Ley 23.298, art. 10 (60 días antes de las PASO)", "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23298-23893/texto", "nota": "Con la ley vigente. Cambia si se suspenden las PASO."},
-        {"etapa": "listas", "fecha": "2027-06-19", "texto": "19 de junio de 2027", "tipo": "oficial", "fuente": "Ley 26.571, art. 26 (50 días antes de las PASO)", "url": "https://www.argentina.gob.ar/normativa/nacional/161453/texto", "nota": "Con la ley vigente."},
-        {"etapa": "listas", "fecha": "2027-08-30", "texto": "30 de agosto de 2027, si se suspenden las PASO", "tipo": "medio", "fuente": "Que Pasa / Examedia: texto de la reforma con media sanción del Senado", "url": "https://examedia.com.ar/portada/post/88311709", "nota": "Proyecto: falta Diputados."},
-        {"etapa": "primarias", "fecha": "2027-08-08", "texto": "8 de agosto de 2027 (PASO)", "tipo": "oficial", "fuente": "Ley 26.571, art. 20 (segundo domingo de agosto)", "url": "https://www.argentina.gob.ar/normativa/nacional/161453/texto", "nota": "Siguen vigentes mientras no se apruebe la reforma."},
-        {"etapa": "primarias", "fecha": "", "texto": "Suspendidas solo para 2027, si se aprueba la reforma", "tipo": "medio", "fuente": "Que Pasa / Examedia: el Senado aprobó 43 a 29 y pasa a Diputados", "url": "https://examedia.com.ar/portada/post/88311709", "nota": "Requiere mayoría absoluta en cada Cámara (Radio Noticias Web, 19/11)."},
-        {"etapa": "generales", "fecha": "2027-10-24", "texto": "24 de octubre de 2027", "tipo": "oficial", "fuente": "Código Electoral Nacional, art. 53 (cuarto domingo de octubre)", "url": "https://bcn.gob.ar/uploads/Codigo-Electoral-Nacional-Actualizado-nov-2024.pdf"},
-        {"etapa": "ballotage", "fecha": "", "texto": "Sin fecha: dentro de los 30 días de la general, si hace falta", "tipo": "oficial", "fuente": "Constitución Nacional, art. 96", "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto", "nota": "La fecha la fija la convocatoria."}
+        {
+          "etapa": "alianzas",
+          "fecha": "2027-06-09",
+          "texto": "9 de junio de 2027",
+          "tipo": "oficial",
+          "fuente": "Ley 23.298, art. 10 (60 días antes de las PASO)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23298-23893/texto",
+          "nota": "Con la ley vigente. Cambia si se suspenden las PASO."
+        },
+        {
+          "etapa": "listas",
+          "fecha": "2027-06-19",
+          "texto": "19 de junio de 2027",
+          "tipo": "oficial",
+          "fuente": "Ley 26.571, art. 26 (50 días antes de las PASO)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/161453/texto",
+          "nota": "Con la ley vigente."
+        },
+        {
+          "etapa": "listas",
+          "fecha": "2027-08-30",
+          "texto": "30 de agosto de 2027, si se suspenden las PASO",
+          "tipo": "medio",
+          "fuente": "Que Pasa / Examedia: texto de la reforma con media sanción del Senado",
+          "url": "https://examedia.com.ar/portada/post/88311709",
+          "nota": "Proyecto: falta Diputados."
+        },
+        {
+          "etapa": "primarias",
+          "fecha": "2027-08-08",
+          "texto": "8 de agosto de 2027 (PASO)",
+          "tipo": "oficial",
+          "fuente": "Ley 26.571, art. 20 (segundo domingo de agosto)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/161453/texto",
+          "nota": "Siguen vigentes mientras no se apruebe la reforma."
+        },
+        {
+          "etapa": "primarias",
+          "fecha": "",
+          "texto": "Suspendidas solo para 2027, si se aprueba la reforma",
+          "tipo": "medio",
+          "fuente": "Que Pasa / Examedia: el Senado aprobó 43 a 29 y pasa a Diputados",
+          "url": "https://examedia.com.ar/portada/post/88311709",
+          "nota": "Requiere mayoría absoluta en cada Cámara (Radio Noticias Web, 19/11)."
+        },
+        {
+          "etapa": "generales",
+          "fecha": "2027-10-24",
+          "texto": "24 de octubre de 2027",
+          "tipo": "oficial",
+          "fuente": "Código Electoral Nacional, art. 53 (cuarto domingo de octubre)",
+          "url": "https://bcn.gob.ar/uploads/Codigo-Electoral-Nacional-Actualizado-nov-2024.pdf"
+        },
+        {
+          "etapa": "ballotage",
+          "fecha": "",
+          "texto": "Sin fecha: dentro de los 30 días de la general, si hace falta",
+          "tipo": "oficial",
+          "fuente": "Constitución Nacional, art. 96",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto",
+          "nota": "La fecha la fija la convocatoria."
+        }
       ]
     },
-    "02": {"nombre": "Ciudad de Buenos Aires", "cargos": "Jefe de Gobierno y legisladores", "estado": "sin",
+    "02": {
+      "nombre": "Ciudad de Buenos Aires",
+      "cargos": "Jefe de Gobierno y legisladores",
+      "estado": "sin",
       "resumen": "Sin fecha. El Gobierno porteño espera a la reforma política.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Sin definir: depende de la reforma política", "tipo": "medio", "fuente": "Diario Jornada (1/8/2026)", "url": "https://diariojornada.com.ar/420994/politica/que_provincias_desdoblan_y_cuales_tienen_fecha_confirmada"},
-        {"etapa": "ballotage", "fecha": "", "texto": "Sin fecha: corresponde si ninguna fórmula supera la mitad de los votos", "tipo": "oficial", "fuente": "Constitución de la Ciudad de Buenos Aires, art. 96"}
-      ]},
-    "06": {"nombre": "Buenos Aires", "cargos": "Gobernador, legisladores e intendentes", "estado": "sin",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Sin definir: depende de la reforma política",
+          "tipo": "medio",
+          "fuente": "Diario Jornada (1/8/2026)",
+          "url": "https://diariojornada.com.ar/420994/politica/que_provincias_desdoblan_y_cuales_tienen_fecha_confirmada"
+        },
+        {
+          "etapa": "ballotage",
+          "fecha": "",
+          "texto": "Sin fecha: corresponde si ninguna fórmula supera la mitad de los votos",
+          "tipo": "oficial",
+          "fuente": "Constitución de la Ciudad de Buenos Aires, art. 96"
+        }
+      ]
+    },
+    "06": {
+      "nombre": "Buenos Aires",
+      "cargos": "Gobernador, legisladores e intendentes",
+      "estado": "sin",
       "resumen": "Sin fecha. Kicillof espera lo que resuelva el Congreso. Las PASO bonaerenses siguen en la Ley 14.086.",
       "hitos": [
-        {"etapa": "primarias", "fecha": "", "texto": "PASO provinciales vigentes (Ley 14.086); sin fecha", "tipo": "medio", "fuente": "Radio Noticias Web (19/11/2026)", "url": "https://radionoticiasweb.com.ar/2026/11/19/reforma-electoral-paso-calenda/", "nota": "La suspensión nacional no las elimina sola."}
-      ]},
-    "10": {"nombre": "Catamarca", "cargos": "Gobernador y cargos provinciales", "estado": "nacional",
+        {
+          "etapa": "primarias",
+          "fecha": "",
+          "texto": "PASO provinciales vigentes (Ley 14.086); sin fecha",
+          "tipo": "medio",
+          "fuente": "Radio Noticias Web (19/11/2026)",
+          "url": "https://radionoticiasweb.com.ar/2026/11/19/reforma-electoral-paso-calenda/",
+          "nota": "La suspensión nacional no las elimina sola."
+        }
+      ]
+    },
+    "10": {
+      "nombre": "Catamarca",
+      "cargos": "Gobernador y cargos provinciales",
+      "estado": "nacional",
       "resumen": "Vota junto con la Nación, según anunció el gobernador Jalil.",
       "hitos": [
-        {"etapa": "generales", "fecha": "2027-10-24", "texto": "24 de octubre de 2027, con la nacional", "tipo": "medio", "fuente": "Chequeado (anuncio de Raúl Jalil en X)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/", "nota": "Sin decreto todavía."}
-      ]},
-    "14": {"nombre": "Córdoba", "cargos": "Gobernador y legisladores", "estado": "sin", "resumen": "Sin definir.", "fuenteGeneral": {"fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}, "hitos": []},
-    "18": {"nombre": "Corrientes", "cargos": "Solo diputados y senadores provinciales (el gobernador se eligió en 2025)", "estado": "desdobla",
+        {
+          "etapa": "generales",
+          "fecha": "2027-10-24",
+          "texto": "24 de octubre de 2027, con la nacional",
+          "tipo": "medio",
+          "fuente": "Chequeado (anuncio de Raúl Jalil en X)",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/",
+          "nota": "Sin decreto todavía."
+        }
+      ]
+    },
+    "14": {
+      "nombre": "Córdoba",
+      "cargos": "Gobernador y legisladores",
+      "estado": "sin",
+      "resumen": "Sin definir.",
+      "fuenteGeneral": {
+        "fuente": "Chequeado (24/11/2026)",
+        "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+      },
+      "hitos": []
+    },
+    "18": {
+      "nombre": "Corrientes",
+      "cargos": "Solo diputados y senadores provinciales (el gobernador se eligió en 2025)",
+      "estado": "desdobla",
       "resumen": "Desdobla la elección provincial. Valdés mencionó junio o julio, sin fecha decidida.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Sin fecha: junio o julio como alternativas", "tipo": "medio", "fuente": "El Eco (14/11/2026), anticipo del gobernador Valdés", "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"},
-        {"etapa": "generales", "fecha": "", "texto": "Desdoblamiento confirmado por el gobernador", "tipo": "medio", "fuente": "Perfil", "url": "https://www.perfil.com/noticias/nea/el-gobernador-de-corrientes-confirmo-que-la-provincia-desdoblara-las-elecciones-y-apoyo-la-eliminacion-de-las-paso.phtml"}
-      ]},
-    "22": {"nombre": "Chaco", "cargos": "Gobernador y diputados provinciales", "estado": "desdobla",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Sin fecha: junio o julio como alternativas",
+          "tipo": "medio",
+          "fuente": "El Eco (14/11/2026), anticipo del gobernador Valdés",
+          "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"
+        },
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Desdoblamiento confirmado por el gobernador",
+          "tipo": "medio",
+          "fuente": "Perfil",
+          "url": "https://www.perfil.com/noticias/nea/el-gobernador-de-corrientes-confirmo-que-la-provincia-desdoblara-las-elecciones-y-apoyo-la-eliminacion-de-las-paso.phtml"
+        }
+      ]
+    },
+    "22": {
+      "nombre": "Chaco",
+      "cargos": "Gobernador y diputados provinciales",
+      "estado": "desdobla",
       "resumen": "Zdero confirmó que vota separado de la Nación, sin fecha.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Desdobla; sin fecha", "tipo": "medio", "fuente": "Perfil", "url": "https://www.perfil.com/noticias/nea/zdero-confirmo-que-chaco-votara-separado-de-la-nacion-en-2027-pero-aun-no-definio-la-fecha.phtml"}
-      ]},
-    "26": {"nombre": "Chubut", "cargos": "Gobernador y diputados provinciales", "estado": "desdobla",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Desdobla; sin fecha",
+          "tipo": "medio",
+          "fuente": "Perfil",
+          "url": "https://www.perfil.com/noticias/nea/zdero-confirmo-que-chaco-votara-separado-de-la-nacion-en-2027-pero-aun-no-definio-la-fecha.phtml"
+        }
+      ]
+    },
+    "26": {
+      "nombre": "Chubut",
+      "cargos": "Gobernador y diputados provinciales",
+      "estado": "desdobla",
       "resumen": "Desdoblamiento confirmado, sin fecha.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Desdobla; sin fecha", "tipo": "medio", "fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}
-      ]},
-    "30": {"nombre": "Entre Ríos", "cargos": "Gobernador y legisladores", "estado": "sin", "resumen": "Sin definir. Se habla de que podría desdoblar.",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Desdobla; sin fecha",
+          "tipo": "medio",
+          "fuente": "Chequeado (24/11/2026)",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+        }
+      ]
+    },
+    "30": {
+      "nombre": "Entre Ríos",
+      "cargos": "Gobernador y legisladores",
+      "estado": "sin",
+      "resumen": "Sin definir. Se habla de que podría desdoblar.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Podría desdoblar; sin fecha", "tipo": "medio", "fuente": "El Eco (14/11/2026)", "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"}
-      ]},
-    "34": {"nombre": "Formosa", "cargos": "Gobernador y diputados provinciales", "estado": "sin", "resumen": "Sin definir.", "fuenteGeneral": {"fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}, "hitos": []},
-    "38": {"nombre": "Jujuy", "cargos": "Gobernador y diputados provinciales", "estado": "desdobla",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Podría desdoblar; sin fecha",
+          "tipo": "medio",
+          "fuente": "El Eco (14/11/2026)",
+          "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"
+        }
+      ]
+    },
+    "34": {
+      "nombre": "Formosa",
+      "cargos": "Gobernador y diputados provinciales",
+      "estado": "sin",
+      "resumen": "Sin definir.",
+      "fuenteGeneral": {
+        "fuente": "Chequeado (24/11/2026)",
+        "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+      },
+      "hitos": []
+    },
+    "38": {
+      "nombre": "Jujuy",
+      "cargos": "Gobernador y diputados provinciales",
+      "estado": "desdobla",
       "resumen": "El Gobierno confirmó el desdoblamiento, sin fecha.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Desdobla; sin fecha", "tipo": "medio", "fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}
-      ]},
-    "42": {"nombre": "La Pampa", "cargos": "Gobernador y diputados provinciales", "estado": "sin", "resumen": "Sin definir. Podría desdoblar.",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Desdobla; sin fecha",
+          "tipo": "medio",
+          "fuente": "Chequeado (24/11/2026)",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+        }
+      ]
+    },
+    "42": {
+      "nombre": "La Pampa",
+      "cargos": "Gobernador y diputados provinciales",
+      "estado": "sin",
+      "resumen": "Sin definir. Podría desdoblar.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Podría desdoblar; sin fecha", "tipo": "medio", "fuente": "El Eco (14/11/2026)", "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"}
-      ]},
-    "46": {"nombre": "La Rioja", "cargos": "Gobernador y diputados provinciales", "estado": "sin", "resumen": "Sin definir.",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Podría desdoblar; sin fecha",
+          "tipo": "medio",
+          "fuente": "El Eco (14/11/2026)",
+          "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"
+        }
+      ]
+    },
+    "46": {
+      "nombre": "La Rioja",
+      "cargos": "Gobernador y diputados provinciales",
+      "estado": "sin",
+      "resumen": "Sin definir.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Se especula con votar junto con la nacional, como Catamarca", "tipo": "medio", "fuente": "El Eco (14/11/2026)", "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"}
-      ]},
-    "50": {"nombre": "Mendoza", "cargos": "Gobernador y legisladores", "estado": "desdobla",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Se especula con votar junto con la nacional, como Catamarca",
+          "tipo": "medio",
+          "fuente": "El Eco (14/11/2026)",
+          "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"
+        }
+      ]
+    },
+    "50": {
+      "nombre": "Mendoza",
+      "cargos": "Gobernador y legisladores",
+      "estado": "desdobla",
       "resumen": "Desdobla, sin fecha.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Desdobla; sin fecha", "tipo": "medio", "fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"},
-        {"etapa": "primarias", "fecha": "", "texto": "PASO provinciales en julio (nota de agosto, no confirmada después)", "tipo": "medio", "fuente": "Diario Jornada (1/8/2026)", "url": "https://diariojornada.com.ar/420994/politica/que_provincias_desdoblan_y_cuales_tienen_fecha_confirmada"}
-      ]},
-    "54": {"nombre": "Misiones", "cargos": "Gobernador y diputados provinciales", "estado": "sin", "resumen": "Sin definir. Se prepara una elección anticipada para mayo.",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Desdobla; sin fecha",
+          "tipo": "medio",
+          "fuente": "Chequeado (24/11/2026)",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+        },
+        {
+          "etapa": "primarias",
+          "fecha": "",
+          "texto": "PASO provinciales en julio (nota de agosto, no confirmada después)",
+          "tipo": "medio",
+          "fuente": "Diario Jornada (1/8/2026)",
+          "url": "https://diariojornada.com.ar/420994/politica/que_provincias_desdoblan_y_cuales_tienen_fecha_confirmada"
+        }
+      ]
+    },
+    "54": {
+      "nombre": "Misiones",
+      "cargos": "Gobernador y diputados provinciales",
+      "estado": "sin",
+      "resumen": "Sin definir. Se prepara una elección anticipada para mayo.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Mayo (se prepara, sin oficializar)", "tipo": "medio", "fuente": "El Eco (14/11/2026)", "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"}
-      ]},
-    "58": {"nombre": "Neuquén", "cargos": "Gobernador y vice, 35 diputados, intendentes, concejales y comisiones de fomento", "estado": "oficial",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Mayo (se prepara, sin oficializar)",
+          "tipo": "medio",
+          "fuente": "El Eco (14/11/2026)",
+          "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"
+        }
+      ]
+    },
+    "58": {
+      "nombre": "Neuquén",
+      "cargos": "Gobernador y vice, 35 diputados, intendentes, concejales y comisiones de fomento",
+      "estado": "oficial",
       "resumen": "La primera del año: vota el 14 de febrero de 2027, por decreto.",
       "hitos": [
-        {"etapa": "alianzas", "fecha": "2026-12-04", "texto": "4 de diciembre de 2026 (pedido de reconocimiento)", "tipo": "oficial", "fuente": "Cronograma del Juzgado Electoral, según Ámbito (16/11/2026)", "url": "https://www.ambito.com/politica/elecciones-2027-que-provincias-desdoblaran-sus-comicios-y-cuando-iran-las-urnas-n6345937"},
-        {"etapa": "listas", "fecha": "", "texto": "Entre diciembre y enero; día sin confirmar", "tipo": "medio", "fuente": "Ámbito (9/11/2026)", "url": "https://www.ambito.com/neuquen-confirmo-desdoblamiento-y-se-anticipa-el-2027-elegira-gobernador-febrero-n6343162"},
-        {"etapa": "generales", "fecha": "2027-02-14", "texto": "14 de febrero de 2027", "tipo": "oficial", "fuente": "Decreto 1860/2026 (Boletín Oficial, edición especial del 9/11), según ANBariloche", "url": "https://www.anbariloche.com.ar/noticias/2026/11/10/122399-neuquen-ya-tiene-fecha-para-las-elecciones-de-2027-cuando-se-votara-y-que-cargos-se-elegiran"}
-      ]},
-    "62": {"nombre": "Río Negro", "cargos": "Gobernador y legisladores", "estado": "desdobla",
+        {
+          "etapa": "alianzas",
+          "fecha": "2026-12-04",
+          "texto": "4 de diciembre de 2026 (pedido de reconocimiento)",
+          "tipo": "oficial",
+          "fuente": "Cronograma del Juzgado Electoral, según Ámbito (16/11/2026)",
+          "url": "https://www.ambito.com/politica/elecciones-2027-que-provincias-desdoblaran-sus-comicios-y-cuando-iran-las-urnas-n6345937"
+        },
+        {
+          "etapa": "listas",
+          "fecha": "",
+          "texto": "Entre diciembre y enero; día sin confirmar",
+          "tipo": "medio",
+          "fuente": "Ámbito (9/11/2026)",
+          "url": "https://www.ambito.com/neuquen-confirmo-desdoblamiento-y-se-anticipa-el-2027-elegira-gobernador-febrero-n6343162"
+        },
+        {
+          "etapa": "generales",
+          "fecha": "2027-02-14",
+          "texto": "14 de febrero de 2027",
+          "tipo": "oficial",
+          "fuente": "Decreto 1860/2026 (Boletín Oficial, edición especial del 9/11), según ANBariloche",
+          "url": "https://www.anbariloche.com.ar/noticias/2026/11/10/122399-neuquen-ya-tiene-fecha-para-las-elecciones-de-2027-cuando-se-votara-y-que-cargos-se-elegiran"
+        }
+      ]
+    },
+    "62": {
+      "nombre": "Río Negro",
+      "cargos": "Gobernador y legisladores",
+      "estado": "desdobla",
       "resumen": "Weretilneck anunció el desdoblamiento, sin fecha.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Desdobla; sin fecha", "tipo": "medio", "fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}
-      ]},
-    "66": {"nombre": "Salta", "cargos": "Gobernador, legisladores y autoridades de los 60 municipios", "estado": "anunciada",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Desdobla; sin fecha",
+          "tipo": "medio",
+          "fuente": "Chequeado (24/11/2026)",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+        }
+      ]
+    },
+    "66": {
+      "nombre": "Salta",
+      "cargos": "Gobernador, legisladores y autoridades de los 60 municipios",
+      "estado": "anunciada",
       "resumen": "16 de mayo de 2027, sin PASO. Ámbito habla de un decreto 762; no está verificado en el Boletín Oficial.",
       "hitos": [
-        {"etapa": "primarias", "fecha": "", "texto": "No hay: las PASO se eliminaron por ley provincial en 2024", "tipo": "medio", "fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"},
-        {"etapa": "generales", "fecha": "2027-05-16", "texto": "16 de mayo de 2027", "tipo": "medio", "fuente": "Ámbito (16/11/2026): \"decreto 762\"; otras notas dicen que aún no estaba publicado", "url": "https://www.ambito.com/politica/elecciones-2027-que-provincias-desdoblaran-sus-comicios-y-cuando-iran-las-urnas-n6345937"}
-      ]},
-    "70": {"nombre": "San Juan", "cargos": "Gobernador y diputados provinciales", "estado": "sin", "resumen": "Sin definir.", "fuenteGeneral": {"fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}, "hitos": []},
-    "74": {"nombre": "San Luis", "cargos": "Gobernador y legisladores", "estado": "sin", "resumen": "Sin definir.", "fuenteGeneral": {"fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}, "hitos": []},
-    "78": {"nombre": "Santa Cruz", "cargos": "Gobernador y diputados provinciales", "estado": "sin", "resumen": "Sin definir.", "fuenteGeneral": {"fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}, "hitos": []},
-    "82": {"nombre": "Santa Fe", "cargos": "Gobernador y vice, legisladores, intendentes y otros cargos", "estado": "anunciada",
+        {
+          "etapa": "primarias",
+          "fecha": "",
+          "texto": "No hay: las PASO se eliminaron por ley provincial en 2024",
+          "tipo": "medio",
+          "fuente": "Chequeado (24/11/2026)",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+        },
+        {
+          "etapa": "generales",
+          "fecha": "2027-05-16",
+          "texto": "16 de mayo de 2027",
+          "tipo": "medio",
+          "fuente": "Ámbito (16/11/2026): \"decreto 762\"; otras notas dicen que aún no estaba publicado",
+          "url": "https://www.ambito.com/politica/elecciones-2027-que-provincias-desdoblaran-sus-comicios-y-cuando-iran-las-urnas-n6345937"
+        }
+      ]
+    },
+    "70": {
+      "nombre": "San Juan",
+      "cargos": "Gobernador y diputados provinciales",
+      "estado": "sin",
+      "resumen": "Sin definir.",
+      "fuenteGeneral": {
+        "fuente": "Chequeado (24/11/2026)",
+        "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+      },
+      "hitos": []
+    },
+    "74": {
+      "nombre": "San Luis",
+      "cargos": "Gobernador y legisladores",
+      "estado": "sin",
+      "resumen": "Sin definir.",
+      "fuenteGeneral": {
+        "fuente": "Chequeado (24/11/2026)",
+        "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+      },
+      "hitos": []
+    },
+    "78": {
+      "nombre": "Santa Cruz",
+      "cargos": "Gobernador y diputados provinciales",
+      "estado": "sin",
+      "resumen": "Sin definir.",
+      "fuenteGeneral": {
+        "fuente": "Chequeado (24/11/2026)",
+        "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+      },
+      "hitos": []
+    },
+    "82": {
+      "nombre": "Santa Fe",
+      "cargos": "Gobernador y vice, legisladores, intendentes y otros cargos",
+      "estado": "anunciada",
       "resumen": "Pullaro anunció PASO el 18 de abril y generales el 13 de junio; falta el decreto.",
       "hitos": [
-        {"etapa": "listas", "fecha": "2027-02-12", "texto": "12 de febrero de 2027", "tipo": "medio", "fuente": "El Eco (14/11/2026); decreto pendiente", "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"},
-        {"etapa": "primarias", "fecha": "2027-04-18", "texto": "18 de abril de 2027 (PASO provinciales)", "tipo": "medio", "fuente": "Chequeado (anuncio del gobernador Pullaro)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"},
-        {"etapa": "generales", "fecha": "2027-06-13", "texto": "13 de junio de 2027", "tipo": "medio", "fuente": "Chequeado (anuncio del gobernador Pullaro)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}
-      ]},
-    "86": {"nombre": "Santiago del Estero", "cargos": "Sin cargos provinciales en 2027 (gobernador y diputados en 2025)", "estado": "ninguna",
+        {
+          "etapa": "listas",
+          "fecha": "2027-02-12",
+          "texto": "12 de febrero de 2027",
+          "tipo": "medio",
+          "fuente": "El Eco (14/11/2026); decreto pendiente",
+          "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-el-desdoblamiento-permea-a-18-provincias-y-redefine-el-calendario-electoral"
+        },
+        {
+          "etapa": "primarias",
+          "fecha": "2027-04-18",
+          "texto": "18 de abril de 2027 (PASO provinciales)",
+          "tipo": "medio",
+          "fuente": "Chequeado (anuncio del gobernador Pullaro)",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+        },
+        {
+          "etapa": "generales",
+          "fecha": "2027-06-13",
+          "texto": "13 de junio de 2027",
+          "tipo": "medio",
+          "fuente": "Chequeado (anuncio del gobernador Pullaro)",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+        }
+      ]
+    },
+    "86": {
+      "nombre": "Santiago del Estero",
+      "cargos": "Sin cargos provinciales en 2027 (gobernador y diputados en 2025)",
+      "estado": "ninguna",
       "resumen": "No tiene elección provincial en 2027; solo vota en la nacional.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "No hay elección provincial en 2027", "tipo": "medio", "fuente": "Chequeado (24/11/2026)", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}
-      ]},
-    "90": {"nombre": "Tucumán", "cargos": "Gobernador y vice, legisladores, intendentes, concejales y delegados comunales", "estado": "oficial",
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "No hay elección provincial en 2027",
+          "tipo": "medio",
+          "fuente": "Chequeado (24/11/2026)",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+        }
+      ]
+    },
+    "90": {
+      "nombre": "Tucumán",
+      "cargos": "Gobernador y vice, legisladores, intendentes, concejales y delegados comunales",
+      "estado": "oficial",
       "resumen": "Vota el 9 de mayo de 2027: Jaldo firmó el decreto de convocatoria el 27 de julio de 2026.",
       "hitos": [
-        {"etapa": "generales", "fecha": "2027-05-09", "texto": "9 de mayo de 2027", "tipo": "oficial", "fuente": "Decreto de convocatoria del gobernador (número no publicado en las notas), según Ámbito", "url": "https://www.ambito.com/ambito-nacional/osvaldo-jaldo-oficializo-la-convocatoria-elecciones-tucuman-elegira-gobernador-el-9-mayo-n6304042"}
-      ]},
-    "94": {"nombre": "Tierra del Fuego", "cargos": "Gobernador y legisladores", "estado": "desdobla",
+        {
+          "etapa": "generales",
+          "fecha": "2027-05-09",
+          "texto": "9 de mayo de 2027",
+          "tipo": "oficial",
+          "fuente": "Decreto de convocatoria del gobernador (número no publicado en las notas), según Ámbito",
+          "url": "https://www.ambito.com/ambito-nacional/osvaldo-jaldo-oficializo-la-convocatoria-elecciones-tucuman-elegira-gobernador-el-9-mayo-n6304042"
+        }
+      ]
+    },
+    "94": {
+      "nombre": "Tierra del Fuego",
+      "cargos": "Gobernador y legisladores",
+      "estado": "desdobla",
       "resumen": "Desdobla por ley: vota entre 3 y 5 meses antes de la nacional. Sin fecha.",
       "hitos": [
-        {"etapa": "generales", "fecha": "", "texto": "Sin fecha: entre 3 y 5 meses antes de la nacional (mayo o junio)", "tipo": "medio", "fuente": "Chequeado, que cita el art. 43 de la ley electoral provincial", "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"}
-      ]}
+        {
+          "etapa": "generales",
+          "fecha": "",
+          "texto": "Sin fecha: entre 3 y 5 meses antes de la nacional (mayo o junio)",
+          "tipo": "medio",
+          "fuente": "Chequeado, que cita el art. 43 de la ley electoral provincial",
+          "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+        }
+      ]
+    }
   }
 }

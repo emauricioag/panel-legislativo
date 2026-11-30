@@ -1,9 +1,9 @@
 // Service worker del panel: permite instalarlo como app y abrirlo sin conexión con los últimos datos.
 // La página y los datos se piden siempre a la red primero (así revisarVersion() ve el HTML nuevo);
 // solo si no hay conexión se usa la copia guardada. Fotos, íconos y fuentes salen de la copia.
-const CACHE = 'panel-v2';
+const CACHE = 'panel-v3';
 const BASICO = ['./', 'index.html', 'manifest.webmanifest', 'assets/escudo-corrientes.svg', 'assets/icono-192.png',
-  'data/base.json', 'data/live.json', 'data/diputados.json', 'data/elecciones.json', 'data/mapa-argentina.json'];
+  'data/base.json', 'data/live.json', 'data/diputados.json', 'data/elecciones.json', 'data/mapa-argentina.json', 'data/resultados.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASICO)).then(() => self.skipWaiting()));
