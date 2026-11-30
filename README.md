@@ -24,7 +24,9 @@ Para forzar una actualización: pestaña **Actions** → "Actualizar datos del p
 - `diputados` y `partidos`: el mapa de la Cámara (orden de izquierda a derecha y color de cada partido).
 - `comisiones`: días y horarios de las comisiones permanentes.
 
-`data/elecciones.json` tiene el calendario electoral 2027 de la sección **Mapa electoral**: por jurisdicción, las fechas de cierre de alianzas, cierre de listas, primarias, generales y ballotage, cada una con su fuente y la etiqueta `oficial` (ley, decreto o cronograma de un tribunal) o `medio` (nota periodística). Lo que no está cargado se muestra como "Sin definir". `estado` pinta la provincia en el mapa. Los contornos (`data/mapa-argentina.json`) salen del Instituto Geográfico Nacional y no hace falta tocarlos.
+`data/elecciones.json` tiene el calendario electoral 2027 de la sección **Mapa electoral**: por jurisdicción, las fechas de cierre de alianzas, cierre de listas, primarias, generales y ballotage, cada una con su fuente y la etiqueta `oficial` (ley, decreto o cronograma de un tribunal) o `medio` (nota periodística). Lo que no está cargado se muestra como "Sin definir". `estado` pinta la provincia en el mapa. Los contornos (`data/mapa-argentina.json`, provincias y departamentos de Corrientes) salen del Instituto Geográfico Nacional y no hace falta tocarlos.
+
+`data/resultados.json` alimenta **Comparar elecciones** (generales y balotaje 2023, legislativas 2025 por provincia y por departamento de Corrientes) y la **Evolución de LLA**. Los resultados nacionales los baja `python3 scripts/resultados.py` desde la Dirección Nacional Electoral (escrutinio provisorio); las provinciales 2025 se cargan a mano en la elección `prov2025`, con `oficial` (link al tribunal) y `url` (de dónde salen los números). **Bancas en juego 2027** se calcula con el mandato de cada diputado en `base.json`.
 
 ## Fuentes
 
