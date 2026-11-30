@@ -503,11 +503,18 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-11-30T13:29-03:00",
+ "actualizado": "2026-11-30T13:56-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Ciudadanos españoles elogiaron a Milei y le agradecieron por su apoyo a la derecha",
+    "link": "https://derechadiario.com.ar/politica/ciudadanos-espanoles-elogiaron-milei-agradecieron-por-apoyo-derecha",
+    "fecha": "Mon, 30 Nov 2026 16:53:19 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "El Gobierno de Milei aprobó un préstamo del BID por USD 900 millones para financiar la educación y el empleo",
     "link": "https://derechadiario.com.ar/economia/gobierno-milei-aprobo-prestamo-bid-por-usd-900-millones-financiar-educacion-empleo",
@@ -549,33 +556,21 @@
     "link": "https://derechadiario.com.ar/politica/medios-periodistas-tuiteros-que-dijeron-que-derecha-iba-perder-en-espana-por-culpa-milei",
     "fecha": "Sun, 29 Nov 2026 22:47:18 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "Trump celebró la derrota de Pedro Sánchez en España: \"Hizo un trabajo terrible y merecía perder\"",
-    "link": "https://derechadiario.com.ar/politica/trump-celebro-derrota-pedro-sanchez-en-espana-hizo-trabajo-terrible-merecia-perder",
-    "fecha": "Sun, 29 Nov 2026 22:23:23 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
  "nacionales": [
   {
+   "titulo": "Se firmó el histórico acuerdo de inversión privada Argentina LNG entre YPF y dos empresas extranjeras",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbVEyd3FZV2pYcUFEbkNFZGtOSEZuTHJ4RGo5UjdGcmhIdHZvc3hiWU9TbXpFVmVTZVNpN0x0dG1ETHlFRGZBVWxrR2JUQ2lfaUdoVGZ6WlBKaVhMbG5jbnY1ZFR3Y0RyOU0ycmhZVVF4UlNYUjR0WmF2enRQZFhHMnFrY3p1LVh3TzhmTHVOMHNuVGJoWGQtdWZqaEJpSWwwOEtLb2JidjBGaUtXUHFBRExCbUx0T1E5UVhUcEI3b21nUXFMQktqZjhLbWp3WDFOa1pELVJR?oc=5",
+   "fecha": "Mon, 30 Nov 2026 15:18:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
    "titulo": "Macri se mostrará con Karina Milei, Bullrich y Santilli, en una señal política en plena volatilidad financiera",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNEpCdldFNU8teEc4Zi1RV2tPN1BIb3RjZFZLMFd3TXpVdFlXZHlEd0I1U3BEY0g5TTAtd0ZNQ0VqSWthZ01aSUtJbnQyY1F5RnFpN1Y3bWZVeUs1aUZTYkgwQ1lLSnRNOFZYNnpQb3dWSlVVZEgtdDA3XzNDbE1LVno4YXhBbjJOcmt2bGlBMGt0N0Y3RUVDWFBFcVpncENlQzhJb0lVcW56empleGhlb1kxUUJuZUJNbDJyRkpZZUtOQkwyYjJWNXl5QWg3cUxmUkFqdnR3bzl0VDUtODhzYlk4Wlc1Z2Z2?oc=5",
    "fecha": "Mon, 30 Nov 2026 06:11:00 GMT",
    "fuente": "Infobae"
-  },
-  {
-   "titulo": "El gobernador de Santa Cruz anunció que convertirá las estancias de Lázaro Báez en un polo productivo y educativo",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMHVlcDM2V1VZR0tPXzV4Z2RYU09mbjFxTHBCSzl2V1lLOUpXYmYwVll0ZHVKbnZXREpqLUVKdHhZbGxxUEc5Q2xLQ0ZiQV9mNFlNRnlOdjZYMURQcTRQd29zT2pLN2g3T0NtR0RsTjZvdUJyS3JjMzJ3UWtFeW1vamR3TnhkWXhUc3k5TkNZUkVtNXV4RkdzMmViLVpNMGd4Z3lYQXgxYzNKRDNJYUVGeFk5UGF6RmVXWFdYSFg3WmVmVFdKUklrZGRtajMySzNOS1R2ckFXLV9sUk8wR3FfOHd5R0xlNlpLMXdBRkt6N0lUd9IBjAJBVV95cUxOMWpnSU5Ja2xHa3N5b3NtVHMwaVdINkpCUnktM2llcWJvWGYwT3d2UWVSLVNsemRZT3FGLXE2RFJEdVpiN3pxVnFaZExiSTRfWXYtenJmdTItVHVHSm4yV3QtYndUem9pcTQyaU5LdzhNMVJZd0FJRUdxblV1bFEyaHFzMUYxbHZ4eWJOZ0FZeHlCenJWaDlySGRlWnJKb3pMblJBNExlM2cwMEpTRmRTZVVGNWFoX3o2eHpjR2RWcVdpN1BhSTAyTEtSWWZEcTJnbDVJNWc1ZXlMR3U1TnhmbWhrNTEyMUFNMUhsSENwOFFQbno4OGd2QUpzV05PRjNHM1hNSnRXTktkWktf?oc=5",
-   "fecha": "Sun, 29 Nov 2026 21:22:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "Javier Milei y sus medidas, EN VIVO: el Presidente celebró el triunfo del PP en las elecciones de España",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLXB2Y0NFcmFqc3NrT211cGdOaVgwZFJXNEdfS0cwSHI5WTJ1eDNnbkNXQ281OHBuZ3VfQWxnUDJDY2s3Q3ZqeTRoS1paQkREeGpINWUxVTVIYV8yN25HU3FDblYxMUVGMGIzN3JVa1Y0cFVOM1ZvTWJXbHpCa3YyZFJQU0MwV0wwdEZjbEdQMjVlZERXQ3VMSGl5Wk1CLXNDak50Y1g4M0s2bnlxTEtSWXRJNE9lOXZWZU9MU0laOW5EUHRRaE13NVdjLWZDai02TkNhWmxLcVNRWHdsYUJRY0pJelI?oc=5",
-   "fecha": "Mon, 30 Nov 2026 16:17:00 GMT",
-   "fuente": "La Nación"
   },
   {
    "titulo": "Pablo Quirno: “Las ideas de la libertad prenden en España y en Europa”",
@@ -584,28 +579,10 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Se firmó el histórico acuerdo de Argentina LNG: con casi u$s51.000 millones será la inversión privada más grande la historia del país",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ1JzdC1vdUlpMzBfY3M1Z1Z6elREMHFqZzRaOWxuNE83ZEIwU21RYXZKbkxXdkxMZmRHVFFmYllJVDhtMm5QRU5IMUFxYUxHeVJvbTlVbTlmSHJEQk8xMHRZUk1LaGQ5bUtkcVBrNnM4SEFzVU9abnBiMXVnaVlzM1ZsTFBUSWU0RmFrM29oNllWM2JEeXFWNWtsemtjZWI1V0VnV21JMkc2SmFZQ2pVck15WFlaZXh5SnUwSjR3X1JqWnlMLVhnWjJwcjU1ZVVRR3M0bzEwWVQzbzNOTmJneWdiX0c5dw?oc=5",
-   "fecha": "Mon, 30 Nov 2026 14:21:14 GMT",
-   "fuente": "Ambito"
-  },
-  {
    "titulo": "Anticipan máximas de 36 grados, tormentas para el martes y leve descenso de la temperatura",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHIwZDdGaE51bWxpRjRiLVRubkpJd0FpRlZlakd1a3dzaVhaemJISWV1WUtIRl9aQk9MMTVjX1NrS0c2NkF2eHJORGhiRlRXaUNCcTk5ekpMei1RUzFUQndYeEJuM1RwVktHRDJPX1FXTmttd2psUHRHTldFNTNwdnZEekhhNk5qQUxnRHkxM1JuczBTSHhCV3B30gGTAUFVX3lxTFA4TFRMU2ZjV2J5RjFWeDVGTS1aLWFWV3FYaWxGOG1Hd0pfeS1lVWFDN2JYeU1HWTNqTF9TdzFGd2ctU1FsRElOclR5WFlsM0V1SWhXWEdrS2UzZkxwRC1hc002UDZJZ0tJUFVIWU5GLTE5bFJjYlNMLTNISjF0U2tqZWN5cGhPb1NxWDU5RnNzQjV2aw?oc=5",
    "fecha": "Mon, 30 Nov 2026 07:47:36 GMT",
    "fuente": "Elonce.com"
-  },
-  {
-   "titulo": "Tras el fallo adverso por Malvinas, el Gobierno busca acelerar la sanción de la ley de Defensa de la Soberanía Nacional",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSUJtbS1WaGtHcVZpdE9wRmpSeFpaTjFxNGlpRGp3X1VIWjNGZTAzWHk0UHpEVFZvOE5IVmpUSzQ5X1EzRU1mZ2Q3TlRlLUk2UWdTbF91cURuLThXdC1WdF9WcWtnS1FaaGRzZEJRei0wRjkyeHY2b1JpSllVV1lPcVNTRVhaU2kxM2psbG5DNFlUY3Etd1hHeHFTMHhmeF9HblpCckJTODgtZXhsR0dnQXJGWEd6VjQ2eEdOc3huS3V5RWE5YkFGSnd0Q3AzdmdFMGFZNjlGdlJheUZ0ekJr0gHkAUFVX3lxTE1pTENrNUZjZnJNa25aTVFKSGE0a01oczJBOW13aGtwdzRJMS0zSE1xVVFpNE1KekhXSVo1SWRDc0JESzlVZXZTYk81cUppSXFhaHB0QXA5aXgxQndKMEQ1THY4UUZOSGNGVVNsTnYzQk1rWVlzQjM0REN1UXhMajcyV183QlZEZXZHQkhpUUNOODhXbVcxdkRoWWVvU2VwMVY3U1JUZjZLV0htUkMzOFhhSkc5alprODhCcUFnRjQ0eGpzNXpFUkdMUERXclZFalRpUGhaSmtndDBzaWhCTGkyOXJrTA?oc=5",
-   "fecha": "Sun, 29 Nov 2026 18:36:14 GMT",
-   "fuente": "Ambito"
-  },
-  {
-   "titulo": "Del Súper Niño a La Niña: qué puede pasar en Argentina",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjVXNElxNGxZWlFPanJFUmJ6TVZrd2pINTA0cWlWUVFlNzVkbkZHUmxqOHMxQVFfZEU5RXBLUUE3ZVpsOVpHajVid2dGRnhRZ0RqUGNkeDdEVkZ0SGlEM3FvdmxsdGF2OHJaQ203bHVIZ3pPUkZKdlNHVUtTdVdKYWdtWlJ5NkFLdjhBNG5oWFRDaHVHRmfSAZYBQVVfeXFMTmI1VzRJcTRsWVpRT2pyRVJiek1Wa3dqSDUwNHFpVlFRZTc1ZG5GR1JsajhzMUFRX2RFOUVwS1FBN2VabDlaR2o1YndnRkZ4UWdEalBjZHg3RFZGdEhpRDNxb3ZsbHRhdjhyWkNtN2x1SGd6T1JGSnZTR1VLU3VXSmFnbVpSeTZBS3Y4QTRuaFhUQ2h1R0Zn?oc=5",
-   "fecha": "Sun, 29 Nov 2026 12:08:33 GMT",
-   "fuente": "Mendoza Post"
   },
   {
    "titulo": "Llega el primer vuelo directo entre Israel y Argentina, un viejo plan concretado por la alianza de Milei con Netanyahu",
@@ -620,6 +597,12 @@
    "fuente": "TN"
   },
   {
+   "titulo": "Tras el fallo adverso por Malvinas, el Gobierno busca acelerar la sanción de la ley de Defensa de la Soberanía Nacional",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSUJtbS1WaGtHcVZpdE9wRmpSeFpaTjFxNGlpRGp3X1VIWjNGZTAzWHk0UHpEVFZvOE5IVmpUSzQ5X1EzRU1mZ2Q3TlRlLUk2UWdTbF91cURuLThXdC1WdF9WcWtnS1FaaGRzZEJRei0wRjkyeHY2b1JpSllVV1lPcVNTRVhaU2kxM2psbG5DNFlUY3Etd1hHeHFTMHhmeF9HblpCckJTODgtZXhsR0dnQXJGWEd6VjQ2eEdOc3huS3V5RWE5YkFGSnd0Q3AzdmdFMGFZNjlGdlJheUZ0ekJr0gHkAUFVX3lxTE1pTENrNUZjZnJNa25aTVFKSGE0a01oczJBOW13aGtwdzRJMS0zSE1xVVFpNE1KekhXSVo1SWRDc0JESzlVZXZTYk81cUppSXFhaHB0QXA5aXgxQndKMEQ1THY4UUZOSGNGVVNsTnYzQk1rWVlzQjM0REN1UXhMajcyV183QlZEZXZHQkhpUUNOODhXbVcxdkRoWWVvU2VwMVY3U1JUZjZLV0htUkMzOFhhSkc5alprODhCcUFnRjQ0eGpzNXpFUkdMUERXclZFalRpUGhaSmtndDBzaWhCTGkyOXJrTA?oc=5",
+   "fecha": "Sun, 29 Nov 2026 18:36:14 GMT",
+   "fuente": "Ambito"
+  },
+  {
    "titulo": "Alerta Meteorológica N° 67/26 - Tormentas",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHdtRUN3NmVYbFBMY2xBbEQ1ckFNemFWN2xIemRpOEhQRGx6dGNHbnFwRk9KMWNTQ2pVeU96U1gzb0FISjRVdEZZOUxCU3o3VDFKZGNyMFpWbE8wVlg1d0Jwd2FtdU1aWXk3eDlhWnY3dkQ1MmZTTE1vNElsR1lMY3VVVE5lR0RwWFA5OTFhUU5oeG5EaG9RRm1lR0dlUjNSbnVUUmhST3AzZ9IBrwFBVV95cUxQWUNlMnRtR0pyYzl4TENCSUtBV3QtWERkQlVkUU9Uc2ttTjFCel9RR2VBV3ZEQzNiXzFOOFBPSXNDWnZZQkdMdUVtM3VsYXVNVGtIM3dmQXpxVXB0djRnWEh4ZWpIYXpkN2pGLWhMT0lSRWZVNWRweWZWYWdjUDVzVnJ2cHJHajY5djFKcFVFWUhUZDJWc0Z4YWNrM0poN2RFWW5wV0plTFNEajRINlJJ?oc=5",
    "fecha": "Mon, 30 Nov 2026 09:57:00 GMT",
@@ -632,16 +615,22 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Súper Niño en Argentina, EN VIVO: hay alerta amarilla por calor extremo en la Ciudad de Buenos Aires y cuatro provincias",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY3h4WWJVd21IZ3packd3MUhRTENOR0VxT1U5NUJnQTluUnhCOGtpb09LQ1BGajhhSTJFNFk1Mm91Zjh5RDhxdlhobWRoSGRnRGVqSElFVWZ3dGZDVnRLbXVfMGw0UlhXR0RfQUYxdG96ZTZvVmc1My05M2J0ejRBMlBaYTA5emgzRGRxWFZUZHBNWGZibWIydmtjX3ZCMS1aMGV0S3B4Q19Tak01TE8wRTJkVUs5TUxTamVlTlMzSFlqdGJia2hraXZGN3pxUUkzTnc?oc=5",
-   "fecha": "Sun, 29 Nov 2026 22:02:23 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
    "titulo": "El Niño: del calor agobiante a las heladas, advierten sobre fenómenos extremos",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWml5U1lNQURkSlc5NUcyeEFUbl9jdFAxbjIxc1pDNXdDQk4zSEJGcGhNSldzQlNpT2N5Z1UzSDBkQm1BMWpMUFd5MFFQeHhfdlJRRnR0UVcwRU9DTWN3OVNZYzU1UG13aVYyOFpJcV9zekNBc0xYZHE2NnRjVzRwUHg5WWNqVXVOU0FEVVBieW9lWEJiUkE0czV3WEFuMUR5dWsxM2YtMTdOeXQwMjlxcG5FYjkzVUZPLTA4ZW5nbG9PN2hHNFVybzFQemk?oc=5",
    "fecha": "Sun, 29 Nov 2026 12:01:00 GMT",
    "fuente": "La Nación"
+  },
+  {
+   "titulo": "El Niño podría provocar lluvias de hasta 300 milímetros en Argentina: qué provincias están en alerta",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZzVRd25GOGg5Wl9SZUFRS0tfeUhRN3l3OUNVUTZ0eFlpeUdPcGRCeTdmelNWQjdKWEp1OWd3cGJiemRqcDMxd2ZkYXVLRXpfSVkwdWlPenBpYWtWYzdWTk15RWlkMTFKcGkxYjZ6Q3UzR19Qcm1sZTJCbFlBUldXeDh4V0FjUkloMDc4NEYxai0wTFRhOU9LNjZsTXpOdHh6eUtRbmM1LUY2VjRkakxOd0hOSVpjZXNSMW9zZlZUdVdyY2dsMjBaSXJlTnkzZkd2RGkwN043Sm1GaDQ4QmJjajR1OEhhVmUtRE9mZmZHZFY2VHp5bVRGVWlBR0phWjA?oc=5",
+   "fecha": "Sat, 28 Nov 2026 23:30:00 GMT",
+   "fuente": "ADNSUR"
+  },
+  {
+   "titulo": "Emitieron alerta amarilla por tormenta para la región",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUc3eUlWME9WdVpSSUdReDg1VFB6bDZVNWZVTWdYY3hCSGZhY2lxeElwM1UzQVp3dEhyY2otZ0lMSFB6VTYzY2N5UmZ6VmpmTVFOZ0JiUDh3eDJVcWx2UjljdHhQOGh6LUcwcnF6T0xJTHdWZTdYZGxmYURpbnZEemk3ZUhHTWtaRHpwNEFfQ2ZfNm9BbzBHMHZGeDNzTnotU29jMDZR?oc=5",
+   "fecha": "Sun, 29 Nov 2026 12:52:47 GMT",
+   "fuente": "La Arena"
   },
   {
    "titulo": "Cayó una banda narco familiar en Córdoba: el insólito escondite donde guardaban las drogas",
@@ -650,10 +639,22 @@
    "fuente": "eldoce"
   },
   {
-   "titulo": "Caso Micaela García: condenaron a Néstor Pavón a prisión perpetua",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXNnT1lZc1JZek5kYlRBSy1sMmJjV1dQdXNlMjNYbWVUNmZVRnQyS3VWQ3R4YlVWUWJEQlJZZmM1akM2RTl3UTFYM3ZFR1FRUWpCSm8wR2l6YTF1Y3p1UkswdkdDR0RucFRVdnNvQkliVm9jZE5BampuSGVBNzViVXVyeTBWTFZJMXZwdGppMTNKbGl1U0JUdUZ3WHJQVHhrTTFpZkZmRQ?oc=5",
-   "fecha": "Mon, 30 Nov 2026 12:41:23 GMT",
-   "fuente": "Página|12"
+   "titulo": "El gobernador de Santa Cruz anunció que convertirá las estancias de Lázaro Báez en un polo productivo y educativo",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMHVlcDM2V1VZR0tPXzV4Z2RYU09mbjFxTHBCSzl2V1lLOUpXYmYwVll0ZHVKbnZXREpqLUVKdHhZbGxxUEc5Q2xLQ0ZiQV9mNFlNRnlOdjZYMURQcTRQd29zT2pLN2g3T0NtR0RsTjZvdUJyS3JjMzJ3UWtFeW1vamR3TnhkWXhUc3k5TkNZUkVtNXV4RkdzMmViLVpNMGd4Z3lYQXgxYzNKRDNJYUVGeFk5UGF6RmVXWFdYSFg3WmVmVFdKUklrZGRtajMySzNOS1R2ckFXLV9sUk8wR3FfOHd5R0xlNlpLMXdBRkt6N0lUd9IBjAJBVV95cUxOMWpnSU5Ja2xHa3N5b3NtVHMwaVdINkpCUnktM2llcWJvWGYwT3d2UWVSLVNsemRZT3FGLXE2RFJEdVpiN3pxVnFaZExiSTRfWXYtenJmdTItVHVHSm4yV3QtYndUem9pcTQyaU5LdzhNMVJZd0FJRUdxblV1bFEyaHFzMUYxbHZ4eWJOZ0FZeHlCenJWaDlySGRlWnJKb3pMblJBNExlM2cwMEpTRmRTZVVGNWFoX3o2eHpjR2RWcVdpN1BhSTAyTEtSWWZEcTJnbDVJNWc1ZXlMR3U1TnhmbWhrNTEyMUFNMUhsSENwOFFQbno4OGd2QUpzV05PRjNHM1hNSnRXTktkWktf?oc=5",
+   "fecha": "Sun, 29 Nov 2026 21:22:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "Segunda edición de la Maratón por Malvinas: la lista completa de ganadores en cada categoría",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLXFTVGlWbWR1X1NNSU9SemYxeVF2bWtaRzZMalFFQUZKZWJKcjFKZFFaRFZWTmxEWmhrNHp3UEJsMkhSbUEyX1ViTEtEVlRsWU9FTFU2V21sazhtSWM3MTZMMGMyTmp3QXphV0VFZjdxRlE0aGp4bUxwQ015RFR6dnd1VnNCb3B0djF2eXdfa01yLWxocV9XOFB1LUlMTGdIQkE?oc=5",
+   "fecha": "Sun, 29 Nov 2026 19:38:37 GMT",
+   "fuente": "El Día de Gualeguaychú"
+  },
+  {
+   "titulo": "El motivo por el que el Gobierno autorizó el despliegue de las Fuerzas Armadas en Brasil",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNThBNklTYWdTS0k2WEE2VzYxSExFQUVxTVZyblNiMndrUEpQSWpzTEM2TkJ1YnBVNWlJa18xeTl4RFl6T0tUWWZyVTRnSVhUZXZud2NnVkVudmR3NXpvQ0JkM0Y3cnBzT0N0M3h2QzBSLUVNZi1xM0VjTkUxampHV1VKdFlpbkxXeWhfZ3RjejF3WjBFVy1fZW1kNDRDdWpHUTJiVDBTWDI4ODNiNW1SOUFIeXFFaEVLUmd1TEpaenBta01iaXRIRE1Ia2FBNVE?oc=5",
+   "fecha": "Mon, 30 Nov 2026 03:10:39 GMT",
+   "fuente": "MDZ Online"
   }
  ],
  "finanzas_argy": [
