@@ -300,6 +300,8 @@ header,footer{background:#080e1ad9}
 .bancas .t-senado{font-size:1.4em;color:var(--texto);margin:2vw 0 .4vw;padding-top:1.2vw;border-top:1px solid var(--borde)}
 .widget .cuenta b{font-size:2.4em;line-height:1;display:block}
 .widget .cuenta span{color:var(--suave);font-size:.85em}
+.cuenta.grande b{font-size:3.2em;line-height:1.1;display:block;color:var(--texto)}.cuenta.grande span{color:var(--suave)}
+.subnav button.mas{border-style:dashed}
 .sim{display:flex;flex-direction:column;gap:.4vw;margin-bottom:.6vw}
 .sim-f{display:flex;align-items:center;gap:.5em}
 .sim-f input{font:inherit;color:var(--texto);background:var(--panel);border:1px solid var(--borde);border-radius:.4em;padding:.3em .5em}
@@ -669,13 +671,24 @@ function calendarioElectoral() {
 }
 // Vistas del Mapa electoral: calendario 2027, comparar elecciones pasadas y bancas de Corrientes en juego.
 let RES = null, vistaElec = 'calendario', eleSel = 'bal2023', filtroEle = 'nacional', zoomCtes = false, modoLLA = false, modoPart = false, compSel = null, ENC = null, INT = null, muniSel = null;
-const VISTAS_ELEC = [['calendario', 'Calendario 2027'], ['comparar', 'Comparar elecciones'], ['bancas', 'Bancas y simulador'], ['encuestas', 'Encuestas'], ['intendencias', 'Intendencias']];
+// A la vista: calendario, comparar y bancas. El resto va en el menú "Más".
+const VISTAS_ELEC = [['calendario', 'Calendario 2027'], ['comparar', 'Comparar elecciones'], ['bancas', 'Bancas en juego']];
+const MENU_ELEC = [['cuenta', 'Cuenta regresiva'], ['lla', 'Evolución de LLA'], ['encuestas', 'Encuestas'], ['part', 'Padrón y participación'], ['intendencias', 'Intendencias'], ['sim', 'Simulador de bancas']];
+let menuElec = false;
 function mapaElectoral() {
   if (!ELEC || !GEO) return ESQUELETOS.electoral();
-  const nav = `<div class="subnav" role="group" aria-label="Vistas del mapa electoral">${VISTAS_ELEC.map(([k, t]) =>
-    `<button type="button" data-ev="${k}" class="${vistaElec === k ? 'on' : ''}" aria-pressed="${vistaElec === k}">${t}</button>`).join('')}</div>`;
-  if (vistaElec === 'comparar') return nav + (RES ? compararElecciones() : '<div class="vacio">Cargando resultados…</div>');
+  const enMenu = MENU_ELEC.find(([k]) => k === vistaElec);
+  const boton = ([k, t]) => `<button type="button" data-ev="${k}" class="${vistaElec === k ? 'on' : ''}" aria-pressed="${vistaElec === k}">${t}</button>`;
+  const nav = `<div class="subnav" role="group" aria-label="Vistas del mapa electoral">${VISTAS_ELEC.map(boton).join('')}
+    <button type="button" data-menu="1" class="mas${enMenu ? ' on' : ''}" aria-expanded="${menuElec}">${enMenu ? 'Más: ' + enMenu[1] : 'Más'} ${menuElec ? '▴' : '▾'}</button></div>`
+    + (menuElec ? `<div class="subnav chica menu-elec" role="group" aria-label="Más vistas">${MENU_ELEC.map(boton).join('')}</div>` : '');
+  // Evolución de LLA y padrón usan el mapa de Corrientes por departamento de Comparar elecciones.
+  modoLLA = vistaElec === 'lla'; modoPart = vistaElec === 'part';
+  if (modoLLA || modoPart) { zoomCtes = true; if (modoPart) filtroEle = 'nacional'; }
+  if (['comparar', 'lla', 'part'].includes(vistaElec)) return nav + (RES ? compararElecciones() : '<div class="vacio">Cargando resultados…</div>');
   if (vistaElec === 'bancas') return nav + bancasEnJuego();
+  if (vistaElec === 'sim') return nav + `<div class="bancas">${simulador()}</div>`;
+  if (vistaElec === 'cuenta') return nav + cuentaRegresiva();
   if (vistaElec === 'encuestas') return nav + (ENC ? vistaEncuestas() : '<div class="vacio">Cargando encuestas…</div>');
   if (vistaElec === 'intendencias') return nav + (INT ? vistaIntendencias() : '<div class="vacio">Cargando intendencias…</div>');
   return nav + calendarioElectoral();
@@ -728,10 +741,10 @@ function compararElecciones() {
     ley = leyendaGanadores(e, Object.keys(GEO.provincias).map(k => resDe(e, k)));
   }
   const botones = zoomCtes
-    ? `<div class="subnav chica"><button type="button" data-zoom="0">← Argentina</button><button type="button" data-modo="1" class="${modoLLA ? 'on' : ''}" aria-pressed="${modoLLA}">Evolución de LLA</button>${e.tipo === 'nacional' ? `<button type="button" data-modo="part" class="${modoPart ? 'on' : ''}" aria-pressed="${modoPart}">Padrón y participación</button>` : ''}</div>`
+    ? (modoLLA || modoPart ? '' : `<div class="subnav chica"><button type="button" data-zoom="0">← Argentina</button></div>`)
     : `<div class="subnav chica"><button type="button" data-zoom="1">Ver Corrientes por departamento</button></div>`;
   const k = compSel || (zoomCtes ? '18' : (e.pais ? 'pais' : '18'));
-  return filtros + `<div class="elec comp"><div class="elec-mapa">${botones}${mapaSvg}<div class="leyenda">${ley}</div></div>
+  return (modoLLA ? '' : modoPart ? filtros.replace(/<button type="button" data-f="provincial"[^>]*>Provinciales<\/button>/, '') : filtros) + `<div class="elec comp"><div class="elec-mapa">${botones}${mapaSvg}<div class="leyenda">${ley}</div></div>
     <div class="elec-det" aria-live="polite">${zoomCtes && modoLLA && !compSel ? tablaLLA() : zoomCtes && modoPart && !compSel ? tablaPart() : detalleResultado(e, k)}</div></div>`;
 }
 function leyendaGanadores(e, rs) {
@@ -782,6 +795,26 @@ function tablaLLA() {
     <div class="fte">Fuente: ${esc(RES.fuente)}. Tocá un departamento para ver su resultado completo.</div>`;
 }
 // Bancas de la Cámara de Diputados de Corrientes que vencen en 2027 (según el mandato cargado en base.json).
+// Cuenta regresiva (menú "Más"): próximos hitos con día cierto; "Nuevo" si se cargó en los últimos 7 días (campo "alta").
+function cuentaRegresiva() {
+  const J = ELEC.jurisdicciones, hoy = hoyISO();
+  const etapa = id => (ELEC.etapas.find(e => e.id === id) || {}).nombre || id;
+  const dias = f => Math.round((new Date(f + 'T12:00:00') - new Date(hoy + 'T12:00:00')) / 864e5);
+  const txt = d => d === 0 ? 'Hoy' : d === 1 ? '1 día' : d + ' días';
+  const prox = Object.entries(J).flatMap(([k, j]) => (j.hitos || []).filter(h => h.fecha && h.fecha >= hoy).map(h => ({k, j, h}))).sort((a, b) => a.h.fecha.localeCompare(b.h.fecha));
+  const nuevos = Object.values(J).flatMap(j => (j.hitos || []).filter(h => h.alta && haceDias(h.alta) <= 7).map(h => ({j, h})));
+  // Avisos automáticos: titulares del robot que hablan de convocatorias o fechas de elecciones.
+  const RX = /(convoc|fecha|cronograma|desdobl|cierre de listas|adelant).{0,60}(elecci|comicio|urnas)|(elecci|comicio).{0,40}(desdobl|convoc|fecha|cronograma)/i;
+  const avisos = [...(LIVE.nacionales || []), ...(LIVE.noticias || [])].filter(n => RX.test(n.titulo || '')).slice(0, 4);
+  const sig = prox[0];
+  if (!sig) return '<div class="vacio">No hay fechas con día cierto cargadas.</div>';
+  const nac = prox.find(x => x.k === 'nacional'), ctes = prox.find(x => x.k === '18');
+  const tarjeta = (t, x) => x ? `<div class="col"><h2>${t}</h2><div class="cuenta grande"><b>${txt(dias(x.h.fecha))}</b><span>${esc(x.j.nombre)} · ${esc(etapa(x.h.etapa))} (${fechaElec(x.h.fecha)}) ${insignia(x.h.tipo)}</span></div></div>` : '';
+  return `<div class="bancas"><div class="dos">${tarjeta('Próximo hito en el país', sig)}${nac && nac !== sig ? tarjeta('Próximo hito nacional', nac) : ''}${ctes && ctes !== sig ? tarjeta('Próximo hito en Corrientes', ctes) : ''}</div>
+    <h2 class="t-senado">Lo que viene</h2><div class="lista">${prox.slice(0, 8).map(x => `<div class="item"><div class="org">${fechaElec(x.h.fecha)} · faltan ${txt(dias(x.h.fecha)).toLowerCase()} ${insignia(x.h.tipo)}</div><div class="det">${esc(x.j.nombre)} · ${esc(etapa(x.h.etapa))}</div><div class="meta">${esc(x.h.texto)}</div></div>`).join('')}</div>
+    ${nuevos.length || avisos.length ? `<h2 class="t-senado">Novedades</h2>${nuevos.map(({j, h}) => `<div class="nota n1"><span class="chip cambio">Nuevo</span> ${esc(j.nombre)}: ${esc(h.texto)}</div>`).join('')}<div class="lista">${avisos.map(n => `<a class="item" href="${esc(n.link)}" target="_blank" rel="noopener"><div class="org">Medio</div><div class="det">${esc(n.titulo)}</div></a>`).join('')}</div>` : ''}
+    <div class="fte">Fechas cargadas a mano desde normas y notas (cada una con su etiqueta). Avisos: titulares del robot de noticias que hablan de fechas de elecciones.</div></div>`;
+}
 function bancasEnJuego() {
   const ds = BASE.diputados || [];
   if (!ds.length) return '<div class="vacio">Sin datos de diputados.</div>';
@@ -809,7 +842,7 @@ function bancasEnJuego() {
     <div class="dos"><div class="col"><h2>Bancas que vencen, por bloque</h2><div class="leyenda lat">${tabla(juego)}</div></div>
     <div class="col"><h2>Bancas que siguen, por bloque</h2><div class="leyenda lat">${tabla(siguen)}</div></div></div>
     <div class="dos" style="margin-top:1.2vw">${esc2}</div>
-    <div class="fte">Fuente: mandatos de cada diputado en la ficha de la Cámara (base.json del panel).</div>${senadoEnJuego()}${simulador()}</div>`;
+    <div class="fte">Fuente: mandatos de cada diputado en la ficha de la Cámara (base.json del panel).</div>${senadoEnJuego()}</div>`;
 }
 // Senado de Corrientes: mismos cálculos con la lista de senadores de base.json (fuente: senadoctes.gov.ar).
 function senadoEnJuego() {
@@ -939,14 +972,13 @@ function repintarElec() {
 }
 function accionElec(e) {
   if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
-  const t = e.target.closest?.('[data-ev],[data-el],[data-f],[data-zoom],[data-modo],[data-c],[data-muni]'); if (!t || !t.closest('#main, #lateral')) return;
+  const t = e.target.closest?.('[data-ev],[data-el],[data-f],[data-zoom],[data-modo],[data-c],[data-muni],[data-menu]'); if (!t || !t.closest('#main, #lateral')) return;
   e.preventDefault();
-  if (t.dataset.ev) { vistaElec = t.dataset.ev; compSel = null; }
+  if (t.dataset.menu) menuElec = !menuElec;
+  if (t.dataset.ev) { if (['lla', 'part'].includes(vistaElec) && !['lla', 'part'].includes(t.dataset.ev)) zoomCtes = false; vistaElec = t.dataset.ev; compSel = null; menuElec = MENU_ELEC.some(([k]) => k === vistaElec); }
   if (t.dataset.f) { if (filtroEle !== t.dataset.f) { filtroEle = t.dataset.f; if (!t.dataset.el) eleSel = null; } }
-  if (t.dataset.el) { eleSel = t.dataset.el; modoLLA = false; if (t.dataset.f === 'provincial') modoPart = false; }
-  if (t.dataset.zoom) { zoomCtes = t.dataset.zoom === '1'; compSel = null; modoLLA = modoPart = false; }
-  if (t.dataset.modo === 'part') { modoPart = !modoPart; modoLLA = false; compSel = null; }
-  else if (t.dataset.modo) { modoLLA = !modoLLA; modoPart = false; compSel = null; }
+  if (t.dataset.el) { eleSel = t.dataset.el; if (t.dataset.f === 'provincial' && ['lla', 'part'].includes(vistaElec)) { vistaElec = 'comparar'; zoomCtes = false; } }
+  if (t.dataset.zoom) { zoomCtes = t.dataset.zoom === '1'; compSel = null; }
   if (t.dataset.muni !== undefined) muniSel = t.dataset.muni && t.dataset.muni !== muniSel ? t.dataset.muni : null;
   if ('c' in t.dataset && !t.dataset.ev) compSel = t.dataset.c && t.dataset.c !== compSel ? t.dataset.c : null;
   repintarElec();
@@ -1321,18 +1353,8 @@ const LATERALES = {
     const fila = ({k, j, h}) => `<button type="button" class="fecha-e" data-j="${esc(k)}"><span class="h">${fechaElec(h.fecha)}</span><span class="t">${esc(j.nombre)} · ${esc(etapa(h.etapa))}${insignia(h.tipo)}<small>${esc(h.texto)}</small></span></button>`;
     const cuenta = e => Object.entries(J).filter(([k, j]) => k !== 'nacional' && j.estado === e).length;
     const actualizado = ELEC.actualizado ? fechaElec(ELEC.actualizado) : '';
-    // Cuenta regresiva al próximo hito con día cierto; "Nuevo" si se cargó en los últimos 7 días (campo "alta").
-    const sig = prox[0], dias = sig ? Math.round((new Date(sig.h.fecha + 'T12:00:00') - new Date(hoy + 'T12:00:00')) / 864e5) : null;
-    const nuevos = Object.values(J).flatMap(j => (j.hitos || []).filter(h => h.alta && haceDias(h.alta) <= 7).map(h => ({j, h})));
-    // Avisos automáticos: titulares del robot que hablan de convocatorias o fechas de elecciones.
-    const RX = /(convoc|fecha|cronograma|desdobl|cierre de listas|adelant).{0,60}(elecci|comicio|urnas)|(elecci|comicio).{0,40}(desdobl|convoc|fecha|cronograma)/i;
-    const avisos = [...(LIVE.nacionales || []), ...(LIVE.noticias || [])].filter(n => RX.test(n.titulo || '')).slice(0, 3);
-    const cuentaW = sig ? W('Cuenta regresiva', '', `<div class="cuenta"><b>${dias === 0 ? 'Hoy' : dias === 1 ? '1 día' : dias + ' días'}</b><span>${esc(sig.j.nombre)} · ${esc(etapa(sig.h.etapa))} (${fechaElec(sig.h.fecha)}) ${insignia(sig.h.tipo)}</span></div>
-      ${nuevos.map(({j, h}) => `<div class="nota n1"><span class="chip cambio">Nuevo</span> ${esc(j.nombre)}: ${esc(h.texto)}</div>`).join('')}
-      ${avisos.map(n => renglon('Medio', n.titulo, n.link)).join('')}`, 'fija') : '';
     return [
-      cuentaW,
-      W('Próximas fechas', 'con día cierto', prox.slice(1, 9).map(fila).join('') || '<div class="nota">Ninguna fecha cargada.</div>'),
+      W('Próximas fechas', 'con día cierto', prox.slice(0, 8).map(fila).join('') || '<div class="nota">Ninguna fecha cargada.</div>'),
       W('Las 24 jurisdicciones', '', `<div class="mini">
         <div><b>${cuenta('oficial')}</b><span>fecha oficial</span></div><div><b>${cuenta('anunciada') + cuenta('nacional')}</b><span>fecha anunciada</span></div>
         <div><b>${cuenta('desdobla')}</b><span>desdoblan sin fecha</span></div><div><b>${cuenta('sin')}</b><span>sin definir</span></div></div>`, 'fija'),
