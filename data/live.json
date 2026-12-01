@@ -503,9 +503,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-01T10:14-03:00",
+ "actualizado": "2026-12-01T10:40-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -566,58 +567,22 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Diego Kravetz renunció a la SIDE y anunció que quiere ser candidato en Lanús: “Vamos a devolver el orden a los vecinos”",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVdoLUZmc3pNRGpJMVJHWU0zbG1iN2RiT1ZiRFpqZ3ZhODZmdWZ6aDNPVEpJYUQtbjRFMnh4ekZyd2ZlZkZMNnB2VFhIRjF2aUZWVEJZajh0bjF3OGVzMm5LbV9kaUpFbDVzbkdEVnpyMVozRDFHNkFNZU14N1BFaWVFSFV1Yi1xNklaWWl4TVJYNExrcENJMnpKOTVoamNUenlsU3VJUlBhSVZmVU1FZlplRm0?oc=5",
-   "fecha": "Tue, 01 Dec 2026 12:21:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Adoctrinamiento en Zárate: el Gobierno exige saber qué medidas tomará la Provincia para evitar la propaganda política en escuelas",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZDFSVkxBWkV1R2NtOTV4ekxuZ0h5dk1JMjdKV1FtSDJDQUtrb21CQzVhTFdZSVNiWm5ULXdUTmRBNHFnay1rWlVxRlpGN2s1a0FWZ3R2Q21PdUZvTGJ1VlJUdHp5eElQWF84dk9WQ3NJQVBDUWFPejBTUW1QT0ItRmtMQ1d4X1BnaVkzT00zZTVKT3dvclNuc1RUYVNGSTZ1Um1jUndJVFVublBRekJmYzRhT09IZ3ZwUVZJdGQ0enhmYk1DRWpPTEdfN3J0SmVuY1R6NUxXNkRhdXhTcHBxSlNPSklaTVhVVUE?oc=5",
-   "fecha": "Mon, 30 Nov 2026 19:33:25 GMT",
+   "titulo": "Diego Kravetz renuncia a la SIDE y se lanza como candidato a intendente de Lanús",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1djbEgyMVc3WnQwaVVOYk1wMzF1TUlaaV9lNUVTV01haGpXTU1yOGhSbkpnTUQ3MnEyc0dsdlRDSVNTcTAwODRBNjcxZVBIQ2hycUlTNDFjdmttX2F2TTJjQ1l2bGpmR0kxOXE4UGRJOTJUVkZJb1phd2NoWENfMFFWNVlJcHB6ZDR1U0ZtSTRDVEFMV2tvV25rYVdYRDNFVjZ5MW9haF96ZHdLV3Zn?oc=5",
+   "fecha": "Tue, 01 Dec 2026 11:13:18 GMT",
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Argentina oficializa su mayor inversión privada: 50.000 millones de dólares para exportar gas",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR3NfZVJmMEZYeTM1RjZOb1lwcmRvdWV1X3lrUmx3ZXJicFl5SVZvS01BRFRVY0NZdWFfdWotUlYzajR6b09yRE0yaW5PODlEODdHTDZCazNUNFBSejZLMWlnXzB4M01aUUFpSWxINzZNU0g1RUktOGpTZFl2UUs4a2F6ZlFUdGVkQWVNdnY1ZFVSSi1UN0FhYWZMbHVrT3QxY2JtUGJwdWdnRU45UDJxQTJyUk1pYVUyMDVlMVUyRUxjSDVmRFdQR3p0YXB6VC1RVWfSAeYBQVVfeXFMT3FyVmRXWlNMU2Z2X1ZIZVNkdGw0anJTRGt1NnlOdk9UZ1VjZzRKTWN0RjJiYW5VSEtCdGhOUTVGdXRQencwbXloREZYb3NLZy1FWmJKTXdqU09ldDJGbjRHZ1ZqRFhudU45enZweVJwbERZTnhJTmROS3Znay01eW9BZlk5ZmdxWTlVa2dvb01lMWVfcVdrTlhxb0p5NHQtRGZzSzN6OTNfdGhQYWhxbjYzN08xSWdRM3liRXF1aHNGU082VUlMNkJCY2FjMmdJM0tEOEpJdGdsU2h3bDI5emR4Q1BnY0E?oc=5",
-   "fecha": "Mon, 30 Nov 2026 17:03:00 GMT",
-   "fuente": "EL PAÍS"
-  },
-  {
-   "titulo": "El oficialismo intentará dictaminar el Presupuesto 2027 el jueves en el Senado",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTmFidVIwOXdVaWpuMElCMjduS0l2QXVIYlNmMXVhc3NPUkVDWW5LdGcxZmZQU1lLZW1Wb2VRVUNwYUNxTFljdFd4ZHYwRjNHSG9TRDZJYVRLanU4ZEZNNkFYeHBpNXpfUHdxMmpuU3E5TnBtSjZqV3hNN1lGS1hyNmdEVWdNWkZuX1VHMkhNeWd5OG1ib085ajhvLUNrNl9vX2EtNXBKTzVzQ01MRlBvdXdVc2xVUGtZT1paUnI5VE_SAdsBQVVfeXFMTldNQ3hFVHlwOFp5d0wwQmlmNDdLZlY0MVMwTk9GLUoyclZ6VlUxLTdkYjh2TDU1NzFjWFZaYTVUX1A4Mm9qZnAzQWpBOXJWaVpSV2padUgwVlVMVHZPaHdIMUZVRkUxd2p0cm1wMzZ0UU1wR2ZQUkFkeHZhUTVKRTNzeEFtOWs2VGNLdW5laEFIUkt6eU9XQTAxbUszczJtaF9GemNjWk9kNFpGV1hFV1pYZmdTc1hGTlFkMHlRQmtucFdRZHByOVZzMFo1QS1hR0kxTXRoUGxYVnVF?oc=5",
-   "fecha": "Tue, 01 Dec 2026 11:21:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "Milei ninguneó a su primer jefe de Gabinete y a su primera canciller y habló de la reelección en la presentación de su trilogía de libros",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN2JmSUtYc04wTzVGZTh2TDF1OWlQbWxid2E5UFFoblB0bWN1Tmd4Qkc0V1dSOGU4UW9hXzBkS2FJMTZXUWt2NnJ6QnRIZWY0NmhobDhWeUVLekFyc1RMdHFoVndDTjJLM0h6dnl0N2J1dnc3SUNZaDB4OHRnQUx3Snp0bmtpYkY4YzlOU2YwY19QMDhKX2xoWlpYMXpYMjdGTDhhdnJhaF9uTDJxNmhiNDVXQ21ibUNfRmVveUNtUXgyN3NKa3JzaEJETW1rWFgzeDJBcQ?oc=5",
-   "fecha": "Tue, 01 Dec 2026 04:17:12 GMT",
-   "fuente": "Perfil"
-  },
-  {
-   "titulo": "Equipos de emergencia trabajan en varias localidades de San Luis",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRTVBdVk3TWlvSDh2bmVMWXJmOEoyOTVWRWNhUEFyQ1ExRWd3R21HSnVzeTNZQk9xRDRRdnhNUUdsWGQxME5Uc0FGN2FMR1NwU1VTTHFCb0ZFbzA2WjdXckd3LXF1cFc1YUlNVV96RlQ2SFZOMG9ReUpkRExjdkIzYjVtTHZuRzg4TkJLZ0dHQTNyb1RnR3ZqZGJibmpHeUpIWnN6MnU3VHVvSjJWOFBITQ?oc=5",
-   "fecha": "Tue, 01 Dec 2026 02:24:00 GMT",
-   "fuente": "Agencia de Noticias San Luis"
-  },
-  {
-   "titulo": "El gobierno provincial hizo una nueva propuesta salarial a ATEN",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdS1xbFBOeEhsUjIxb1QwVXI3dzN1UEUzam1RMHpQR1JNUXo5UlUtOEdONTZPeTNLYkE3c0hVSFVUWDFMS0wyLUNtTHVRRll6alBNbDNoNmpWaV9qSXlKUU4xai1NTWhIaEwyWlo2T3JIOWEwMU0xNWpOUkhNT3g1WnZRTXB0TldaRURQaVJjdlYyRVYxOG8tMVBQYUwwdmlxM1llNjNXNA?oc=5",
-   "fecha": "Tue, 01 Dec 2026 10:55:00 GMT",
-   "fuente": "Lmneuquen.com"
-  },
-  {
-   "titulo": "Clima en Salta: qué zonas de la provincia podrían verse afectadas por la alerta amarilla",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdmlXc3FyZnk4OUZaSGM2NE0xUmU3b0VqN3FRLXRDdWE2bVQ0b1p1RURfamNKREhxcU01ODdFXzJIRWE1MDZpSTRNRE5GQ3VGS1BhYUVhTUJyVE5LNGhSLXFVNlVVNTR5b0xhcWticTBzZGVqVEQxMDRBQXpqT1Y5TWVYRTQ4R3pfV1hkMExhTUE5N2NYUU1kQkVHNUg0c2lqMDE0UFplc0VWdTVmM09WT3hkN2tvUERyT1lDeUNfdnpqVkltd05WMHAydGNodmF4NXJKMdIB2gFBVV95cUxPSk9zdFowRWZjRjhpNXF4eFpuYTZhdWQ5bDNaWnVEaEdlY0JsRVlfOEhJQXRWYld6X3IxbFhTb25QWElSRGFUZzJkS3dBaU1qeXBJTk9qYnVBX3ZrSkJtMVQ5QmZlNzFKRGpYLVdzREZZTjdzejFHRW1TNUp5SGZfNUZuVFJrWnBnbmNBSHE0R0Rua3M1Q3VFR1FaeEhUdXI0Vk9VVk8xOTJVOGJFRlhvLXEwZWk5TC00X2NLU1RWcXFTR1lSUzJDWjlOOVhZNnJjU3dJS3dfWXZiZw?oc=5",
-   "fecha": "Mon, 30 Nov 2026 21:46:00 GMT",
-   "fuente": "El Tribuno"
-  },
-  {
-   "titulo": "Fue considerada “vicio” y prohibida en Buenos Aires, pero prosperó gracias a la pasión de un virrey",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQlJrZDh0TXhJbkwwQkVzS1FvdmtlQnY0ek1KV3pNV0Fhd2J1cTBmNFA0amhNVW9vTlhLQW1HQjlXc0dqTW5vWjNxVnNCRUFiTl9tdGxkRDFGb181NEV1TlJka3hVU0ZTODgtM3NsT2N4RkFpRy1FeU1wbEpYWEFidVJNazN2eWZsaXVoMEV4R29xcjVNVWlyMTR2bEJRWHZqT2U2NFN6dEI1VWFnWE9Rcl8zTk1OTXFtZjFidHR3TTFfNGhteVRDbTZuMEtXUlJLUnBpTHpmTllsWXk4eldOdg?oc=5",
-   "fecha": "Mon, 30 Nov 2026 15:53:36 GMT",
+   "titulo": "Se firmó el histórico acuerdo de inversión privada Argentina LNG entre YPF y dos empresas extranjeras",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbVEyd3FZV2pYcUFEbkNFZGtOSEZuTHJ4RGo5UjdGcmhIdHZvc3hiWU9TbXpFVmVTZVNpN0x0dG1ETHlFRGZBVWxrR2JUQ2lfaUdoVGZ6WlBKaVhMbG5jbnY1ZFR3Y0RyOU0ycmhZVVF4UlNYUjR0WmF2enRQZFhHMnFrY3p1LVh3TzhmTHVOMHNuVGJoWGQtdWZqaEJpSWwwOEtLb2JidjBGaUtXUHFBRExCbUx0T1E5UVhUcEI3b21nUXFMQktqZjhLbWp3WDFOa1pELVJR?oc=5",
+   "fecha": "Tue, 01 Dec 2026 11:27:00 GMT",
    "fuente": "La Nación"
+  },
+  {
+   "titulo": "El triunfo de Alberto Nuñez Feijóo resetea las relaciones con la Argentina: el rol de Vox y la influencia de Isabel Díaz Ayuso",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbktOU1ZrV0lEX3hhM19uRnJtMU85d0p5UHBGTWRHSEdHa09Jclh0YjB1WUQ5XzU1UTVZLXFuMkk1bEpGNWUyaTE0ZDVjejFEWmJ2VU1KTUl6aVFRd3RBRHUyQVpGeDU3Nmcwejg1ZmYtLXB2QTNQa0cxU1NGZWRkNXNSbkoxck9kdmlmSVZOMkRmejd1cjlIYXotYktsS2JTbTRzNWc4X3JPRkh2LXlnR1hueHQ4UEswRDh1dmE3bEJKSGxtVWJwTnpGc2M2TnhzQkVDY1FXWWJUMUZSMXN4YzdLcVRaZlZzLWo2OVg2UVV6VGFjc2gxLWszMDBYUdIBkgJBVV95cUxOMkVCLWhhM3REZEEtMlVjbEFqTUlwRDVlUzRTaC0tajJCQzlCTGIxd0JSRm9lTDNKZWZ0UWJYSVJLSUNoODk0YTRkdmNBYXV0bjlQQVBpTENWOFBKTU9uZlJPM3FzWWx0UFZNX0ZBMy1UdkJ5TEVnYTRzd1NBZV9OWXpvdk5sUndMcGl3R2kzTFVMOEZocTNrZXhDaWtHck1PQzJfUFZqaThRMDgtclJIUVFLa2NaTXZCWnc1YmJuaGJsQ1hBT0E0UWgyQWRTczlqajR1aHdCWWxKZ05GZ2lBN3Y3bkFIREMtcFZ5NVRxaVFralZFTGtHbk1OWlVOejNScmlCUVRtSUtnUU1KNTQwRl9n?oc=5",
+   "fecha": "Tue, 01 Dec 2026 09:00:00 GMT",
+   "fuente": "TN"
   },
   {
    "titulo": "Javier Milei y sus medidas, EN VIVO: \"No se dejen psicopatear por los kukas\", una por una todas las frases del Presidente",
@@ -626,34 +591,70 @@
    "fuente": "Clarin.com"
   },
   {
+   "titulo": "El Gobierno denunció adoctrinamiento en una escuela de Zárate y pidió explicaciones a la Provincia",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQlBSbE1hSWg4MVJEbFhuQjQ4OC1VWHlwSTV3MVB4V3lUaUoxN3pkQW1aZUU4b3pOSVl4S0FTRlZtV0NvWTdYQmdIWWZxazJ1ZmY0ckFyQXo4bVktclhJeWRkUGxQc2lZV2lCSHlXdlcyTEZyQzRRalFVdDVJY0ljZjdwc3paTXBNT21fX2EyMzhVOG0tRklBdkdObHZUeFV0MlBlT3RLcDVOUDZyQWJ2NFRHTkZkNFVod3ZvYjVJNUNQOWs2UUpJZl9xMy0zdXFJclBYa0pR?oc=5",
+   "fecha": "Tue, 01 Dec 2026 10:29:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "El oficialismo intentará dictaminar el Presupuesto 2027 el jueves en el Senado",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTmFidVIwOXdVaWpuMElCMjduS0l2QXVIYlNmMXVhc3NPUkVDWW5LdGcxZmZQU1lLZW1Wb2VRVUNwYUNxTFljdFd4ZHYwRjNHSG9TRDZJYVRLanU4ZEZNNkFYeHBpNXpfUHdxMmpuU3E5TnBtSjZqV3hNN1lGS1hyNmdEVWdNWkZuX1VHMkhNeWd5OG1ib085ajhvLUNrNl9vX2EtNXBKTzVzQ01MRlBvdXdVc2xVUGtZT1paUnI5VE_SAdsBQVVfeXFMTldNQ3hFVHlwOFp5d0wwQmlmNDdLZlY0MVMwTk9GLUoyclZ6VlUxLTdkYjh2TDU1NzFjWFZaYTVUX1A4Mm9qZnAzQWpBOXJWaVpSV2padUgwVlVMVHZPaHdIMUZVRkUxd2p0cm1wMzZ0UU1wR2ZQUkFkeHZhUTVKRTNzeEFtOWs2VGNLdW5laEFIUkt6eU9XQTAxbUszczJtaF9GemNjWk9kNFpGV1hFV1pYZmdTc1hGTlFkMHlRQmtucFdRZHByOVZzMFo1QS1hR0kxTXRoUGxYVnVF?oc=5",
+   "fecha": "Tue, 01 Dec 2026 11:21:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "Corrupción en la AFA: ordenaron tasar la nueva mansión de Pilar",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUdZR1lBYm5mN1FjeFpTenZ3VHd1MWlDeDFpZ3BrVnZDQWRReDZaV2prdVpOV2VhRWxhbnhJaGhWNUpWaldhWElQNmo1dklGLVlsbGZLcVBnMGFGTWFneUhZTzctRDhNWndxb0dHNXZQYkwtdXYwQ0ljTE9VQWZCVzhmanZpSk11ZldKUzNGVnV0NU1ueGJhbUtDZGVTUHYtalE?oc=5",
+   "fecha": "Mon, 30 Nov 2026 16:59:52 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Sigue El Niño: el SMN emitió alertas por tormentas y vientos para 13 provincias",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1JSY0FvNllicVJYTHEtQm9wdFlhbnViZ2J4UHdKYjNjdWVEcng3QjZuaFA1RjE0NTJZT0xpU3JfcmRvYjI4Y3dSOTZxWm9tUFFuOE5yUi02NFRLajAwelpSZUtndzRmNURmU0pNWUY0MkloV1RQbHhqZGNQTkF2R2hlRjJRS004MzFhU2lGaTlTbUR6MDRnTUNZVHBQWHBUQlZjeExaV0V5WVJteGw1anZWUGJaZXPSAbABQVVfeXFMTTBpLUoyU3lRRjIxN0hTTGllZ0dqbFZzVWNIWEFHbEVsbmdvNHRsQ0ZJQl9LUzZWalFRVHpUTlJzMldkRlY3b0g2QlRPNWlheEloTVNzeDhXLWlZZHJYNmNYVEtRY2hCNGVESnR0NkNZSk9BdDk3MG1HSXE2amNRLTU2akkwZDF2R251SmVHMXFtb2xJb1lIMDJOcU4xcHlpOTAzZ1g1ZnFlZjJNZlJxMWQ?oc=5",
+   "fecha": "Mon, 30 Nov 2026 15:51:00 GMT",
+   "fuente": "BAE Negocios"
+  },
+  {
+   "titulo": "Clima en Salta: qué zonas de la provincia podrían verse afectadas por la alerta amarilla",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdmlXc3FyZnk4OUZaSGM2NE0xUmU3b0VqN3FRLXRDdWE2bVQ0b1p1RURfamNKREhxcU01ODdFXzJIRWE1MDZpSTRNRE5GQ3VGS1BhYUVhTUJyVE5LNGhSLXFVNlVVNTR5b0xhcWticTBzZGVqVEQxMDRBQXpqT1Y5TWVYRTQ4R3pfV1hkMExhTUE5N2NYUU1kQkVHNUg0c2lqMDE0UFplc0VWdTVmM09WT3hkN2tvUERyT1lDeUNfdnpqVkltd05WMHAydGNodmF4NXJKMdIB2gFBVV95cUxPSk9zdFowRWZjRjhpNXF4eFpuYTZhdWQ5bDNaWnVEaEdlY0JsRVlfOEhJQXRWYld6X3IxbFhTb25QWElSRGFUZzJkS3dBaU1qeXBJTk9qYnVBX3ZrSkJtMVQ5QmZlNzFKRGpYLVdzREZZTjdzejFHRW1TNUp5SGZfNUZuVFJrWnBnbmNBSHE0R0Rua3M1Q3VFR1FaeEhUdXI0Vk9VVk8xOTJVOGJFRlhvLXEwZWk5TC00X2NLU1RWcXFTR1lSUzJDWjlOOVhZNnJjU3dJS3dfWXZiZw?oc=5",
+   "fecha": "Mon, 30 Nov 2026 21:46:00 GMT",
+   "fuente": "El Tribuno"
+  },
+  {
+   "titulo": "Equipos de emergencia trabajan en varias localidades de San Luis",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRTVBdVk3TWlvSDh2bmVMWXJmOEoyOTVWRWNhUEFyQ1ExRWd3R21HSnVzeTNZQk9xRDRRdnhNUUdsWGQxME5Uc0FGN2FMR1NwU1VTTHFCb0ZFbzA2WjdXckd3LXF1cFc1YUlNVV96RlQ2SFZOMG9ReUpkRExjdkIzYjVtTHZuRzg4TkJLZ0dHQTNyb1RnR3ZqZGJibmpHeUpIWnN6MnU3VHVvSjJWOFBITQ?oc=5",
+   "fecha": "Tue, 01 Dec 2026 02:24:00 GMT",
+   "fuente": "Agencia de Noticias San Luis"
+  },
+  {
+   "titulo": "Fue considerada “vicio” y prohibida en Buenos Aires, pero prosperó gracias a la pasión de un virrey",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQlJrZDh0TXhJbkwwQkVzS1FvdmtlQnY0ek1KV3pNV0Fhd2J1cTBmNFA0amhNVW9vTlhLQW1HQjlXc0dqTW5vWjNxVnNCRUFiTl9tdGxkRDFGb181NEV1TlJka3hVU0ZTODgtM3NsT2N4RkFpRy1FeU1wbEpYWEFidVJNazN2eWZsaXVoMEV4R29xcjVNVWlyMTR2bEJRWHZqT2U2NFN6dEI1VWFnWE9Rcl8zTk1OTXFtZjFidHR3TTFfNGhteVRDbTZuMEtXUlJLUnBpTHpmTllsWXk4eldOdg?oc=5",
+   "fecha": "Mon, 30 Nov 2026 15:53:36 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "El gobierno provincial hizo una nueva propuesta salarial a ATEN",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdS1xbFBOeEhsUjIxb1QwVXI3dzN1UEUzam1RMHpQR1JNUXo5UlUtOEdONTZPeTNLYkE3c0hVSFVUWDFMS0wyLUNtTHVRRll6alBNbDNoNmpWaV9qSXlKUU4xai1NTWhIaEwyWlo2T3JIOWEwMU0xNWpOUkhNT3g1WnZRTXB0TldaRURQaVJjdlYyRVYxOG8tMVBQYUwwdmlxM1llNjNXNA?oc=5",
+   "fecha": "Tue, 01 Dec 2026 10:55:00 GMT",
+   "fuente": "Lmneuquen.com"
+  },
+  {
+   "titulo": "Milei y el lanzamiento de su libro como pretexto para comenzar la campaña electoral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLW4tdkREekJkbzctQkM0aTI4R1dHdkNGQzMyRWJ3eTdmSEtka29XSDlseG5ySWpkMnRobC0xRkd3NjFuQ1BuejYtYUJxZTRxZ0N3dFJzUGoyUGxGeVdRY1VZanZISXB0aTY0WG1BYlhsS28xSnZMMXo0MVJxa1JmZ2VteDVKdE9jUHFNZUx0eS1EU0U1V0txTE92QVBoTHNId1EtNURMMUxKbWs4azIyREc4RG5GUmlyTndPT2ZIaDU?oc=5",
+   "fecha": "Tue, 01 Dec 2026 01:21:07 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "Sigue la búsqueda del joven que desapareció en el río Negro: qué dijo el instructor vinculado a la causa",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa0ZiT3ZTVlB2Y0ZSWHNWSXBvVWFRYm1WTjVxQjg5cWo0WjR2dXNQUzBEOS13b3F0VGNiaDVnbjg5R01CYW0wbkdOS1VjVDUxYXhKLXIxQUpZVDMyTDJWYzNBSHFFNVpmUmc4VmQ5Qy1mcTl1SFRoU1FSSTNhVkVfSnY1NFYyRDhWZWxEaDlKQkEzX0lmdGIxVElJM1BXRmhWWVFhSThQSkp0QWpqZFdYd2w4Q0x4d1F3OTQxdnFUX1JuUjdwZ3M3eFdhWTJKNlZoWXdJRmVXYV94aDFhZWpYcWNR0gH8AUFVX3lxTFB1Xy1xOVpqQWRUMUk2ZWR4ejZ2cFV5aXc1bmpCaUtZRXdHTzlhTndWeTBIanBkeDZCWVkxTjhPSUJfUjNIS0YyOVozUW5NSlhSOEo5eWZIU3ZhLVBFc0JvWG15OGl5VWJtYktINmVvZnhrVjlqa1MtNWtyY2dlT1Z6XzBMWWZJVmdiRV93M2xfeTF6eEgtTUl0WU1Sc0ZDRldoOU1KTHFKQXIyVDA2NllFYTRpT0M3UDdEQjFZM1Q4OVp2QWtKMHhONl9xWXJQN1ZtM05QWHV6SnRHbmw1YVVFbGl1X1ZrMXZPTzRhV1hMcm1yZ2RaaHFEQUMyQw?oc=5",
+   "fecha": "Mon, 30 Nov 2026 23:11:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
    "titulo": "El Gobierno firmó acuerdos por deuda, rutas y trenes con los gobernadores de Tucumán y Salta",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUkhaa1R3bDFwcU1GMGNLZWh6R2VZNWlRd1EwUW80Q3g4VldyZ09NMElrSjEtNUI5UC13MC11M1l1R2VhZzgyTzkzMk9sZklpcHlGdml1WWpFUHlfRl9nU3JMZnN2SURSbWY3UHg5VnNOOHZxNUJkTmtBZF9iMnZkMVN0RkV4Ti1MTFpmTGJqNGpDbjAxMTNIYzBiU215TFJldnR6cWJvX1gzQVpyeGFhMkRVbjFxLVAwYVNxQzZFMzZweDdTdDFGa3IxSQ?oc=5",
    "fecha": "Mon, 30 Nov 2026 22:01:00 GMT",
    "fuente": "Página|12"
-  },
-  {
-   "titulo": "Alianza LLA-PRO: Karina Milei y Macri profundizan los contactos y mañana se mostrarán juntos en La Rural",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeEk5cGMtdV8yR3pIV3l0di1BT0lyTEpKMy1tVlNrZ05kbWhUbC1wMmpZeE1aV1VROTcwZ0NiVjEtYjVqVnNsRmp5b0E1NUU5a1l5WFgzWG1oVFV5dm1PNHhJcW1GcUlRQktONGc1SWpJZXVjT1hXRnJPSDNYREJmUVhFMEh6WUw3WG5sUmR0REhhX1lNNVA3ZVFWTHpFRXN3ZXk5REhrMllfZW5UMVVPQkJtdmRyU0trUjZSZmdCR3FJcjlzTWpHRUw3S1ZPSXfSAeMBQVVfeXFMTnI0WGpnUkFxalFXX2NzQk5UZElsZFd1cjBoSUxwc1dIbXpjd1l2MmVZUVJIVl9IRnR5Ukh2NVFFdmRRRV9mbi1SaU0xckpETTRId2lmQnMxMEM2d1F0RWFSdmRzZWp1YnVNXzItSW9WYk03UjZlZmZENGNVR2x6cHdEOS1oaGxzRjdzSlpQNEgtN2lBd1FjS0wxSnpkckVLR01TdUpPcV9WRzRnTC1GSHhDRVBNRXJ3Z2x4QWZoYWdNaW5nazJaMnRtNjMtY0JBd2lPY05iS0ZnZkREaThDLWFVcUk?oc=5",
-   "fecha": "Mon, 30 Nov 2026 12:04:12 GMT",
-   "fuente": "TN"
-  },
-  {
-   "titulo": "Granizo, postes caídos y rutas cortadas: las tormentas golpearon al centro y norte del país durante la madrugada",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYjdRQ1pHU2paWE1LNFRiVjQ4dGFnYlVhcjRXQ3RYa3Y0U1JkVlFGdjh3QWh6azBtRDNqSklGVVhPWF9IQW1RSFBzZGlMZ1MxRHMtS3o5azZaeXVVWUVtbTh3NXRFNWh6TU5uUEpTcjNFSmpWdDluTTVwMVZxeWJLanRtbEdXbXZfdTlFbUZsbnl0STMwOE1EY3dkUTdDQUlUSnJ1MWpVbGhILTEySVBtcVBfWS04SUgzbkFHNmNZdUZydEttVUU3OUN6TlVHVUJzWTBxR01zWUExM2phM0RUUDJiZFBmTW5mNDVV0gGGAkFVX3lxTE1SVGpZelZrQlRRSjBmS09fa3lDbEFSQ0YxM3VYWGlmMGJ0UUtTemtQWmZYd0xOUG1raEJKY1BhRW5JMnlZRjJqRHg4ZlpwY3hZZXNfR2NGcF9ONVM5ODZxQUFkTkJFdElqSnI1WWxBMTdNN2dtQWpNZEdzYzBRTExxMFRUQ1JiZU9BVjZTSlB3bGpHWG5LTzRXVHFBRDJOY194bFFPRHRUVkQ4R2VtWnBqQlp1WjlGX0RSR2xEZFdTSzF6ZTQybnhsSzdaZTgzVldWOHVEZjBkRjNpSUtOa1dmSVdsa3FMSkhtUTJyd0hYZ21oMzlzczZEQjVmVHZIc2l1SlV6YUE?oc=5",
-   "fecha": "Tue, 01 Dec 2026 08:04:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "Dramática búsqueda en el río Negro: el descargo del instructor náutico y el pedido de la familia del joven desaparecido",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNalNSZWxoZEsya0lTcFhtalBYTFllSUdjSms2UkxFeEJwMHhQSUtIcHZKSW5MbVJuM0N4cnlybWRyN0RIbWV5RS1yVnJRWC0yU1cwbnNVYmRfaTdZNTdISkNVM194blJhM3RCTEpYT2ctVW5YOTNsRThVUTNiMTJlS3ZpSHVmSVZBY3N2WG9pempjbjBBaVFIZTI5NlFwX0JzNlZ6R2UxMEtUc2IwSEJacFNFc3NvcncwTHQyWEVscWRZTklIQ3JxcjNJX2FkVWp2Q1ByR3lSZ3ZieFV0a2piaGRNNWp4M0Q1YlJFdHpPT1lIcjBHT0xn0gH_AUFVX3lxTE9ncWNFYjVyQzUwRFJkWDBOUWxQZnNhMm04djBISC1FRVl6aW85SFladkRUQmlrMG9GYkhPU05UN2d2djZIVDI1eUh1eU54cElWMFJZcTBFV0xydlZyWFBiOTRhbHluVlV1Qi1pcGRoNDRpYWpCOUs0Ny14UVAzVjd4UnBfQ2Y3eTN0d1UxeXNXUUtraFp1Wm5YQmFzSkhSdGl6NnJ1dDZhVnR2anFTdUt3NzFrZmFGNXg3Y2RUdG1YZU1zb1JOcm9Cek8tTkFaVWxhVDVnajZDMmpHZmhFTDBGSm5nd09Xd1JlanZkZmR3MnVqTkFDQ2Z3YktLMkJrQQ?oc=5",
-   "fecha": "Mon, 30 Nov 2026 21:20:05 GMT",
-   "fuente": "Diario Río Negro"
-  },
-  {
-   "titulo": "Al menos un fallecido en choque frontal sobre Ruta 12, en el ingreso a Aldea María Luisa",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2IwU3c5YUZqTzFqbDZfZWlUVHVuUWVZNm1aREMyV1VPV1BGRDcyYmZDcHJZWVJTTmhSbWxZTlRXdFVqM0JZNzVBMS1xY0IyODVVNXBMRlE0ZUNNYkVoNTN4aGZFYjFkM05URjVhLTZmZ1RwVjlfYS1sbVN4VGZIY0FtczVvMlV3YnFxeHNQTTgtV3hrY21BNTRCYm5VbGxFVFRjS0h1QdIBngFBVV95cUxPNmpVcHM5ZG96Qi02YVNaLUstMnkyMXIxajlvdnhaVUFVZEdMeE4ybEU0Unh0cGxpWjRmMTlVQTdPb1I0MjVGNE9PMUphVTJzcC0wVGt1MW1iN0Q4RXVLVFBZclVZUFhOUlY1MnlYenpHbTMtdkdGRVZFZEk5STQtbnE3V0RkOGJodllyMVVGVG1Cckw1dmMtVTQtVVRvUQ?oc=5",
-   "fecha": "Tue, 01 Dec 2026 10:10:39 GMT",
-   "fuente": "Elonce.com"
   }
  ],
  "finanzas_argy": [
