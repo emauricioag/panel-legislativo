@@ -12,23 +12,23 @@
   },
   {
    "casa": "Bolsa",
-   "compra": 1651.5,
-   "venta": 1653.5
+   "compra": 1650.8,
+   "venta": 1652.3
   },
   {
    "casa": "Contado con liquidación",
-   "compra": 1742.3,
-   "venta": 1742.9
+   "compra": 1740.7,
+   "venta": 1741.2
   },
   {
    "casa": "Mayorista",
-   "compra": 1607,
-   "venta": 1616
+   "compra": 1608,
+   "venta": 1617
   }
  ],
  "riesgo_pais": {
-  "valor": 985,
-  "fecha": "2026-11-30"
+  "valor": 969,
+  "fecha": "2026-12-01"
  },
  "bo_corrientes": {
   "modo": "directo",
@@ -503,11 +503,18 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-02T14:39-03:00",
+ "actualizado": "2026-12-02T15:05-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Argentina mejoró su Índice de Desarrollo Humano gracias al gobierno de Milei",
+    "link": "https://derechadiario.com.ar/economia/argentina-mejoro-indice-desarrollo-humano-gracias-gobierno-milei",
+    "fecha": "Wed, 02 Dec 2026 18:01:29 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "Axel Kicillof recibe más del 2% de cada barril de Vaca Muerta sin producir petróleo",
     "link": "https://derechadiario.com.ar/economia/axel-kicillof-recibe-2-cada-barril-vaca-muerta-sin-producir-petroleo",
@@ -549,12 +556,6 @@
     "link": "https://derechadiario.com.ar/politica/en-vivo-javier-milei-inaugura-segunda-ronda-negocios-rigi-en-san-isidro",
     "fecha": "Wed, 02 Dec 2026 12:10:35 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El Banco Central otorgó a Mercado Pago la licencia para operar como banco digital en Argentina",
-    "link": "https://derechadiario.com.ar/economia/banco-central-otorgo-mercado-pago-licencia-operar-como-banco-digital-en-argentina",
-    "fecha": "Wed, 02 Dec 2026 01:12:21 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -562,7 +563,7 @@
   {
    "titulo": "Javier Milei, EN VIVO: \"Los argentinos cambiaron: nadie va a votar para atrás\", afirmó en la nueva ronda de negocios del RIGI",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3g3NmZCeGtiaUVycjM5M1hJalFheGtPWE9vVERXYWNkQ0p5ekRNY1JsLWhsbUJpX3ZVbXJkQkRsdERoNTdnWUY1eE9qR1AyQnVCbFhjUjZrcGlMdDBiU19Kd0tpampJN1ZoeTVsZkdhaml4TFE4NFNDVVBXQXlwVERHd2k0N0QyeC1oSGNpZzV1X0IxbG9ZUExvQkZ0cHZZVlp5MEpqQ01tYlVOTTMzTkd6aTlrampwX3JadUdlM0Q5UURsUVdkRWdUNS02dw?oc=5",
-   "fecha": "Wed, 02 Dec 2026 17:23:38 GMT",
+   "fecha": "Wed, 02 Dec 2026 17:58:26 GMT",
    "fuente": "Clarin.com"
   },
   {
@@ -572,27 +573,9 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "El Río de la Plata entró en alerta por una crecida excepcional que tendrá su pico esta noche",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSC1GRGZZaWc4SWRsNlZCbGFJRlZHSTdtb05xNXJCQ2EtSVdWa29qUk1kRnN3TnlrOTZveXdzYm5lbUhJazBNUzRXbTNLcHRJVGhnamZXSW1MM0dlVElLSHozcVFRMVpsdjhvcEFZWWk1X2h2aVhucE5USWVJOVdjaGR0WmVmT3dvVlBUTnh3ckRXNEJ4V1doOVJ5WU8zU2FOMVpKSFVuNnBHLTg2SkVwVmlKeF9RWHZmckhBbmc2MmNBeEpSMGZGRVhkWjBwQlVzNHE5MGxsLTZSUQ?oc=5",
-   "fecha": "Wed, 02 Dec 2026 10:59:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Macri presentó un documental para reivindicar su gestión, tuvo a Bullrich a su lado y lo visitó Karina Milei",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY19CVEg0VXdoa2N5aFRqOFZmMkF6cDdTTXJhYXlOelZlR0VwOHl0OXZaajVoVFF6dklxV3BhX09FY19VZ2lNWExVUHNlUDc1dk40bUJncnMzR1FDSWgwQXRkMHdKMGxRUTFfQmhhNTlhQnl1VTZZSGZCaGxyNy1EU3ZlRDRKdy1rYzBzb3pBVmV4NkpJRDlxMGtoV0NJeENwc1ZDSjFQYjNIRElUa21SeXR1NXR4Q1JsZFVpUzJvaG5tT00wWXJxZW9VNUp1TnllTk5hb1B0R3dhUENrZndqN1lrVHQ0REk?oc=5",
-   "fecha": "Wed, 02 Dec 2026 10:27:34 GMT",
-   "fuente": "Perfil"
-  },
-  {
    "titulo": "La fiscalía anticorrupción se presentó en la causa Adorni: pidió ver el expediente y analiza impulsar el caso",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLWtDQm54Z2Z4UllFRVN0Yjc1LUVYR2FpNXlQaFFKRGFfdHZNVllDWkp5UXRqenl2X0p0Nm1NR2xyV2t5eXlMclV2Z0RaS0R2N3FOc1BlY24tazY0X19ONU1IS3kzc3d3Z1pvcTNHMVZ6WU5ZY0N5MmpZYnZqR1IwOF9WeEswZlp1X2Z5TUZtSzlINXJXemh1Y0Y2bmN6RGh6dWVfa0pWUV9ZOF9BSjVtUDU2NmR4aGFfV3VPVVE1RXJUNVcyOHZaNEVYRHFXYzdSNmNmcUFOYXFvNi1xcTRfQUxmako?oc=5",
    "fecha": "Wed, 02 Dec 2026 14:05:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Salta: una causa por lavado de activos que involucra a un exfuncionario de Gustavo Sáenz corre el riesgo de empantanarse",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa3llSXdYUmVnM1IyMFRwbGY1cElnRzAzRFRFSnFqYjRvanAwZmh2OGQ3Vjc4WmF5QmVDb3dZbjJUeGdvVHhtVUF4OUZrUGg2LWttSkZDQ1Z2NzJPc3J5d0VwM3pYaWtUWXk5R3dSZGNTRUtucjEzaDNwc0RIRUkzbXRjejg1cUFOVXBoaFFDb195ckd2aWpJZVJuc1RxaHFDYmlTNjJ3WW44b0w5Z0kydHdNODN5eUY1bGhtdG9FUUF6LTU0OWFDZXVtSmZUczZFbzJreXJvUWxNaFFnXzNB?oc=5",
-   "fecha": "Wed, 02 Dec 2026 14:18:00 GMT",
    "fuente": "La Nación"
   },
   {
@@ -602,10 +585,10 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "De Argentina GNL a Argentina LNG",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wOU92NnNPeS1vcmh6ekFtWTF1MTQxMTRtNEZPMVdWLUo5ckNjSnVWRU5ycVhxVEV1VVgwVVdBLWFZNVRIS2wzNUFVMWF2WUZEWEg1V21ieHdLTWktRW8yWkNsVFpOSEtwYTNCODZOQi1vM2JrSGFDaTVwU3Y?oc=5",
-   "fecha": "Tue, 01 Dec 2026 21:10:39 GMT",
-   "fuente": "Página|12"
+   "titulo": "YPF quiere usar parte del gas del proyecto Argentina LNG para sustituir importaciones",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaGl2RWZaOUdvaE41cGQ5MzdpSGNSVlozVUxsdFRGSkFObHRrclJjVDBjeDR5bkhIcXJxT0FrY0dET1U1Q0h4QzY0Q1hpbnRDdG52c2FROWxMSEpRV1JYNERjdmhJSkJFWXRhbmRJYjZacEF1bEprRFF4b0F4enhWUjcyMWZxTFNCRjNtOGhFcnNwbTJucmVYWDlGemlPLTEtQllwTWMxODBUbzRDTXZpVTVFRkNPUnRyRFNIM3RhbE43eEJmRjllUk1iZVpPVDIyckZGbg?oc=5",
+   "fecha": "Wed, 02 Dec 2026 09:01:37 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "VIDEO. El temporal provocó inundaciones en Salta: General Güemes, una de las zonas más afectadas",
@@ -638,9 +621,15 @@
    "fuente": "La Voz del Interior"
   },
   {
-   "titulo": "PASO, Malvinas y biocombustibles: Menem acordó con sus aliados sesionar en dos semanas y desoyó las exigencias de Caputo",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTm56VnROdjRSc1pvQUMxallCazB1T1NBbUExcWp4dlNrWHV6Szh4bk1mb2ExZEdoRk1nMVJwVTB3ZGR3VWpIOG56TU9aSnZfN1FLSkJfRlRDUms4VlVOVFV3RXZzM0dCNDlqQUEwMkVjQmVUT3laNEtsajFGQk9HclJrZjlZek9manNkd0dDaHpLTVpCVHo4WmJnOFh4WjZZc01aWEFlWUdPR3M3S0RnQ1h2WVpEc2NkSHd3ZHg5bWhJeUdWM25Za0k5ckZNV0Y4OExqWVk0YkNHMEg2Z0Y2aA?oc=5",
-   "fecha": "Tue, 01 Dec 2026 22:29:00 GMT",
+   "titulo": "El Río de la Plata entró en alerta por una crecida excepcional que tendrá su pico esta noche",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSC1GRGZZaWc4SWRsNlZCbGFJRlZHSTdtb05xNXJCQ2EtSVdWa29qUk1kRnN3TnlrOTZveXdzYm5lbUhJazBNUzRXbTNLcHRJVGhnamZXSW1MM0dlVElLSHozcVFRMVpsdjhvcEFZWWk1X2h2aVhucE5USWVJOVdjaGR0WmVmT3dvVlBUTnh3ckRXNEJ4V1doOVJ5WU8zU2FOMVpKSFVuNnBHLTg2SkVwVmlKeF9RWHZmckhBbmc2MmNBeEpSMGZGRVhkWjBwQlVzNHE5MGxsLTZSUQ?oc=5",
+   "fecha": "Wed, 02 Dec 2026 10:59:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Salta: una causa por lavado de activos que involucra a un exfuncionario de Gustavo Sáenz corre el riesgo de empantanarse",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa3llSXdYUmVnM1IyMFRwbGY1cElnRzAzRFRFSnFqYjRvanAwZmh2OGQ3Vjc4WmF5QmVDb3dZbjJUeGdvVHhtVUF4OUZrUGg2LWttSkZDQ1Z2NzJPc3J5d0VwM3pYaWtUWXk5R3dSZGNTRUtucjEzaDNwc0RIRUkzbXRjejg1cUFOVXBoaFFDb195ckd2aWpJZVJuc1RxaHFDYmlTNjJ3WW44b0w5Z0kydHdNODN5eUY1bGhtdG9FUUF6LTU0OWFDZXVtSmZUczZFbzJreXJvUWxNaFFnXzNB?oc=5",
+   "fecha": "Wed, 02 Dec 2026 14:18:00 GMT",
    "fuente": "La Nación"
   },
   {
@@ -650,10 +639,22 @@
    "fuente": "Lmneuquen.com"
   },
   {
-   "titulo": "El Gobierno acordó con el BID financiamiento por US$ 6.000 millones para el 2027",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaDBLa2JLUlY1ZVk1LU81ZEdiVE1GTU9xd29NSzJlanFhdDB3dzE2dmp0WVJiMElaUHdoRTQ2Wi05clBqRVd4bWRJemh4em9OZTVYaHcyUjU2eFFGYVhwYWIwWmlBQjU0WnE0Rl9NZ1ZwWXJJb2ZKck16VjItbTVVNWFZb2l4Q2p2NWo3em1henpDUnlpbFdWYUNMb3ZhbUxLM1VtY0tVQQ?oc=5",
-   "fecha": "Tue, 01 Dec 2026 20:38:57 GMT",
+   "titulo": "El presidente del BID pidió \"paciencia\", aunque advirtió: “La estabilidad es importante para el crecimiento, pero no suficiente”",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNazZsSXd2ZzlsU0p5WmYwdzk1WEFRYmU3Wkc5MUdCcUlEWFdnV0tscnNEaE15WGV6LTBPUV9XUVZFWWtSZUY4X1lpSzhSRkNlZFlPdFFnNXhyNW9ldnNZRm1HZWxFbjQzODE0djFLZk1GS1cxYXlfSGZKd0szZkEtWEdqOUJjMmdESmhZOFNvdmlibzZuZGpCMGYzYW9VWjZrbWZsSlVRSGtDTExwOFp3MjhRc0ZqRVA0d3hMMWtBb0Z3THdSWlN5YWYxNTgyMDZMbmxLcjZFaXE?oc=5",
+   "fecha": "Wed, 02 Dec 2026 12:44:16 GMT",
    "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "PASO, Malvinas y biocombustibles: Menem acordó con sus aliados sesionar en dos semanas y desoyó las exigencias de Caputo",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTm56VnROdjRSc1pvQUMxallCazB1T1NBbUExcWp4dlNrWHV6Szh4bk1mb2ExZEdoRk1nMVJwVTB3ZGR3VWpIOG56TU9aSnZfN1FLSkJfRlRDUms4VlVOVFV3RXZzM0dCNDlqQUEwMkVjQmVUT3laNEtsajFGQk9HclJrZjlZek9manNkd0dDaHpLTVpCVHo4WmJnOFh4WjZZc01aWEFlWUdPR3M3S0RnQ1h2WVpEc2NkSHd3ZHg5bWhJeUdWM25Za0k5ckZNV0Y4OExqWVk0YkNHMEg2Z0Y2aA?oc=5",
+   "fecha": "Tue, 01 Dec 2026 22:29:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Causa Di Santo: “Miguel Ángel Gómez era el monstruo que me mató a los 20 años”",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM0x2cWxQbnF2dlp2al9SZmZRTWFWdjhlajhEZ0c3MXpFWjAtWlJ0aXpGbXFSc2JMa2RaeGloSU5hVnM1SkdJYzR2WC10bkNEN3pYaFpwMlp3OVdFNTVzQ1VObmZkNTNHd29yVXlhd2llYmx3bmhTU0RKdzBwd1Z2NWFCak1tWUQ2Y2wyWEg2RXRwUXRGSEUtSjdPUkZ4S25EdVJXdWhJb0lTaEtpNnoxSUVIQ2ZmUQ?oc=5",
+   "fecha": "Wed, 02 Dec 2026 12:45:22 GMT",
+   "fuente": "Página|12"
   }
  ],
  "finanzas_argy": [
