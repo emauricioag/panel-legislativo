@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-01T12:27-03:00",
+ "actualizado": "2026-12-02T01:00-03:00",
  "desde": "2025-12-10",
- "sesiones": 21,
- "ultima_sesion": "2026-10-28",
+ "sesiones": 22,
+ "ultima_sesion": "2026-11-18",
  "expedientes": 986,
  "diputados": {
   "Améndola|Ana Gabriela": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-06-03",
@@ -49,7 +49,7 @@
    ]
   },
   "Almirón|Ana Claudia": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-09-23",
@@ -92,7 +92,7 @@
    ]
   },
   "Aparicio|María Sara": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-06-03",
@@ -135,7 +135,7 @@
    ]
   },
   "Ast|Norberto": {
-   "presentes": 21,
+   "presentes": 22,
    "ausencias": 0,
    "ultimas_ausencias": [],
    "presentados": 8,
@@ -175,7 +175,7 @@
    ]
   },
   "Benítez|Edgar V.": {
-   "presentes": 18,
+   "presentes": 19,
    "ausencias": 3,
    "ultimas_ausencias": [
     "2026-04-08",
@@ -219,7 +219,7 @@
    ]
   },
   "Benítez|Hugo Daniel": {
-   "presentes": 10,
+   "presentes": 11,
    "ausencias": 11,
    "ultimas_ausencias": [
     "2026-09-23",
@@ -262,7 +262,7 @@
    ]
   },
   "Brambilla|Sofía": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-04-29",
@@ -305,7 +305,7 @@
    ]
   },
   "Branz|Mario Jacinto": {
-   "presentes": 20,
+   "presentes": 21,
    "ausencias": 1,
    "ultimas_ausencias": [
     "2026-07-08"
@@ -347,7 +347,7 @@
    ]
   },
   "Calvano|Hugo Ricardo": {
-   "presentes": 17,
+   "presentes": 18,
    "ausencias": 4,
    "ultimas_ausencias": [
     "2026-08-05",
@@ -391,7 +391,7 @@
    ]
   },
   "Canteros|Gustavo J. A.": {
-   "presentes": 14,
+   "presentes": 15,
    "ausencias": 7,
    "ultimas_ausencias": [
     "2026-05-27",
@@ -435,7 +435,7 @@
    ]
   },
   "Cassani|Pedro Gerardo": {
-   "presentes": 15,
+   "presentes": 16,
    "ausencias": 6,
    "ultimas_ausencias": [
     "2026-06-17",
@@ -479,7 +479,7 @@
    ]
   },
   "Fernández Recalde|Emiliano": {
-   "presentes": 20,
+   "presentes": 21,
    "ausencias": 1,
    "ultimas_ausencias": [
     "2026-09-23"
@@ -521,7 +521,7 @@
    ]
   },
   "Gauna|Ana María Marlene": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-03-11",
@@ -564,7 +564,7 @@
    ]
   },
   "Giotta|Andrea María": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-04-29",
@@ -607,7 +607,7 @@
    ]
   },
   "Gortari|María Cecilia": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-04-29",
@@ -650,7 +650,7 @@
    ]
   },
   "Hardoy|Eduardo Daniel": {
-   "presentes": 20,
+   "presentes": 21,
    "ausencias": 1,
    "ultimas_ausencias": [
     "2026-08-05"
@@ -692,7 +692,7 @@
    ]
   },
   "Lazaroff|Lorena": {
-   "presentes": 17,
+   "presentes": 18,
    "ausencias": 4,
    "ultimas_ausencias": [
     "2026-04-29",
@@ -736,7 +736,7 @@
    ]
   },
   "Leconte|Ricardo Guillermo": {
-   "presentes": 21,
+   "presentes": 22,
    "ausencias": 0,
    "ultimas_ausencias": [],
    "presentados": 25,
@@ -776,7 +776,7 @@
    ]
   },
   "Lezcano|César Daniel": {
-   "presentes": 20,
+   "presentes": 21,
    "ausencias": 1,
    "ultimas_ausencias": [
     "2026-09-23"
@@ -818,7 +818,7 @@
    ]
   },
   "Méndez Vernengo|Jesús Raúl": {
-   "presentes": 17,
+   "presentes": 18,
    "ausencias": 4,
    "ultimas_ausencias": [
     "2026-04-29",
@@ -862,7 +862,7 @@
    ]
   },
   "Nazer|Eliana Graciela": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-05-13",
@@ -905,7 +905,7 @@
    ]
   },
   "Ojeda|Juan de la Cruz": {
-   "presentes": 20,
+   "presentes": 21,
    "ausencias": 1,
    "ultimas_ausencias": [
     "2026-09-23"
@@ -947,7 +947,7 @@
    ]
   },
   "Pavón|Valeria Luciana": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-04-08",
@@ -990,7 +990,7 @@
    ]
   },
   "Pereyra|Lucía Elizabeth": {
-   "presentes": 16,
+   "presentes": 17,
    "ausencias": 1,
    "ultimas_ausencias": [
     "2026-05-06"
@@ -1032,7 +1032,7 @@
    ]
   },
   "Romero|Jessica Natalia": {
-   "presentes": 20,
+   "presentes": 21,
    "ausencias": 1,
    "ultimas_ausencias": [
     "2026-09-16"
@@ -1074,7 +1074,7 @@
    ]
   },
   "Rotela Cañete|Albana Virginia": {
-   "presentes": 19,
+   "presentes": 20,
    "ausencias": 2,
    "ultimas_ausencias": [
     "2026-04-29",
@@ -1117,7 +1117,7 @@
    ]
   },
   "Tassano|Eduardo Adolfo": {
-   "presentes": 21,
+   "presentes": 22,
    "ausencias": 0,
    "ultimas_ausencias": [],
    "presentados": 7,
@@ -1156,7 +1156,7 @@
    ]
   },
   "Vallejos|Víctor Hugo": {
-   "presentes": 16,
+   "presentes": 17,
    "ausencias": 5,
    "ultimas_ausencias": [
     "2026-08-05",
@@ -1187,7 +1187,7 @@
    ]
   },
   "Vassel|José Lisandro": {
-   "presentes": 15,
+   "presentes": 16,
    "ausencias": 6,
    "ultimas_ausencias": [
     "2026-07-08",
@@ -1231,7 +1231,7 @@
    ]
   },
   "Vidal Domínguez|Adriana Cleofe": {
-   "presentes": 13,
+   "presentes": 14,
    "ausencias": 8,
    "ultimas_ausencias": [
     "2026-07-08",
