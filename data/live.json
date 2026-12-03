@@ -503,9 +503,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-02T23:58-03:00",
+ "actualizado": "2026-12-03T00:54-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -560,9 +561,33 @@
  },
  "nacionales": [
   {
+   "titulo": "Jorge Macri incluyó en el Presupuesto pedidos de LLA y dio otra muestra de unidad pensando en 2027",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYWFiYV9CV1hhRDlXNHJIVFpRVFhzZktmV0F0QU9LbmNUaV94aFJlY2lRd2hQOXVFSEhNT1BIblFBVHY3MURlX18xUEtBbmU2UXU3VVc0TVpkYUozOFRsdjJvclJHT3RXNzllZUFWWFdZanJsb0NvMnJ4SWRFN2J6VUQ3dXo5Z2JOS2RZdk90ZFJyZzJybmJ4Mk1HVlpvd0VtR2hRVGhuQ0dZdmRaSFFaOExVMnhkXzRpRk9jaExRNEs0TFNOazZTcDVJZS1ma29MVmJ4R05BbFUzcHfSAfYBQVVfeXFMT1VpcExWVzdCbDlaNkZjSXd1Q1BzZkZ2NVZLTnBqNWVNdjMtNVpZVnh1aEVOVEp3eUtYYUZacVE4cWZUWE1ZX1Ywa3BzWmxuckozZ1dQMXJSSV9wZkFDU2xFWDVISlNrUkl4a0NIVzJPTEdOOTkwT0V2UWExd1V5SlM3MGFWMHlKMHpuUllkNldsZDFCY3AtQlNPSF9mVjRILVhyUXVZSmZHQ2lTUFhHUGxTVGNodUZlTzF1MTNvRHlRYWcyTlpPSDczTU4ydGh1bkFXRExvTTdjQjA5TzE0ZUtqOFFVQ0pmWEtjOE1wZ1pVSlV4SmpR?oc=5",
+   "fecha": "Wed, 02 Dec 2026 23:00:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "La Cámpora presiona a Magario para que apruebe la ley contra las apuestas online",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVh4UzA5bXR6ck42ZUpNbUVpN0lBVjhjUGZoSHphRzhKSWVKeHlkeGJUUTlzZVl1cVdYVzlsdXlmSFFMZ2dteEg3LVpSVzRtc1RFUDhyUmNNR1A2TTVMTHAyLVJMY3VtTk04OFcyRHNtS1BwNDV2WlFHM3R0VzdUc0hkMWZFRmo2OU9mWXBxN2VWRi1YVC1ZckhoaHo5YXV6Z2Y1YWp4aEhxM2NDempCREhuOFBtcEhvOVpLVUVsaThsUdIBwwFBVV95cUxQaXZlbVpVMGdXVEhOdVpaOHBIU0dnemlmSll0blN6NnhHSmJRS0VHYWdZbk1sT1RxNEtCc3BlcXZtRTFlTi1aZmxtZUg4b1ozcjlHbGcxSmp6bTRhRTk4UVFNTk1KLWZ0U2hHS0ZheERXV2N5VjB4czlpVnVEMlIxRHg5VEZ0a2FkTGhRMkR3eEJtRE13Yzg1LU1RZ0JnSWRGZzhoNTZjYWNaU0RNTEZIWFc2WmFhOWxVR2Z1TkJwN3cybU0?oc=5",
+   "fecha": "Wed, 02 Dec 2026 22:02:18 GMT",
+   "fuente": "La Política Online"
+  },
+  {
+   "titulo": "Juicio por YPF: la Argentina pidió a la Corte Suprema de EE.UU. que rechace el pedido de los demandantes",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaWZhUlZNTk11bUJ1UXFMZFlJUGJGbnNLUjZiaDBCdnNSc2tXQnFuUzljS19QZXdMazJXb1NMWHExSGVWRWRnNE9ocGdfMHh1SzFXZ3NDX1F4UVJsbnltcFl4RlZiU2lUcnNPZ1poNkJSd0dreGI2ZHp5MFpmc1dxT1RFSHFQazZoQU96WDl4M1ZFaTY4dzhzUE1jTzBsTHZXMmw0Z0hjVDBWbXVKdGhCTklvMXUzNVNKZlQ5MXhXZmNCVnZUbENENHRTY1ZNRDNXaGp0a1FB?oc=5",
+   "fecha": "Wed, 02 Dec 2026 21:30:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "El Gobierno dictaminó la reforma política y buscará aprobar la suspensión de las PASO en dos semanas",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONzVwODQzaElSUDdYSjUzMUFVdDRRQ3BDSUtCWU1FdF9mWUZhblk3WEw2djlCandNTGF2Q0xlOG5weTA3Snh3bjkzTnJJM3BqUWk0NDBiZDZURG9vVWlsWXhDQ1F3Wlk5dUQ5MW1SUlI5UUw4RmUtLUpxMzhZV291SmF0OW1VWXA1MzRuWjlIRGlSc3V4a3BXU0RaRm1PSlhrdFdYMVd4TWpwQ2RlUzJiOG82OU9rN2w1bDNHRHRGZllMdk1vM0pQNjhfM2RtQ2MxX0RPbnNUSQ?oc=5",
+   "fecha": "Wed, 02 Dec 2026 22:25:57 GMT",
+   "fuente": "Página|12"
+  },
+  {
    "titulo": "Javier Milei, EN VIVO: los elogios del Presidente a su hermana Karina y al canciller Pablo Quirno en un evento de minería",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3g3NmZCeGtiaUVycjM5M1hJalFheGtPWE9vVERXYWNkQ0p5ekRNY1JsLWhsbUJpX3ZVbXJkQkRsdERoNTdnWUY1eE9qR1AyQnVCbFhjUjZrcGlMdDBiU19Kd0tpampJN1ZoeTVsZkdhaml4TFE4NFNDVVBXQXlwVERHd2k0N0QyeC1oSGNpZzV1X0IxbG9ZUExvQkZ0cHZZVlp5MEpqQ01tYlVOTTMzTkd6aTlrampwX3JadUdlM0Q5UURsUVdkRWdUNS02dw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 02:40:16 GMT",
+   "fecha": "Thu, 03 Dec 2026 02:51:23 GMT",
    "fuente": "Clarin.com"
   },
   {
@@ -572,40 +597,16 @@
    "fuente": "Diario El Día de La Plata"
   },
   {
-   "titulo": "El Gobierno dictaminó la reforma política y buscará aprobar la suspensión de las PASO en dos semanas – Página|12",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONzVwODQzaElSUDdYSjUzMUFVdDRRQ3BDSUtCWU1FdF9mWUZhblk3WEw2djlCandNTGF2Q0xlOG5weTA3Snh3bjkzTnJJM3BqUWk0NDBiZDZURG9vVWlsWXhDQ1F3Wlk5dUQ5MW1SUlI5UUw4RmUtLUpxMzhZV291SmF0OW1VWXA1MzRuWjlIRGlSc3V4a3BXU0RaRm1PSlhrdFdYMVd4TWpwQ2RlUzJiOG82OU9rN2w1bDNHRHRGZllMdk1vM0pQNjhfM2RtQ2MxX0RPbnNUSQ?oc=5",
-   "fecha": "Wed, 02 Dec 2026 22:25:57 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "Juicio por YPF: la Argentina pidió a la Corte Suprema de EE.UU. que rechace el pedido de los demandantes",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaWZhUlZNTk11bUJ1UXFMZFlJUGJGbnNLUjZiaDBCdnNSc2tXQnFuUzljS19QZXdMazJXb1NMWHExSGVWRWRnNE9ocGdfMHh1SzFXZ3NDX1F4UVJsbnltcFl4RlZiU2lUcnNPZ1poNkJSd0dreGI2ZHp5MFpmc1dxT1RFSHFQazZoQU96WDl4M1ZFaTY4dzhzUE1jTzBsTHZXMmw0Z0hjVDBWbXVKdGhCTklvMXUzNVNKZlQ5MXhXZmNCVnZUbENENHRTY1ZNRDNXaGp0a1FB?oc=5",
-   "fecha": "Wed, 02 Dec 2026 21:30:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Qué dijo el casero de las quintas de Pilar sobre la compra de un auto a una firma vinculada a Toviggino y sus facturas a la AFA",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWWpJbmdDZmNWWHBwbm1SQ0RFeUpsMUVJNkZETzVKOUFRcmpnemI3ZkZKa1RDcnpBdXN4Y0V3ZUVfeW5uejhmSEk4TlNIcmpSQ3pjeEtRNVdab0owUDBKdnBRNXlBVVJTYS04QTV0Vi1BSWJkT2I4bzN0OUdwS3l1aG1qMjdIcnRyVTdkc1cxdDdpNkRTSFVtcTR0TU44SXp4c21ETVp0Zld0MlhyYzBwby1EVmpqeHdmbTBNRFpUeU5uOUxlRGRtR3dKNnlLYThoTTdmQUdvd1dLRGpsUENtUXY2UEFfb1lFSG1xNExRdkFCREhtUWRGOGZ4Q0NUdEVEempjd9IBnwJBVV95cUxORGhhSExlNjJ6Q1lSal9GbF9pNGwtbkFJWmpLRDkteW9la0NfNUNuQnJFQVlvQmJIY3MwdE5FRkRRLUU3c3dJRWF3V04ybFlMeUJEOTkzOEZTUFI2eUkyZlpxZ1RTd1NjNXRQWkRiSWFUX1oyVGg0Tlp0R1JjOWhweXN5Tk1Hemt1Slo5Qmg1WDVZOEFIMnVFR0tsNkU4dThWTzdWTUhiTXFLV3lsNEVaSzNrLThmeU5Lc21IZzdadG1MTlpSMUFFLUdvTkN6SzNaVGJRdElPRVZrWGRNOVJwdEs3WUxRWEVhRGpxbWY0MXlMdnF4STdKTUNaTHQtbHZXU2daQk04Mm5pRzFKZ3hrZkhabjNpWWVkZXlBVS1OZw?oc=5",
-   "fecha": "Wed, 02 Dec 2026 13:11:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "“No voy a defaultear”: la fuerte señal de Milei ante los empresarios para contener la suba del riesgo país",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQjF5WkZBMnkwNGZBNDcya0pnU0ppV3JaeEVFaHFsTnBLS2NXOWlvODBiNXNEV0xVV2RISGE4cElFcldfMW9LeFlzc1M5SnowRXJhekZWZTZnaWVXU0dNdXBLdXZIazNDMjB2bXdyV19hb1dXdWxOX0k0eUN4OEhMM0djVDYxd2NGUTQxWWhmYWhvOXZYbmJQSHhObHdKNVVGd3ppUnYyZW5HR2haeU45OFNJdEVseDRCanUwYkdGcTFVZ0JPSV91ZDgwVVFXZFNiY1RlN1pfVWhpTEt3MFpwUS13ZV9aQ3dZbHJ0cFJuNFg5clVVZXpoQw?oc=5",
-   "fecha": "Wed, 02 Dec 2026 21:51:35 GMT",
-   "fuente": "Perfil"
-  },
-  {
    "titulo": "VIDEOS. Fuertes lluvias azotaron a Salta Capital y localidades del Valle de Lerma",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeGZTWXBtWXQxZTl5S0R3T1dxaWxMczN0WkVIblZ2ZXA2cWp3NElMWG9vR1N4NEFLeGJSVWNHVlFXQUhMZzJvM0dpdHN1emJzclYzMXVRVDZVeUFsSWY0SmNKYzVHeUhyckxiajczVFU5bmNLZ1hNNUlkNG92NG5vRkFzTEpFWVhIX0FuVDBtZGNCSjREXzNmNnN5WUZsb0ttM2wzV1NGMmVQWHhFckk2c3RkRDdQVU5JM3VFLVBwY9IBxAFBVV95cUxPVUtuQlJSOXhoUXM1MjJadHV2c1RiMF8wOUhqa2pURnAta3FyNkNaV0d0N2ZJVENCSVdfdnI2c1gzN2MyM0wtNUZ3QnRMRjNkUjZPVFVLeXVsZTM0bzVkT2h3SThsbjZMWmpCT2ExczY0TTdrdmlWMFFvNWxKdDBOUi01cV9pb0tWOFdmcTBtMzRSaUI3SXF2NlAzTHZBZnkyZkozYU9uMDhWQjJob09GZFI1Q05NNFE1MVVsZy1CRHAyZkxv?oc=5",
    "fecha": "Wed, 02 Dec 2026 10:48:00 GMT",
    "fuente": "El Tribuno"
   },
   {
-   "titulo": "Quini 6: estos son los números favorecidos",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYmZwRGRDZGFRSnlRc3E0Y2t6UGNkUEVCZGJXZkFGWTZBRXE3X0FhMDk5QXBvRUM4SEtCQVpKNHNjMFhFUXJUbXZUSzN4WElZOU9Xc012dERRSV9lSG5yRnA1clhSMTBrZzdUZ1RLVENHaEdHSEFHMk02aDE0U1pHdVI2VTAyYkw4Q3hXODd5RGVkZUhiejlWb3BwTjJzNEktLV9Ed2NONWhNaVh3b3c2aTctZjZrZG1GeWQ5UjQ1bmRCcGZiVGxCWVRmaV9IckJwMlpraERaMG82ci1nU2VB?oc=5",
-   "fecha": "Thu, 03 Dec 2026 00:05:47 GMT",
-   "fuente": "El Litoral"
+   "titulo": "El calor dará una tregua: alerta por fuertes vientos en 12 departamentos entrerrianos",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09IMW9aM0thS3M1OVJadEkzWDVrNFJRRHJ3blM5RWlORzJmOWNQM3p2Q2tWZ0ZCczlXYkpoYjBleVFwdTZ5cVplUF9ldFlnbVRKbDhjbVFqZXEzOS1DTTFfa05QNWRxT1R5Nm53cFAtVkF3MXRfYXA2NzA1a3dlTUJ0aHZ3WVkyTzhYRkFROEdCV2FUeHg5R1J0Nm9YaWNqMGo40gGcAUFVX3lxTE9fbVFTYVk1Sk5sd3E4dnJ6dEt2bE1xM2J5TzJvc0FCVEZWSmM3dVQ2Mm5NOHljMVEwdThBRGJJd2s5Qnc4YklNYkpFLTlFbTNFY0toeUttdkV5b2hSanlDX1NoWXhpMHdhVDh5Si1IMkRkUzhEZEM5Q3pvbloxaUhnZVI5eGxlQ3RlZWlONWRhZlB2TGpuMjZULVRpMw?oc=5",
+   "fecha": "Wed, 02 Dec 2026 09:09:14 GMT",
+   "fuente": "Elonce.com"
   },
   {
    "titulo": "Crecida del Río de la Plata: rige un alerta en Tigre y San Fernando por picos que podrían superar los 3,5 metros en la madrugada",
@@ -614,10 +615,16 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Detuvieron a la “maestra hot” por extorsión y estafas: la acusan de cobrar por un encuentro sexual que nunca ocurrió",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWWIyOHJkcmNBWHhaaERZb20yRzBZakd4M3VXV0pKSmo2RnZhYVpjQllnQ1drbVpqYlY2NlBBa0Jia0xIcjdSbHBxTzEtdkhMcFVUZUZWdXFla3JsMTZVbms3X1VYWmxpX3poekUxNDRCWnFxVWFrYWQ0amtUeFVSaXJHa1lzaFYtb3RDeG84WWRvMHRDbXZvZVNObGxlRk9mWmkwUFVVUi1yVE9obGpPR1p3S3dHRDlvZnJLV2hmTmw0NjAxSjdMV1d4QU5RM3I4Y2FMSHRxbEgzRkV3d1E1TnliRVl5LUN6OXFkNXFWYnpoZjRpa3lFQmw0VF9KQdIBmAJBVV95cUxOQklISTRwNXJ6bVk5VThRRGFBUldHc3BhU0xxN29vLVBFaGw1aHpoay02M29XaU81ZVFtRUpLTHh1M0JRZTZrVjBKSzJBalZVRXI4OE1KeWtfVkVHMEVhdzI4SGlsSWFPYU9hemU5OUVEZTlfbFNoeUw4OGJxMFIybXhHOVItckNTZXlwZ3hUZnU5STJmeDdVZDU1Y0FsempSMHlmaEQ1MThaYVhTOWJwcVVpdF9ESEdUYnNpOUNPOHFKMjZZejN5MEZnR3VZV0RZOUg1NjVHZFh3VWR5WUwyT2J5NUdOQVpTX2ljWWxFMXRSRkl4QVlCMVZuRkpGNFd5eVBWSHBFaDduZ3NtQ2lSUlZmdXMxeXVj?oc=5",
-   "fecha": "Wed, 02 Dec 2026 21:00:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Quini 6: estos son los números favorecidos",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYmZwRGRDZGFRSnlRc3E0Y2t6UGNkUEVCZGJXZkFGWTZBRXE3X0FhMDk5QXBvRUM4SEtCQVpKNHNjMFhFUXJUbXZUSzN4WElZOU9Xc012dERRSV9lSG5yRnA1clhSMTBrZzdUZ1RLVENHaEdHSEFHMk02aDE0U1pHdVI2VTAyYkw4Q3hXODd5RGVkZUhiejlWb3BwTjJzNEktLV9Ed2NONWhNaVh3b3c2aTctZjZrZG1GeWQ5UjQ1bmRCcGZiVGxCWVRmaV9IckJwMlpraERaMG82ci1nU2VB?oc=5",
+   "fecha": "Thu, 03 Dec 2026 00:05:47 GMT",
+   "fuente": "El Litoral"
+  },
+  {
+   "titulo": "“No voy a defaultear”: la fuerte señal de Milei ante los empresarios para contener la suba del riesgo país",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQjF5WkZBMnkwNGZBNDcya0pnU0ppV3JaeEVFaHFsTnBLS2NXOWlvODBiNXNEV0xVV2RISGE4cElFcldfMW9LeFlzc1M5SnowRXJhekZWZTZnaWVXU0dNdXBLdXZIazNDMjB2bXdyV19hb1dXdWxOX0k0eUN4OEhMM0djVDYxd2NGUTQxWWhmYWhvOXZYbmJQSHhObHdKNVVGd3ppUnYyZW5HR2haeU45OFNJdEVseDRCanUwYkdGcTFVZ0JPSV91ZDgwVVFXZFNiY1RlN1pfVWhpTEt3MFpwUS13ZV9aQ3dZbHJ0cFJuNFg5clVVZXpoQw?oc=5",
+   "fecha": "Wed, 02 Dec 2026 21:51:35 GMT",
+   "fuente": "Perfil"
   },
   {
    "titulo": "Contra viento y marea: con fondos provinciales, se inauguró el edificio del campus de la Universidad Nacional de Río Negro en Bariloche",
@@ -632,10 +639,10 @@
    "fuente": "ADNSUR"
   },
   {
-   "titulo": "Cómo fueron los Martín Fierro a la salud",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1V5WEY4dmxCLWhVam1ZbVhGbF9CeHJWbWd6NmMtdTEtSnhfRGdKbFMtZ1dIWkZmM09oOVdrQTVsUlhhN2NYVmY3WG1nSFJ1RjBNV2ppMlVBUDBuTEFPNi1WNE9ld0Y1UGlIZlBmWG03MXVaZElsbmpOMEpNdmZuR042NUFMalE?oc=5",
-   "fecha": "Wed, 02 Dec 2026 18:47:44 GMT",
-   "fuente": "Página|12"
+   "titulo": "Qué dijo el casero de las quintas de Pilar sobre la compra de un auto a una firma vinculada a Toviggino y sus facturas a la AFA",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWWpJbmdDZmNWWHBwbm1SQ0RFeUpsMUVJNkZETzVKOUFRcmpnemI3ZkZKa1RDcnpBdXN4Y0V3ZUVfeW5uejhmSEk4TlNIcmpSQ3pjeEtRNVdab0owUDBKdnBRNXlBVVJTYS04QTV0Vi1BSWJkT2I4bzN0OUdwS3l1aG1qMjdIcnRyVTdkc1cxdDdpNkRTSFVtcTR0TU44SXp4c21ETVp0Zld0MlhyYzBwby1EVmpqeHdmbTBNRFpUeU5uOUxlRGRtR3dKNnlLYThoTTdmQUdvd1dLRGpsUENtUXY2UEFfb1lFSG1xNExRdkFCREhtUWRGOGZ4Q0NUdEVEempjd9IBnwJBVV95cUxORGhhSExlNjJ6Q1lSal9GbF9pNGwtbkFJWmpLRDkteW9la0NfNUNuQnJFQVlvQmJIY3MwdE5FRkRRLUU3c3dJRWF3V04ybFlMeUJEOTkzOEZTUFI2eUkyZlpxZ1RTd1NjNXRQWkRiSWFUX1oyVGg0Tlp0R1JjOWhweXN5Tk1Hemt1Slo5Qmg1WDVZOEFIMnVFR0tsNkU4dThWTzdWTUhiTXFLV3lsNEVaSzNrLThmeU5Lc21IZzdadG1MTlpSMUFFLUdvTkN6SzNaVGJRdElPRVZrWGRNOVJwdEs3WUxRWEVhRGpxbWY0MXlMdnF4STdKTUNaTHQtbHZXU2daQk04Mm5pRzFKZ3hrZkhabjNpWWVkZXlBVS1OZw?oc=5",
+   "fecha": "Wed, 02 Dec 2026 13:11:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Detuvieron a dos adolescentes por instigación al suicidio de la joven de 16 años Denisse Agüero en Chaco",
@@ -644,16 +651,10 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "YPF quiere usar parte del gas del proyecto Argentina LNG para sustituir importaciones",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaGl2RWZaOUdvaE41cGQ5MzdpSGNSVlozVUxsdFRGSkFObHRrclJjVDBjeDR5bkhIcXJxT0FrY0dET1U1Q0h4QzY0Q1hpbnRDdG52c2FROWxMSEpRV1JYNERjdmhJSkJFWXRhbmRJYjZacEF1bEprRFF4b0F4enhWUjcyMWZxTFNCRjNtOGhFcnNwbTJucmVYWDlGemlPLTEtQllwTWMxODBUbzRDTXZpVTVFRkNPUnRyRFNIM3RhbE43eEJmRjllUk1iZVpPVDIyckZGbg?oc=5",
-   "fecha": "Wed, 02 Dec 2026 09:01:37 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Las imágenes del momento en que la policía se tiroteó y mató al piloto de carreras Ramiro De Bonis",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1NiLU9VSmZqSFY3TkhZN21WTVk0bW5DajJvUnRwRmotbWNseVRhNXhoV05Sa2ZONHAwMHp5ejAtdVBaTDhtOEhqTTI1VWF5NFZMa2ZvVTF5YWdWM0dZeG8zTnZXVDkwTWxqS3pzQUFKV3NHUUxPNDQtTGZUdExZbVk3Y2ZJek5qM0hkdlJtbnp3di1tRzd1LUVQZEE4UWNBYjZRaU1jRkdpM1BZUWUzaFlaSk1KSWJQSGlzMWE5U3MyWWY1RXdvcEpCX1dkc3R5WjdLcXNQSkNIQW1oUlE3OXlvOA?oc=5",
-   "fecha": "Thu, 03 Dec 2026 01:22:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Cómo fueron los Martín Fierro a la salud",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1V5WEY4dmxCLWhVam1ZbVhGbF9CeHJWbWd6NmMtdTEtSnhfRGdKbFMtZ1dIWkZmM09oOVdrQTVsUlhhN2NYVmY3WG1nSFJ1RjBNV2ppMlVBUDBuTEFPNi1WNE9ld0Y1UGlIZlBmWG03MXVaZElsbmpOMEpNdmZuR042NUFMalE?oc=5",
+   "fecha": "Wed, 02 Dec 2026 18:47:44 GMT",
+   "fuente": "Página|12"
   }
  ],
  "finanzas_argy": [
