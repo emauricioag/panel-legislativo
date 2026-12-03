@@ -2,8 +2,8 @@
  "dolar": [
   {
    "casa": "Oficial",
-   "compra": 1590,
-   "venta": 1640
+   "compra": 1595,
+   "venta": 1645
   },
   {
    "casa": "Blue",
@@ -12,13 +12,13 @@
   },
   {
    "casa": "Bolsa",
-   "compra": 1656.4,
-   "venta": 1656.4
+   "compra": 1657.5,
+   "venta": 1660.8
   },
   {
    "casa": "Contado con liquidación",
-   "compra": 1746.4,
-   "venta": 1746.4
+   "compra": 1750.7,
+   "venta": 1751
   },
   {
    "casa": "Mayorista",
@@ -503,9 +503,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-03T11:54-03:00",
+ "actualizado": "2026-12-03T12:20-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -572,10 +573,10 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Milei habló ante empresarios de la minería y destacó el impacto de su gestión en las provincias: “Es el gobierno que más hizo en el último siglo”",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNmZGYlpDUVpCbkczOWFScDR3Q2kwbWdMWWp1SjNwbmVxbVR1RjlrLWtWTmpuZEtnLXFIN0x1VWk1NEVESlR5XzJXRjJCZDItTWhMZkN3a29BNmlKNElaUmtmSmJ5OERxQ01PNTNaLVA1ZWpZbFVHbFVjNG9VY2RlMTEzMVhFeERkR1dRaXN3bElsMjNzUS1tNkh5cjBwVkFmSTMxT0E1d2ZLWWtoUXR6dFdVcndBQTA0amJ6VTluOVI5RGZFc0U5eVpTV0lxbzk5QzZndThaRktQZ3g0Z2NPbWJGX2JuVGdLc2FCc1RJONIBgwJBVV95cUxPaUlQbmdSMlM3RjJ6OFhOZHU0bUFBTmhyaHZWTWRsVUs5WmF5MF83LXRVZHdQSGpMUmZBY2ZKRERmYjZwU25kSkZicDl6cklSdXEzXzdBYmhkcDhUUkFIamhhekpGbXBmMGZNLWZFam1pSTdlM0c3OHhjblJMUTVUY2hHYW4tRTltWTBQOGotaUIyejFnSVc4RXhxdjEtblVyM2hELVhlYWViaVlyc01aVjg1ZnZlQWMxamNwejJiQWdfem95bDRERUJOb1YxV2dqZTBvRnNIQUtrNmsyVVNHV3JUZWFGRmZoNFdQUllJMXh3cnBXQml2bVk5MDdOcXdPVmFz?oc=5",
-   "fecha": "Thu, 03 Dec 2026 01:14:18 GMT",
-   "fuente": "TN"
+   "titulo": "El cronograma completo de las elecciones 2027 en Santa Fe: fechas clave, campaña y comicios",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbmVHcUU0elNlcHhTekFLZW0wR2FFSHdHalVqNjRNNVdpNnUySGZLZV9mTmZ4VDlCenBZVDJpOWpVZE15Q1FDUjJEVkd2bndmclA3NFR4ekZ5ME5XSXFuTV9vLTJCT3c0Qk5Dbk1Dcm9pOTZlZFkxMkVkSmhSTUpmSmx3SEZEVHFWSjZVbWxUMjdCbVpJUnc4WjRMZzBLS2JMcy12SDI3YmhZTmg3dmQ4MUI0U3JEc3VxMmNuTnhPLTJUSWV5OFN5aUd0Znc4bGRkRnlGejlMd0lrV1NjcjJrZWFvZkw0cjZDRUs4T1BCdXlScm9jTm1RQUVsSGxlUlV6OTlXYXlMWFNFWWM?oc=5",
+   "fecha": "Wed, 02 Dec 2026 15:26:15 GMT",
+   "fuente": "El Litoral"
   },
   {
    "titulo": "La mesa política pierde fuerza, pero insiste en ordenar la agenda legislativa para extraordinarias",
@@ -596,10 +597,10 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Día del Médico: por qué se celebra hoy y quién fue Carlos Finlay, el científico detrás de la fecha",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMy1KVFJDeTZVVnduTW1TZkw1UUE1QzlOay1qLTZhMzRDeDRqRnIyUlkwcW1icWpYYVZwMlF0LWdnd3JTeUtJbFBZcTAwMnB0aFdPc1JIcVpsMTdRVGgweGt1bmNDSmdXR0FhQTQ4WHlXNTlJTnFqU3JCRklQVk9NQXdISXdyeVAyQzJSeDJUa2Y1bTZqZkI3cVFUWG1iQ1FkeDhhQ0hXZUNLUWpmNVVWNXNVMVhyUE5nMllVMDhaaDRQLXlmS2FwZzRuT01reEJJOFE?oc=5",
-   "fecha": "Thu, 03 Dec 2026 10:01:54 GMT",
-   "fuente": "El Litoral"
+   "titulo": "Con acto y distinciones los médicos celebran su Día",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2ZhNHhpbllaZVlPdDNoM0ZmM1F3QVRsMlIxeVlNbDVlS3l6ZVN5VkpleDZyeXJUY21wNEVsamJkeHpleF9rQnVJaXRJVVZ6a25URXpuM0ZWbkZibG5QcWtiVUh3SXB2TE92Z0UtbEZUOThhejl0Y3hxamg4djRDbC1uREwwRHlfQkZCb05xVG9nRE9ROU9feUo1WjVwZEw5b2hFN253SQ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 05:54:22 GMT",
+   "fuente": "Diario El Día de La Plata"
   },
   {
    "titulo": "La interna entre Kicillof y La Cámpora complica la aprobación del proyecto contra el juego online que reclama la Iglesia",
@@ -608,16 +609,16 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Reforma electoral. Con apoyo de Córdoba, el oficialismo dictaminó la suspensión de las Paso",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWdvZHREek52WWhFZzFlWVZmWTVTVEhoVXpRTUJmaEtQckdvdkZ6ejNQX3NLeFFvZVJRbHZNZ1otc1VmVGlCMmFGQjNzOHBNTVhXR21QZF8zMUJQbkl5X3pKSmpJMVRzSEJYa2p5OGVWN18xMjE3bXRrRks1SGxqaDdOU2p2SFdHZVA1QWNtQjgtQnRLcUo5dnJQWkswRFVhUHAzZVpn?oc=5",
-   "fecha": "Wed, 02 Dec 2026 21:28:28 GMT",
-   "fuente": "La Voz del Interior"
-  },
-  {
    "titulo": "Argentina apuesta al GNL: ¿qué gana América Latina?",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS2wwbEs3TC0tYkpWNHJJaUJvUnpXeHoyM3BBVXhENXBxTGtzbHhJMTQtdE5LbWFFbUNmWlJIeVNsUDJMM3pNaTR0eFJmcmowU2FoUlRFSnV3LVNjOUhoSTVIczZlWkJHMnp1WHZUN0VoX2dmV0tMLUNHUmgwSXhTbmJQcUtMZHhnUWlYQWFfNWRiczU5c1N0TXVpNWUxTFRkb2l1R2xn0gGmAUFVX3lxTFByOFRGVjlDSjdORzVmeDdQeW9rTzBSUjdXdGhmNUd2RWxFTUY4OGhzWlQxVUlhMzREQl9rRjA4eGdSby05MXp0bmRzUUVQZG1NWThiVDlFZ3lNZTc5MkZlSnBYbFlXZDFQMi1TUUhYamxFS3N3RXhpUGQtb0xMUDFLQ2VERFdZZGd3SE1jS0pUT1QyanpKUkFrbHlqT01WY3BIbndLbmc?oc=5",
    "fecha": "Thu, 03 Dec 2026 07:01:21 GMT",
    "fuente": "DW.com"
+  },
+  {
+   "titulo": "Javier Milei, EN VIVO: los elogios del Presidente a su hermana Karina y al canciller Pablo Quirno en un evento de minería",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3g3NmZCeGtiaUVycjM5M1hJalFheGtPWE9vVERXYWNkQ0p5ekRNY1JsLWhsbUJpX3ZVbXJkQkRsdERoNTdnWUY1eE9qR1AyQnVCbFhjUjZrcGlMdDBiU19Kd0tpampJN1ZoeTVsZkdhaml4TFE4NFNDVVBXQXlwVERHd2k0N0QyeC1oSGNpZzV1X0IxbG9ZUExvQkZ0cHZZVlp5MEpqQ01tYlVOTTMzTkd6aTlrampwX3JadUdlM0Q5UURsUVdkRWdUNS02dw?oc=5",
+   "fecha": "Thu, 03 Dec 2026 02:51:23 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "Rige alerta amarilla por vientos fuertes en Entre Ríos: prevén ráfagas de hasta 70 km/h",
@@ -626,16 +627,16 @@
    "fuente": "Elonce.com"
   },
   {
-   "titulo": "El Quini 6 volvió a quedar vacante y ¡el domingo sortea $10.200 millones!",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWDU1WDhyS0UwN1U5VE9kYUpxNG4tNWJqcno3cUUtZ19BTkkza2RIakk2REZ6SzFQUHNJdTdpTGhudDZRbEN1TFVJT1ZzWFlGTVFJMkNscmNWZUdvekJrZlRzRnR6UWFmUllvdTlpUEVDWFB4QVNMUXVUNlM2M1hycW9neWRQUkpnUzRwRGFzTUlNVFBWVnZiV2ROSWJrUGx4dWsyMlJndW5xZw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 01:35:44 GMT",
-   "fuente": "ReconquistaHOY"
+   "titulo": "La banda de Ramiro De Bonis había robado $40 millones de una empresa de grúas ocho días antes del tiroteo",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZEtZUVBNc0poSEU1eGRjTFdqeUZnUDZlR1AxOXFCLThFYmdRR1BOMlJEdldtOGpSOGdRQXhnaHpZLWVYYlh1dzUtek9qTGc1YjdOaW1aQmRsR21qZHlhWWhaWG1QMUJDMzExLUR3VGo4S1ZWa1BGNUF1dzBINHA5bWF1WllueFRjQ0JFQVVLLUpBR0JSVUZva0FsZTFFenpnM18yT0g1a0drWUJZZXBacXBZZjlhQXZVQWVkbEotU1FEX2k3b1liWldrZV83ZmtzS2FGbkVyLTRvZU4wOWfSAfIBQVVfeXFMT3RHdEJ3d21nel9kNng4dUw4S0hYWllSVEdfQUk1OVlWanJsQURXZHZpMzNfWi1KZURaWVR0ZEZmb0FRMU1vMjFfOHNiNVo0LVdCNkIzUzJKY2pjV0ZRTERPUE1FWUlEdHZnOHRrVHA0c0dSa0d3VHEwZTVCMmJ3QkExalh5eDFBUVVDdFRtZ1JwdGtBNUFSZFJYYVU2R05mbUF6NnZ4Z044Ull6OFB6SFVzMVhGMzY5a3NPajhRb2pBWmRXYkt5cjcxVHNPbzFHME5lVFEyWS1XUVNOX01henZnVXRlQm1HZ0pYQ1E5aWMyRFE?oc=5",
+   "fecha": "Wed, 02 Dec 2026 23:39:40 GMT",
+   "fuente": "TN"
   },
   {
-   "titulo": "La vida al límite de Ramiro De Bonis: piloto de carreras y un final anunciado a sangre y fuego",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTm9LLWVVcDZ6WDNYcVBYVGVHQ2xyZ1cxSloyUmpfMGJ6VjR5cjJOVDN4QmlvdGNrTmdmV1VwVy1zcjNGQ0pGQlZ1N080NU9fSWxNUlFsV1NLR1FMRzFEQ3NYNXRZZU9sRmpIUDZyQW9hYlBRa2JBSzlLaHJ5SmRTcDQtcFBid0R3eE9XeENnLUh4cVdWeDRaemJwT043YUNYQlF1MXhDMXZsY3FkT3FCUzBMSXZJSFl6YkJqUDVn0gHDAUFVX3lxTE9zXzYtX3RtTXhrRmZxdEtJYkNjR2hBTjQwUUwtQUlHY1lteEY1OTduU1dqbUZvMFU3STBHODhqVmVOekU3Z2lDcHBqQnRWQzctUTFYcnhNenJGSk94RGNLdnNoWWxhc2xudFFTQ2p3NmM5ZWgwamVKMkRiWmFQcU5YYi1WMUF2WTRFMTVFbzZFc2dLcHVNeU1NRkRHSkRXbjExR2hCajJ3b1p2MVhsdHN3T0lyWkQ0dEw3Q1plYnZMdDVJdw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 09:01:55 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Quini 6: estos son los números favorecidos",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYmZwRGRDZGFRSnlRc3E0Y2t6UGNkUEVCZGJXZkFGWTZBRXE3X0FhMDk5QXBvRUM4SEtCQVpKNHNjMFhFUXJUbXZUSzN4WElZOU9Xc012dERRSV9lSG5yRnA1clhSMTBrZzdUZ1RLVENHaEdHSEFHMk02aDE0U1pHdVI2VTAyYkw4Q3hXODd5RGVkZUhiejlWb3BwTjJzNEktLV9Ed2NONWhNaVh3b3c2aTctZjZrZG1GeWQ5UjQ1bmRCcGZiVGxCWVRmaV9IckJwMlpraERaMG82ci1nU2VB?oc=5",
+   "fecha": "Thu, 03 Dec 2026 00:05:47 GMT",
+   "fuente": "El Litoral"
   },
   {
    "titulo": "Paritarias salariales en Río Negro: los montos y los plazos de los pagos en el centro del análisis",
