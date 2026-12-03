@@ -179,6 +179,12 @@
    "fuente": "misiones.gob.ar"
   },
   {
+   "titulo": "Clima en Corrientes hoy jueves 3 de diciembre: cielo cubierto y fresco",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWGRyeU5fYlQxSjVwTmlCNExnUHJBUzdvM3paWm1XN3VFSFJiMkJ5a3Z3M1ZlZDhRN2tMUDVINEdYSHIyU2JJT3BiT1pIbVhxSEJHbmhZLUFSNkVhdGM1ekdObndqWmRad2w1Vkt4Yk04eTR0d1NxLWYxSkdWc1h1YnJkOVBXUHRYR2xZZUNMbjUwaU1tQ1M5R093Zi1KYVlrT3JNdkg4YnhtSnU2ZEYxelpVSdIBxwFBVV95cUxQWUpuMkN1U2NwMVFZZndtT1ZNZ09BRUI4ZWJFbG4xVjVINEdlQ3dkQmo1ckNrUFdWZ1NHa1JlNldKdjE1UnlLOFE3UnUybFFpVFI5WTgtLS1ia0RCaUl1Znk0NkhuTTNtREZBbUhpRDBJeXNOaC1yQURIbWhPNVhJTE5PWC1oMUZFNzZrU2c0UkVJdUNHeDVrdlN1bmtvT1JYVWRKX0NWTzBoa2VPaS1UVk1vSGdTQm8zdFlpX3ZKVDI5X2RQdWpv?oc=5",
+   "fecha": "Thu, 03 Dec 2026 09:03:08 GMT",
+   "fuente": "TN"
+  },
+  {
    "titulo": "CUCAICOR reafirma el liderazgo solidario de Corrientes en el país",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenFPM2RRTndRNVNBT1dKaEpfWWczS1docjBuZ3ZRc2d6ZElXUEdkUHNrM3NfRFhZb2drbzF5ZUFmckg0MjIweXNLX2Fhci1iUzRMN1NabkVMYW9rb0h0VjZoZE1jM2NuaGdkeEFudHBhVWptd3IzVElKZXlSeDhxZExjbnVYRWpFZk9SZnZjVE9ha3hlLTRBZURQSTlrSHlzOU1r?oc=5",
    "fecha": "Thu, 03 Dec 2026 03:03:01 GMT",
@@ -237,12 +243,6 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUThucTdUVlUwRDdrRkZKR0g0TTgxUmUwVWM5UHFUOGYwNVNrS3NvSHkzcl9LRzllUDZOR1p4WEdqcVgxMFlNVHpFb044YW5uVllTaWV6RnVndEdCVVNvWkd0SEJLTjBsOVVhbEttaFdrRk1GeG9yOEpCSVRESUJ2NlRqeXVFd29kYm1HTTIxdGJuc3dlNS1rX1RBV2RsbmVLUUI0?oc=5",
    "fecha": "Thu, 03 Dec 2026 10:22:52 GMT",
    "fuente": "Corrientes Hoy"
-  },
-  {
-   "titulo": "Caja Municipal",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44MWM4WElvcEo2OWItQ3BzdWtTUERnNlNsY2Q0elV2WkY3eGt1LTF6eTNKMzBqN29WbjZjRG14ZE94WmYxbnVGbjZtVDhFVmN0bm82NXM4NWlDMVJ3MW5UMXFTbC1hdw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 04:04:32 GMT",
-   "fuente": "Diario Época Corrientes"
   },
   {
    "titulo": "JP Valdés presenta el Distrito I, Unidad de Innovación",
@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-03T07:57-03:00",
+ "actualizado": "2026-12-03T08:24-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -566,6 +566,12 @@
    "fuente": "Infobae"
   },
   {
+   "titulo": "Jorge Macri incluyó en el Presupuesto pedidos de LLA y dio otra muestra de unidad pensando en 2027",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYWFiYV9CV1hhRDlXNHJIVFpRVFhzZktmV0F0QU9LbmNUaV94aFJlY2lRd2hQOXVFSEhNT1BIblFBVHY3MURlX18xUEtBbmU2UXU3VVc0TVpkYUozOFRsdjJvclJHT3RXNzllZUFWWFdZanJsb0NvMnJ4SWRFN2J6VUQ3dXo5Z2JOS2RZdk90ZFJyZzJybmJ4Mk1HVlpvd0VtR2hRVGhuQ0dZdmRaSFFaOExVMnhkXzRpRk9jaExRNEs0TFNOazZTcDVJZS1ma29MVmJ4R05BbFUzcHfSAfYBQVVfeXFMT1VpcExWVzdCbDlaNkZjSXd1Q1BzZkZ2NVZLTnBqNWVNdjMtNVpZVnh1aEVOVEp3eUtYYUZacVE4cWZUWE1ZX1Ywa3BzWmxuckozZ1dQMXJSSV9wZkFDU2xFWDVISlNrUkl4a0NIVzJPTEdOOTkwT0V2UWExd1V5SlM3MGFWMHlKMHpuUllkNldsZDFCY3AtQlNPSF9mVjRILVhyUXVZSmZHQ2lTUFhHUGxTVGNodUZlTzF1MTNvRHlRYWcyTlpPSDczTU4ydGh1bkFXRExvTTdjQjA5TzE0ZUtqOFFVQ0pmWEtjOE1wZ1pVSlV4SmpR?oc=5",
+   "fecha": "Wed, 02 Dec 2026 23:00:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
    "titulo": "Javier Milei, EN VIVO: los elogios del Presidente a su hermana Karina y al canciller Pablo Quirno en un evento de minería",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3g3NmZCeGtiaUVycjM5M1hJalFheGtPWE9vVERXYWNkQ0p5ekRNY1JsLWhsbUJpX3ZVbXJkQkRsdERoNTdnWUY1eE9qR1AyQnVCbFhjUjZrcGlMdDBiU19Kd0tpampJN1ZoeTVsZkdhaml4TFE4NFNDVVBXQXlwVERHd2k0N0QyeC1oSGNpZzV1X0IxbG9ZUExvQkZ0cHZZVlp5MEpqQ01tYlVOTTMzTkd6aTlrampwX3JadUdlM0Q5UURsUVdkRWdUNS02dw?oc=5",
    "fecha": "Thu, 03 Dec 2026 02:51:23 GMT",
@@ -584,22 +590,22 @@
    "fuente": "La Nación"
   },
   {
+   "titulo": "Con acto y distinciones los médicos celebran su Día",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2ZhNHhpbllaZVlPdDNoM0ZmM1F3QVRsMlIxeVlNbDVlS3l6ZVN5VkpleDZyeXJUY21wNEVsamJkeHpleF9rQnVJaXRJVVZ6a25URXpuM0ZWbkZibG5QcWtiVUh3SXB2TE92Z0UtbEZUOThhejl0Y3hxamg4djRDbC1uREwwRHlfQkZCb05xVG9nRE9ROU9feUo1WjVwZEw5b2hFN253SQ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 05:54:22 GMT",
+   "fuente": "Diario El Día de La Plata"
+  },
+  {
    "titulo": "El calor dará una tregua: alerta por fuertes vientos en 12 departamentos entrerrianos",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09IMW9aM0thS3M1OVJadEkzWDVrNFJRRHJ3blM5RWlORzJmOWNQM3p2Q2tWZ0ZCczlXYkpoYjBleVFwdTZ5cVplUF9ldFlnbVRKbDhjbVFqZXEzOS1DTTFfa05QNWRxT1R5Nm53cFAtVkF3MXRfYXA2NzA1a3dlTUJ0aHZ3WVkyTzhYRkFROEdCV2FUeHg5R1J0Nm9YaWNqMGo40gGcAUFVX3lxTE9fbVFTYVk1Sk5sd3E4dnJ6dEt2bE1xM2J5TzJvc0FCVEZWSmM3dVQ2Mm5NOHljMVEwdThBRGJJd2s5Qnc4YklNYkpFLTlFbTNFY0toeUttdkV5b2hSanlDX1NoWXhpMHdhVDh5Si1IMkRkUzhEZEM5Q3pvbloxaUhnZVI5eGxlQ3RlZWlONWRhZlB2TGpuMjZULVRpMw?oc=5",
    "fecha": "Wed, 02 Dec 2026 09:09:14 GMT",
    "fuente": "Elonce.com"
   },
   {
-   "titulo": "Sudestada en el Río de la Plata: comenzó la crecida en Tigre y San Fernando y se esperan más zonas afectadas",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT05ENTN0ME9VaVpKd1RHX0xBVWFhOHVPclJwajY3SlJnbVpHdkhKSDF1bmNicWozcnlYYUdNdW91amNCWXgwT3RVenhJdkE1SkZGRUZ0b0JubG5hTjBHNzd4QkpRd2x5RnRXdXlScjdCOTF0Qm4wR3RUR0FvbFR6ekNiR1Y1bjVGMDRQZ3h4TlQ2aklwU2JBLThORjVQYUxzOHFaeTEzRWs1RHEwM3NSblZwYVBtLUQzRHJ6TTk0MHdtVHlMVzBYOXpSNnZpeXdQUVA4alhPc0EyNDJ1bkxxbQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 03:54:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Con acto y distinciones los médicos celebran su Día",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2ZhNHhpbllaZVlPdDNoM0ZmM1F3QVRsMlIxeVlNbDVlS3l6ZVN5VkpleDZyeXJUY21wNEVsamJkeHpleF9rQnVJaXRJVVZ6a25URXpuM0ZWbkZibG5QcWtiVUh3SXB2TE92Z0UtbEZUOThhejl0Y3hxamg4djRDbC1uREwwRHlfQkZCb05xVG9nRE9ROU9feUo1WjVwZEw5b2hFN253SQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 05:54:22 GMT",
-   "fuente": "Diario El Día de La Plata"
+   "titulo": "Sudestada en el Río de la Plata: hay varias zonas inundadas y advierten que el agua podría superar los 3,50 metros",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOEUzMzhnOGFldGxyWjFZaTBoVzRaeWFRb2cxalg4TnNYS1h3dU45Zk9RcmU5SlVrWUdEVlNtZzh4Sy1XVWU5bmtzSUx6RzZYT3k5SVl6bDdyUVhVQy1jQlcyVVplRlN4YWJMNEVZUkplTlNfMGUwT3Yya0hvYXRSMEp3VmFQUzRCMWFWVHVNa3hGbUtYaGdrdXI4S1E4bnhORnI2T0RaT3BCN3VtdURDeUZTbkZVSjhnTmUwR2RwZmtvRkJ5R04xd09PZWFienBRYjRoNVVwMjAwVXRWejRPV2V1emJRT3JjdWgwY2tR0gGIAkFVX3lxTE5jWkd3dE1wX1pCYzBhRmRpWmpTMzFjcm01dEZHb3J5V1ZWMEt6dlVMeEpyTmI4UFE4ZXRKWDVHUVR3bXFVb0NqTWpZWU90Sy01UXhxbDVtMHBGMlR5THZtX2xfU3NHdHk1UWxCME5fWEN4TE1ocjJ3QVdLX21PTHBOdVQ4bXp1SDVrbzhFUFBfU2pVaEtzckl6Y3Y4QXh0UGxvUnRWUmg1Vm9IVjVsNWVPbjNlNHRVdVNRQlNRVUZ3ZHA5VVNrckJza0lhVVMzS29TcXdpWThDTmdtVXQwR1Y3MkNkN0E1N3FYc2cwRWFXVkpzT0ZfVkFNY2hZSmp6eTFBU0lLaWI4aQ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 07:41:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Quini 6: estos son los números favorecidos",
@@ -620,34 +626,28 @@
    "fuente": "Diario El Cordillerano"
   },
   {
-   "titulo": "De piloto de TC a un tiroteo con la Policía: quién era Ramiro de Bonis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmN3Z3pjSmdxY3JNSUIwQmhTdW5GczNONy10aGw0aGFac3BzSlo4R2k0ZEtGTmZJNEFkZ0lJVklsTTZnSGJkRTl3cl8ySm83ZDhwTXl2ME03UlBOcVY2Sk9sdHAwTjNGMnhkalRkMGpKYlU1T3dPUy03UEotZE04VTRrOVdteVRkck5ySkRwMExIRlpqSS1ySk1RcFJMQ1VYd3VJU0V4YVc1UQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 00:15:26 GMT",
-   "fuente": "Diario El Sol Mendoza"
-  },
-  {
-   "titulo": "YPF quiere usar parte del gas del proyecto Argentina LNG para sustituir importaciones",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaGl2RWZaOUdvaE41cGQ5MzdpSGNSVlozVUxsdFRGSkFObHRrclJjVDBjeDR5bkhIcXJxT0FrY0dET1U1Q0h4QzY0Q1hpbnRDdG52c2FROWxMSEpRV1JYNERjdmhJSkJFWXRhbmRJYjZacEF1bEprRFF4b0F4enhWUjcyMWZxTFNCRjNtOGhFcnNwbTJucmVYWDlGemlPLTEtQllwTWMxODBUbzRDTXZpVTVFRkNPUnRyRFNIM3RhbE43eEJmRjllUk1iZVpPVDIyckZGbg?oc=5",
-   "fecha": "Wed, 02 Dec 2026 09:01:37 GMT",
+   "titulo": "La vida al límite de Ramiro De Bonis: piloto de carreras y un final anunciado a sangre y fuego",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTm9LLWVVcDZ6WDNYcVBYVGVHQ2xyZ1cxSloyUmpfMGJ6VjR5cjJOVDN4QmlvdGNrTmdmV1VwVy1zcjNGQ0pGQlZ1N080NU9fSWxNUlFsV1NLR1FMRzFEQ3NYNXRZZU9sRmpIUDZyQW9hYlBRa2JBSzlLaHJ5SmRTcDQtcFBid0R3eE9XeENnLUh4cVdWeDRaemJwT043YUNYQlF1MXhDMXZsY3FkT3FCUzBMSXZJSFl6YkJqUDVn0gHDAUFVX3lxTE9zXzYtX3RtTXhrRmZxdEtJYkNjR2hBTjQwUUwtQUlHY1lteEY1OTduU1dqbUZvMFU3STBHODhqVmVOekU3Z2lDcHBqQnRWQzctUTFYcnhNenJGSk94RGNLdnNoWWxhc2xudFFTQ2p3NmM5ZWgwamVKMkRiWmFQcU5YYi1WMUF2WTRFMTVFbzZFc2dLcHVNeU1NRkRHSkRXbjExR2hCajJ3b1p2MVhsdHN3T0lyWkQ0dEw3Q1plYnZMdDVJdw?oc=5",
+   "fecha": "Thu, 03 Dec 2026 09:01:55 GMT",
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Cómo fueron los Martín Fierro a la salud",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1V5WEY4dmxCLWhVam1ZbVhGbF9CeHJWbWd6NmMtdTEtSnhfRGdKbFMtZ1dIWkZmM09oOVdrQTVsUlhhN2NYVmY3WG1nSFJ1RjBNV2ppMlVBUDBuTEFPNi1WNE9ld0Y1UGlIZlBmWG03MXVaZElsbmpOMEpNdmZuR042NUFMalE?oc=5",
-   "fecha": "Wed, 02 Dec 2026 18:47:44 GMT",
+   "titulo": "De Argentina GNL a Argentina LNG",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wOU92NnNPeS1vcmh6ekFtWTF1MTQxMTRtNEZPMVdWLUo5ckNjSnVWRU5ycVhxVEV1VVgwVVdBLWFZNVRIS2wzNUFVMWF2WUZEWEg1V21ieHdLTWktRW8yWkNsVFpOSEtwYTNCODZOQi1vM2JrSGFDaTVwU3Y?oc=5",
+   "fecha": "Tue, 01 Dec 2026 21:10:39 GMT",
    "fuente": "Página|12"
-  },
-  {
-   "titulo": "Jorge Macri incluyó en el Presupuesto pedidos de LLA y dio otra muestra de unidad pensando en 2027",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYWFiYV9CV1hhRDlXNHJIVFpRVFhzZktmV0F0QU9LbmNUaV94aFJlY2lRd2hQOXVFSEhNT1BIblFBVHY3MURlX18xUEtBbmU2UXU3VVc0TVpkYUozOFRsdjJvclJHT3RXNzllZUFWWFdZanJsb0NvMnJ4SWRFN2J6VUQ3dXo5Z2JOS2RZdk90ZFJyZzJybmJ4Mk1HVlpvd0VtR2hRVGhuQ0dZdmRaSFFaOExVMnhkXzRpRk9jaExRNEs0TFNOazZTcDVJZS1ma29MVmJ4R05BbFUzcHfSAfYBQVVfeXFMT1VpcExWVzdCbDlaNkZjSXd1Q1BzZkZ2NVZLTnBqNWVNdjMtNVpZVnh1aEVOVEp3eUtYYUZacVE4cWZUWE1ZX1Ywa3BzWmxuckozZ1dQMXJSSV9wZkFDU2xFWDVISlNrUkl4a0NIVzJPTEdOOTkwT0V2UWExd1V5SlM3MGFWMHlKMHpuUllkNldsZDFCY3AtQlNPSF9mVjRILVhyUXVZSmZHQ2lTUFhHUGxTVGNodUZlTzF1MTNvRHlRYWcyTlpPSDczTU4ydGh1bkFXRExvTTdjQjA5TzE0ZUtqOFFVQ0pmWEtjOE1wZ1pVSlV4SmpR?oc=5",
-   "fecha": "Wed, 02 Dec 2026 23:00:00 GMT",
-   "fuente": "Infobae"
   },
   {
    "titulo": "¿Cuándo cobran el aguinaldo los estatales de Río Negro? Alberto Weretilneck confirmó la fecha para diciembre 2026",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNm9JdXE5Vk4ta0VBaGk3TzdGeWlONE5GYVRoZHNpRTh2NFZzNHdueEdSc25wUkg2ZW5YZ1NUZlo3SEhtREdsQ09mLWlVcXFZTG1JY1BWdDdSOG1NRzVIaUE2TUYzY29ERC1qcThQZlVFZ0I1dlRXRjk1NzVsalV2MHo1MGFHWTNRaWxZV0hpVGd4czNLYU5lU0t3cTI4VFR0VnlqaEtOaGZsbnVVTFJkcGR4LXFqYVM3VnFjVHRZbW41dWRHSkpObzY0RW00R1hteWkxQlhETlc4WXBraHfSAeYBQVVfeXFMT1g1eElFR0FGSUJVYjh6UkhlUE5DZElkaGN6cDRvQTF0bWF2dnE0bGJ2Z09EQnBnTnFlYW1EQm1kVUJwWHpjTHY1OHBWaVBRQngwS3ROVmV5M3FJTVFxRFRaZTZ5Yng3V0JuVnFPUHIwd2hvQXF6cElNYndGNVItRV9tVlVCUTdVT3VseVU5M29wdVY1WFlhTjdCamd6c3AwMFdvdlFiLUxkT2hfVzUxZkdiR0JmVGJ0VF9fVTloY0x5eTd3TUJxY1dsSTBIeUQ1Wnc3Z05uZjUyN0NqWVRlN0szZDlCVkE?oc=5",
    "fecha": "Wed, 02 Dec 2026 13:50:12 GMT",
    "fuente": "Diario Río Negro"
+  },
+  {
+   "titulo": "Cómo fueron los Martín Fierro a la salud",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1V5WEY4dmxCLWhVam1ZbVhGbF9CeHJWbWd6NmMtdTEtSnhfRGdKbFMtZ1dIWkZmM09oOVdrQTVsUlhhN2NYVmY3WG1nSFJ1RjBNV2ppMlVBUDBuTEFPNi1WNE9ld0Y1UGlIZlBmWG03MXVaZElsbmpOMEpNdmZuR042NUFMalE?oc=5",
+   "fecha": "Wed, 02 Dec 2026 18:47:44 GMT",
+   "fuente": "Página|12"
   },
   {
    "titulo": "\"Nunca más problemas de agua en Bariloche\": Weretilneck y Cortés recorrieron la mayor obra de agua potable de Río Negro",
