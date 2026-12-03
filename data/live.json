@@ -27,8 +27,8 @@
   }
  ],
  "riesgo_pais": {
-  "valor": 969,
-  "fecha": "2026-12-01"
+  "valor": 996,
+  "fecha": "2026-12-02"
  },
  "bo_corrientes": {
   "modo": "directo",
@@ -503,9 +503,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-03T18:34-03:00",
+ "actualizado": "2026-12-03T19:01-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -566,28 +567,28 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "La señal de Macri a Milei: el PRO va a acompañar a LLA para que no le pase lo mismo que a él",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWjRSNEdfWXNoRXdkM1Y5ZF9ydEx0S3o1c2dxaFZ5V2dRWjNUbU43Y0RUbXdRdHJiaGw0Y2txc2hUc184X2thRU0zZHg4WDFKT2JPd1gwWUJxUGpqZUU4TUllamEtZ2pKY0xGUDJBVm9aZDlKZVlTd2RWS1lKZnBSY0FmMklMMi1nT2k1cmRRQXFVajlzQ0JtSmZQd3dVMklp?oc=5",
-   "fecha": "Thu, 03 Dec 2026 09:01:55 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Agustín Salvia, el director del Observatorio de la UCA, cuestionó la medición de pobreza del Indec y explicó las diferencias",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcTlDVVV2ZC1aWDVlRi1JdDA5cGRyaEw4MFhzX0tjREtMNVg4V3A3b3c2Rjk0OFdOMlYyMTBvZ2trbmR2UUp0RWRjTUtweExLY2lBTTNRUkRveS04SlNicUI1TmJ2X2FjWWVLbmVyNFdNUnlzck1XM1RSN3VoYzN3dk5PRVNGZ0UwMGVsZDVINHRDUUNieHlGaTVYcXBpN01URlpKMU1WU1ZVVTJ1TEp5a3B0YTNfZTBCQmN2SWhzRVJBT0JoX3dRQ2RndGVieXdQM1p1dTl5RzROLVpoeFBPN01n?oc=5",
+   "fecha": "Thu, 03 Dec 2026 15:05:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "Javier Milei y sus medidas, en VIVO: el Presidente aseguró que “hubo que cambiar el modelo de país” para recuperar la producción automotriz",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUV9keVk3Q043b2JtdzRScEd0bVh3YU1ZQXpjbDNSdEJfZmVILUxoNVNLR0ZBa21Wajd4T1pMX3lkR0ZGVmNWamlHUzBybFhGZjFXeFJQVGRTZlRZTVJMT1FCVm5iODVzTXNSdk45VVhKbVlvNkFFanF6NU03Z1ZfaU9FRUtzVlNCMmRmTWR5cURiWklJRG1oRTBXb2p1UTkwTGVCTC1kdjJyaWNrelZKRmlkLWhtM2d1dVI2QW5uS2ZMTUpadjRqRi01OXJrUzZRYUJwOXVjclYtR1AwUERXcg?oc=5",
-   "fecha": "Thu, 03 Dec 2026 19:40:00 GMT",
+   "fecha": "Thu, 03 Dec 2026 21:40:00 GMT",
    "fuente": "La Nación"
   },
   {
-   "titulo": "Habló el piloto británico del vuelo no autorizado a Malvinas: \"El avión permaneció fuera del espacio aéreo de la Argentina\"",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSzZweTBBQ21lVjJENDNLNm9wMDMwSk5WQnF0czhpZGFLZFc3cDNWVG9UREN3WkJNNmlwZWdaOGN6QVBzSURnZDdZRmN0d0dZZUo3ZEdaVE44WXVZSDIxMWFkMjlWRVdobUhnTjVlaEMwa3FGRXlmdFpqVk1KMnVNVENOZTFBMTJuRm9ESmFYeDdEeTd6ZThEa0kwMllXb1YyaHl4c05DMFhfZ0g4VGtTZ3dzMGNTWng1QnpnQ2doX050R0k1MnM3ODRxYUdFRUh3SmtmTUpJWU9LLXJiUm1BRWUxLTRZQ0ZqWkpLMHdBeHjSAYQCQVVfeXFMTU5pSi1lclp4cVRBWHQ0UVpjWUppRFhCZURBQ285emtXRmlUNGM3WXZBMV9FVDR1c2hNWnNjLWZfWkdfUXB4ckYwZHREM192ekx6dU0wQ1pYVlE3a0lBNE93Tnp6ZXo1emNuNFdYX2tlVUFJZGdBSUJVVU83dUFtek01YllxSmlWUDBFT2hOWmhHYXNSalZsNVUxSjZPRGhzbzFEeFJhMUZiMjl5YWhkZ3B3di11c0pNRGJoQ0dUeDVhTEoxQ1dMQ2V1Yl9CRmFYR2l0ckotazNIaDM5ay1jR0RvYmgtbVdkNllDdDJnUWhzb0NBenBEOEozV0F3YmtpNHlYMHk?oc=5",
-   "fecha": "Thu, 03 Dec 2026 14:57:54 GMT",
-   "fuente": "TN"
+   "titulo": "Milei activa la campaña 2027: lanzará a Santilli como candidato a gobernador bonaerense y planea una jugada fuerte en Córdoba",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPenI2NkxJRmowS2E4b01QTzBuLVBFWFRPQ3NuVWs1N2Vld0xpYlY0aUs3Zm8wX0s5cUlDVEFiNV92WWdkVHJNWG80N1B0SFZaY2JjVEoyUmV4alNTbWU2am04RDVZZlpJaXh4cEEzUnA4VndrMVdqWlFrWnBfcG04S0lIUmdhVEtlSjBpOEItRUw0VnUzemR4Vk9adGxQalBfZTFtaW5tMWgydHdhOHByVDFzc0xFdm91TEw2d3hGTlRXeFJGc29sNHlDUDB5eVhrS0dLWDM2eTFNME1IendFS0pNRnRHQTdRZEhobkRTR185MzNfNjN0OWc3ZGR2UQ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 15:02:00 GMT",
+   "fuente": "Infobae"
   },
   {
-   "titulo": "La Justicia avanza sobre la cadena de mando por el caso Pablo Grillo: citaron a un nuevo gendarme imputado",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcVNnenhxV0RtbFJBMFo0RjNZZEdPYlloVUYtS2phVzNJTWl0cnM1dUlrT3loeXRRS0VMRE1ZWU5obno2WkpEM3JNUUFmRWxWNGpwSGlFUExON1JXZEdueWIzRklSZE1FWFJJTG1YZTZKT1YycWh2a0RmMlhsaFBieXRxd29uT0xDQnRwRzlNSDRMNjZzc3haMk0wQ1RhVEJWRVIteGxWYUxFWlMxb1BnR1pIaFZ1elRMaVRtTWR0Y3I3UWdNWUR3M1FBNHpWTjNnM3ZkeHNtM0RQWW42V1paM2xEYV9CLVHSAYICQVVfeXFMTWpOZ1lHNGNMYVJVMkVQTnd5OFQ3Z3BXRnEyN1MxMklZUnNfZnZjMmZjMHlWZTJveVNJX3ZFYnRDSGRCejdvcXRGdUhMZ2JlQm84dWJtbDdFLU8tOTFhTURnV05hUjN6eFMwNHVHeVh0V09XNVRXangzdTFCTy1UMkoxM0JRMThWcWE3WVh4MVlVQThSa1BTQzB6aWVQb0VCMHlHT2x2UER2NVRYTVFxM2x5aVJCX3JvaW1zcEpaSDQ2ejRfVzNLQ1RmWlRLZTdiNEVHbml5cVJVY0thVmZkQ044VHM2eWEyNW5XenI4c1hsbVBHV2pjbW50QXFHOXA0WThB?oc=5",
-   "fecha": "Thu, 03 Dec 2026 16:28:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Causa Pablo Grillo: Los jefes de Gendarmería, a indagatoria",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYTdyTTA5YnJDek1fbUJfNlRxS3k1bVB0blVKVEhiWThCTWc0VWFDbTVmZDgwZEdSdWZCdUEyek1EaEktazlPSFBpSEtKQVZZTkhwWHdMbjJPQnYxX0JrZDZRVHRMNWFhcnpQZzk1ZjU2MlhOV3FxLWlIdm9fa1NkaXNhelNuTEdmM2doRVpfWVhmWk43SGc2VzMxWjJPZw?oc=5",
+   "fecha": "Wed, 02 Dec 2026 22:01:00 GMT",
+   "fuente": "Página|12"
   },
   {
    "titulo": "La Legislatura porteña debate con el foco puesto en la sanción del Presupuesto 2027 de Jorge Macri",
@@ -602,22 +603,10 @@
    "fuente": "DW.com"
   },
   {
-   "titulo": "Ruta 5: avanzan obras en un tramo de un corredor clave para el agro",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbEFEVDhRazNLWlZRa3RxZ01UWlMzbTNxZWhNYWQ0V3RkYjNYN2FQU2g3bkFsa2RYWnZRWDlINU5RRnh5MXFEQzRVRnY2YmtfYmtHbGJoNnhTc1Z4VFhuTG5vLWd1SmROS1VrQ1h2Q1NPN1g0bmVoZHZPTHI3eEluaFBGXzFJQ3dMT1pZRFpqT09FSEdHVjVEbUQwaXBCelRpTTUyNXVQTnJUNlNWeWs5LVN4UU01TTdiQnBveE1EYw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 16:10:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
    "titulo": "La Cámpora y Axel Kicillof profundizan su disputa por los fondos de la ley de apuestas online: hay 1,2 billones de pesos en juego",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPejlPV2J3RzNtMUhHeXduRjVwWFEyejBteFluN1Q3UHEycDlWMEc5c1ZmQllLb3NJVmZUeHVuQUNLaFRmTUdIMF9oejJzUGdJdGdBaWdkbjBmOVpORlpFRExHMHZ0alN4RHhWZ1lnZHc5V0VCZTRsNXgtN01wT3l0bk9HZ0hQSW9CeURPb1FtSlJ3eTVjZTFnZ3hFOGZsRU5IUmNtUk5jOVc1Q1BPN3NNSFhwOVVLNHhGQ2ZSOVZjV1RTUzl2cWFfQ2hGNXdBQUpmRlk0RUM2ZVdtMWNxNG9qWklJWnllU01LOG5IeVZ6QUVSSGsyRmc?oc=5",
    "fecha": "Wed, 02 Dec 2026 22:36:05 GMT",
    "fuente": "Perfil"
-  },
-  {
-   "titulo": "Javier Milei, EN VIVO: los elogios del Presidente a su hermana Karina y al canciller Pablo Quirno en un evento de minería",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3g3NmZCeGtiaUVycjM5M1hJalFheGtPWE9vVERXYWNkQ0p5ekRNY1JsLWhsbUJpX3ZVbXJkQkRsdERoNTdnWUY1eE9qR1AyQnVCbFhjUjZrcGlMdDBiU19Kd0tpampJN1ZoeTVsZkdhaml4TFE4NFNDVVBXQXlwVERHd2k0N0QyeC1oSGNpZzV1X0IxbG9ZUExvQkZ0cHZZVlp5MEpqQ01tYlVOTTMzTkd6aTlrampwX3JadUdlM0Q5UURsUVdkRWdUNS02dw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 02:51:23 GMT",
-   "fuente": "Clarin.com"
   },
   {
    "titulo": "Día del Médico: por qué se celebra hoy y quién fue Carlos Finlay, el científico detrás de la fecha",
@@ -638,21 +627,33 @@
    "fuente": "Diario Río Negro"
   },
   {
-   "titulo": "El Niño: anticipan lluvias escasas en una región, muy abundantes en otra y mucho calor",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTGFUTFoxWEdTVTNLclpnUnlDTzBGVC1rR08tRUt3SXY1azdfdlIzN0J4T2gyMkxMMWVpcmRVSXBLbGVzUDFhdmFxNmV3VF9PdGFlVEdpM09NRWpSVHNuRzJEVnMwaHFTTXlmZGFORng0eFZqZUFFWnpQZkdfVHpsZEk4c1hNdHRYYU9wanZrRVI0eDI3UDVEM01jTEE2bkc1VTF6ZFRrSGxkN2s2ZHZrUFBPbndrR1ZKTkswUUExd3N3azhLVlhKSnhRYS1iVzV4azBaTEFMc0tJZTJUWkRvNFlqRFNxbDI1aGRJWA?oc=5",
-   "fecha": "Thu, 03 Dec 2026 12:03:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Malvinas: qué dijo el piloto británico acusado de violar el espacio aéreo argentino",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORW0yT3BnaVE5Zk5Wak1FOXBOYkhBTU4ydnlyc2N4QVZiYXRLOUllRDRiMlFyRGtFOFF4cHhqTTRvQjZEV3lPT3VSckNMTFhHbndoWG9IMlVSOEpLekpFMEJRdDJOSHlqRElmX2FaclQ0ZENvY2UxNmNqTnNVdVl0bFBIR3NZQ0ljTFQ5QldVcEl2OEZ0endDUkN1dk96T3FNdVc5TUdqaVVMay1LalpmeHF5eUM4ZW1kdnpjN0h30gHGAUFVX3lxTFA1X3hCY3h0XzR3NHdjOTBwQWM3cmhCLTRQeGFobWYtcFAtMkFGUEVrMmRnNHNlamU1WU05R1p5R3RnNjdIOERFZDRHeHZ6S0VDVVRHbjR4bXNmb2Vnck1RYTVUVWJJMU9LR2M2UmlxTEgtNnJNVGZmWWF1Q3BSdElvWnk0VF9RRjU0dVN1bDRmWUdMS2lIT2ltYW1idmw3RFVYdGZmZWgyWGxaMVgtQkN5Wm9PMVhaQTdHNW5ubV9nNEplM1ZOZw?oc=5",
+   "fecha": "Wed, 02 Dec 2026 17:35:35 GMT",
+   "fuente": "Diario Río Negro"
   },
   {
-   "titulo": "Repudio y críticas tras la publicación de Milei: las repercusiones del video contra periodistas",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM3I4MlNKTXYtczdYMXZjVGN6bDRZZ1JnY3dEVGYtQ25EYnMtVGhTZE1ZR3RMMWhleXhqQi1mWmgxSlk0bnBSZ3hBNUlVUG5BeFpfaHllZFNuYXp1QjRRZzBWTHFqUU44bGlnQURMX1lzWjQyb0pvcFIyZVA0YlZhbWJRamFKeUVSV0w2NXBGMDNOcUJJblVVUFVWeU5lNmh2OWw5VUtPaHhNQ1Y1NGRzMWwyTGZmT2lNSXZvbWVXbkROZVNCR3ZOVGt0REZHSkVLWWUzRmx3?oc=5",
-   "fecha": "Thu, 03 Dec 2026 14:02:12 GMT",
-   "fuente": "Perfil"
+   "titulo": "Milei les hizo un guiño electoral a los gobernadores y otra vez apuntó contra el kirchnerismo: \"Esa Argentina ya se murió\"",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjZhMnNyMEVVYU5VS3FwU05ZM2NwTGh4V1haOGlzS0NCNFBOb2FaTlB2Yl9fblk4RWlBZDJJeTV3cUliT2VaRGRBOGZDQVMwSUJUV3UtajN3bHNVMXVZTlpsR3NaWkFnWVdFUHJTQzZHQVFXSU14dmd2d1VybTA5WVoxdFU4aFpwOFpIaENIR09FZVhFZmlkTXhNa0trOU9feDZ3ZzMzYkNYWTBMcjBaMjNKNWFjazVYVnJac3piM0F4QUZpM3c3QQ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 02:07:18 GMT",
+   "fuente": "Clarin.com"
   },
   {
-   "titulo": "Un grupo comando irrumpió en una joyería y cubrió su fuga a tiros y con un empleado como escudo para escapar con un botín millonario",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSTA3VjhGUjYtZXZGUEpQeGFsTEJLMnl1NUFVTndXbkpLN1ZRUHAtOWtOTVNiYTdwQ1E4ZUJFMEpKU0I0SEdMN19pUkZ5RnVKcmdkZ3hrTVd6NHlxWDYybV9fWm82S0gzZC1aal9nZmFFYVpVaEFVNEQ3bGU4SVVLM05RNkhXajRMS2otUWwxazBuLUxlczFmREJQcUhDVFRLcU1DZmFlV09NbHJVMldRUl84OTdIc2FLcE1mdmtMNV9lV1BfTW5VYkUyTG1IRTVPVkZjZUR2RVZOVW1rcFE3MFV4VHFHQQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 14:40:00 GMT",
+   "titulo": "Docentes bonaerenses reclaman a Kicillof que reabra las paritarias antes de fin de año",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNenN1VTZVOTZLY203WUFoSjRwWDBudzYtMnQ1eFMwVGczd1ByWHN5OFdCNk9hMjFFWjN2b0pYbmtBNGU0blJpdFVvZ1pDWUdtWi15NWVZdDh0YU11UDJFd0toV0FpSE5xTVBWS01GOUwwcWd1M3FGMmNqcWN1M1NDR0JoSDVxdUg2a0Z4TjVNR0hnQ0RNd3ZFdG4xdEFrWkdsVWVuUlFQZGlMazJFRWg1aHJ0Z0MtNVBnd2VrbFY0MTRNdFNSSXg4anFNd2JJdw?oc=5",
+   "fecha": "Thu, 03 Dec 2026 15:57:00 GMT",
+   "fuente": "Diario El Día de La Plata"
+  },
+  {
+   "titulo": "Anmat prohibió nuevos productos médicos en todo el país: cuáles son",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZGFRcG50YXB2SG5rUVpneDBsZnAzUXVSWTE5SGs2dDZyNDhyZk5ObklTWnd1TkpGbi0yLUNLZmFJX3ZIOUNHbDVvWXVZSzdEX2thNFNrb1NWVTlla1J1alJsT25ORW83Y1RKUF9DdEZDUHNfNUduNjluOGh6czdrdlNSZUYyZnAwdUFnaFR2TExhQVpmWERpMGRqYkxNV0loVUlTS0pKN0xfTHpNa3BST21DWEdScWZSYTE2U1NEVnNkbXRxTEJDdmlBN1dWOXZXd21KT0VieHdCajFQb211Uy0zV09mTWRtY05wSi12Z2RUWFhtRTJ0MUJDQk1fa0J6RnRKVEJn?oc=5",
+   "fecha": "Thu, 03 Dec 2026 11:00:38 GMT",
+   "fuente": "El Litoral"
+  },
+  {
+   "titulo": "Javier Milei difundió un video producido con IA en el que golpea violentamente a periodistas",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRWdJTFdBNDhZME5BQ0NvRk9wc1RLVUNSQVZocFFJWUVaVTBLQkRZTnViUkdRWlkzeTFDWjJOREM0Zm5EZkhDaDBfck1QaS1CZVVhSmZ1YWFnaF9jdFdvSTFWdUhFMk01cGxaTFNobUtZWUZ0TmxzS1QwaTFlU0hhMUhEV0FRQzc5VnpKRHctdlJoZlVMYTVmLXpIT21DaEZKX3c5M0dDQXVNSm16Qk1LWDgyd3lKWHBoOGZtdFF2QU9falhsRVhQbDk0N09SSlBsNVVVTU45THhLQQ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 18:12:00 GMT",
    "fuente": "La Nación"
   }
  ],
