@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-03T13:13-03:00",
+ "actualizado": "2026-12-03T13:39-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -560,10 +560,28 @@
  },
  "nacionales": [
   {
-   "titulo": "El Gobierno cuestionó el dato de pobreza que arrojó la UCA, el más alto desde 2022",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVVdJM25sSFdLRzVINlk1OWNDWk5jMnBNdndwMGZVeG02YjZZeU5ULS1GTzE5NWlQOWc5T2xxQkZpUXpST3M2aHFNZnNxTEZ1ZEhxV2VYZ2YzYTRDVW9PbVpCZkdzSHpKRXNuMUtQTzJGWUR2OEtFZmdRaWZzdWg2ZHdnME4tUWc2ZlowODNNYTZqOGtnUk1YU19DOUhINW5oUkJqMmEwUFByVmFIX3ZVUkJwZ1VtWFVaSmdtWWJyUjNUQ2w3QUxITk9QSQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 12:33:00 GMT",
+   "titulo": "Javier Milei, EN VIVO: los elogios del Presidente a su hermana Karina y al canciller Pablo Quirno en un evento de minería",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3g3NmZCeGtiaUVycjM5M1hJalFheGtPWE9vVERXYWNkQ0p5ekRNY1JsLWhsbUJpX3ZVbXJkQkRsdERoNTdnWUY1eE9qR1AyQnVCbFhjUjZrcGlMdDBiU19Kd0tpampJN1ZoeTVsZkdhaml4TFE4NFNDVVBXQXlwVERHd2k0N0QyeC1oSGNpZzV1X0IxbG9ZUExvQkZ0cHZZVlp5MEpqQ01tYlVOTTMzTkd6aTlrampwX3JadUdlM0Q5UURsUVdkRWdUNS02dw?oc=5",
+   "fecha": "Thu, 03 Dec 2026 02:51:23 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Agustín Salvia, el director del Observatorio de la UCA, cuestionó la medición de pobreza del Indec y explicó las diferencias",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcTlDVVV2ZC1aWDVlRi1JdDA5cGRyaEw4MFhzX0tjREtMNVg4V3A3b3c2Rjk0OFdOMlYyMTBvZ2trbmR2UUp0RWRjTUtweExLY2lBTTNRUkRveS04SlNicUI1TmJ2X2FjWWVLbmVyNFdNUnlzck1XM1RSN3VoYzN3dk5PRVNGZ0UwMGVsZDVINHRDUUNieHlGaTVYcXBpN01URlpKMU1WU1ZVVTJ1TEp5a3B0YTNfZTBCQmN2SWhzRVJBT0JoX3dRQ2RndGVieXdQM1p1dTl5RzROLVpoeFBPN01n?oc=5",
+   "fecha": "Thu, 03 Dec 2026 15:05:00 GMT",
    "fuente": "La Nación"
+  },
+  {
+   "titulo": "Lula da Silva y Javier Milei otra vez cara a cara en la cumbre de Mercosur",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDVYNllhbk92Q01EZDFNTTJzemxaMy1uV2hITEFFQ0cweThxR3hIM2d0aWh4b2E0endSeDdmaklVUFAxa3hTTG02Y1BvcTQ3NXI0ZGJ2LUQtNWNXQTVTbUd2ZVFJVzhsdzRPUG1Nell6WU1CUE1SajM5TDNuM3RkYlpha3k0bUxfQlVlbVZsZGZ1bUlyc3VNT1ZRRVlJT1BBMXFZdE9uVnp4eG9xR2V1aGkyWnQ?oc=5",
+   "fecha": "Wed, 02 Dec 2026 19:01:00 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "Súper Niño en Argentina, EN VIVO: calles inundadas y operativos en Tigre y Quilmes por la sudestada",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHY0b284TXBsRzRTTVFST0dyRzU5QmxvTWtmbHFZeFg0Tk13cldnRDZGWElZc3JWdl9ueFZvZzdaV1N3OVo5YlZSRjFLbjV0QzMtLUFTbERPWFlqZlcyalU4aTVmckRFX0x4ZDVGSkdkR0pNZW0yWC0yaV9pb0FHUEZqQjhUQ0FzbHgxS19QR0lfTHh2MmZqWXUyUVROUkkyMHU0UmxnUjJoSC1DNTJkcjRlWVhKRWkx?oc=5",
+   "fecha": "Thu, 03 Dec 2026 16:11:02 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "Reelección de Jaldo: la Procuración consideró que la demanda no es competencia de la Corte nacional, pero deja abierta una puerta",
@@ -572,22 +590,16 @@
    "fuente": "La Gaceta"
   },
   {
-   "titulo": "Javier Milei, EN VIVO: los elogios del Presidente a su hermana Karina y al canciller Pablo Quirno en un evento de minería",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3g3NmZCeGtiaUVycjM5M1hJalFheGtPWE9vVERXYWNkQ0p5ekRNY1JsLWhsbUJpX3ZVbXJkQkRsdERoNTdnWUY1eE9qR1AyQnVCbFhjUjZrcGlMdDBiU19Kd0tpampJN1ZoeTVsZkdhaml4TFE4NFNDVVBXQXlwVERHd2k0N0QyeC1oSGNpZzV1X0IxbG9ZUExvQkZ0cHZZVlp5MEpqQ01tYlVOTTMzTkd6aTlrampwX3JadUdlM0Q5UURsUVdkRWdUNS02dw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 02:51:23 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
    "titulo": "Sudestada en el Río de la Plata: hay varias zonas inundadas y advierten que el agua podría superar los 3,50 metros",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOEUzMzhnOGFldGxyWjFZaTBoVzRaeWFRb2cxalg4TnNYS1h3dU45Zk9RcmU5SlVrWUdEVlNtZzh4Sy1XVWU5bmtzSUx6RzZYT3k5SVl6bDdyUVhVQy1jQlcyVVplRlN4YWJMNEVZUkplTlNfMGUwT3Yya0hvYXRSMEp3VmFQUzRCMWFWVHVNa3hGbUtYaGdrdXI4S1E4bnhORnI2T0RaT3BCN3VtdURDeUZTbkZVSjhnTmUwR2RwZmtvRkJ5R04xd09PZWFienBRYjRoNVVwMjAwVXRWejRPV2V1emJRT3JjdWgwY2tR0gGIAkFVX3lxTE5jWkd3dE1wX1pCYzBhRmRpWmpTMzFjcm01dEZHb3J5V1ZWMEt6dlVMeEpyTmI4UFE4ZXRKWDVHUVR3bXFVb0NqTWpZWU90Sy01UXhxbDVtMHBGMlR5THZtX2xfU3NHdHk1UWxCME5fWEN4TE1ocjJ3QVdLX21PTHBOdVQ4bXp1SDVrbzhFUFBfU2pVaEtzckl6Y3Y4QXh0UGxvUnRWUmg1Vm9IVjVsNWVPbjNlNHRVdVNRQlNRVUZ3ZHA5VVNrckJza0lhVVMzS29TcXdpWThDTmdtVXQwR1Y3MkNkN0E1N3FYc2cwRWFXVkpzT0ZfVkFNY2hZSmp6eTFBU0lLaWI4aQ?oc=5",
    "fecha": "Thu, 03 Dec 2026 07:41:00 GMT",
    "fuente": "Infobae"
   },
   {
-   "titulo": "Congreso: ampliaron las sesiones extraordinarias e incorporaron dos proyectos de ley",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXM1WnVBQ1JwbWNMN0dGMjVWZ2Y4ZW5RZmtnaGtneWYxNmhEd1JyR05rc1dnSTlzRlVEV2RIVC03OHFOWnBLRWhuUmZkcWZvck5iYjNQSENuTUIxR1BNWnA5OVBlSmxEakpJMF9HaDlENGtPNi1GSm1RczhxVUJqdHJjaGJ1VDg0T2Z4REttX19yY29LU0HSAY8BQVVfeXFMTjNXY0JXeHlXYTd1UTdqT3FNd0Rhc0xnWXVKaGhVRS1YWjl4Um95Y1lON3FuTjUzeXdkS1N4Tm1mWW9FSzVBR3RhcElsM0h1bFdvMkZwZTJERUtmcEY5NDZ1cnVJblJPQl9VS0t5YXFCdEFMclZ3UmpZVjFycUpWdGt6VFRuWWhfLTFSQnd1bUE?oc=5",
-   "fecha": "Thu, 03 Dec 2026 07:15:56 GMT",
-   "fuente": "Elonce.com"
+   "titulo": "Jorge Macri incluyó en el Presupuesto pedidos de LLA y dio otra muestra de unidad pensando en 2027",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYWFiYV9CV1hhRDlXNHJIVFpRVFhzZktmV0F0QU9LbmNUaV94aFJlY2lRd2hQOXVFSEhNT1BIblFBVHY3MURlX18xUEtBbmU2UXU3VVc0TVpkYUozOFRsdjJvclJHT3RXNzllZUFWWFdZanJsb0NvMnJ4SWRFN2J6VUQ3dXo5Z2JOS2RZdk90ZFJyZzJybmJ4Mk1HVlpvd0VtR2hRVGhuQ0dZdmRaSFFaOExVMnhkXzRpRk9jaExRNEs0TFNOazZTcDVJZS1ma29MVmJ4R05BbFUzcHfSAfYBQVVfeXFMT1VpcExWVzdCbDlaNkZjSXd1Q1BzZkZ2NVZLTnBqNWVNdjMtNVpZVnh1aEVOVEp3eUtYYUZacVE4cWZUWE1ZX1Ywa3BzWmxuckozZ1dQMXJSSV9wZkFDU2xFWDVISlNrUkl4a0NIVzJPTEdOOTkwT0V2UWExd1V5SlM3MGFWMHlKMHpuUllkNldsZDFCY3AtQlNPSF9mVjRILVhyUXVZSmZHQ2lTUFhHUGxTVGNodUZlTzF1MTNvRHlRYWcyTlpPSDczTU4ydGh1bkFXRExvTTdjQjA5TzE0ZUtqOFFVQ0pmWEtjOE1wZ1pVSlV4SmpR?oc=5",
+   "fecha": "Wed, 02 Dec 2026 23:00:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "El cronograma completo de las elecciones 2027 en Santa Fe: fechas clave, campaña y comicios",
@@ -614,10 +626,10 @@
    "fuente": "Diario El Día de La Plata"
   },
   {
-   "titulo": "Brasil desafía las reglas del Mercosur: amenaza con negociar solo con Canadá y reforzar el control aduanero en la frontera",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTWdhZDFtVElQcUd1bEo0Q3hFS29xQlhZVjhTU09hT1ZJU3NHSW9ubGRYUHBxME9KcXVPdXhZZTVfc1hQWGRzcEhsaXhIZUhzTTJxZXFaTDh6SFVoUmcwQXVZU2tzcUY1d2ZOX3Z5Tmx2djJobXhLeC16a3F0Yks0STRIaXNLS2VNdDZQTGl1eW02TmNMNlVtU0RRZFJEalZYb2dhVV80dFB1dkxmUmJudGFVaXpfV3lqNUJsTmRpTV9WRE8zT2lWVWd5Z05lVThqTEs3cElIQXlONUN0T2Z5Wg?oc=5",
-   "fecha": "Wed, 02 Dec 2026 19:20:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "A 50 años de su desaparición, identificaron los restos de un escribano secuestrado durante la dictadura en Córdoba",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORktyZlhnMWNuRndpY3o3dE16cm9vaXM5c1pWa0RULXhxVDFsMmxNdmtORUI1Y0tpNVFnWTVOczVncHc1cm9QQU04MGFPakt3NmtUal9pVllDREdvd0JVNUJERUk5ZDNMZFdpMkZjNEhtX19CREtPZkV0bFh2blJIS0h6UmdCSnJ3Yy1uZ2FoSTlpa3JmRmItY1NJNHhvVGtjbUJ2VUppTlltdnlzclgyODFqamYwczRTVkJCcnc4QzVPdXBqRmJPNS13OTJIdTlMYW1SZTNaZkJ4eXYyaFBNcWcwTXgxVlXSAfsBQVVfeXFMTi1BUjV0MVBhV0ozZUlGanRXQ3JCRUx4UnltRXZkYTF2YlotSzBnNUJySUlJaWpNamJoZHYxVTVhcjBhM09YOEdvblE0M2hOWXpFdW04Mng5czRFR3QwNWE4WHJFMEVoT1ZHUW1qcWdQazl3djdKRnVLNElSV2Q1YTlFczBZNjNLZF8wUnl1Nl9wMUktT0lBNGYwcHVqQ2hEaGIwa0lxOG5TRUNFd3ktLWszd2psYjZQN040ZWZRck0xR0k4TTBoVVpDdGNGX3NBMHhVWUVrLTlWTlRBYzV1cDh1cVljMENWNXk1NWpPVVpaNklLelkxbnV4R3c?oc=5",
+   "fecha": "Thu, 03 Dec 2026 00:53:00 GMT",
+   "fuente": "TN"
   },
   {
    "titulo": "Las paritarias salariales en Río Negro: el Gobierno abrió la negociación y ofreció $300.000",
@@ -626,34 +638,22 @@
    "fuente": "Diario Río Negro"
   },
   {
+   "titulo": "Anmat prohibió nuevos productos médicos en todo el país: cuáles son",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZGFRcG50YXB2SG5rUVpneDBsZnAzUXVSWTE5SGs2dDZyNDhyZk5ObklTWnd1TkpGbi0yLUNLZmFJX3ZIOUNHbDVvWXVZSzdEX2thNFNrb1NWVTlla1J1alJsT25ORW83Y1RKUF9DdEZDUHNfNUduNjluOGh6czdrdlNSZUYyZnAwdUFnaFR2TExhQVpmWERpMGRqYkxNV0loVUlTS0pKN0xfTHpNa3BST21DWEdScWZSYTE2U1NEVnNkbXRxTEJDdmlBN1dWOXZXd21KT0VieHdCajFQb211Uy0zV09mTWRtY05wSi12Z2RUWFhtRTJ0MUJDQk1fa0J6RnRKVEJn?oc=5",
+   "fecha": "Thu, 03 Dec 2026 11:00:38 GMT",
+   "fuente": "El Litoral"
+  },
+  {
    "titulo": "El Senado otorgó su máxima distinción al periodista José Claudio Escribano",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObXR4RG1kWmxEQkdIUlBFeko2LTFyMXVtZmJlLVBxOFRTMThyVUNINGpkT0VTUG1VTktyRDhldjV0Y3Y1MVQydFF1SEtlN3N3NjJaUURrTGdWZ09CMWdIQUxVQ19IbXpNaGtMSDRnQmhfdXNQd2ttNlpJV21Va09EZGhGRGN0YTVRWVI0S3lSSTRJSmN1WEJyLXBGdzlNaEFZTkthVW12SEtVVUp0NkxqWjVTTTdSNkxoZVdTWmhnUFUtQQ?oc=5",
    "fecha": "Thu, 03 Dec 2026 01:47:00 GMT",
    "fuente": "La Nación"
   },
   {
-   "titulo": "La Cámpora y Axel Kicillof profundizan su disputa por los fondos de la ley de apuestas online: hay 1,2 billones de pesos en juego",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPejlPV2J3RzNtMUhHeXduRjVwWFEyejBteFluN1Q3UHEycDlWMEc5c1ZmQllLb3NJVmZUeHVuQUNLaFRmTUdIMF9oejJzUGdJdGdBaWdkbjBmOVpORlpFRExHMHZ0alN4RHhWZ1lnZHc5V0VCZTRsNXgtN01wT3l0bk9HZ0hQSW9CeURPb1FtSlJ3eTVjZTFnZ3hFOGZsRU5IUmNtUk5jOVc1Q1BPN3NNSFhwOVVLNHhGQ2ZSOVZjV1RTUzl2cWFfQ2hGNXdBQUpmRlk0RUM2ZVdtMWNxNG9qWklJWnllU01LOG5IeVZ6QUVSSGsyRmc?oc=5",
-   "fecha": "Wed, 02 Dec 2026 22:36:05 GMT",
-   "fuente": "Perfil"
-  },
-  {
    "titulo": "Argentina apuesta al GNL: ¿qué gana América Latina?",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS2wwbEs3TC0tYkpWNHJJaUJvUnpXeHoyM3BBVXhENXBxTGtzbHhJMTQtdE5LbWFFbUNmWlJIeVNsUDJMM3pNaTR0eFJmcmowU2FoUlRFSnV3LVNjOUhoSTVIczZlWkJHMnp1WHZUN0VoX2dmV0tMLUNHUmgwSXhTbmJQcUtMZHhnUWlYQWFfNWRiczU5c1N0TXVpNWUxTFRkb2l1R2xn0gGmAUFVX3lxTFByOFRGVjlDSjdORzVmeDdQeW9rTzBSUjdXdGhmNUd2RWxFTUY4OGhzWlQxVUlhMzREQl9rRjA4eGdSby05MXp0bmRzUUVQZG1NWThiVDlFZ3lNZTc5MkZlSnBYbFlXZDFQMi1TUUhYamxFS3N3RXhpUGQtb0xMUDFLQ2VERFdZZGd3SE1jS0pUT1QyanpKUkFrbHlqT01WY3BIbndLbmc?oc=5",
-   "fecha": "Thu, 03 Dec 2026 07:01:21 GMT",
+   "fecha": "Thu, 03 Dec 2026 10:04:18 GMT",
    "fuente": "DW.com"
-  },
-  {
-   "titulo": "Rige alerta amarilla por vientos fuertes en Entre Ríos: prevén ráfagas de hasta 70 km/h",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEhRYlgta1hmRjhKaTlSNl9yZkFGazZ6S1B3NExfbzVaU0VVM0s4VF9pNHk1SGxnV19rUU1oSlpyYnh3OFZxcnhTRWpoN2VsdlAzNkJDVFdDQ19ScVhzZm5ralhHYXkxclhiaW9lU09GTGI4eGpneXZtQnh1dnhCX3BSNTlBYTlpelBFOUJPR1VZNzdra0ZRZ21KX01qb3VlVy0tQVpYZ1V6LTB5WUU0V3NDMUs2N0t2bEVfbkV6Z9IBuAFBVV95cUxNbzdwWVk4WG9HS2szeEdFSGdDRUgtRDFfdS1ZVTF0eTFrVnF1dlZyUlNnRkdULUlRU2xXXy05QWdEaU4yVEdZVzEyLWZtNkUwdzVtNjh2bl9HQWw1aVFTYzBGZElPOF91TWZSLWRlb21nMUdkUXJ5NVcwNVV4S3BjZVBySHNZcHFWRS1yeVB3dmRGU1NncnVzZXhaaTlSNDFsZzA2bGJKQkhrSjR4RXdXQm83bDFNcjlr?oc=5",
-   "fecha": "Tue, 01 Dec 2026 21:47:11 GMT",
-   "fuente": "Elonce.com"
-  },
-  {
-   "titulo": "Quini 6: estos son los números favorecidos",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYmZwRGRDZGFRSnlRc3E0Y2t6UGNkUEVCZGJXZkFGWTZBRXE3X0FhMDk5QXBvRUM4SEtCQVpKNHNjMFhFUXJUbXZUSzN4WElZOU9Xc012dERRSV9lSG5yRnA1clhSMTBrZzdUZ1RLVENHaEdHSEFHMk02aDE0U1pHdVI2VTAyYkw4Q3hXODd5RGVkZUhiejlWb3BwTjJzNEktLV9Ed2NONWhNaVh3b3c2aTctZjZrZG1GeWQ5UjQ1bmRCcGZiVGxCWVRmaV9IckJwMlpraERaMG82ci1nU2VB?oc=5",
-   "fecha": "Thu, 03 Dec 2026 00:05:47 GMT",
-   "fuente": "El Litoral"
   }
  ],
  "finanzas_argy": [
