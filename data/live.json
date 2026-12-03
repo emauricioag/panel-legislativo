@@ -197,12 +197,6 @@
    "fuente": "Radio Dos Corrientes"
   },
   {
-   "titulo": "Jueves con máxima de 26°C y cielo nublado en Resistencia y Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnNMMVczQVUtRUZKemhFN09VWnpZZXJ0MlpmV2pMSVBDMkx1dUVtXzBaMU9GaHB4eVpJel94NUIyenZyQmhhSURneFZpMWpVRUdYaDhLRVBLSjBaRTlwdW40UEUyekg0M0p2MjdFeTBKbkJ2UjRHeWlQWktwZkZiT3F3YUNjdENFUVFZOUlaQjNuUEZTNDMtUEVlRTk3YS1oMk1mS2RqSTc?oc=5",
-   "fecha": "Thu, 03 Dec 2026 00:04:52 GMT",
-   "fuente": "https://www.noticiero9.com.ar/"
-  },
-  {
    "titulo": "Valdés presenta Distrito I, el nuevo espacio de innovación de Corrientes",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN290UjJfdTNHeE5HYkJacEM2dWg0NGM0VVlHemdjaENjUnFDcFRUR0w4T3V2dXFWRDZpNGNoWjQ0cnYxU0dsX0N2b1hqY1lxRzduUzZ3UkQxRk03akV4MmJac1dfVk1IeWVka3AtYk9iQlVNdHBjbHhkb1R5RVJvNkVWNjFNMk9uQ01abk9vMWxERWdQNlJBS1VrUkpMa2xERjIxcHVSNFp4OHBkako0?oc=5",
    "fecha": "Thu, 03 Dec 2026 11:14:00 GMT",
@@ -231,6 +225,12 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0ZsM2xNMjVOdkp5dWRGNExnTVVnN1JhR2RCWW0xQUhWVm92Z0ljVDZRWGNHdHFrUHFOMTBfVDJvM0VUUG4wdDZzVzNoSVF2dU5xbFI0ZVgwQzIyN0JacGJpZVFFclBfVGMtMkJMb3ZBVkEwY3pOdllfckt3NnNTb01TNGlSTHdsX2JLTkFBeUNvUjBRaGUwa01HMG0tVjZ1V1FhQUVpT05hbVZFZFBuendB?oc=5",
    "fecha": "Thu, 03 Dec 2026 00:58:24 GMT",
    "fuente": "Norte Corrientes"
+  },
+  {
+   "titulo": "Habló el fiscal que investiga el feroz asalto y la tortura a un estanciero",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnNjLWdER292OEI3Znl0WnEzNVNvRzdQb1dUYm1CRlhWdTRvQkEzUHR1WjdpSzcwTVp2VWNFRFBxU0pUQ3dNV1puX0VJZlpaTHRyVDdxTThDbC1mVTdCZTJGZG8yc1luN2R3a2NQVU5hOG41M2w1eXVPTnozMWRuNTNMU3dYVWdSeVczT0RNakpZc20wVGVQdGJoNVFwdnJfblZFbXM2VUVsQjVLd3psdzFhVnk5ck9nbmhuaTdZT1U5aTcz?oc=5",
+   "fecha": "Thu, 03 Dec 2026 10:35:21 GMT",
+   "fuente": "Cadena de Radios"
   },
   {
    "titulo": "El Superior Tribunal de Justicia de Corrientes inició una transición ordenada",
@@ -503,9 +503,10 @@
   }
  },
  "errores": {
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-03T08:50-03:00",
+ "actualizado": "2026-12-03T09:16-03:00",
  "medios": {
   "derecha_diario": [
    {
