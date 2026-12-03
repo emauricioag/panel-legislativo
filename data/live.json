@@ -34,6 +34,11 @@
   "modo": "directo",
   "items": [
    {
+    "organismo": "Boletín Oficial 02-12-2026",
+    "link": "https://www.corrientes.gob.ar/29248/boletin-oficial-02-12-2026",
+    "detalle": "Archivos: Sucesorios 02-12-2026.pdf, Anexo BO 02-12-2026 - AOSC.pdf, Anexo BO 02-12-2026 - Leyes.pdf, Anexo BO 02-12-2026 - Municipalidad de Empedrado.pdf, 02-12-2026 v20.pdf"
+   },
+   {
     "organismo": "Boletín Oficial 01-12-2026",
     "link": "https://www.corrientes.gob.ar/29241/boletin-oficial-01-12-2026",
     "detalle": "Archivos: 01-12-2026.pdf"
@@ -41,7 +46,7 @@
    {
     "organismo": "Boletín Oficial 30-11-2026",
     "link": "https://www.corrientes.gob.ar/29238/boletin-oficial-30-11-2026",
-    "detalle": "Archivos: 30-11-2026.pdf, Anexo BO 30-11-2026 - AOSC.pdf, Sucesorios 30-11-2026.pdf"
+    "detalle": "Edición publicada"
    },
    {
     "organismo": "Boletín Oficial 27-11-2026",
@@ -56,11 +61,6 @@
    {
     "organismo": "Boletín Oficial 25-11-2026",
     "link": "https://www.corrientes.gob.ar/29215/boletin-oficial-25-11-2026",
-    "detalle": "Edición publicada"
-   },
-   {
-    "organismo": "Boletín Oficial 24-11-2026",
-    "link": "https://www.corrientes.gob.ar/29208/boletin-oficial-24-11-2026",
     "detalle": "Edición publicada"
    }
   ]
@@ -155,10 +155,28 @@
  ],
  "noticias": [
   {
+   "titulo": "Quién es Adrián Luna Vázquez, el candidato a fiscal de Estado de Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcGRNYVRVZlYwaTF1RHN1dVFKVkZJdXUyN1NHODFtcEpUX2dtRUlmSllsZXBRRlNLX2VlRzBuS0U3Rl9tWkJiLVdFM2JpZnZpc0lRc0p2WkZMSGpicnpESGxRMDRTeGlNbHJfRWpxUHZfZDVpaWVtcnJKblZhelRYeVRrcmZzSHlYZjloa1ZDbkNpUVVhYmNXZVppV282VzI0TmtFQzRjVko1UjBQLTdibkFyNk5UUkZOVHZ6eVFDRTYyaEkxYkc5SjBVOA?oc=5",
+   "fecha": "Thu, 03 Dec 2026 12:18:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
+  },
+  {
+   "titulo": "Siete Puntas Digital",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVDZmYm5Oc1V0M1ZleFZZa1drZXdfamEwMVF1UnFUNnpCUFFwdEdrWnJWeTJHcUo5cEdyV3l1enVUcm1SLThkQVJJNlEyUlVoZ2lTS0FBNzBnTjRuMzc2QkhOOUw0Q3VEcGd3Wl9YaUJuTGVMLUJoWXZ6NEg5ZU12LUxodW1BbDlPLUQxcFlBNnlJOVJJdllXZk5UY1J5dVVHMXBfYWc0WWpDR3dGNmplMXdncHd6cC1xelo5T1BhVFRmLTZzVEVUZktCWGIzQVFf?oc=5",
+   "fecha": "Thu, 03 Dec 2026 13:00:30 GMT",
+   "fuente": "Siete Puntas Digital"
+  },
+  {
    "titulo": "Trasladan presos del interior de Corrientes a la cárcel de San Cayetano",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS1lDX1haejMyQU5NTUJUNVJNRDNmWTNWdG11cXRlN0w4bVNYOUtpQnB1OVlCTWxLSTRiMHJnbWY3eTFTLWY0SEtXM0VPbGhGTnphUE1zcVJrSUFvSmIyWmhLYm50bERrLXI5TUlGa3I3S2c5TUl5YW5sejRoNEY3WGl6SjhUbjBzNWNoZUY5Q2tJUmpoa2pVTlo0RmhhaEpzN2E2Vmc0MWZacExRUi1jdUZFN3V4SjBjQVE?oc=5",
    "fecha": "Thu, 03 Dec 2026 10:00:42 GMT",
    "fuente": "Corrientes Hoy"
+  },
+  {
+   "titulo": "Hay candidato para conducir la Fiscalía de Estado en reemplazo de Ortega",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORDdRZEUzeUNVUE9IU09SU3JEVUZoQzQzaEZ1Z3g5Q0EzZkswU0o3c0szcE1IN2RfN2ZGbWVjY0NxT2hRUlhySFZRUUdCMkdWQXJhRURLRDFESlBXQzFyNjBTRS1uMWRMNWY5UFE4S1piUUJ2WFk4c2VfTHhVbThsR3VycF92UUZlU0lCRTlCTQ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 12:52:56 GMT",
+   "fuente": "Diario El Libertador de Corrientes"
   },
   {
    "titulo": "Productores rurales de Corrientes alertan por la inseguridad: “El delito se complejiza y ya no es solamente abigeato”",
@@ -167,16 +185,22 @@
    "fuente": "La Red Corrientes"
   },
   {
-   "titulo": "La Legislatura celebrará la diversidad cultural con la gala \"Raíces – Sinfonía de las Naciones\"",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdkZKc3ZEYm03cmdwbXJxN1Vna3pGNlBuc1FXMnEyUXpfS1ZnZGoxT2Y5cThtYlRFbFhPNjhUMUt4ZjlXNWd3elJyMGdzdFpRdVdKTlRScFkweG5nRUZiaUJhZk1Ib2ViVjBLLTdtSDVDcVR5TEFCVkFWRXJKNUdiNFhhbm9rY3ZEbkNvSmJYZ3ZOb3ZVNlA3RDl4RVAycVNqTW9uRVlKZERxX2xBTFlfVlBvYVl4RkZCSjE3SHpKazBadEFRZHc?oc=5",
-   "fecha": "Thu, 03 Dec 2026 12:20:46 GMT",
-   "fuente": "Diario Época Corrientes"
-  },
-  {
    "titulo": "Diario Digital",
    "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNei1HS1AzWllVWXhzZFRmYnQ2SE9EM2E5VUQtLXBfVkt6QlpOcE14NlkwRE54bjdIcWhqOWJ4bDRfdGhMT1N5b1JLWFg5VWIyMFp5SUdDRlFPLWpNb1BJWVljaFNYMVBpWFlQZTdEWmxpMXlsOVRuMkZORjY4YnBDczFuWmZRNS0tVFp0akdxazhMYWJ2UmE4ckN3T2ZEaDZKTnE4NzZvNVY4X0FKZ0YzNWptZ0xRWGduVjhKaENwdFBhSllJa256RExweWI3VFRoMHlPWGhfa2U5VjBlNzRueHdEMnJ6Um84cWJQeW9zUll3MTQtY0RhTWFWRVRtZEk4TXppUkg0a191Yy05NUVPV1RvN2xVcjJZOWVqanNCVzlwTS14ejIxR0hQT0tvek9CblNkRmpxN2RsRTRVUzBxckt1NmR4a3VnZGdmQk1EN2VZMElNREhaRUNld2NndVlMNVJlZFJqcXQwRkx1a2xSV29zRXE1bDNxd2ZaZ2xidk44MzJGdDJMTWliaUNlbzM3QUhYaElrNmtFdWxMX19RRXFwb2c1OGxKcWRsZGdGdVI2Mmc?oc=5",
    "fecha": "Thu, 03 Dec 2026 02:52:42 GMT",
    "fuente": "Momarandu Corrientes"
+  },
+  {
+   "titulo": "Braillard Poccard recibió al embajador de Japón y destacó el potencial de Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0xjbFF6NmdMWlhkd193bnRDLUM1aWpEMTA1eVJtdGhZZFphemVtQUxsNG80bGlLZklOU1NpVDNqMDBIU2VYR2YwcDZOcXQtaWN6bWY5MklBVDdvNWJFREgzUHQ4ancxNzNRR3hrdldYWXpOdk81VUM0eGNESzVEWU05aHMxbmNidjlHZFE5c3NqVnFWdmNPSWxBR1o5elJDelBlUWE5XzZlSWZxWU9EX0VlTDUyeE93ZmZZRg?oc=5",
+   "fecha": "Thu, 03 Dec 2026 12:25:31 GMT",
+   "fuente": "Diario Época Corrientes"
+  },
+  {
+   "titulo": "Valdés destacó el trabajo conjunto para impulsar la industria del conocimiento",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdXd2cXdvdVJJd1ROZjI1ekxPcWdySjFjTElEU1VBb212OEpCNG9hR1RHc29oOVBrUHFqRlRleUVTZXdRRXN6X3JROW96RnVBM0N1WWoxVG85SV96ZktRRUZaR09fR2tXam02OUdDcTR0RjRrX29ORXJMMENVd0RHZUlVRjl1ZFVkdWtxTmdheC12ekRQTmRBQ1pJZTN5STZFd3JaeUZocGtUb0NnZ21fcV9pckVoQkV0bFhJQmsybnN6MmhXNVU0?oc=5",
+   "fecha": "Thu, 03 Dec 2026 13:05:16 GMT",
+   "fuente": "Cadena de Radios"
   },
   {
    "titulo": "TURISMO: LA RUTA BELGRANIANA DE MISIONES FORTALECE LOS VÍNCULOS REGIONALES",
@@ -197,52 +221,28 @@
    "fuente": "Diario Primera Hora"
   },
   {
-   "titulo": "Provincia entregó insumos clave para fortalecer la producción apícola",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWUVwb0d6dWZoMEh1MU9SNm1nN181NndfSEVDdS1aSXktbUk2bmo4bUxDYXV2eVhkWERZRHFidV9jUnpOZ2JKbEloUjFDRDBxZ1NTWERjSVZlRjdqdWhGY1czWVJ1bS1KaUdmTUxIc1luOEl1cFoydmdRaGlPZ19VekhzN2RJbmduaW9STzhaWGRtRmVtNVdYZlYtUTVHM2hNNEg0ZExnRQ?oc=5",
-   "fecha": "Wed, 02 Dec 2026 21:32:47 GMT",
-   "fuente": "Radio Dos Corrientes"
-  },
-  {
-   "titulo": "Jueves con máxima de 26°C y cielo nublado en Resistencia y Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnNMMVczQVUtRUZKemhFN09VWnpZZXJ0MlpmV2pMSVBDMkx1dUVtXzBaMU9GaHB4eVpJel94NUIyenZyQmhhSURneFZpMWpVRUdYaDhLRVBLSjBaRTlwdW40UEUyekg0M0p2MjdFeTBKbkJ2UjRHeWlQWktwZkZiT3F3YUNjdENFUVFZOUlaQjNuUEZTNDMtUEVlRTk3YS1oMk1mS2RqSTc?oc=5",
-   "fecha": "Thu, 03 Dec 2026 00:04:52 GMT",
-   "fuente": "https://www.noticiero9.com.ar/"
-  },
-  {
    "titulo": "Valdés presenta Distrito I, el nuevo espacio de innovación de Corrientes",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN290UjJfdTNHeE5HYkJacEM2dWg0NGM0VVlHemdjaENjUnFDcFRUR0w4T3V2dXFWRDZpNGNoWjQ0cnYxU0dsX0N2b1hqY1lxRzduUzZ3UkQxRk03akV4MmJac1dfVk1IeWVka3AtYk9iQlVNdHBjbHhkb1R5RVJvNkVWNjFNMk9uQ01abk9vMWxERWdQNlJBS1VrUkpMa2xERjIxcHVSNFp4OHBkako0?oc=5",
    "fecha": "Thu, 03 Dec 2026 11:14:00 GMT",
    "fuente": "VirasoroVirtual"
   },
   {
-   "titulo": "Siete Puntas Digital",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYjRsQTM2cFNvR1B4eGJjSm9XTWp2TlU0SER4WFh0RXdFa2JUTFBDVnR3dng2NTU1bC14VEN1LUJITmRWU29aTEtIcVlhX0syTEM4TmJYQ2lBbFZ4SzdDckd4ekpJMGF5U2MwWkEydnhGTnlRUEVjZXFqSXpWeUlKd0lMaW1PNlFLdm1IdFV2alRQbDZDcW9TcjBDNFBGdVFDT1RTX3RIN0pfSXE1TTItdGZCc3l6ZVM5S0tTNTFoTXJDLURrMkpST0NjQUpsLWZ5Z2FPQm15N051WTU2R0pKOHliUWpYMHVFRUF0ZG9WSW14OHVzQ2VZcw?oc=5",
-   "fecha": "Wed, 02 Dec 2026 20:36:27 GMT",
-   "fuente": "Siete Puntas Digital"
+   "titulo": "Provincia entregó insumos clave para fortalecer la producción apícola",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWUVwb0d6dWZoMEh1MU9SNm1nN181NndfSEVDdS1aSXktbUk2bmo4bUxDYXV2eVhkWERZRHFidV9jUnpOZ2JKbEloUjFDRDBxZ1NTWERjSVZlRjdqdWhGY1czWVJ1bS1KaUdmTUxIc1luOEl1cFoydmdRaGlPZ19VekhzN2RJbmduaW9STzhaWGRtRmVtNVdYZlYtUTVHM2hNNEg0ZExnRQ?oc=5",
+   "fecha": "Wed, 02 Dec 2026 21:32:47 GMT",
+   "fuente": "Radio Dos Corrientes"
   },
   {
-   "titulo": "El Gobierno de Corrientes apalanca la producción de miel con la entrega de acaricidas en Monte Caseros y Mocoretá",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdEtmRzk0YkNubWVzdGlFNDVyYmtwRGtoWlZfVXlkUjdPcTJuSEVKNlk2MWprWGFEYm95Z1dfUkJtYWNaWTdDU3MtYWVlUDFmNjdsWVNLeUstVUhMYW80bEUxblFaTjlqUDVnY01CcHV5cVBLN3dGRUZJNlBnQmNSYURsWFdXM0VnazltNl9rWks1RGdhREtfdk54VXhsdEhRMlBpUUxEb1FQdWt1ekkzYnRmNVh6UjBlOWJKcFlEekhiOGVybEZ6c3lLR2E3RkpXMEVZb0oyeHd2S0FvelB3aEZyOHowRDRmRGFza3M5LTZUN194V0ZuYWpQZ1U?oc=5",
-   "fecha": "Wed, 02 Dec 2026 20:00:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
-  },
-  {
-   "titulo": "Monte Caseros fortalece la producción local",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTRWUXpXV2t0ckpCOGFrRUJVc1dPOXFQZ3dSS1E2QU9hQjYwT0djX0RxN3BfX09idW5UT1R5WkphVkh5TnliV0xyazh4amdqNWhHSVp5TW56ZC1FUXNfY1RpSUlsWGJ5ZTdEZHVRTmE1SER4dlRlZ3BQYjZ5aTJGUkoweFdvbHplWEEyVkstbnlrVC1fTTNIVExtYw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 12:25:38 GMT",
-   "fuente": "Cadena de Radios"
-  },
-  {
-   "titulo": "Un testigo complicó a Pérez y Caillava por un viaje tras la desaparición de Loan",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcTlrdGtmVllLWWhrRldta0laUlVGRUc2VTNQSFZRbDU1SHp4eHd4VlFBTmp5TmFwN3pEclRoX244eVFYMEJRTmIyYk9oWkUxcTRnTFgtSXNqaGVpNmxHVW45djZFN0RXYjJuVzJheXF4b2VWalhCODh0TC1vMjJCTjJmUldUTXpmbmxjb0hORE5lR2ViOV9UZzdDSUwwVElXNGtLcWpiUXY2Z2dVRWFKU0tJV3BLbnZoZndrY2NzWHB2TG9FVjBieUxfa25MemRkNzR3SHJB?oc=5",
-   "fecha": "Thu, 03 Dec 2026 10:29:52 GMT",
-   "fuente": "El Litoral"
-  },
-  {
-   "titulo": "El Superior Tribunal de Justicia de Corrientes inició una transición ordenada",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGRLbjY2cG03a3hKd2tuRjRqZ25QUWo5NFpzVElPNkFjZDVHbjBlbmNERU04STZDWEUyanRhUk9Wbk5XN2JsVllaYndDZm1zQzRDMDd4SUFlbXBabFNieGg1YkJIRDF2MHFDQ3BVbkpDWWJ1SUdKUFpSRzJiSTU0ZklNVkJQSXZKakNmdGpsUU5jS042aVRja1RSUFlXQlBILWIyT0o5Q29iR1lXbm5USkZRbUl5ZWE2VHM3N1dMcw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 11:01:22 GMT",
+   "titulo": "El río Uruguay en Corrientes sigue bajando pero se mantiene el monitoreo constante",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS1hnYnh5SVBEakxvRkF1YWlfN0VpS2pYY0pibjVfZHFNWTBaRXp1M19VODBKY2RpRzRwRVpNM2pJbzJhakhjVi0yam9CakgxRjdHQTh2RXRjamFTSkxubWJKeU9leVV0dGhCRmlMcDVGbHpCbVVFV2s1NWVnb1BSekFMcnBXRDBPb3FZYnJWYXJjM1ZtYkxsdDljbjU1bWx3NktWWXFxZ05BUHdHbzFqMHpFZzRybnlrdFVfUVBubTZhNm5sNWhHUg?oc=5",
+   "fecha": "Thu, 03 Dec 2026 12:45:24 GMT",
    "fuente": "Corrientes Hoy"
+  },
+  {
+   "titulo": "Alfredo Revidatti: “El médico estudió medicina para ayudar”",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSXEwNlZoaHVrWGhkRjZfZFZhT21pWUlzOURBQlhvSmNlakJIU3BVeVpqRF9vejNRcnE2aW16YUE4dWd3TVN2dDZRQ1VoSjlQclJTQVRZaUdCcW9lQnpZX19hbUh1RllwWFlOSFRWWVdXVjRRYjVCQ1IzVUhpc0xsU2Z0UlNzak9oc3Mxa1J1cTZhVE9FOWwzMmRHaFdGakN5Umc?oc=5",
+   "fecha": "Thu, 03 Dec 2026 11:25:23 GMT",
+   "fuente": "La Red Corrientes"
   },
   {
    "titulo": "JP Valdés presenta el Distrito I, Unidad de Innovación",
@@ -505,9 +505,21 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-03T09:43-03:00",
+ "actualizado": "2026-12-03T10:09-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "RIGI: Vicuña anunció una inversión inicial de USD 8.700 millones en San Juan",
+    "link": "https://derechadiario.com.ar/politica/rigi-vicuna-anuncio-inversion-inicial-usd-8-700-millones-en-san-juan",
+    "fecha": "Thu, 03 Dec 2026 12:59:25 GMT",
+    "fuente": "La Derecha Diario"
+   },
+   {
+    "titulo": "Mendoza quedó primera en transparencia y Natalio Mema destacó la gestión provincial",
+    "link": "https://derechadiario.com.ar/politica/mendoza-quedo-primera-en-transparencia-natalio-mema-destaco-gestion-provincial",
+    "fecha": "Thu, 03 Dec 2026 12:47:51 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "El Gobierno de Milei exigió garantizar los exámenes finales pese al paro docente universitario",
     "link": "https://derechadiario.com.ar/politica/gobierno-milei-exigio-garantizar-examenes-finales-pese-paro-docente-universitario",
@@ -543,18 +555,6 @@
     "link": "https://derechadiario.com.ar/politica/gobierno-milei-logro-dictamen-reforma-politica-en-diputados",
     "fecha": "Wed, 02 Dec 2026 20:27:13 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "Milei alcanza el 57% de intención de voto en Córdoba Capital y supera ampliamente a Kicillof, según una encuesta",
-    "link": "https://derechadiario.com.ar/politica/milei-alcanza-57-intencion-voto-en-cordoba-capital-supera-ampliamente-kicillof-segun-encuesta",
-    "fecha": "Wed, 02 Dec 2026 18:55:12 GMT",
-    "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "Argentina mejoró su Índice de Desarrollo Humano gracias al gobierno de Milei",
-    "link": "https://derechadiario.com.ar/economia/argentina-mejoro-indice-desarrollo-humano-gracias-gobierno-milei",
-    "fecha": "Wed, 02 Dec 2026 18:01:29 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -566,16 +566,16 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Javier Milei, EN VIVO: los elogios del Presidente a su hermana Karina y al canciller Pablo Quirno en un evento de minería",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3g3NmZCeGtiaUVycjM5M1hJalFheGtPWE9vVERXYWNkQ0p5ekRNY1JsLWhsbUJpX3ZVbXJkQkRsdERoNTdnWUY1eE9qR1AyQnVCbFhjUjZrcGlMdDBiU19Kd0tpampJN1ZoeTVsZkdhaml4TFE4NFNDVVBXQXlwVERHd2k0N0QyeC1oSGNpZzV1X0IxbG9ZUExvQkZ0cHZZVlp5MEpqQ01tYlVOTTMzTkd6aTlrampwX3JadUdlM0Q5UURsUVdkRWdUNS02dw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 02:51:23 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
    "titulo": "La Cámpora y Axel Kicillof profundizan su disputa por los fondos de la ley de apuestas online: hay 1,2 billones de pesos en juego",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPejlPV2J3RzNtMUhHeXduRjVwWFEyejBteFluN1Q3UHEycDlWMEc5c1ZmQllLb3NJVmZUeHVuQUNLaFRmTUdIMF9oejJzUGdJdGdBaWdkbjBmOVpORlpFRExHMHZ0alN4RHhWZ1lnZHc5V0VCZTRsNXgtN01wT3l0bk9HZ0hQSW9CeURPb1FtSlJ3eTVjZTFnZ3hFOGZsRU5IUmNtUk5jOVc1Q1BPN3NNSFhwOVVLNHhGQ2ZSOVZjV1RTUzl2cWFfQ2hGNXdBQUpmRlk0RUM2ZVdtMWNxNG9qWklJWnllU01LOG5IeVZ6QUVSSGsyRmc?oc=5",
    "fecha": "Wed, 02 Dec 2026 22:36:05 GMT",
    "fuente": "Perfil"
+  },
+  {
+   "titulo": "Javier Milei, EN VIVO: los elogios del Presidente a su hermana Karina y al canciller Pablo Quirno en un evento de minería",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3g3NmZCeGtiaUVycjM5M1hJalFheGtPWE9vVERXYWNkQ0p5ekRNY1JsLWhsbUJpX3ZVbXJkQkRsdERoNTdnWUY1eE9qR1AyQnVCbFhjUjZrcGlMdDBiU19Kd0tpampJN1ZoeTVsZkdhaml4TFE4NFNDVVBXQXlwVERHd2k0N0QyeC1oSGNpZzV1X0IxbG9ZUExvQkZ0cHZZVlp5MEpqQ01tYlVOTTMzTkd6aTlrampwX3JadUdlM0Q5UURsUVdkRWdUNS02dw?oc=5",
+   "fecha": "Thu, 03 Dec 2026 02:51:23 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "La mesa política pierde fuerza, pero insiste en ordenar la agenda legislativa para extraordinarias",
@@ -584,22 +584,16 @@
    "fuente": "Página|12"
   },
   {
+   "titulo": "Día del Médico: por qué se celebra hoy y quién fue Carlos Finlay, el científico detrás de la fecha",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMy1KVFJDeTZVVnduTW1TZkw1UUE1QzlOay1qLTZhMzRDeDRqRnIyUlkwcW1icWpYYVZwMlF0LWdnd3JTeUtJbFBZcTAwMnB0aFdPc1JIcVpsMTdRVGgweGt1bmNDSmdXR0FhQTQ4WHlXNTlJTnFqU3JCRklQVk9NQXdISXdyeVAyQzJSeDJUa2Y1bTZqZkI3cVFUWG1iQ1FkeDhhQ0hXZUNLUWpmNVVWNXNVMVhyUE5nMllVMDhaaDRQLXlmS2FwZzRuT01reEJJOFE?oc=5",
+   "fecha": "Thu, 03 Dec 2026 10:01:54 GMT",
+   "fuente": "El Litoral"
+  },
+  {
    "titulo": "Explosión e incendio en una planta petroquímica de Comodoro Rivadavia",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVklpeDdrZk9EVXFzV1V4TFdUREpGTVdkUWJ5QlF6WmRrR0h5bXFDTW82V0d0RG5WcXZ6bFFfanBYdWlXXzVSYmttdUQ1aWk3bW5yRlRZV2dVN2NlaFZ0bnZSR0g5ejdWZGlaRGF6cUZlZmROQlpWQUVXUDg4RmZldDF3bDRzeFJrOHZDOE56X0F3d0tOeTdZNjhGa2d2ZllOOEJJdUZSZlVicEFqbVE?oc=5",
    "fecha": "Thu, 03 Dec 2026 10:44:43 GMT",
    "fuente": "Página|12"
-  },
-  {
-   "titulo": "Con acto y distinciones los médicos celebran su Día",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2ZhNHhpbllaZVlPdDNoM0ZmM1F3QVRsMlIxeVlNbDVlS3l6ZVN5VkpleDZyeXJUY21wNEVsamJkeHpleF9rQnVJaXRJVVZ6a25URXpuM0ZWbkZibG5QcWtiVUh3SXB2TE92Z0UtbEZUOThhejl0Y3hxamg4djRDbC1uREwwRHlfQkZCb05xVG9nRE9ROU9feUo1WjVwZEw5b2hFN253SQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 05:54:22 GMT",
-   "fuente": "Diario El Día de La Plata"
-  },
-  {
-   "titulo": "Sudestada en el Río de la Plata: levantan la alerta",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT05ENTN0ME9VaVpKd1RHX0xBVWFhOHVPclJwajY3SlJnbVpHdkhKSDF1bmNicWozcnlYYUdNdW91amNCWXgwT3RVenhJdkE1SkZGRUZ0b0JubG5hTjBHNzd4QkpRd2x5RnRXdXlScjdCOTF0Qm4wR3RUR0FvbFR6ekNiR1Y1bjVGMDRQZ3h4TlQ2aklwU2JBLThORjVQYUxzOHFaeTEzRWs1RHEwM3NSblZwYVBtLUQzRHJ6TTk0MHdtVHlMVzBYOXpSNnZpeXdQUVA4alhPc0EyNDJ1bkxxbQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 10:37:00 GMT",
-   "fuente": "La Nación"
   },
   {
    "titulo": "Argentina apuesta al GNL: ¿qué gana América Latina?",
@@ -608,10 +602,10 @@
    "fuente": "DW.com"
   },
   {
-   "titulo": "Quini 6: estos son los números favorecidos",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYmZwRGRDZGFRSnlRc3E0Y2t6UGNkUEVCZGJXZkFGWTZBRXE3X0FhMDk5QXBvRUM4SEtCQVpKNHNjMFhFUXJUbXZUSzN4WElZOU9Xc012dERRSV9lSG5yRnA1clhSMTBrZzdUZ1RLVENHaEdHSEFHMk02aDE0U1pHdVI2VTAyYkw4Q3hXODd5RGVkZUhiejlWb3BwTjJzNEktLV9Ed2NONWhNaVh3b3c2aTctZjZrZG1GeWQ5UjQ1bmRCcGZiVGxCWVRmaV9IckJwMlpraERaMG82ci1nU2VB?oc=5",
-   "fecha": "Thu, 03 Dec 2026 00:05:47 GMT",
-   "fuente": "El Litoral"
+   "titulo": "El Quini 6 volvió a quedar vacante y ¡el domingo sortea $10.200 millones!",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWDU1WDhyS0UwN1U5VE9kYUpxNG4tNWJqcno3cUUtZ19BTkkza2RIakk2REZ6SzFQUHNJdTdpTGhudDZRbEN1TFVJT1ZzWFlGTVFJMkNscmNWZUdvekJrZlRzRnR6UWFmUllvdTlpUEVDWFB4QVNMUXVUNlM2M1hycW9neWRQUkpnUzRwRGFzTUlNVFBWVnZiV2ROSWJrUGx4dWsyMlJndW5xZw?oc=5",
+   "fecha": "Thu, 03 Dec 2026 01:35:44 GMT",
+   "fuente": "ReconquistaHOY"
   },
   {
    "titulo": "El calor dará una tregua: alerta por fuertes vientos en 12 departamentos entrerrianos",
@@ -620,16 +614,22 @@
    "fuente": "Elonce.com"
   },
   {
+   "titulo": "Crecida del Río de la Plata: el nivel del agua ascendió y mantuvo en alerta a Tigre y San Fernando",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlBXdUV5UVAxdTBRUTM5eFcwdEl3N1BwVzV2d3R4d2tVLWF1eGdfMVd3NXgzS3gzYkxRdnk5TndWZEY5dTFqSDNKQnRrbzd3YWZGR2lYRkxIT2V1QnZIYjlUZ25kbkFpV3RLUjQ3X0w3NG1HcUtXakZDRzdTaFZscGN3RlVIQTJUNk85aGJ4MTBEaFdwTXVZMDlJYkFjSGhpMlFDSVNBWVl6cTBWbE5NdHVQMkwyYXZJRzFTRTBuTllTMDMxeUN3STZMaGE5Um1yRmoxdDBFZw?oc=5",
+   "fecha": "Wed, 02 Dec 2026 23:36:45 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Así fue el robo de $40 millones en Tigre que originó la persecución y tiroteo en la Panamericana donde murió un piloto de carreras",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVE95aGE4aHRCeXZQVGZ5T1ZoeE1DOGkxbnJFVC1XMEhjMTZJM3NoZFFZQjZBWkZnRG9KNGlFemhhd2pMTG1aQ1I4V0ZQVXphREplWUo2NEE2X3NUMmhZUUViUGNDSlI4OFVTa013ak9BRHRvN0hXSFB5R093bjZkWEhfQ0Q4cnM4VHBOUmY2RVgtUmQ0MjlkamJibWttajBPQXlxYlJYZFhUa3NmNExlZFo1aVFUV3cxYl94Z3dnbEtRc1AyRWdEajhCRDBUYXNqVGVEX0h0dU80QmY5bEU0R2Y3VDJnQQ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 09:00:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
    "titulo": "VIDEOS. Fuertes lluvias azotaron a Salta Capital y localidades del Valle de Lerma",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeGZTWXBtWXQxZTl5S0R3T1dxaWxMczN0WkVIblZ2ZXA2cWp3NElMWG9vR1N4NEFLeGJSVWNHVlFXQUhMZzJvM0dpdHN1emJzclYzMXVRVDZVeUFsSWY0SmNKYzVHeUhyckxiajczVFU5bmNLZ1hNNUlkNG92NG5vRkFzTEpFWVhIX0FuVDBtZGNCSjREXzNmNnN5WUZsb0ttM2wzV1NGMmVQWHhFckk2c3RkRDdQVU5JM3VFLVBwY9IBxAFBVV95cUxPVUtuQlJSOXhoUXM1MjJadHV2c1RiMF8wOUhqa2pURnAta3FyNkNaV0d0N2ZJVENCSVdfdnI2c1gzN2MyM0wtNUZ3QnRMRjNkUjZPVFVLeXVsZTM0bzVkT2h3SThsbjZMWmpCT2ExczY0TTdrdmlWMFFvNWxKdDBOUi01cV9pb0tWOFdmcTBtMzRSaUI3SXF2NlAzTHZBZnkyZkozYU9uMDhWQjJob09GZFI1Q05NNFE1MVVsZy1CRHAyZkxv?oc=5",
    "fecha": "Wed, 02 Dec 2026 10:48:00 GMT",
    "fuente": "El Tribuno"
-  },
-  {
-   "titulo": "La vida al límite de Ramiro De Bonis: piloto de carreras y un final anunciado a sangre y fuego",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTm9LLWVVcDZ6WDNYcVBYVGVHQ2xyZ1cxSloyUmpfMGJ6VjR5cjJOVDN4QmlvdGNrTmdmV1VwVy1zcjNGQ0pGQlZ1N080NU9fSWxNUlFsV1NLR1FMRzFEQ3NYNXRZZU9sRmpIUDZyQW9hYlBRa2JBSzlLaHJ5SmRTcDQtcFBid0R3eE9XeENnLUh4cVdWeDRaemJwT043YUNYQlF1MXhDMXZsY3FkT3FCUzBMSXZJSFl6YkJqUDVn0gHDAUFVX3lxTE9zXzYtX3RtTXhrRmZxdEtJYkNjR2hBTjQwUUwtQUlHY1lteEY1OTduU1dqbUZvMFU3STBHODhqVmVOekU3Z2lDcHBqQnRWQzctUTFYcnhNenJGSk94RGNLdnNoWWxhc2xudFFTQ2p3NmM5ZWgwamVKMkRiWmFQcU5YYi1WMUF2WTRFMTVFbzZFc2dLcHVNeU1NRkRHSkRXbjExR2hCajJ3b1p2MVhsdHN3T0lyWkQ0dEw3Q1plYnZMdDVJdw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 09:01:55 GMT",
-   "fuente": "Clarin.com"
   },
   {
    "titulo": "Contra viento y marea: con fondos provinciales, se inauguró el edificio del campus de la Universidad Nacional de Río Negro en Bariloche",
