@@ -503,9 +503,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-03T06:35-03:00",
+ "actualizado": "2026-12-03T07:31-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -560,12 +561,6 @@
  },
  "nacionales": [
   {
-   "titulo": "Jorge Macri incluyó en el Presupuesto pedidos de LLA y dio otra muestra de unidad pensando en 2027",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYWFiYV9CV1hhRDlXNHJIVFpRVFhzZktmV0F0QU9LbmNUaV94aFJlY2lRd2hQOXVFSEhNT1BIblFBVHY3MURlX18xUEtBbmU2UXU3VVc0TVpkYUozOFRsdjJvclJHT3RXNzllZUFWWFdZanJsb0NvMnJ4SWRFN2J6VUQ3dXo5Z2JOS2RZdk90ZFJyZzJybmJ4Mk1HVlpvd0VtR2hRVGhuQ0dZdmRaSFFaOExVMnhkXzRpRk9jaExRNEs0TFNOazZTcDVJZS1ma29MVmJ4R05BbFUzcHfSAfYBQVVfeXFMT1VpcExWVzdCbDlaNkZjSXd1Q1BzZkZ2NVZLTnBqNWVNdjMtNVpZVnh1aEVOVEp3eUtYYUZacVE4cWZUWE1ZX1Ywa3BzWmxuckozZ1dQMXJSSV9wZkFDU2xFWDVISlNrUkl4a0NIVzJPTEdOOTkwT0V2UWExd1V5SlM3MGFWMHlKMHpuUllkNldsZDFCY3AtQlNPSF9mVjRILVhyUXVZSmZHQ2lTUFhHUGxTVGNodUZlTzF1MTNvRHlRYWcyTlpPSDczTU4ydGh1bkFXRExvTTdjQjA5TzE0ZUtqOFFVQ0pmWEtjOE1wZ1pVSlV4SmpR?oc=5",
-   "fecha": "Wed, 02 Dec 2026 23:00:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
    "titulo": "La ley de ludopatía en la provincia de Buenos Aires abre otra disputa entre Kicillof y La Cámpora",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWVBOZzJ4QUZVV0dSWWU4Qjd2eDRrcWc2SXlCRDBqSGhhakpHclJmdlBxSUZzYzF5MHNHYjdCYWZGLVI4dDRZTjZPaXZSd1J1UlI3TlZUYnRuQ1VmbFpHaGUtSkowQ1JzWUxhWWtRdnVhQjltNFljaU9RaXlXOXBhdkFvdWVYeDVhazh2Sm1MVGZtbHFNV1JuNGMySDZrNUt1UnB5ZlE2WFBPOHJZLWF6QTZwQVhGVV92eEJmRUEyVjFzUzRmS0VfaG92SkhyUm43NFIwMGd3S21uQdIB9AFBVV95cUxOMTBZdWxzbExtdjVDUWIzWXBIMEZyaFdaX2twX0Z3WUVwYkR4eWo5VlpxWXRoVElxa1JQWEcyV0FaTnJpbDg3QUctcWppZC1SQUpiYVVNeFp2MmJ2RFpzZ210Sjg1Yy1WT1RXMWR6QV92d0NZOXpQRlhjM3V1NFA5TTMwX1ZRbGpDSXJuUWJmaEVfQWtpMHJsb2xRa1cyLTVqZFVhMFNmQWVsOW1MN2EtNVBNdU1tMmpCclV2dlBqbUJ6c01NSmFTOWlWRTdtbU9VMTVmQzNEX2lCN18tNEl0c3hrZUJ4Wmw1NXJyY3Ixd0IyUUJD?oc=5",
    "fecha": "Wed, 02 Dec 2026 21:50:00 GMT",
@@ -578,10 +573,22 @@
    "fuente": "Clarin.com"
   },
   {
+   "titulo": "Una fuerte explosión y un incendio afectaron una planta petroquímica en Comodoro Rivadavia",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTzdyeUdmRGFaSl82elNkX09UUVhCSFowdUFST0xMczV0a1lHN2VhMjlESW93SUFkUXVLd2s4Nzh1LURRMGFCY1dsN1BSR04wZ2Q3X044NklXU0ZDYUdSOEttSG1hdjViVnAxc25QWW5JQm43LW0zZHhkX1pIU29YQUN4bk9DUDdzTHp0RzAzYkg5WHU0NmFlZ1ViMy03ZGplTl8xTDJYa2ZZLXFuWDVHZTNvU2kzQjNJemd4SU9UdDhkdFlVQUJQNHF4THpXajA2ckRROE8yUVI?oc=5",
+   "fecha": "Thu, 03 Dec 2026 09:15:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
    "titulo": "El calor dará una tregua: alerta por fuertes vientos en 12 departamentos entrerrianos",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09IMW9aM0thS3M1OVJadEkzWDVrNFJRRHJ3blM5RWlORzJmOWNQM3p2Q2tWZ0ZCczlXYkpoYjBleVFwdTZ5cVplUF9ldFlnbVRKbDhjbVFqZXEzOS1DTTFfa05QNWRxT1R5Nm53cFAtVkF3MXRfYXA2NzA1a3dlTUJ0aHZ3WVkyTzhYRkFROEdCV2FUeHg5R1J0Nm9YaWNqMGo40gGcAUFVX3lxTE9fbVFTYVk1Sk5sd3E4dnJ6dEt2bE1xM2J5TzJvc0FCVEZWSmM3dVQ2Mm5NOHljMVEwdThBRGJJd2s5Qnc4YklNYkpFLTlFbTNFY0toeUttdkV5b2hSanlDX1NoWXhpMHdhVDh5Si1IMkRkUzhEZEM5Q3pvbloxaUhnZVI5eGxlQ3RlZWlONWRhZlB2TGpuMjZULVRpMw?oc=5",
    "fecha": "Wed, 02 Dec 2026 09:09:14 GMT",
    "fuente": "Elonce.com"
+  },
+  {
+   "titulo": "Sudestada en el Río de la Plata: comenzó la crecida en Tigre y San Fernando y se esperan más zonas afectadas",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT05ENTN0ME9VaVpKd1RHX0xBVWFhOHVPclJwajY3SlJnbVpHdkhKSDF1bmNicWozcnlYYUdNdW91amNCWXgwT3RVenhJdkE1SkZGRUZ0b0JubG5hTjBHNzd4QkpRd2x5RnRXdXlScjdCOTF0Qm4wR3RUR0FvbFR6ekNiR1Y1bjVGMDRQZ3h4TlQ2aklwU2JBLThORjVQYUxzOHFaeTEzRWs1RHEwM3NSblZwYVBtLUQzRHJ6TTk0MHdtVHlMVzBYOXpSNnZpeXdQUVA4alhPc0EyNDJ1bkxxbQ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 03:54:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "VIDEOS. Fuertes lluvias azotaron a Salta Capital y localidades del Valle de Lerma",
@@ -596,40 +603,40 @@
    "fuente": "El Litoral"
   },
   {
-   "titulo": "Sudestada en el Río de la Plata: comenzó la crecida en Tigre y San Fernando y se esperan más zonas afectadas",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT05ENTN0ME9VaVpKd1RHX0xBVWFhOHVPclJwajY3SlJnbVpHdkhKSDF1bmNicWozcnlYYUdNdW91amNCWXgwT3RVenhJdkE1SkZGRUZ0b0JubG5hTjBHNzd4QkpRd2x5RnRXdXlScjdCOTF0Qm4wR3RUR0FvbFR6ekNiR1Y1bjVGMDRQZ3h4TlQ2aklwU2JBLThORjVQYUxzOHFaeTEzRWs1RHEwM3NSblZwYVBtLUQzRHJ6TTk0MHdtVHlMVzBYOXpSNnZpeXdQUVA4alhPc0EyNDJ1bkxxbQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 03:54:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Explosión e incendio descontrolado en una planta química de Comodoro Rivadavia: registraron llamas de más de 30 metros",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcy1qSEd1ZVd3STNnaXF2ZGFkTUlzQVo2amhHNFhkWUxUWUFpT2NsbmFITGdudnFFLS1xNzhIcC1VdEU3SFc5YnNPXzFYSzBKY1RGY1BXN3B2TWZWVFJhSU0zLXd1LUZQVkVVLW5XOFFaWHZmVjVkMXdMMU1KLWJ1bmU2ekZzZ2VvLU0wQklubUZtSENENkZNM3hCWFR6NTJLUDRNcGV3UFJrNkJmY185X0FZZkc1Y0tud2xQbUkxemxMdk1VdFU4b191N2xOa0sxSGZuMnNTTnBhSU5kN1lra3YzcjNBN00zSVFQcUpSWFdXajlf0gGPAkFVX3lxTE1kSlVyVUZiRm8wem5kekZieW5yWkN2UkstQS1QRV9ZS0p2aldHU3QxMW93NDNuMDRVbUNVZVI2Vm9wQmttYlJManRQMGZtemdEaEdrOUh3MkFMMlJuR3ZnY2hGUFczOVBJSUhLVElhWGlycVBfTWZ4Y0JWZ2ZrOXJNZnBtMk1zUW9CYkNkQlBjcE9qaWd4QV83UUZDOENQVnlOWVhXendfWFRsWkp4Z3ZWT3h4eEZfR3N5aElMelhwWnRrT1AtUjY5bXNMMjJMX0pTOWxUVG8xa2RBOEhRN2hJdFc5XzhJUHV3UERqWG52N0lSRzBURFJCeGc2Rl9vTWRyRTBDZVlGaTM3TDZNTG8?oc=5",
-   "fecha": "Thu, 03 Dec 2026 06:20:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
    "titulo": "Contra viento y marea: con fondos provinciales, se inauguró el edificio del campus de la Universidad Nacional de Río Negro en Bariloche",
    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNS2hrczNCTFBwbmlHQUZ3a3pZUkVFVm9QY1piUTkyUzMzMWpYUzFITThkLWdyX2tRaVRhdE5pX2hWX2JmQTlpck1zUERMeEd6aWk5cTZKMlZMWlN2bWRLZkM5QU5sWXh0b3ZsaDctSDJiakMyMmU4YU05Q0EzbWRiMUZRSjI4Q201UnVaZG9UQzFiYVFDQXlCTk9xTy1NbllCMDJTRi1JdWd1bmZOLWl0UDhoTTFGX1lsU05ONDJHTjBFS0Jtd2p3NV9VTzVwUGlOTHR6S2tGa0tUSHE3SDh6SnY3ZFc5dHl3MTF0RC1uUXBaSDROVDl5YW5aSnVqQ3RRMmprZDJmbTlKaWhHaHBuOU5KVVFFcjliSE4tTHFlTdIBpAJBVV95cUxOSG1nZHo0dzRjVTdSYWJuVF9lQm40YmNRaHh2cU81T1VJNFFybHNyTG5YbG9KOGlWYWNmb3NUWmxqMlR6UE1aSGE0WlkyRHZhdmFQVmYyQzhWbzlpbk1wc0M0MnhkUjZiZlJWUjBCNF81ZUc4OURlc2hwbWc1WHQwaW1IcDRVVGlLdU5hWU1fdXdKTjVYdG1EOWZoSHh0QXpvU0gtQUhaYzBGOEtNUVd0OVNOa1Vzbmg0UU1UczV2V0k4bVdDQVgwMVk1Z2FzVTdNSE9DRnYwbmpKVHJFWERENmpkRU4ybGtRc1dGeXNBTHZXZC1VeHZpSzlvR1psQjZBdEFTYUlJdVluMmlyOFBPazNfOXJQdUUyODhlY1RYaE0zbENv?oc=5",
    "fecha": "Wed, 02 Dec 2026 14:32:24 GMT",
    "fuente": "Diario El Cordillerano"
   },
   {
-   "titulo": "Cómo fueron los Martín Fierro a la salud",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1V5WEY4dmxCLWhVam1ZbVhGbF9CeHJWbWd6NmMtdTEtSnhfRGdKbFMtZ1dIWkZmM09oOVdrQTVsUlhhN2NYVmY3WG1nSFJ1RjBNV2ppMlVBUDBuTEFPNi1WNE9ld0Y1UGlIZlBmWG03MXVaZElsbmpOMEpNdmZuR042NUFMalE?oc=5",
-   "fecha": "Wed, 02 Dec 2026 18:47:44 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "YPF quiere usar parte del gas del proyecto Argentina LNG para sustituir importaciones",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaGl2RWZaOUdvaE41cGQ5MzdpSGNSVlozVUxsdFRGSkFObHRrclJjVDBjeDR5bkhIcXJxT0FrY0dET1U1Q0h4QzY0Q1hpbnRDdG52c2FROWxMSEpRV1JYNERjdmhJSkJFWXRhbmRJYjZacEF1bEprRFF4b0F4enhWUjcyMWZxTFNCRjNtOGhFcnNwbTJucmVYWDlGemlPLTEtQllwTWMxODBUbzRDTXZpVTVFRkNPUnRyRFNIM3RhbE43eEJmRjllUk1iZVpPVDIyckZGbg?oc=5",
-   "fecha": "Wed, 02 Dec 2026 09:01:37 GMT",
+   "titulo": "Persecución y tiros en la Panamericana: el ladrón muerto era el piloto de autos Ramiro De Bonis",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRnVKMUxXSmU4d21aanhWVzAyRTMyUENkM29DaVd5V1RpMXVtQnN4X0FhZWVXQXpnOWotLURNYXExZHZpeUhyQllCaHBXT09NdTh2ekFUOWdnSmxGaUFZb2NmX3cwakNPSW1jbkF0NDFaYURRZDkzVEZJUE5rR0M2ZmlVNEdDZFpFNnVrb0pCYXNjZmdPalotSUxkV042UzRGaVpmcFNDXy0yWWRiclRTTGZ1U0RiTXZJanF0YVY0a9IBxAFBVV95cUxNV0xmUl9YOXM0UmFkOEZ2RlZxZFFDX1Uya0pzSlNHQlo5UElYdTI2TXdEUUlSRkl4SS1MeWtQYXhzdjRzUnd2eTFOdmVTS0xWZUlEVHZTS2lxSjRQZUJkajFvYkxRZEFRRTJWWVg4QVVVNzdJUFlmbkR3Y0piMXFwd3l3enVFQURuMzBmVlkydjEyQ3pDODlWcG1YVU1FQ01WTWFVYnVHcUdJVk5IOTBmV1NnY3RjSm5JcnFXM2VfVVVua0xp?oc=5",
+   "fecha": "Wed, 02 Dec 2026 13:32:54 GMT",
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "El Paraná continúa en baja en Santa Fe mientras se mantiene la asistencia a 315 personas evacuadas",
-   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOZmo1NS1JSC1BUnE0T2VSN2hFQl8zRExOMGhoVUtsQmpjdDhabS04TU43RXJ3RV9Hbl9FaTd1UmJFMUdjTjNXd2dhMFVxT2NCZlBoWE0zbk16a1ZEV2RDZmFBMURXSThDWGc1cVlTYVkyRERPQm9mMDRkMmNUT3JMRU5DUFgyM3JUamoxLTZndE1HVEpKaGhHOEdVZl81NGdwcjJUTG8wZ1FTamhaOWRrcUtuZng2bVVqa0NDak1aUDZJZ0xYZmIyMXp1Y3dlSnhDelhFZ3dsVlllMGhOVzBjZUtiNC1JTjAxNHcyajJhcW9jM1kzZmJzMmVUS3EybHlCcktkMDBmb2k1aHlEcUhoU1NoRVp0V1dvNWxTbGZ2R2VQUGhE?oc=5",
-   "fecha": "Wed, 02 Dec 2026 21:32:07 GMT",
-   "fuente": "El Litoral"
+   "titulo": "De Argentina GNL a Argentina LNG",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wOU92NnNPeS1vcmh6ekFtWTF1MTQxMTRtNEZPMVdWLUo5ckNjSnVWRU5ycVhxVEV1VVgwVVdBLWFZNVRIS2wzNUFVMWF2WUZEWEg1V21ieHdLTWktRW8yWkNsVFpOSEtwYTNCODZOQi1vM2JrSGFDaTVwU3Y?oc=5",
+   "fecha": "Tue, 01 Dec 2026 21:10:39 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "Reconocimiento. Un posgrado de la Universidad Nacional de Córdoba ganó el Martín Fierro de la Salud",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdFFwdmNOeGVVcmRKSDJjY0ZZVXpEMURsQ2dTUHVuNUVaN0xWZ0NzTWc1OW5rQ2FUYU1LekM0V3Eya3lvZ3p6eWRtQjF3eE5TdDVHaTJYTXRNVl9aRjROR1BWX0ZWSkxURGZpNkU2blRxRndNN0ktVmowcEhjQUY0UXZ1MnNmak5wd1JUNEVDREJqdEdobUFHVlVBSHBtbjhvbi1RaWlJNl95UWNCZEpXb3Q3cHNtc1ZSNEx1ektYNk5uMGNGeFpueWZ6aGJWX3hScDE2YzdVM2c?oc=5",
+   "fecha": "Wed, 02 Dec 2026 12:17:00 GMT",
+   "fuente": "La Voz del Interior"
+  },
+  {
+   "titulo": "Jorge Macri incluyó en el Presupuesto pedidos de LLA y dio otra muestra de unidad pensando en 2027",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYWFiYV9CV1hhRDlXNHJIVFpRVFhzZktmV0F0QU9LbmNUaV94aFJlY2lRd2hQOXVFSEhNT1BIblFBVHY3MURlX18xUEtBbmU2UXU3VVc0TVpkYUozOFRsdjJvclJHT3RXNzllZUFWWFdZanJsb0NvMnJ4SWRFN2J6VUQ3dXo5Z2JOS2RZdk90ZFJyZzJybmJ4Mk1HVlpvd0VtR2hRVGhuQ0dZdmRaSFFaOExVMnhkXzRpRk9jaExRNEs0TFNOazZTcDVJZS1ma29MVmJ4R05BbFUzcHfSAfYBQVVfeXFMT1VpcExWVzdCbDlaNkZjSXd1Q1BzZkZ2NVZLTnBqNWVNdjMtNVpZVnh1aEVOVEp3eUtYYUZacVE4cWZUWE1ZX1Ywa3BzWmxuckozZ1dQMXJSSV9wZkFDU2xFWDVISlNrUkl4a0NIVzJPTEdOOTkwT0V2UWExd1V5SlM3MGFWMHlKMHpuUllkNldsZDFCY3AtQlNPSF9mVjRILVhyUXVZSmZHQ2lTUFhHUGxTVGNodUZlTzF1MTNvRHlRYWcyTlpPSDczTU4ydGh1bkFXRExvTTdjQjA5TzE0ZUtqOFFVQ0pmWEtjOE1wZ1pVSlV4SmpR?oc=5",
+   "fecha": "Wed, 02 Dec 2026 23:00:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "¿Cuándo cobran el aguinaldo los estatales de Río Negro? Alberto Weretilneck confirmó la fecha para diciembre 2026",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNm9JdXE5Vk4ta0VBaGk3TzdGeWlONE5GYVRoZHNpRTh2NFZzNHdueEdSc25wUkg2ZW5YZ1NUZlo3SEhtREdsQ09mLWlVcXFZTG1JY1BWdDdSOG1NRzVIaUE2TUYzY29ERC1qcThQZlVFZ0I1dlRXRjk1NzVsalV2MHo1MGFHWTNRaWxZV0hpVGd4czNLYU5lU0t3cTI4VFR0VnlqaEtOaGZsbnVVTFJkcGR4LXFqYVM3VnFjVHRZbW41dWRHSkpObzY0RW00R1hteWkxQlhETlc4WXBraHfSAeYBQVVfeXFMT1g1eElFR0FGSUJVYjh6UkhlUE5DZElkaGN6cDRvQTF0bWF2dnE0bGJ2Z09EQnBnTnFlYW1EQm1kVUJwWHpjTHY1OHBWaVBRQngwS3ROVmV5M3FJTVFxRFRaZTZ5Yng3V0JuVnFPUHIwd2hvQXF6cElNYndGNVItRV9tVlVCUTdVT3VseVU5M29wdVY1WFlhTjdCamd6c3AwMFdvdlFiLUxkT2hfVzUxZkdiR0JmVGJ0VF9fVTloY0x5eTd3TUJxY1dsSTBIeUQ1Wnc3Z05uZjUyN0NqWVRlN0szZDlCVkE?oc=5",
+   "fecha": "Wed, 02 Dec 2026 13:50:12 GMT",
+   "fuente": "Diario Río Negro"
   },
   {
    "titulo": "\"Nunca más problemas de agua en Bariloche\": Weretilneck y Cortés recorrieron la mayor obra de agua potable de Río Negro",
@@ -638,16 +645,10 @@
    "fuente": "Diario El Cordillerano"
   },
   {
-   "titulo": "Calendario escolar 2027 en Chubut: confirmaron cuándo arrancan las clases",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObFRubmJNRFZoRXBzbGxMSmVrdDFzc19ncmlVaW9tRUJ5ZG9VOV95bVBGWUk4WXNGLVdnVVo1UTRuRnVCVkxUM2tOMFdPMGtpSGhOUUlkZEFVNUI3QWFRenBkVjNoWnNMWTBnanlkWGhidXQ3ZHFaY00wbnhuRnRvZ2x6cHBoSm42MHNIa2pkaDNhdWx1VnBtVUhGMlU0VkJqdW5XakpDd3V3NGJyZ2xGOEx1b19DTVJ6Y1JscDZHM0JOd1Z0YmFQOV9PdzlBdVFqOWRTMWxYcUl5LThqcm5LYUtQczNTVkdqYnZJZ3pjdUZVcTJ4SlViS2ViOEc4NElSX3ZwWnpvbw?oc=5",
-   "fecha": "Wed, 02 Dec 2026 21:14:32 GMT",
-   "fuente": "ADNSUR"
-  },
-  {
-   "titulo": "¿Cuándo cobran el aguinaldo los estatales de Río Negro? Alberto Weretilneck confirmó la fecha para diciembre 2026",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNm9JdXE5Vk4ta0VBaGk3TzdGeWlONE5GYVRoZHNpRTh2NFZzNHdueEdSc25wUkg2ZW5YZ1NUZlo3SEhtREdsQ09mLWlVcXFZTG1JY1BWdDdSOG1NRzVIaUE2TUYzY29ERC1qcThQZlVFZ0I1dlRXRjk1NzVsalV2MHo1MGFHWTNRaWxZV0hpVGd4czNLYU5lU0t3cTI4VFR0VnlqaEtOaGZsbnVVTFJkcGR4LXFqYVM3VnFjVHRZbW41dWRHSkpObzY0RW00R1hteWkxQlhETlc4WXBraHfSAeYBQVVfeXFMT1g1eElFR0FGSUJVYjh6UkhlUE5DZElkaGN6cDRvQTF0bWF2dnE0bGJ2Z09EQnBnTnFlYW1EQm1kVUJwWHpjTHY1OHBWaVBRQngwS3ROVmV5M3FJTVFxRFRaZTZ5Yng3V0JuVnFPUHIwd2hvQXF6cElNYndGNVItRV9tVlVCUTdVT3VseVU5M29wdVY1WFlhTjdCamd6c3AwMFdvdlFiLUxkT2hfVzUxZkdiR0JmVGJ0VF9fVTloY0x5eTd3TUJxY1dsSTBIeUQ1Wnc3Z05uZjUyN0NqWVRlN0szZDlCVkE?oc=5",
-   "fecha": "Wed, 02 Dec 2026 13:50:12 GMT",
-   "fuente": "Diario Río Negro"
+   "titulo": "El Paraná continúa en baja en Santa Fe mientras se mantiene la asistencia a 315 personas evacuadas",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOZmo1NS1JSC1BUnE0T2VSN2hFQl8zRExOMGhoVUtsQmpjdDhabS04TU43RXJ3RV9Hbl9FaTd1UmJFMUdjTjNXd2dhMFVxT2NCZlBoWE0zbk16a1ZEV2RDZmFBMURXSThDWGc1cVlTYVkyRERPQm9mMDRkMmNUT3JMRU5DUFgyM3JUamoxLTZndE1HVEpKaGhHOEdVZl81NGdwcjJUTG8wZ1FTamhaOWRrcUtuZng2bVVqa0NDak1aUDZJZ0xYZmIyMXp1Y3dlSnhDelhFZ3dsVlllMGhOVzBjZUtiNC1JTjAxNHcyajJhcW9jM1kzZmJzMmVUS3EybHlCcktkMDBmb2k1aHlEcUhoU1NoRVp0V1dvNWxTbGZ2R2VQUGhE?oc=5",
+   "fecha": "Wed, 02 Dec 2026 21:32:07 GMT",
+   "fuente": "El Litoral"
   },
   {
    "titulo": "Detuvieron a dos adolescentes por instigación al suicidio de la joven de 16 años Denisse Agüero en Chaco",
