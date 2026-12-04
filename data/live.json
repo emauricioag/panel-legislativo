@@ -167,16 +167,16 @@
    "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
-   "titulo": "Destacan el crecimiento de la atención a personas con discapacidad en Corrientes: “El CUD es la llave que abre las puertas a los derechos”",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZk51N3owdHZDN2M0UkxYSzJvU05WLWY3S3NOLVJOOTA5TmkwbFVLYno2aFgxZllDQTBQNnRTV0hyWEZtVHR2aThwYU5SMklrYUZKMGI5cDJ4bWl5c0JZM3I4Y1lKWmhOdnZyT0NxMmw2c29HcjJvbkxMODdOb2J4VHk4SFJ4OTY5OU9YTDJXNnlsWmdwVk1LLWNfV2RNbmdCSmxycFlrRmVBdHFIYXZ1NkY4aHlJd0hZNFJyMUpLVjMzT0ZvZ2I4bFBLeVRzeUVmbUtJSm5kSkdkR0dXNnJwbGFKUVZ2US1Wdm9taFJxalhQS2lJa2NSSTYtS0Q5UVVWVFpPNHhRd1dqQTcx?oc=5",
-   "fecha": "Fri, 04 Dec 2026 15:05:42 GMT",
-   "fuente": "La Red Corrientes"
-  },
-  {
    "titulo": "Un retrato que guarda más de un siglo de historia",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHU1ZTFfcjkxYThfRU9ZejZWdm1nU2xuTE9sSlg5bnoyaUZJMlJQdzBFWHZDdC14NFN5NEkwY282cW1jMk9GcFFma2dlNDdTME9LandyTjRsUDZyODAtenNLZk1qdnBmTkp2NFJjMUdsVFJxZU8zbGg2TGg2NWNhVW0tRy0tN09IVHBTcjlhbWkxZzhkbkU2MQ?oc=5",
    "fecha": "Fri, 04 Dec 2026 20:34:58 GMT",
    "fuente": "República de Corrientes"
+  },
+  {
+   "titulo": "Destacan el crecimiento de la atención a personas con discapacidad en Corrientes: “El CUD es la llave que abre las puertas a los derechos”",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZk51N3owdHZDN2M0UkxYSzJvU05WLWY3S3NOLVJOOTA5TmkwbFVLYno2aFgxZllDQTBQNnRTV0hyWEZtVHR2aThwYU5SMklrYUZKMGI5cDJ4bWl5c0JZM3I4Y1lKWmhOdnZyT0NxMmw2c29HcjJvbkxMODdOb2J4VHk4SFJ4OTY5OU9YTDJXNnlsWmdwVk1LLWNfV2RNbmdCSmxycFlrRmVBdHFIYXZ1NkY4aHlJd0hZNFJyMUpLVjMzT0ZvZ2I4bFBLeVRzeUVmbUtJSm5kSkdkR0dXNnJwbGFKUVZ2US1Wdm9taFJxalhQS2lJa2NSSTYtS0Q5UVVWVFpPNHhRd1dqQTcx?oc=5",
+   "fecha": "Fri, 04 Dec 2026 15:05:42 GMT",
+   "fuente": "La Red Corrientes"
   },
   {
    "titulo": "Ensanche de la Ruta 43 y plazos para la Autovía 12: los anuncios viales clave de Juan Pablo Valdés para Corrientes",
@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-04T18:06-03:00",
+ "actualizado": "2026-12-04T18:33-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -560,16 +560,28 @@
  },
  "nacionales": [
   {
-   "titulo": "Fuerte cruce en la Cumbre del Mercosur: Javier Milei advirtió que no tolerará vetos a acuerdos individuales y Lula respondió que negociará con otros países al margen del bloque",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzZaUURQVDlCRmlueUJZdkExM29CYWhHRV9ZZWpHdW9SS0daZE1UcERqNjRLckZmY09GZlVhSERKb0ZERURKdnRMLXVxZUdYdVVmQUVLbDFmbXM0TU1JQjd1WnRaZE1wdlNockdIYTZraUtmdTBlUjkyZXJXZ1otdWNGaXNmcGFhUFBrTDliV3BCbklUOFlHOFNIQ0VVMHloV3JZbjR6NDdxazJWdXEyQXMwQXdzZnFfTUF6ZmNrYm9Jcks5d3dIanBHejhZMGNRdDBPaTNlTUtsZw?oc=5",
-   "fecha": "Fri, 04 Dec 2026 15:18:41 GMT",
+   "titulo": "Milei califica de \"vetusto\" el Mercosur y defiende negociaciones comerciales individuales",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GZ2s5ZEtpLUlpMTVWSlp6M3RIUkdNb0RDMzNudjVxT3daZ0lLcTRHeVJCMFY5WkFUd3pTSWF1cTYwTFNObnY0T2FnaS1fSEVVQTREbVZrWGFFcm9xWlpMRm5tLWc4Vm55bExReDFJRVdpWWUyaHZNeFFn0gF6QVVfeXFMTWdSbWFSc0lhRHhUZ2ZXYkJBM2NwRGdHNmh2cE9Gb3JlWlVkMkZ4SlRJT2NsRmFESHFhemlVWERFVldYWFRKdU1mdUFZOHNybEc0TU9ydVNYZENzUlJDTjZJSmZWRHFxbGFaTUg2cDExbzFMRS11WHlDQkE?oc=5",
+   "fecha": "Fri, 04 Dec 2026 17:38:24 GMT",
+   "fuente": "DW.com"
+  },
+  {
+   "titulo": "Tras su histórica visita a la Argentina, el papa León XIV le agradeció a la Iglesia: \"Inolvidables jornadas de encuentro y unidad\"",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQUtTT0pVS0ZDRzZ5VWYwdzM2T3FkWXREdVBYVm1QVWhTOXVhREkxT1ZfLUJOd1EzRDJBcVlkMEIxbTZndmVVUzZRMlRHQ0tGZ1ViU2NJM05UR2xDVnc2QmtjMVZfbG9vRm1GUWdvUTBGazZWdUJrbHVkXy1LNjd0NU9rRTdwMkN4bXctUFJjT05uV3ViUnh6eDZCUmpYeXZzckFEQ3dHdy1NRk9vRHFRYUZZR19SM0drNXpyTEM3M1FrYm5rTG9nanJKLUUyQndwR1RPX25vRkhBY2ZzRUJPbg?oc=5",
+   "fecha": "Fri, 04 Dec 2026 12:02:09 GMT",
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "El papa León XIV agradeció a la Iglesia argentina por la organización de su visita al país",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPME9pQ2N3NmJHclpBYWJib1FSbXJVQ0dHc09yeE1xcG1tcGNNRTB5OWp2akFvV3NRSU1qV1hycnBLeU9Hd3dPZ1VzNDYzM1lNMVAtZGg1YnM0T1U0VWcxQVZGbmFLOHgtZjdoemx5dkhBUUhLNjB5eXNuQWZJLW5TaDQxcGF3ZERselQ1aHBFTGtLdVBacUdHZWZ6UThjdmhkVk8tZHgzMldlVkpsZlJlSFhSbWRlMlo4T2dWSy0wUTdxdzZhMkxPVGFkYzluNnNmdWpUd01LZw?oc=5",
-   "fecha": "Fri, 04 Dec 2026 11:40:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Con Milei y Quirno, las Malvinas están cada vez más lejos",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDRSd2dPazlkWVFmcFVWX042SVFoRTY5MkRjMmk4OEVBZk42eWM1c3dsVGtKWjhtcmpwMDVZU2FORXlaU3d3Y1dsaEpSUkl5RTNRMC1wLWtIcV9OUHdyZUliSEd4MGFRbVAwTE5WNlZqU0ZBS2FseFYtR28tdWY1RWFwa3dMcVRqZlFkMHN1VzFFZGNOOEhPdUVodFo?oc=5",
+   "fecha": "Fri, 04 Dec 2026 01:19:59 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "Reelección de Jaldo: la Corte sí tomará el planteo contra el artículo 90 de la Constitución provincial",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTTZ5T0puMGoxVWF4QjZNOTVRcnc0bzVST2FXd2ZlS0NScmpYUkhzZE8tMFdlRWpWM0Z5S0RDa3BKVWFWUEl0T2dyWTJzX1c1aVI0cjRvcy1kUGE2bkxSdkZBMzVEY1F5V3cySzd5eUQ1ZFM1QktxUlRkMGpicXlVeHNtcHQ0Wm9EWHlHWDBuZmN0S2Z1TExySDJVeFRPdzNWMWt3WXhiQ0Ffb3c0Zm56YS1OZkt4ajJrUnlYbGlmdzlsQVNOY2dKTDl5VzVmTFlHbFRjVg?oc=5",
+   "fecha": "Fri, 04 Dec 2026 20:15:46 GMT",
+   "fuente": "La Gaceta"
   },
   {
    "titulo": "Corrupción en el fútbol: la Justicia le pidió a la AFA que informe todos los pagos y transferencias que le hizo a Beligoy",
@@ -578,28 +590,10 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Corrupción en la AFA: arrancó un megaoperativo para tasar la nueva mansión de Pilar adjudicada a Pablo Toviggino",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTnNoUVNCZUo0anJURXJvODdzM1lkamF6b3ItRGdibk4yb29XQldvVzJuSFpScXRJT2JNMVB1SWJEbkJoRmpfZmUtZVRrYzFDcmVucTNNaklzOFZ4VjJCRXRIMm9pQTY5TDZxZHdacW45TDFfc3pEMEJweTFJSllSbFNrTERUNW5OdHFEcVo1M29NZjhvc0RhNm54WURkNWhMMndJcmpZYmJ2SmlSRnM1LWtaYUR1amZmeUtuY0NQZFgzYlZnanYzMHk4Q21MMmpkMlNldm1R?oc=5",
-   "fecha": "Fri, 04 Dec 2026 14:39:05 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "La procuradora abrió la puerta a la reelección de Jaldo, pero dijo que define la Corte",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1hjR0xXYVJYcElIVmhMTnZocmFjOGlFRUFTZDRjVW42VjJzc0RqdVUwLUZHdHVNLXY2SC1qQWhXWHpNTjl2Q3dOOHRlelZZc0loekd1TUQtYmk4OFlTN29rVXdLd29GUlpCTmktdjNINk9tc19ZeUlTR1E2MUMxS2R3U1ozZDVRU1VUSmliRnhJSUVIMkhyYVZqU0ZOTkHSAcoBQVVfeXFMTzVxV2tKdlBNYTVIbUlnelQ4NEZYYkd2dGp2WGNmMnAwUW9mbU9tZmJvZWl0UWRhR2RPYTliOGs3LVFfVDJpcEpxT2RFbTR3cGNDc1M4bE9FZTZkZ056bkxCSkhkaUN5SElHWUk0MExKNk4xSGVIWU1yVTlZUGVFQm5vcXRkNS0wbUlYV25RSi1WMGktaUFBOGxaRVZCQXVMeEZPaDhEUkFFR0dmOHoxLTVzbUFpX2ZTdmVuNVV4U0JVNnZYdnpqNjBaQQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 16:30:48 GMT",
-   "fuente": "La Política Online"
-  },
-  {
-   "titulo": "“¡¿Qué mierda van a ser hechos del pasado?!”: el reclamo de los familiares de los once identificados en La Perla",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb1J4LXpDZHJhRUw0SURlWGIwUmJYckxyc3JsWjJ4R3FMTlV4M0VCcm9RVzRNakIyTmZVVVlVSW1la0VSVFc1eFpVVG42RGctLTREZC0zWjZncUpwOHE5ZUtMa0tDU3NWdWtHM1RPZDcxTDhQSnJSajI3WHZXY1dadkp2NHRtMTFaSWllSklrUDM4dnpnT0hhYzU3cGRsRW9ESER0a0hZazV6c0ZYWlpyX1E5TFVBS0xBM1puOS12Yk1pTlRjQl91UUJWS05YSU11ZHZrM1ZOcGpKbjlkcVE?oc=5",
-   "fecha": "Fri, 04 Dec 2026 17:29:44 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "El Gobierno autorizó el despliegue de la Armada en Estados Unidos para ejercicios adiestramiento naval",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdTFseGtRUjdVZ3J3a29xMTBMVE15aEhtM0JLdEdoTEhYcFg4UnBFcFNPNUduVnhhN0REbTFrN1FEOFlYY1g5eXRMMGlNZ0RfbzZ6Ym1FN2R0cnlGdnQ5NnI3aW1vU0lVUUt5TXNUcHIxcUJUNDFUUTU3ekpYR0E4YURsazRhYjktaFN6NTQ1MFJsWDZ0U0xtYjVxaTctczVuYzg1RU1qUzNxbEV1VldzZTdCVHpxRVFwNVF1TnhBazZVRlVhNE81QmFJZ2pXdGczVEJFd2JWemdvMGswQ215a9IB-wFBVV95cUxNTUszVGlEeHI1dXhZbVo2bEJhVnJHY1hEY096dU8tVjd4cVlYV2NhLUlYSURaRzBXa0diMElrdVVzbHU0YVlZNEdaSXlLbW55VERwWUVHVDF6MjQzQmhVT1M5eXVWdDZLZ3RxSm9Wa0RFZHRGdFFiczE4cFNDRVR3S05sQ2hLVkJfRk1yaUxhTEJZcENrZ2o0bnhnY05EdTY2SnlsemttQjFNUk9QaFZCdEV6ZllpRC13SFFjc3pKVXUwa2N5T1RsMzRjOGtXY0NzcEZNbktjY3R3aW9jMG1BTUFTWWFSdHo4YUJ5REJJT21WOUJWV0dpY28wMA?oc=5",
-   "fecha": "Fri, 04 Dec 2026 06:23:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Identificaron en La Perla los restos de René Salamanca, histórico dirigente del SMATA Córdoba",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTNmVm5ueE8xVE5aTU5HUUpmUG9HSVVCSWJGUW96enEzWmN6ZllPNmE1dVltaDRjUGhpQ3lnczEtZzJhcnR5MldCek1ub3A4X2FPYkNGRTNNLS1GUVRySm02NG13RGtuMXZjX1k0NkRudmhRcUtKRm9HUDRRRkhEa21wMWltbGQ2UDhnWDAzVDJCOFR4X1N4TVhTenM3aUFYa1JSelNISUI5VjJWX1IxTzVXbmJXRTZ2QlVrMGh4SzhueU5ZTXR1VzR6enZCSmxxVGU0?oc=5",
+   "fecha": "Fri, 04 Dec 2026 11:27:11 GMT",
+   "fuente": "Perfil"
   },
   {
    "titulo": "Encontraron un cuerpo en el río Negro y buscan confirmar si es Facundo Becerra: el mensaje de la madre",
@@ -608,16 +602,28 @@
    "fuente": "Diario Río Negro"
   },
   {
-   "titulo": "La Corte ratificó la protección especial de los jubilados vulnerables frente a Ganancias",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2lhanRRWmxIODlQUm81UWVhekJ3TlJUUU5GRGc2MmoxbTFuck1QdTJDTDBmSHVDQUxyalY5SHZpTkVFWGpRMUNRVkU1dWRGd1hESDhib3RoWmh1bmE5X2JoZUxxU3lBX252ZG96bmVZeWoyMjhqWkc5X1B0NlFlcDVKLXBvTEdBUUNWS3hrc1RIX2NMbHBNTEJjcVM3NHYtVWxHMTZuTzI2czhKTlFIRWtBSmc0WXZKaTdiNGMzM25Fd9IBxwFBVV95cUxPenFJN3pycS1ocUFLWjZ1Z1AzamJUcGs3ZXNOUVZOR2hVeGptNjRyeFZTZmZWbW5YOGRZeVE0Rlo1WmNZUmNXZE5HeXhZcFYtTTJlczF2eGRLTWlvb19fWFR0bUJFZjFZdkFPYTZfR2xCVFFVV0tETkE4dFdKWDZlWUZ4ZzVRY2c3cDdPY0dKQWZ2R05CQ2pWS0ZybTZLWFRRYnlnLUhVV25SLXd5T2pDN2o0U2FPWUpxbF8yM1VtSDExVmVRaGtZ?oc=5",
-   "fecha": "Fri, 04 Dec 2026 11:37:00 GMT",
-   "fuente": "Ambito"
+   "titulo": "El Gobierno autorizó el despliegue de la Armada en Estados Unidos para ejercicios adiestramiento naval",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdTFseGtRUjdVZ3J3a29xMTBMVE15aEhtM0JLdEdoTEhYcFg4UnBFcFNPNUduVnhhN0REbTFrN1FEOFlYY1g5eXRMMGlNZ0RfbzZ6Ym1FN2R0cnlGdnQ5NnI3aW1vU0lVUUt5TXNUcHIxcUJUNDFUUTU3ekpYR0E4YURsazRhYjktaFN6NTQ1MFJsWDZ0U0xtYjVxaTctczVuYzg1RU1qUzNxbEV1VldzZTdCVHpxRVFwNVF1TnhBazZVRlVhNE81QmFJZ2pXdGczVEJFd2JWemdvMGswQ215a9IB-wFBVV95cUxNTUszVGlEeHI1dXhZbVo2bEJhVnJHY1hEY096dU8tVjd4cVlYV2NhLUlYSURaRzBXa0diMElrdVVzbHU0YVlZNEdaSXlLbW55VERwWUVHVDF6MjQzQmhVT1M5eXVWdDZLZ3RxSm9Wa0RFZHRGdFFiczE4cFNDRVR3S05sQ2hLVkJfRk1yaUxhTEJZcENrZ2o0bnhnY05EdTY2SnlsemttQjFNUk9QaFZCdEV6ZllpRC13SFFjc3pKVXUwa2N5T1RsMzRjOGtXY0NzcEZNbktjY3R3aW9jMG1BTUFTWWFSdHo4YUJ5REJJT21WOUJWV0dpY28wMA?oc=5",
+   "fecha": "Fri, 04 Dec 2026 06:23:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Docentes bonaerenses convocaron a un paro para la próxima semana y habrá tres días sin clases",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdU9VNGJRanNpeEt3UTV0UGRyTTFLLVF6TVliVFVva0k0RUk4X1ZYREJ1UDMtc0k3d3pQWGJFNl8yak1uLVVPak1wLUs3ak04VDFYUUtIR1ZkTkI1WnFtLUl6Qy13NExDNzlTRzduTkRvX2ZNZ1I1Yy1jOEpoUWppUmNuMkUyN3E4bFBjNUZhYm05NTRNRzRCRjdHdS1jMlRmVU85bHlVV25UR0UtRVdiZ2VsQV9xcGVjMU93M1M4d0xNVmxtTko2bS1jLUVCZDZEQkhORjAwcnhyNFNWRUxJ?oc=5",
    "fecha": "Fri, 04 Dec 2026 19:07:53 GMT",
    "fuente": "Diario El Día de La Plata"
+  },
+  {
+   "titulo": "La Corte ratificó la protección especial de los jubilados vulnerables frente a Ganancias",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2lhanRRWmxIODlQUm81UWVhekJ3TlJUUU5GRGc2MmoxbTFuck1QdTJDTDBmSHVDQUxyalY5SHZpTkVFWGpRMUNRVkU1dWRGd1hESDhib3RoWmh1bmE5X2JoZUxxU3lBX252ZG96bmVZeWoyMjhqWkc5X1B0NlFlcDVKLXBvTEdBUUNWS3hrc1RIX2NMbHBNTEJjcVM3NHYtVWxHMTZuTzI2czhKTlFIRWtBSmc0WXZKaTdiNGMzM25Fd9IBxwFBVV95cUxPenFJN3pycS1ocUFLWjZ1Z1AzamJUcGs3ZXNOUVZOR2hVeGptNjRyeFZTZmZWbW5YOGRZeVE0Rlo1WmNZUmNXZE5HeXhZcFYtTTJlczF2eGRLTWlvb19fWFR0bUJFZjFZdkFPYTZfR2xCVFFVV0tETkE4dFdKWDZlWUZ4ZzVRY2c3cDdPY0dKQWZ2R05CQ2pWS0ZybTZLWFRRYnlnLUhVV25SLXd5T2pDN2o0U2FPWUpxbF8yM1VtSDExVmVRaGtZ?oc=5",
+   "fecha": "Fri, 04 Dec 2026 11:37:00 GMT",
+   "fuente": "Ambito"
+  },
+  {
+   "titulo": "Finde XXL: cómo funcionarán los servicios el lunes y martes en Bahía Blanca",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORlZtbGlDM0htOFZFZFV6X2JGTE5JMGJncDBwN3pLQmVSYnVyb1hQc1JzdzRnNjRGRENXbnVTNHRGMl9CMGlKYWZhdTFVV2JKQTlXbFNZblZOX1VSVUNjUi1HdUdkWVpPZWpzMmdfSnhyclFJQmNGeDJBNjU4Zm14b0ZsclZTcXNPLTdjcmhndUZkd05NaWVmaDB1V3ZCLVJuUmlkSTZrdXVQM0k2UFJ4bkJ2SV9KZnlwVnVNSzRn?oc=5",
+   "fecha": "Fri, 04 Dec 2026 19:45:10 GMT",
+   "fuente": "La Nueva Provincia"
   },
   {
    "titulo": "Reconquista y Avellaneda informaron cómo será el servicio de recolección el lunes 7 y martes 8",
@@ -632,28 +638,22 @@
    "fuente": "Infobae"
   },
   {
+   "titulo": "Cuánto bajarán el ABL y las patentes en la Ciudad de Buenos Aires tras la aprobación del Presupuesto 2027",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORXZDTXdkUkZUWHJyV1RLaGNfYk54Sl9rVjJ0Z1MyZnVKZFl5UUNqQk1JdWlsRWJfZkw1ZElrcm5qdUxLelE5eXhhMGlhR29NSGRuUTNUQzVsbGx1c3RGMlhmNENGQkh5Tl9rVmJNR2MtOVBNYlhNNHc3VHc5dzNrNXI3ZDNaTEQtRGZHM1UtWUZGVGdpdnJjY0s3RVo2bnV6WGpYcUZGR21DWDlQMTBPbFVjUnp0empwbmFLbkNYV0NmcXNnbDNoOUZhSk1BUTRrd1hYOHo1M3dvUklrX3RydA?oc=5",
+   "fecha": "Fri, 04 Dec 2026 13:31:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Fin de semana largo en Paraná: la agenda de actividades para disfrutar de la ciudad",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0VsVXZ6RzN5Y19TV3RhWm0wUE9pMlNZeU1qYm9WNmEtZnllajl6V2J0d1dVeUNyYXhVcF9zVWtrZG1VeG51bE02TVBwaXozcGRRQlZXYnNENmJXMVc1RkYxNE80NWx0MDVaMUw0bHJRNWJoQk8wbDVySTBFMHVsSmo3TGxMNENMUENPaVl3cnJpelpkdWdoYjNoUDZfZkhESFpqTW55em1GODh2QVRZTnptUU9YWDDSAbMBQVVfeXFMUHNMcTFxeDkwRDU2Y0dTX3BCTFpuYlN5OGZaX2NZUFlPLTFFZFVDU1BTc19RM3hSNUxXRmpqWExQT2RUbUJqaUcxYzV6VkdWN3JfbXBTc1Z5ODhZd21WZEhGV3BtRG1YR3ZlZlVtT1kySVdERjlFek1DVHBmZWkyRy12M0t4aFJROFRZSkxKRnZYT0pGQzlqNERCOUhXbnBvNXgwNUFUZmVwY2dKT3VJZlZET2c?oc=5",
+   "fecha": "Fri, 04 Dec 2026 14:48:56 GMT",
+   "fuente": "Elonce.com"
+  },
+  {
    "titulo": "El pedido del padre Luis en el sorteo de lotes: qué reclamó ante las autoridades y qué dijo sobre las familias",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVlVqb3JEYVdtZHpTT1VheFc3NDRmZVE2TXlGaElRdFZmWHhjLXlqdWREcHdfLWtva2NPUVRwRzlCWVFLUHJxUnFNT2N0VGhEbWROcWE1NmhlWlpMeHRYQUljeWlhc2NOR1VzTzBUY2JSYnB6MWdtRzhZSFVIR1E4VUJRbnByZFBaaG14UE5rNE9tdjhCUlFmQTlFV1JSbXNTbkh6M3piMUFJRzNXUWJIeXV1QnBYS080LXhLa3BWbVpRVDZZaUZDOFpVaFBLLU1rVDBsX19pM2ZiWE4tMG0yejFjSFhVSGRteEd3dUlPSG9WWVhLZU5JN3FlMNIBgAJBVV95cUxOaXZMZWdFQlFlN1ZpWnNZMUZxYW5PeGJaaVVJTEJ5WHdnXy1mWDdyZFY1Ymx3dHMycWV5emNKclp5NEI4ekRkcy1KM0hveVJLckpHX1V1OU0yd1lKWkxBd3JSTmF4SzJKam5RLUpkY1N5YWRGYVR3NXNhRFZnMENuZFNNdjBLazNrczhyUHZ3aGx1MVZDbzd0U2JuNzZKVmlpTlhWdFRWRnk3bTRJemNiYldBSkd4SGxTZFpaUkNRendWb1UyRTRoWVBZTnVaZmtYTmkzSmtTMlRqbjlRWDJsMHh2NFlUZFZtc2I4NWNpQldXNUo0aGdPYjQ2aXRtWnk1?oc=5",
    "fecha": "Thu, 03 Dec 2026 21:29:22 GMT",
    "fuente": "NoticiasNet"
-  },
-  {
-   "titulo": "El presupuesto porteño para 2027 contempla una reducción en las patentes y en el ABL",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZk9NVWRWTnA4RFFpX0NDTC11anNJbV9xTldmbXE1YjNtV1M1WmJWazNsQkxWMUVCUUV2b3Zwb0lYb2VkODJ0TGs5QTh5aUo5U2VNRTVpc2RYXzRka2s3SEhlV3RfV0NlUU5VRS1BeXd2OEpYSWEyRXNOSGJmWTZoeU1NMkRaM3AtQjlLVUI3OVV0THltZEZXX2cyS3dDQTBESjRqcjB3RlBlekVid04yR253cnlmN2pwaF81Sy1VR0Y3QWRmWXprbVFWZ3lQYTA?oc=5",
-   "fecha": "Fri, 04 Dec 2026 16:02:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Incendio en una fábrica química del Parque Industrial Garín de Malvinas Argentinas",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVVNYzZ2WE5CZFk1NTBvZVNvZVdQUlRaSzd0RzhGLVdqSWVOVTkyUTRHMk1TTVJFaGw4akpya1pUSUpxUEFJeXZWU0h6RHN2V3hxU2R6bno5SEVFeDRydlR3U1poMVBoeUpoRG9BdEVfNUNhc2pNeWVJNlRrRlpLMThFMTF2M3ByZ0lCSUtHZXJCTTdqV2lXX2VaUzZXNkZZ?oc=5",
-   "fecha": "Fri, 04 Dec 2026 16:43:29 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "Alerta amarilla por tormentas: prevén lluvias intensas, granizo y fuertes ráfagas en tres provincias",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR0dWVnVWb3I1bEJxSlNLLTdWNVkycHRtMEtGbHVQTmpxaVljYkJteldIQnNFTV84RE1KeE96YTBxcndZMHJ4ODZQTTVDNUVfN0wwd1VCVUtKS3hoLTJITXRLT3lDaWZDOHdxeDFGTUttQXJaRkQ4eHU4N09sLVFWanNVcjI2dGpIVGQtSTZvVnhXU2k5NHRLY3BnXzZuTV9PeWVKdzlSd0RqTkRuLXdWb3VUc01CUEJPeVExUE50NmxoSnRLY29ZckpjZVhTQXp2OWF3?oc=5",
-   "fecha": "Fri, 04 Dec 2026 10:42:37 GMT",
-   "fuente": "La Voz del Interior"
   }
  ],
  "finanzas_argy": [
