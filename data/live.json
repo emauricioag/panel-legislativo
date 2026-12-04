@@ -503,9 +503,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-03T22:35-03:00",
+ "actualizado": "2026-12-03T23:01-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -560,6 +561,12 @@
  },
  "nacionales": [
   {
+   "titulo": "Repudio generalizado al video de Milei golpeando periodistas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWZLVEFDWkhfSUxqc0lrblhxaW9ISFBrMlcyX0V4S1pWR28tMXB1RzFza3N5TFEySklpX2RJRlBOekxteUNDZkFWTEMyVzZmX29vNUU0VENjbDhLRjNhRTFHcmlfNEJBYTUtMW4tRy1yZG1LWlEyckQ2Z0VNeEZXbUJQZ0wyUTJhMGdqdUZDa2hJQkM5QzBzcGNWcnZSaGRDLXc?oc=5",
+   "fecha": "Thu, 03 Dec 2026 22:11:23 GMT",
+   "fuente": "Página|12"
+  },
+  {
    "titulo": "Se aprobó el Presupuesto 2027 en la Ciudad: confirmaron una fuerte baja en patentes y se agregó un descuento en el ABL",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORUZPWXRNdVlraldWQzBXSlA0NzVPRkhQbTV4YXppRjRhY2MwcFRUbmVWNXVXaE01VVlmZE53NWJjYVJIVjVNQmxlcDNQcm55THZpZW53SGJScFVwclpZczdPZldsUmxudWhMbldPNGFWbDI5OXMyalBwZ0VFUXg4R2E5R2VKUlc5a2JncmhrbzNFMDI1cWR4cGhaQzFHcVU4S2FsZUJUakhhb3MtUG03ZzdLaW1KbWtPRkZBaW05b1YtQ25KUjFsd0NaRHRHVEnSAdQBQVVfeXFMT3lWckdsZ2F6bmJSWndBeFIwekpYZE5QLS1ncldPenE4MG1zNy1PLVRSS0tzTDA1cUd1WDZoZ3hHYnozQ3pLWFVkRnBIZ0RLOHdEZzl1cVNfZnNjbTZ0OFhmRjZKUUNCc2FFNkFiMGZ2NnZjQm8zU1FlaFpiX190ZGFIYm9PSktoX3VPRC11TzZpaktqYnA5ajUzZW5JSEFyMGNpNUhid2hrOUZTYWF1cGVEOHZzX1hvRU5xQURpOElNbV9PLXhBc1dEZWVOMmZzMDA4OE4?oc=5",
    "fecha": "Thu, 03 Dec 2026 20:36:48 GMT",
@@ -570,12 +577,6 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWmZkRmJXLUYzTU4zNDVZMS1JSnJGeUVqZjhxU2hWdy1LNENJU3FkMmdYRmduS01tYnpQT0VUbW45Y2tQcmYzTE5nd3pVRzJ2dUc2ckVzbVNCSFFJcHdKOW4xTE5xR09VZW80S3BhTUJ1dlNaOUxkYk1DRE1pcllqbXFlLUJEREpEdS1wc2UzQWZXTnlnSkh5bUhJRWpLRk5RcGNjZ1N4dmIzUUJNajBoUFdwbEJPR2NINUZNSkpxVUpQZWpQNVVDWHhfQ1VQQQ?oc=5",
    "fecha": "Thu, 03 Dec 2026 20:52:40 GMT",
    "fuente": "EL PAÍS"
-  },
-  {
-   "titulo": "Identificaron en La Perla los restos de René Salamanca, histórico líder del SMATA Córdoba",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXp1S2l5RlJCN2lTS2FzemtTVV9GcTI1V2xrQzE0U1M5TmlrNVFrTTNvRXpmby16bG9tME5QaVpCYzRQQW0zYTRabHc3ZmlfYVAxWlktaW5lX2p1bnNIay1tazZZVFNyQ2ZHR01UeEp2NjU1M3otVW1OUmlEeDlJZkVCTVVxM29OYjFPbk42cFJRekl6VzdsTUNYNmE0d3pybThwc1NXM3Jfay16SnRhcFlOc25nRXRCZnBmSmhodnlSSlhJdzBZ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 23:11:02 GMT",
-   "fuente": "Página|12"
   },
   {
    "titulo": "Javier Milei y sus medidas, en VIVO: el Presidente aseguró que “hubo que cambiar el modelo de país” para recuperar la producción automotriz",
@@ -590,21 +591,15 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Milei golpea a Castro, Tenembaum, Novaresio y Mengolini en un video libertario",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNXzZ0a1dfMTkwei1ySExwOWIxejQzbm9iNFJlYnRTZnF3cjljU0pqdVRXdDIxQXh4UHBlOHFwRjlVRlIteFdBN2hpaG1nWENzSTZFYkIwbmdzZ1RtM3JjdUswRVk2emV6Wk1ZX1UzTHI4NnFWNWxEVHNkbF9IeWxsZy1DQ2k5b0NRX29UY2dEX0c1aFQtcnZBQ2x6NTQwMl80YlZwZWwxMzVsb0VPbnJobjBwYmtrTFllbHdPSDlB?oc=5",
-   "fecha": "Thu, 03 Dec 2026 13:17:12 GMT",
-   "fuente": "Perfil"
-  },
-  {
-   "titulo": "Pettovello se niega a ver la pobreza real",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMzhEd21KTy1wQXB2Vy1sZmRSb1A3SHlQR3c1Umxoc2JiZHB2LV9PTVRES2c1T3lsakZTMVBRNVpROXBydVlDR3BjZlBJNk51MDd6TXc4OVFub19qcGg0NGNyRUpoWnFna3R0aENhaXVwbTBTRm55Nmplaml1REdnV1d4Ym9naGlS?oc=5",
-   "fecha": "Thu, 03 Dec 2026 23:22:55 GMT",
-   "fuente": "Página|12"
-  },
-  {
    "titulo": "Milei envió al Senado un proyecto de 2.000 páginas que modifica reglas de patentes, medicamentos y comercio",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTElVZnRUYjhmeXN2UUMwTnVJMlM3N05XTFhYdkVXd1BxNG1Mc2ZORFZWUVYtQ2F6VHFTN051QTBiQTRZeXBJNlp2UDRBMkRkQ0pCOE01OURuQ2VNaTV4a040c1Jid0pLRkFMS0FXb25kU2RsLVJPWmRqMjJiWEEtTTBHRDdyaVd5eEtEcFQ0STFRTldnLUVQZE1Ea0hWNU91STVvcklKbGJXZTJ5QmZCVEh0emxLakl6VU9CWXBzOVU5S2pSQ2p2SnRIV1ZJUEJwZl9Fbm13Ym5mb0VSeEE?oc=5",
    "fecha": "Wed, 02 Dec 2026 22:40:59 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "Identificaron en La Perla los restos de René Salamanca, histórico líder del SMATA Córdoba",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXp1S2l5RlJCN2lTS2FzemtTVV9GcTI1V2xrQzE0U1M5TmlrNVFrTTNvRXpmby16bG9tME5QaVpCYzRQQW0zYTRabHc3ZmlfYVAxWlktaW5lX2p1bnNIay1tazZZVFNyQ2ZHR01UeEp2NjU1M3otVW1OUmlEeDlJZkVCTVVxM29OYjFPbk42cFJRekl6VzdsTUNYNmE0d3pybThwc1NXM3Jfay16SnRhcFlOc25nRXRCZnBmSmhodnlSSlhJdzBZ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 23:11:02 GMT",
    "fuente": "Página|12"
   },
   {
@@ -638,22 +633,28 @@
    "fuente": "Diario El Día de La Plata"
   },
   {
+   "titulo": "La interna entre Kicillof y La Cámpora complica la aprobación del proyecto contra el juego online que reclama la Iglesia",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMHVMeDFzY2RTRVlvSXplTTdqSXhMNkNGTzFFb2M5VU9sZ200LUh0VlF2UXY3Zi1lNi1qUHFMRmxxYVdIZGlwdWlqNV9hWHFBdHBJYi1OeUZDajNjc1NtNTlZcW80MUpZQklCdFo0dWRIbmtaQ0NRUHF1LVJrUkMxZlQtNGFOaTduTE9vQ0E2MjVkMHUyaENnLXdDMjZWWTJiR0VoOVNucUQ5T1VOcjJUZDk3cmk5c2wzUUtGMFgxN2FkQjV2b1dBajZOSF9CUVFiUW1leGxldmhwZHlfRHV6Yw?oc=5",
+   "fecha": "Thu, 03 Dec 2026 03:01:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Pettovello se niega a ver la pobreza real",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMzhEd21KTy1wQXB2Vy1sZmRSb1A3SHlQR3c1Umxoc2JiZHB2LV9PTVRES2c1T3lsakZTMVBRNVpROXBydVlDR3BjZlBJNk51MDd6TXc4OVFub19qcGg0NGNyRUpoWnFna3R0aENhaXVwbTBTRm55Nmplaml1REdnV1d4Ym9naGlS?oc=5",
+   "fecha": "Thu, 03 Dec 2026 23:22:55 GMT",
+   "fuente": "Página|12"
+  },
+  {
    "titulo": "Marchas y contramarchas del Gobierno en la relación con Brasil de cara a la cumbre del Mercosur",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeUNGTmF6Yy1tZUVpamlhVGVtN1BIZHFfNU9DSFpPMDdEQ1hndFlySzU4Y1U1WGpZMWJxOXl2c1VPdzdHRGFRMndTbEdyODRwX0dyT3J4bkpzNkRyMDdDUmxqdENaYjNMYTRQX191cnNOX2NCa3d6R3J6dXIyUE9XaUxYYVFaLWp0eV90SzB6MkJ5TXRRWUFiNzBiMG5HQkJkbTBoSnpjak9paTNQRmdYQVpudktjbm43bE9pMmJhdG9VdGstLU4waEdUQ3lHa0V4V0w0MHVfSdIB8gFBVV95cUxOQko4NzRXSDFma1Y2S3pLTHNZSVU2a2tEcVdacjFBZENSVHhQSVgxbkd3b3p3T3NVeEJzVXdad09DMlVfZjVicEtSY0JHb1ljaUVfY29XUVp6dGlqc0lqUnE2ZmptbGlEQWl1dlE3b3I2WEJELVJSa1F3YnZheFJLZEJDNkZ3QnJoV2xuVjh6OWFURlZBVnN5UUtEM2xrVDJKb19zT29mUm1EZ29xejdhY0ZkTnNOMWFGT2QyTGRQaExSTkowUDVxRkdWR2wzU3RPTGEtemdQR3UwaTZ4ZkRVTS1KM0Q0RUdHbjhOWG5YS0VHQQ?oc=5",
    "fecha": "Thu, 03 Dec 2026 06:02:00 GMT",
    "fuente": "Infobae"
   },
   {
-   "titulo": "Con un JxC modelo 2027, Karina Milei busca ganar 75 distritos bonaerenses, incluidos cuatro del PRO",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1F3VzJqUXc0YWtodk9na1JuX3RGNUhELV9hVUlmaGctU1NDV1hJOGt3TVBCVGVkV05uakF4TVRwSjVsVjQxN0VLSElVOEc4R0t3TGpQT2Y0QkVVMk1XeHJ0WnFKR2xEcTQ3R0lac2hGUC1oeC1iQXI5cG5QUW00VVZpaEhLNmFuSnk5bmFFTUhidHpwYWNXckN0RDdwUDdNcXE5cEE0RXVCc0VkYVJQRERIMnd2YzVzOU9vbndUTU1TVEJMQTlKWjBGMlVhek1kY2c0d1VWRFQ?oc=5",
-   "fecha": "Wed, 02 Dec 2026 21:34:00 GMT",
-   "fuente": "Letra P"
-  },
-  {
-   "titulo": "La interna entre Kicillof y La Cámpora complica la aprobación del proyecto contra el juego online que reclama la Iglesia",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMHVMeDFzY2RTRVlvSXplTTdqSXhMNkNGTzFFb2M5VU9sZ200LUh0VlF2UXY3Zi1lNi1qUHFMRmxxYVdIZGlwdWlqNV9hWHFBdHBJYi1OeUZDajNjc1NtNTlZcW80MUpZQklCdFo0dWRIbmtaQ0NRUHF1LVJrUkMxZlQtNGFOaTduTE9vQ0E2MjVkMHUyaENnLXdDMjZWWTJiR0VoOVNucUQ5T1VOcjJUZDk3cmk5c2wzUUtGMFgxN2FkQjV2b1dBajZOSF9CUVFiUW1leGxldmhwZHlfRHV6Yw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 03:01:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Las paritarias salariales en Río Negro: el Gobierno dejó una última oferta del bono compensador",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTZIOXZaYVlkaFI3UDhEdjhpQlFsaTZXUTFvU2U5bTdMVndiUHVIVUhWQkY4M3NQV1lDdFAxQVprZW11ZkZUc3NrZzBMTnVySU1MMDhMUzdQb1ZxdTN5WlNoU1o2T1dJaTM0Y25sRTBhWGt0WTR0V2M4U0xZNFM1dUF0X1hqMm1LRnNkLV9Qc3lESjl1dGlvYURyZDQzeW80NENJRDVBSGlWLTY2aURaX296QWRGTmZmSTFfX21nUTljLWNqY3h5ZE9HRkdnQ0Jj0gHYAUFVX3lxTE1tc1RNVms3OU9TczQ2MjlHb290Z1F5dVlqQV9SaloxU09GTmdNT1NDWFdBQkhEZ3l3UGN4MlYyeWN4Ni1GX2xoT1o4R1pNUTZGWmJBUFFQZmpUU2pFX0lXUVl4QmpJZnBKZzl4V0FBczJFenliY2hIVUlyZGlzdXJYaVpLajRzc3RKTUM2MzlESWFuWjdTckdRZWh5ZkVxYzhoSnRGYTNzMzhHNXRHN2ZHcVhxc2JVSHRpaU5WRHpHSG1NREZVM2pLVTdBeEVVMlVfaWJYSVdYcA?oc=5",
+   "fecha": "Thu, 03 Dec 2026 14:16:19 GMT",
+   "fuente": "Diario Río Negro"
   }
  ],
  "finanzas_argy": [
