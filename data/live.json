@@ -215,6 +215,12 @@
    "fuente": "VirasoroVirtual"
   },
   {
+   "titulo": "Calendario escolar 2027: cuando comenzarán las clases en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGlFTWxwZlp0eUVMQzVueFdnSDhvbDZDZ29EaFBVb0JTWl81YU91TV9sRWRUWTR4TW14bm9nTkIyT0ZUekQtZFBiVlY1MDNLMHRkQXo4YnZ1QWVHbExFXzlFUlZNMDV1ejVfeWVtSjBLZ1VzVjRQOXdCbXdKTGdVVVBwSjQ4VUVVcTJRNzgzNXAyTUhfM0xKanpFbXNqMERJR2o0Z3NHbEYya0tjc1VGT2c5dGRYd0pXZExITnZCcldwdUHSAcMBQVVfeXFMUGRpRU1scGZadHlFTEM1bnhXZ0g4b2w2Q2dvRGhQVW9CU1pfNWFPdU1fbEVkVFk0eE1teG5vZ05CMk9GVHpELWRQYlZWNTAzSzB0ZEF6OGJ2dUFlR2xMRV85RVJWTTA1dXo1X3llbUowS2dVc1Y0UDl3Qm13SkxnVVVQcEo0OFVFVXEyUTc4MzVwMk1IXzNMSmp6RW1zajBESUdqNGdzR2xGMmtLY3NVRk9nOXRkWHdKV2RMSE52QnJXcHVB?oc=5",
+   "fecha": "Fri, 04 Dec 2026 12:45:06 GMT",
+   "fuente": "Radio Sudamericana"
+  },
+  {
    "titulo": "Día del Empleado Público: el saludo del gobernador y los servicios sin atención hoy",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3VQSEI2VmxqNmpHY2llQk5BUldyVHhKSGRyeC1kUk9aTWFIdzl2Zlo3dFU3eHdLY2ZIV1R0VHJON1BMRXlsSEVXeHhHUWFnY0xvYkgzNlFWcnFzLVo2Z2dFVjNPSFQ3RmllTUVQR2FYMXZrd2ZVV3pkMmZ4Zklvb1ZvUXdnMlNBang3eG01VnJ0NGZYaXcxeVNleDZwMDUxbWhhaGNNNkQ5dkphNGlvQVFMdzh5QQ?oc=5",
    "fecha": "Fri, 04 Dec 2026 11:56:41 GMT",
@@ -231,12 +237,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2dQNXQ4SHk4Q3F2ZEdVU2poRE5pblpMX212d3Q4c1laSVJ5TFUzMzhITlFlckE2LWRWZXVSSHFqSGtOM2g2ZTk4d2xZS3ZBSzJxb0RET3JpbkpWdlNDVnVhMUZyX0I3YnBreVlIcEtleU0xdXUxZEFSVWZpUzhYOUpvWXhvci0wQmlBYnRXMHBGeVdHVXYtTXpn?oc=5",
    "fecha": "Fri, 04 Dec 2026 15:17:27 GMT",
    "fuente": "Radio Dos Corrientes"
-  },
-  {
-   "titulo": "Diputadas correntinas debatieron cómo prevenir los consumos problemáticos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemlMNVlGZlN5bjhIMmNJblZ5eEFabmQ2NkkwNUJaUEVPaHdGTWZxTF9meWQ1NEx3Q0p6YTFlWHlIVWVRbHdDVE9lYlFueWVJeW5RNEU4MEJkV0czU2JqMXd0bHc3eHVMZzczTDQyWVQxY3QwOUV6YlM0azMxTnNvdGVHT2RHOVhLWnNVN2N0NkFBbk5TZmRXVVFkUHNSWnAtVkswV2dFcDI1c1k1ZW9KRkhJTDc?oc=5",
-   "fecha": "Fri, 04 Dec 2026 16:11:50 GMT",
-   "fuente": "Corrientes al Día"
   },
   {
    "titulo": "Pastera en Corrientes: Rewilding Argentina solicita suspender la audiencia pública",
@@ -505,9 +505,15 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-04T14:33-03:00",
+ "actualizado": "2026-12-04T15:00-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Decathlon abrió su cuarta tienda en Argentina y en su primer día logró un récord de ventas en Sudamérica",
+    "link": "https://derechadiario.com.ar/economia/decathlon-abrio-cuarta-tienda-en-argentina-en-primer-dia-logro-record-ventas-en-sudamerica",
+    "fecha": "Fri, 04 Dec 2026 17:35:52 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "Milei asumió la presidencia del Mercosur y pidió mayor libertad para negociar acuerdos comerciales",
     "link": "https://derechadiario.com.ar/politica/milei-asumio-presidencia-mercosur-pidio-mayor-libertad-negociar-acuerdos-comerciales",
@@ -549,12 +555,6 @@
     "link": "https://derechadiario.com.ar/economia/triunfo-sentido-comun-en-legislatura-bajan-patentes-abl-ingresos-brutos-en-caba-tras-acuerdo-gobierno",
     "fecha": "Fri, 04 Dec 2026 12:01:09 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El Mercosur ratificará su respaldo al reclamo argentino por las Islas Malvinas",
-    "link": "https://derechadiario.com.ar/politica/mercosur-ratificara-respaldo-reclamo-argentino-por-islas-malvinas",
-    "fecha": "Fri, 04 Dec 2026 02:55:19 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -566,10 +566,10 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "El presupuesto porteño para 2027 contempla una reducción en las patentes y en el ABL",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZk9NVWRWTnA4RFFpX0NDTC11anNJbV9xTldmbXE1YjNtV1M1WmJWazNsQkxWMUVCUUV2b3Zwb0lYb2VkODJ0TGs5QTh5aUo5U2VNRTVpc2RYXzRka2s3SEhlV3RfV0NlUU5VRS1BeXd2OEpYSWEyRXNOSGJmWTZoeU1NMkRaM3AtQjlLVUI3OVV0THltZEZXX2cyS3dDQTBESjRqcjB3RlBlekVid04yR253cnlmN2pwaF81Sy1VR0Y3QWRmWXprbVFWZ3lQYTA?oc=5",
-   "fecha": "Fri, 04 Dec 2026 15:06:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Conflicto con la UCA por la pobreza: Pettovello defiende la medición oficial y recurrió a datos del Banco Mundial",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNm9uWThFZkduNWx3a3RIdVdleWNNU0preHQ3cE5CSTNhQlM5c0VCZGp1NzZmQU91R2I4SHJoSGg1S0k4NWtEanI1T0J3SW1mSmV5VU0wWWdLeXRGYzExSzNkUzlVM3REWFQ3SDhncUNVRWs0NmVTNERxV2V0ZkJpRTFTYmhOWU9mR09rWnFJWFZPeVYzQmRFckxhNUd2NjJpa0FBWTJEOV8xNVZCSElZZ0JwSnAyNlVzbjZRLXFNUldHNk1UWW1KS3ZpdGhDUVZpd09J?oc=5",
+   "fecha": "Thu, 03 Dec 2026 22:44:03 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "La Corte ratificó la protección especial de los jubilados vulnerables frente a Ganancias",
@@ -578,10 +578,10 @@
    "fuente": "Ambito"
   },
   {
-   "titulo": "Conflicto con la UCA por la pobreza: Pettovello defiende la medición oficial y recurrió a datos del Banco Mundial",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNm9uWThFZkduNWx3a3RIdVdleWNNU0preHQ3cE5CSTNhQlM5c0VCZGp1NzZmQU91R2I4SHJoSGg1S0k4NWtEanI1T0J3SW1mSmV5VU0wWWdLeXRGYzExSzNkUzlVM3REWFQ3SDhncUNVRWs0NmVTNERxV2V0ZkJpRTFTYmhOWU9mR09rWnFJWFZPeVYzQmRFckxhNUd2NjJpa0FBWTJEOV8xNVZCSElZZ0JwSnAyNlVzbjZRLXFNUldHNk1UWW1KS3ZpdGhDUVZpd09J?oc=5",
-   "fecha": "Thu, 03 Dec 2026 22:44:03 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Cuánto bajarán el ABL y las patentes en la Ciudad de Buenos Aires tras la aprobación del Presupuesto 2027",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORXZDTXdkUkZUWHJyV1RLaGNfYk54Sl9rVjJ0Z1MyZnVKZFl5UUNqQk1JdWlsRWJfZkw1ZElrcm5qdUxLelE5eXhhMGlhR29NSGRuUTNUQzVsbGx1c3RGMlhmNENGQkh5Tl9rVmJNR2MtOVBNYlhNNHc3VHc5dzNrNXI3ZDNaTEQtRGZHM1UtWUZGVGdpdnJjY0s3RVo2bnV6WGpYcUZGR21DWDlQMTBPbFVjUnp0empwbmFLbkNYV0NmcXNnbDNoOUZhSk1BUTRrd1hYOHo1M3dvUklrX3RydA?oc=5",
+   "fecha": "Fri, 04 Dec 2026 13:31:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "El Gobierno autorizó el despliegue de la Armada en Estados Unidos para ejercicios adiestramiento naval",
@@ -592,7 +592,7 @@
   {
    "titulo": "Súper Niño en Argentina, EN VIVO: cuándo llegará el pico de las lluvias y cuáles serán las provincias más afectadas",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUc5N3lLZERMVVRJc2FhMmdZZVdMQlV0NmEzTmYzRWk5UmJmd00xMXNiZXVJWG5aNnYwb0E1RWZ3bWo4QW1sZWFzMnZLY0tjdWlwNUdIM3hKM3AzaWpybVBrWTV4SzlvUktDNEIzeDBfNi0tRzhBd2szMERuOW9ZUWItc3BkMjZBeWtSR0k4X0FiMzJDTno4S2lHVUJZMkNDZjVXUm5iTkZXNXlScVZRQUpnUWw0enl3?oc=5",
-   "fecha": "Fri, 04 Dec 2026 17:32:05 GMT",
+   "fecha": "Fri, 04 Dec 2026 17:54:11 GMT",
    "fuente": "Clarin.com"
   },
   {
@@ -602,28 +602,28 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "La Academia Nacional de Periodismo condenó el video hecho con IA de Milei golpeando a comunicadores",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdjE0ajF2d1lOUl9rU1hQcmpUaExwM0RWcFp3Q2VlY2t3anFRVFFzdmM5WE83al9feTlBZjRhM005TEFienN6OUVrdUp3TVJWWmJLd1hPaGtkdGprd2pNRU5XYVJfMlFTYzJRM2VRUW1EYjViQU1zVmRudm5HRFRFMGFKUVI5ZjZfR1MtTWN2bkxGdmJvNEFIU293LWtEeUhGeXZ4LUMzdHRZeXJGN3R5Z215R3ZzSFJTTFJkMk00MWRBNHVqNS1GRG16TFpLbV9VTFVWZVl0QQ?oc=5",
-   "fecha": "Fri, 04 Dec 2026 01:45:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
    "titulo": "Condenaron a perpetua a los tres hombres que mataron a un cobrador de bingo en Salta",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamdUSHhnamtsR3BnWUIxSmVEQXduMzN3OTc4cFUtSTFMN2xmU05vYVM2Wkh0SlBCZ016REx4MzR2WFI2djl0bG5hMzJqOXFRVm9pT1Y2UExvdnNOTVZjN2NERXd6ek43OUdiSkw0N3NjZEVQdnRmVzVpUGR1S1NwMXRnbDRLVzgtUTRNUUhjUkxQcHVFaGtlU05tZGZ5cVYyUDVvQ2Nnc1BBN2J2UjRBYWNySVBqaFVUOWJ2VHZSdFJZTnNsak9LR1lkNWFuWDBud0I5TnVTNNIB8gFBVV95cUxQVkk4NXJ2OHY4SndKRFlUREh0elRhNEdDZFVmeXQ5Q1lwNW9YZlJDY3YwakxCLUhWblRNUUFxODg2Y2RjTGs2Mi02QTdRWUcySEx2ZTF0cHBaLUo2RWExTHRiVFJUX0pUbnBpdDlvR3lpMk9CLVAxcFFvZDhkWWJOYUJsMmludUt3ZkYtdzVTQ2JHdktjbHY2dUlPaXFZTUtxRFFhRTl0VlFQd2VnUnZtYkdvcEEwWFdFQ0d0S1VlTWdPT0x3bU1VdUwwc1BVRGpicWYyOUhJSGV2NFRObzNobGpXSjBPMzN2NkIwc1FMWGhGQQ?oc=5",
    "fecha": "Fri, 04 Dec 2026 05:02:00 GMT",
    "fuente": "Infobae"
   },
   {
-   "titulo": "Voraz incendio en una fábrica en Malvinas Argentinas: evacúan a las empresas linderas y la columna de humo se ve a kilómetros",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON2NfN2FuVFlxZW93cWxrLVJpemFDcDdfS0hPTFZWYlVsYW9aUnpIem9KTFZTSDVtMU9FY0RnczRQcTlFV3NJdG9Sd0ZON1lXNVFWQWdYNlhfbGpTQnZtTFE4Tk1RS1RiZDFjVGcyRTltV0Z5NDAxS3IyMzY2VUJxUHNFa3h6NG5TTlhjcjRJLV9MTzhGbG51N0lhMG9GVmQ4U0xOSzlYUC1BaUtWOUtDcEdneHhVOEhWVGJwZUNjQU93OThnQUVVY0FiSU5aY0RwQjJBQkRLSzVTVDdBeUE?oc=5",
-   "fecha": "Fri, 04 Dec 2026 15:21:17 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Incendio en una fábrica de alcohol de Malvinas Argentinas: bomberos trabajan para controlar las llamas",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3U1STlkWl9GbVdJTFlVZGdkNUdNcGwyWGRKbk1jQjVSN0dHQmoyTVlsSWh5ZWVhd0xMdll6cGxVdHY1TG9mckNnODl2dHp3ODc5a3Y2Qno2STJCNzRLRXZHdGM3N0xiYWJOemNfRGs1VGFMQ1NVbmY0cUxINnpmOTB0U1hsOXR0Z2ptaHlkN2haVHhnMWpXUV9hS0UxdXFLX0hIQVNpVGxRUFBTdUN1N05STjhxWmZLNDN3TUU0S3VvQ2VGY21LNUxKZlFLZ3dTUnfSAeYBQVVfeXFMTTRGRGR3RnFyRTVGaHF2bENQTkI4ajBHM1lJWEJ4MEgtM1FzeG1ZX3djWlR2bXZaUXUyYThKcnQyamxmTWNGNmQ1dldjeGZtNm5yRXllVUZBRVNiY25EMGlTSHpWMTFnVldLT3FWLVBRNk1LekJWUU1XX0JFZ0pMaHI4RlU1VHpubXVSTEprV2Z6anZWNEJValdFT1o4aTM0TmtMUThJazFuOWJ5SHNYRmpscVVVRWpzTGRyaWlXc1hfV0s0WmYyRWt0SC1PWjIwR0tGWkhwTm5QVUpfSjhHOTJJa19CX1E?oc=5",
+   "fecha": "Fri, 04 Dec 2026 14:58:25 GMT",
+   "fuente": "TN"
   },
   {
-   "titulo": "Correpi alerta por una degradación de la democracia",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk1uRjU5VU5nVExqMjZ6QlFkaXFtWTBBS1NjY0ZMNTVJQ3Z0eXVsTjd1UkdmWWhENlg2WEtaX09VbXJWRzlxdDRWdC0wY0tLLWJmY2dmV0hMYkxzRmpKYW9mU2t2MWJtdk9ldkpnNG55bE5ib0xILWJ4MXU5eTRjRWhaVEZjZjRzSUpnVE9lN2pYWlRtNmc?oc=5",
-   "fecha": "Thu, 03 Dec 2026 20:49:15 GMT",
-   "fuente": "Página|12"
+   "titulo": "Milei sigue con su embestida violenta: el polémico video que publicó golpeando a periodistas",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUtHWm9samFjRVVJN0YwbDIxZlRIMnZveHZPUGotME5ERXZSeU5aSWxfYW50enVpWVlFNmNLVHJacTlRQzRHVGpJSVhWbjdnUE0xSmNWdkFwYURpZVNBMm1RUndzUWJBVkN6UTFuakMzcFlkN2tteVpPRXRDV2xNd0poSnN4RWtwVklrZ05yek9sTGhHb0p5M09fdnpRdXppTlIwWGgzbFhKYUdjRTZyamdGY05pcGQwY3RoZDNEOC1ic0xRZzhjbU1jbTJQeG5FeGZTTw?oc=5",
+   "fecha": "Thu, 03 Dec 2026 11:49:11 GMT",
+   "fuente": "La Arena"
+  },
+  {
+   "titulo": "Jóvenes de LLA convocan a un congreso con un video de un secuestro que remite a la dictadura y otro en el que Milei golpea a periodistas",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3ZQZV9TOXNCaTl3ZndfNk0zV0RyY0xSdXRydlh6dVJVaU4xUlhZMjVIc3NjLVhkSmpQY1gzZHZ5WGxBaklmeElLaGRNUlhlWGtNR2tCLTBZLVR0ZUo1RzVFYUVUWVVNVXM3TWhsak84MmNOOENYcXU0cE1kVE9SQW92b0lXRXRVVmJnZUdoRi1HV2hBZzhmVXRBRlg4RTR0ei1Pa3NMdUtmNERZdGZ5cHo4MHVJZ2xCTlFMdlhwMTRES0FwM0M5Nk4xR0NLZENMazdqOHFB?oc=5",
+   "fecha": "Thu, 03 Dec 2026 12:09:19 GMT",
+   "fuente": "elDiarioAR.com"
   },
   {
    "titulo": "Pronostican tormentas intensas para este viernes: las provincias bajo alerta amarilla",
@@ -632,28 +632,28 @@
    "fuente": "El Litoral"
   },
   {
+   "titulo": "El Gobierno endureció los controles para entregar medicamentos de alto costo",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa1F4bnBRV1RLZk9JcXV2OHR6WTY2YnBxZDdPMVdZeFlONUhFWnpONUVaRnVZTzFmQ3ZKeFZfeV85V1VMdGtxY3VJZGM3V054Zm9EVGxsNFNxVW5rUFpvVDMtZVRJYS01YVdTQ2ZDaDZQVmo2NFlwSjRHS3c1NElxMG1CUl9PX1gwbXVuSDliemJVaXVKVFhZUFhnM1Z0RTBxM2prZUtIaUE0VW9Ob25z?oc=5",
+   "fecha": "Fri, 04 Dec 2026 10:00:35 GMT",
+   "fuente": "Diario El Sol Mendoza"
+  },
+  {
    "titulo": "El pedido del padre Luis en el sorteo de lotes: qué reclamó ante las autoridades y qué dijo sobre las familias",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVlVqb3JEYVdtZHpTT1VheFc3NDRmZVE2TXlGaElRdFZmWHhjLXlqdWREcHdfLWtva2NPUVRwRzlCWVFLUHJxUnFNT2N0VGhEbWROcWE1NmhlWlpMeHRYQUljeWlhc2NOR1VzTzBUY2JSYnB6MWdtRzhZSFVIR1E4VUJRbnByZFBaaG14UE5rNE9tdjhCUlFmQTlFV1JSbXNTbkh6M3piMUFJRzNXUWJIeXV1QnBYS080LXhLa3BWbVpRVDZZaUZDOFpVaFBLLU1rVDBsX19pM2ZiWE4tMG0yejFjSFhVSGRteEd3dUlPSG9WWVhLZU5JN3FlMNIBgAJBVV95cUxOaXZMZWdFQlFlN1ZpWnNZMUZxYW5PeGJaaVVJTEJ5WHdnXy1mWDdyZFY1Ymx3dHMycWV5emNKclp5NEI4ekRkcy1KM0hveVJLckpHX1V1OU0yd1lKWkxBd3JSTmF4SzJKam5RLUpkY1N5YWRGYVR3NXNhRFZnMENuZFNNdjBLazNrczhyUHZ3aGx1MVZDbzd0U2JuNzZKVmlpTlhWdFRWRnk3bTRJemNiYldBSkd4SGxTZFpaUkNRendWb1UyRTRoWVBZTnVaZmtYTmkzSmtTMlRqbjlRWDJsMHh2NFlUZFZtc2I4NWNpQldXNUo0aGdPYjQ2aXRtWnk1?oc=5",
    "fecha": "Thu, 03 Dec 2026 21:29:22 GMT",
    "fuente": "NoticiasNet"
   },
   {
-   "titulo": "Alerta en la Patagonia por el agujero de ozono: qué riesgos trae la radiación UV extrema",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbzhRaWdiUEFmaXFoTXprUGtGVG1UZ00wX2VvOHZ5eTg1UGNsZmhTQ3dGcEhCdm9zc3VUWEQ0Wl9rMzNZTUU4RjV6R3B0VjgzTVFqdEpLc3VFMHgtNjhwNDZfQlNVeUR6S1o5RlRYT2pfU2Z3S211cURLbUdGRlBnc0NWWHhDcVVmQmlxWVVydWFmN2JlLU1ocnZvRjJUMDNwSmRJYy1leDYxa2hCb0FOOVo5UGZCMXdETlRVRjNiTHlDVEJuRFVvU3k2VllCNExBN3lPRGtuVVk0V0Jpc1U0?oc=5",
-   "fecha": "Fri, 04 Dec 2026 13:45:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "El Gobierno avala la Ley 20.744 y se supo cómo pagan el lunes 7 y el martes 8 de diciembre a quienes trabajen",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcGY4WDdjWlp2UU5KRlpOWEZscVJqRlRrMkFoTHFxUVFqZTd0MFR5V0p3SXhDZkxrd2hxSnRaU1ZHM1pqQVZCOEN4dXNXNExXUmtrLUh1ZjdVZFdIaGZUMjdJZVRkVVJOblFNR3l3YUJTaEpnUzQ1dzMwa1REYjVReVNQcF94WWl6aFpHTl9ROWJWREZFbzNhWVVFbmxoZGlGNzhNZXZsX1V6NkozTm14TGVTdTBUNWdBbFktWjhOQ25pWUVLakhrQUdEM0Y1SVdfMUU0aW4wVFNzaTZ3OEZ1TdIB4AFBVV95cUxNcGY4WDdjWlp2UU5KRlpOWEZscVJqRlRrMkFoTHFxUVFqZTd0MFR5V0p3SXhDZkxrd2hxSnRaU1ZHM1pqQVZCOEN4dXNXNExXUmtrLUh1ZjdVZFdIaGZUMjdJZVRkVVJOblFNR3l3YUJTaEpnUzQ1dzMwa1REYjVReVNQcF94WWl6aFpHTl9ROWJWREZFbzNhWVVFbmxoZGlGNzhNZXZsX1V6NkozTm14TGVTdTBUNWdBbFktWjhOQ25pWUVLakhrQUdEM0Y1SVdfMUU0aW4wVFNzaTZ3OEZ1TQ?oc=5",
+   "fecha": "Fri, 04 Dec 2026 14:05:00 GMT",
+   "fuente": "MinutoUno"
   },
   {
-   "titulo": "Dos policías detenidos tras la muerte de un joven en San Benito",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT01lNkd1WkUyY29kSXAyZ1pXRnE4WWMzbFU0V2M3cE5SNlhmdUtwWUFRSTNDeTVJSjNTZDJZNGt6czNoOUk0OHNyLVlhYi1wS3EzYkVZSDZpUWYxbDYtRmc5UEZFeTdjQndvLWs2UHJhR1M5emVZTzAxWklBUXVfUUN5NjYxWE1iTzFVX19YSnp2SWtjWTBSR0hRdDhLU2NxY0pDdUVKR1liR1YyZUZpd0hVdDhUQVU?oc=5",
-   "fecha": "Fri, 04 Dec 2026 04:58:00 GMT",
-   "fuente": "El Tribuno"
-  },
-  {
-   "titulo": "Día del Médico: por qué se celebra hoy y las mejores frases para enviar",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTGIyOU1KN1VRbkNjSkZwd0o3UWtfTV9aOHlrU0NNM2JHQ0JsR19rMVdfV0pjRFVoR3JVT1JzLTR3UUJVblA1c3NId3RsblZmRlZfVVhrTTdXdVJFQTNlQzlfaFpuLXhhQllydy1rcXFFZExwNzc1ZU5zYXItcDh2ZklNcm85Uy1DSjZZRXJhMTNlRDJpOTZCWjFHcVNWNHBGOGZkNWxTaElFZ3dBQUNnUDlNVjNZeVBBa2F4YQ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 10:43:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Encontraron un cuerpo en el río Negro durante la búsqueda de Facundo Becerra: fuerte operativo en Roca",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbzd3X1k4Zi03b1hMMVVOWlBYaVVYeW5ZODB2RUhlUnhzdnd6dENWT2dkZmN5S01tTFhGY0xPazdMSXhRNi1jUEY4X25IdmVvMVhVNXNmRzMzUXpWY1ZXMUZ4emlldklUSWtoZ25XMmVyRHZqcmVtRmRNY3NtR0tleXM3b3lWME52SnI5SEZnOWhqZUZMb1YyNGlTZ0tNeHhBbGdBaWxrSEJsSDNIakRMYUk0WVUzOUlRLW5vNko0MTY3eG9qeGI1d3BpeEt0M3d4UkpGd3pFZVh5c2pDb0s4dNIB6AFBVV95cUxQcUFFNVlBbmhfNkJjV2UyRm1uc1J2TnNlOU9JUlloV1Bpa2JHRGJQdFFic2cyOWJuMXBYejF4NFRDMnVrZDBFa0tGNzdnOU9PUTE1Y19HSWMzV2JOeVJUaUd5VXBBeWdnOG9mT3dQR3p3S3JRSUJNWk1FQWtNMHp0VWRiNmRKZFVwSEw5aG01UlVkQk5ILXRCV0pzWlRrRksycFYyZUQ1TGduZ2J1LU5NempRSkwwcTRRSVdqR2NzeFhUdy1YMTRkYml5eF9FUlJuM2Z3VFFkaTM2U2VuX3RzZk5uTWZNSlNY?oc=5",
+   "fecha": "Fri, 04 Dec 2026 15:40:11 GMT",
+   "fuente": "Diario Río Negro"
   }
  ],
  "finanzas_argy": [
