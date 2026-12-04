@@ -66,12 +66,16 @@
   ]
  },
  "hcd_od": {
-  "titulo": "01/12/2026 - 1ª - S. Extraord.",
-  "rotulo": "01/12/2026 - 1ª - S. Extraord.",
-  "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Extraordinaria-01-12-26.pdf",
+  "titulo": "2ª Sesión Extraordinaria del 9 de diciembre de 2026 - Hora 10",
+  "rotulo": "09/12/2026 - 2ª - S. Extraord.",
+  "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Extraordinaria-09-12-26.pdf",
   "informe": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Informe-Ext.-01-12-26-1.pdf",
   "asuntos": [],
   "anteriores": [
+   {
+    "rotulo": "01/12/2026 - 1ª - S. Extraord.",
+    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Extraordinaria-01-12-26.pdf"
+   },
    {
     "rotulo": "01/12/2026 Asamblea Leg.",
     "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Orden-Asamblea-2.pdf"
@@ -79,10 +83,6 @@
    {
     "rotulo": "18/11/2026 - 19ª - S.O.",
     "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Ordinaria-18-11-26.pdf"
-   },
-   {
-    "rotulo": "28/10/2026 - 18ª - S.O.",
-    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/10/Ordinaria-28-10-26.pdf"
    }
   ]
  },
@@ -155,12 +155,6 @@
  ],
  "noticias": [
   {
-   "titulo": "Destacan el crecimiento de la atención a personas con discapacidad en Corrientes: “El CUD es la llave que abre las puertas a los derechos”",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZk51N3owdHZDN2M0UkxYSzJvU05WLWY3S3NOLVJOOTA5TmkwbFVLYno2aFgxZllDQTBQNnRTV0hyWEZtVHR2aThwYU5SMklrYUZKMGI5cDJ4bWl5c0JZM3I4Y1lKWmhOdnZyT0NxMmw2c29HcjJvbkxMODdOb2J4VHk4SFJ4OTY5OU9YTDJXNnlsWmdwVk1LLWNfV2RNbmdCSmxycFlrRmVBdHFIYXZ1NkY4aHlJd0hZNFJyMUpLVjMzT0ZvZ2I4bFBLeVRzeUVmbUtJSm5kSkdkR0dXNnJwbGFKUVZ2US1Wdm9taFJxalhQS2lJa2NSSTYtS0Q5UVVWVFpPNHhRd1dqQTcx?oc=5",
-   "fecha": "Fri, 04 Dec 2026 12:05:46 GMT",
-   "fuente": "La Red Corrientes"
-  },
-  {
    "titulo": "Ensanche de la Ruta 43 y plazos para la Autovía 12: los anuncios viales clave de Juan Pablo Valdés para Corrientes",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTWNZZGU1QUpTUkpYNGdsMjBGenZqNUkzbUt0clFOTzlqamZ0ajREcVV6TFZwTEZKRnJpcGk0MHBCek85TXVsSjUxcThMZ2kxX0FiWEpWZ3M5cEJMMXkycFJLVFNzWUlfX1NlU2xIakhqM0ZRbjVZNUxSMVFYQmphZWxXbTZZcGd5WFRzdE5UWWlELTRRMzFYb1cyRzdSQ29YRHNPX0xhV1ZhbFB1ek9iNmhUWHc5c2FVWHNSTTN4Zm1nR3d5U2NxTXVvbUF2MDhxOFpsMWhFZm42REFYdnloa1U2eEtUc21s?oc=5",
    "fecha": "Fri, 04 Dec 2026 12:07:11 GMT",
@@ -173,10 +167,10 @@
    "fuente": "Corrientes Hoy"
   },
   {
-   "titulo": "Abren la inscripción para una feria navideña de Hecho en Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa29pYm5PWnJtT216MjdoVVRqVWZ0Z1dlZ3ItZUZqMERNRlMzUVkteXZsaFlnck9zbEdfWkJteU0wLW5WaUs5US1lVzRJUVdhaEFrcWVDQi1OSnMtRGdpSEgwVHNtb2NSSktMVGduNTBFa0JtRkM0UkVKOUZsNkM1STdLVWx4NldJM2N6bDZtVGFwR1ZINWxSUkZfMENYQzVla25rbkl5eWp6c0JtTVJn?oc=5",
-   "fecha": "Fri, 04 Dec 2026 13:10:37 GMT",
-   "fuente": "Corrientes en el aire"
+   "titulo": "Destacan el crecimiento de la atención a personas con discapacidad en Corrientes: “El CUD es la llave que abre las puertas a los derechos”",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZk51N3owdHZDN2M0UkxYSzJvU05WLWY3S3NOLVJOOTA5TmkwbFVLYno2aFgxZllDQTBQNnRTV0hyWEZtVHR2aThwYU5SMklrYUZKMGI5cDJ4bWl5c0JZM3I4Y1lKWmhOdnZyT0NxMmw2c29HcjJvbkxMODdOb2J4VHk4SFJ4OTY5OU9YTDJXNnlsWmdwVk1LLWNfV2RNbmdCSmxycFlrRmVBdHFIYXZ1NkY4aHlJd0hZNFJyMUpLVjMzT0ZvZ2I4bFBLeVRzeUVmbUtJSm5kSkdkR0dXNnJwbGFKUVZ2US1Wdm9taFJxalhQS2lJa2NSSTYtS0Q5UVVWVFpPNHhRd1dqQTcx?oc=5",
+   "fecha": "Fri, 04 Dec 2026 12:05:46 GMT",
+   "fuente": "La Red Corrientes"
   },
   {
    "titulo": "Tassano confirmó que el presupuesto se tratará el 9 de diciembre: “estamos muy cerca de los números”",
@@ -191,16 +185,28 @@
    "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
-   "titulo": "Pastera en Corrientes: Rewilding Argentina pide suspender la audiencia pública",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ19WUC1SVng3YW1LMHVqWnlWVEU1bFRpbWNOSERJLWRnX0l2ZUl5cEw0SGZBSmt4Y0NMd0FpYWIxSXBqa0JpdF82ZHpJRWdsUThuWFFfSUx0UHBqZjVHcW55a1pScUd5TDdVdENuOEc1MlRaTDNUb0RNQjJIUldVSHo3eFZldkpEcjktb2dvbS0wcUg4S24yb29XcGxLb05xQTlUaA?oc=5",
-   "fecha": "Fri, 04 Dec 2026 12:44:48 GMT",
-   "fuente": "Economis"
+   "titulo": "Abren la inscripción para una feria navideña de Hecho en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa29pYm5PWnJtT216MjdoVVRqVWZ0Z1dlZ3ItZUZqMERNRlMzUVkteXZsaFlnck9zbEdfWkJteU0wLW5WaUs5US1lVzRJUVdhaEFrcWVDQi1OSnMtRGdpSEgwVHNtb2NSSktMVGduNTBFa0JtRkM0UkVKOUZsNkM1STdLVWx4NldJM2N6bDZtVGFwR1ZINWxSUkZfMENYQzVla25rbkl5eWp6c0JtTVJn?oc=5",
+   "fecha": "Fri, 04 Dec 2026 13:10:37 GMT",
+   "fuente": "Corrientes en el aire"
   },
   {
    "titulo": "Día del Empleado Público: el saludo del gobernador y los servicios sin atención hoy",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3VQSEI2VmxqNmpHY2llQk5BUldyVHhKSGRyeC1kUk9aTWFIdzl2Zlo3dFU3eHdLY2ZIV1R0VHJON1BMRXlsSEVXeHhHUWFnY0xvYkgzNlFWcnFzLVo2Z2dFVjNPSFQ3RmllTUVQR2FYMXZrd2ZVV3pkMmZ4Zklvb1ZvUXdnMlNBang3eG01VnJ0NGZYaXcxeVNleDZwMDUxbWhhaGNNNkQ5dkphNGlvQVFMdzh5QQ?oc=5",
    "fecha": "Fri, 04 Dec 2026 11:56:41 GMT",
    "fuente": "Diario El Libertador de Corrientes"
+  },
+  {
+   "titulo": "Calendario escolar 2027: cuando comenzarán las clases en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGlFTWxwZlp0eUVMQzVueFdnSDhvbDZDZ29EaFBVb0JTWl81YU91TV9sRWRUWTR4TW14bm9nTkIyT0ZUekQtZFBiVlY1MDNLMHRkQXo4YnZ1QWVHbExFXzlFUlZNMDV1ejVfeWVtSjBLZ1VzVjRQOXdCbXdKTGdVVVBwSjQ4VUVVcTJRNzgzNXAyTUhfM0xKanpFbXNqMERJR2o0Z3NHbEYya0tjc1VGT2c5dGRYd0pXZExITnZCcldwdUHSAcMBQVVfeXFMUGRpRU1scGZadHlFTEM1bnhXZ0g4b2w2Q2dvRGhQVW9CU1pfNWFPdU1fbEVkVFk0eE1teG5vZ05CMk9GVHpELWRQYlZWNTAzSzB0ZEF6OGJ2dUFlR2xMRV85RVJWTTA1dXo1X3llbUowS2dVc1Y0UDl3Qm13SkxnVVVQcEo0OFVFVXEyUTc4MzVwMk1IXzNMSmp6RW1zajBESUdqNGdzR2xGMmtLY3NVRk9nOXRkWHdKV2RMSE52QnJXcHVB?oc=5",
+   "fecha": "Fri, 04 Dec 2026 12:45:06 GMT",
+   "fuente": "Radio Sudamericana"
+  },
+  {
+   "titulo": "Pastera en Corrientes: Rewilding Argentina pide suspender la audiencia pública",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ19WUC1SVng3YW1LMHVqWnlWVEU1bFRpbWNOSERJLWRnX0l2ZUl5cEw0SGZBSmt4Y0NMd0FpYWIxSXBqa0JpdF82ZHpJRWdsUThuWFFfSUx0UHBqZjVHcW55a1pScUd5TDdVdENuOEc1MlRaTDNUb0RNQjJIUldVSHo3eFZldkpEcjktb2dvbS0wcUg4S24yb29XcGxLb05xQTlUaA?oc=5",
+   "fecha": "Fri, 04 Dec 2026 12:44:48 GMT",
+   "fuente": "Economis"
   },
   {
    "titulo": "Diputadas de Corrientes participaron del Congreso Internacional",
@@ -221,22 +227,16 @@
    "fuente": "FM Impacto 107.3"
   },
   {
-   "titulo": "Presentan un libro jurídico para el sector inmobiliario en Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RcmRyazNJTVFXUDdYVWZDV2xJRWhZX0M2V0xJQTJoX0ItQXVsNTM5SWVPRmN3eUhvdHpzaUxKQ3prM21jbWlFYk1QU2VOYks0N0d3VXNrTndEYWR1bmlBNA?oc=5",
-   "fecha": "Thu, 03 Dec 2026 16:52:08 GMT",
-   "fuente": "Medios Unne"
-  },
-  {
-   "titulo": "Fin de semana largo en Corrientes: las reservas hoteleras en la provincia ya superan el 60%",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemU4LVhCaGMzdHliRXV5bzY0T3ZsdDRla3ozZC0zQU10SnFPTG1tcFowSjJyb29URU1NYllaZ1FubEllWnF0dzBLM0Nld1NFak41RnNlUTRiZ0o4YTVLdy1XOWR1WVpycnNYZk1Gbk8zMzhtLVhWV3pJVkxtOUdEMDJhMWVoamdvWndRb3ZoeDNLd3RXdF91WHJucElycUJwS3I2dzRQUWxzaXQ5cHF1WF9VcXlQT0I5Z1JrcDZIVWNVVkl6Z1o2c0RaYjJmM0xRXzFTcWhaQkhjalF6VGdfZnBB?oc=5",
-   "fecha": "Thu, 03 Dec 2026 17:46:08 GMT",
-   "fuente": "Impacto Corrientes"
-  },
-  {
    "titulo": "Pastera en Corrientes: Rewilding Argentina solicita suspender la audiencia pública",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHhoNHVOQmZ4S0l4YkFpNlUzRzByd3Bmd2NhMnBYWThvMG5aamZEZVFRaFZ0MHBVOGN3eU45TWQ0a0EtWVk4WlFrUUdEVlNFSGNqWVdYMEEtVVdSVkZ3YmhVeVNuX3hpUGtxZXZKZS0zcThKWWhCcVc1OERZWktLUkVEejVYcGxBWklhZGtCbHE2VFg0QzlVOFRvOEQ1bDRqYTFkS3dTWVY4S04xd0JvVWtaY3pHLUdiMm9KSGpyZV85QmZ4Wmdj?oc=5",
    "fecha": "Fri, 04 Dec 2026 11:59:00 GMT",
    "fuente": "Corrientes Hoy"
+  },
+  {
+   "titulo": "El Presupuesto 2027 ya tiene fecha de tratamiento",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUi1tLWVmQ3FGLXcxdmg1TVdsS015clJndVU4M3pwbC1SS3Z2alFZcnFic1ZjdXBrSGRtMXExR3ZsOXNZMmV5T1JueWllVzNTQmEwV0lIR0NwRHVRZ3BjMUppR3djUVdyWnE1RlN4ZmRtMzBXcDZ4T1p3cmhwX3g4dWtsWU5URWtfemtVWWk0cw?oc=5",
+   "fecha": "Fri, 04 Dec 2026 14:48:13 GMT",
+   "fuente": "Diario El Libertador de Corrientes"
   },
   {
    "titulo": "El Banco de Corrientes presentó Pharo, su plataforma de innovación en Distrito I",
@@ -257,9 +257,9 @@
    "fuente": "República de Corrientes"
   },
   {
-   "titulo": "Valdés propuso a Adrián Luna Vázquez como nuevo Fiscal de Estado",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0kzTl83R2tGVzVLVTIwMDY0cDNVc0JhTG0zelN1QmFGR1N1ZThES3hfeDZ3SUhlS1R0MUVYQnNsMlJIbWc5QUhESUdZcHRkaldlSkhNSE1FUWlmZ2VzdnVMRDdPQmJvMzNsQWwzekdwamtQVkRtM1RnNF9XUGtwY0VqQVFtQWxPLTh0UmJuVW05eXJkdGhBQUZvMERtT1dKNFhBNFZhZXhKLWc?oc=5",
-   "fecha": "Thu, 03 Dec 2026 19:41:50 GMT",
+   "titulo": "Juan Pablo Valdés anunció que el plus extraordinario de fin de año está asegurado y anticipó nuevas obras para 2027",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNM2xHX09sV2dWQWN5MF8zb3huZS1CdkxNaHhReTRMWGNZVzd3Tmo3dHJlTF9NcE84Zkl3T1E3QnpTRDdhaUo1d2w1T1FVdTd3RTZSZ3c0SkNlVnhvNGtQZllVQUZiMTU4QklfZVZTOFUtMW1ZRE9hclNwTWx3UzFMX3R1UEliYmxEVGFmZ3RwZnVMMXA2ZDdWcC0zbk1QNnAxaF9rc2dueXhhU1RJX1psUEE4cUl0V1ZjTEVkQ0ltZlMzLUtVR1pRRGplVTZFWmM1VG9WU3J6aVdualdIYWlNaTdkdy1YVWhCV3VEcjgyWkxoYXd3?oc=5",
+   "fecha": "Thu, 03 Dec 2026 18:20:13 GMT",
    "fuente": "Corrientes en el aire"
   },
   {
@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-04T11:28-03:00",
+ "actualizado": "2026-12-04T11:54-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -562,20 +562,8 @@
   {
    "titulo": "Javier Milei llegó a Uruguay para participar de una cumbre del Mercosur cruzada por sus choques con Lula da Silva",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2FHWGZjMDVWc0VTRzZ1dDBubUhId3M1V3puY3d6U3JEd3ZMa1NIbkk0cHg3TTM2SngtNkFjMlVsbFJ1a0MxYjU0ZFNJWjJ3ZnVBNEtpYi01UmthcVBxUU1xOFRzYWhDeEFud3RXTHBmbEUyU19YWU9PQVJXLU56UTN2ZnRuSVVqRl9qX2dtUGEzNDFRODAwWWRfQVBuTkZWNXVnWEtRTlhKSGc2TFA4QnZqUWVtV1gzNGZuRDZYYVNkdC1VVWh6c2xfLU5ZNkwzNlplbFdlUHdnSDd5dFI3dA?oc=5",
-   "fecha": "Fri, 04 Dec 2026 13:14:00 GMT",
+   "fecha": "Fri, 04 Dec 2026 14:35:00 GMT",
    "fuente": "La Nación"
-  },
-  {
-   "titulo": "Se aprobó el Presupuesto 2027 en la Ciudad: confirmaron una fuerte baja en patentes y se agregó un descuento en el ABL",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORUZPWXRNdVlraldWQzBXSlA0NzVPRkhQbTV4YXppRjRhY2MwcFRUbmVWNXVXaE01VVlmZE53NWJjYVJIVjVNQmxlcDNQcm55THZpZW53SGJScFVwclpZczdPZldsUmxudWhMbldPNGFWbDI5OXMyalBwZ0VFUXg4R2E5R2VKUlc5a2JncmhrbzNFMDI1cWR4cGhaQzFHcVU4S2FsZUJUakhhb3MtUG03ZzdLaW1KbWtPRkZBaW05b1YtQ25KUjFsd0NaRHRHVEk?oc=5",
-   "fecha": "Thu, 03 Dec 2026 20:36:48 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Identificaron en La Perla los restos de René Salamanca, histórico líder del SMATA Córdoba",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXp1S2l5RlJCN2lTS2FzemtTVV9GcTI1V2xrQzE0U1M5TmlrNVFrTTNvRXpmby16bG9tME5QaVpCYzRQQW0zYTRabHc3ZmlfYVAxWlktaW5lX2p1bnNIay1tazZZVFNyQ2ZHR01UeEp2NjU1M3otVW1OUmlEeDlJZkVCTVVxM29OYjFPbk42cFJRekl6VzdsTUNYNmE0d3pybThwc1NXM3Jfay16SnRhcFlOc25nRXRCZnBmSmhodnlSSlhJdzBZ?oc=5",
-   "fecha": "Thu, 03 Dec 2026 23:10:24 GMT",
-   "fuente": "Página|12"
   },
   {
    "titulo": "El Gobierno autorizó el despliegue de la Armada en Estados Unidos para ejercicios adiestramiento naval",
@@ -600,6 +588,12 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUc5N3lLZERMVVRJc2FhMmdZZVdMQlV0NmEzTmYzRWk5UmJmd00xMXNiZXVJWG5aNnYwb0E1RWZ3bWo4QW1sZWFzMnZLY0tjdWlwNUdIM3hKM3AzaWpybVBrWTV4SzlvUktDNEIzeDBfNi0tRzhBd2szMERuOW9ZUWItc3BkMjZBeWtSR0k4X0FiMzJDTno4S2lHVUJZMkNDZjVXUm5iTkZXNXlScVZRQUpnUWw0enl3?oc=5",
    "fecha": "Fri, 04 Dec 2026 14:14:18 GMT",
    "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "El presupuesto porteño para 2027 contempla una reducción en las patentes y en el ABL",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZk9NVWRWTnA4RFFpX0NDTC11anNJbV9xTldmbXE1YjNtV1M1WmJWazNsQkxWMUVCUUV2b3Zwb0lYb2VkODJ0TGs5QTh5aUo5U2VNRTVpc2RYXzRka2s3SEhlV3RfV0NlUU5VRS1BeXd2OEpYSWEyRXNOSGJmWTZoeU1NMkRaM3AtQjlLVUI3OVV0THltZEZXX2cyS3dDQTBESjRqcjB3RlBlekVid04yR253cnlmN2pwaF81Sy1VR0Y3QWRmWXprbVFWZ3lQYTA?oc=5",
+   "fecha": "Fri, 04 Dec 2026 14:04:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "Condenaron a perpetua a los tres hombres que mataron a un cobrador de bingo en Salta",
@@ -630,6 +624,12 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMmJEaGRjNGhoY2tBdDlCM3hZXzUtVWdFYXZrYWxnNE5CMFJZYXRKbmxpUHRiQmJWX0tiend5WDg2ekdaNjdKUFlEejdkQ2dTZm5JN210aF9mcUlOaXJiWkcxd0F0bmJZczRGbVlxMGVjVUo2WjEzRU96aUNYb2NNTDE2OVRvVDc2ODdKbXNOY0hZWWswR2tWN1ItaEoyQmdOYVFQSjBsZmxmOGZiUzBxNXgtNi1NV1N6YnlBOEU2X1NIUnhiekxsZTdWeUxFdw?oc=5",
    "fecha": "Fri, 04 Dec 2026 04:03:00 GMT",
    "fuente": "Agencia de Noticias San Luis"
+  },
+  {
+   "titulo": "Identificaron en La Perla los restos de René Salamanca, histórico líder del SMATA Córdoba",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXp1S2l5RlJCN2lTS2FzemtTVV9GcTI1V2xrQzE0U1M5TmlrNVFrTTNvRXpmby16bG9tME5QaVpCYzRQQW0zYTRabHc3ZmlfYVAxWlktaW5lX2p1bnNIay1tazZZVFNyQ2ZHR01UeEp2NjU1M3otVW1OUmlEeDlJZkVCTVVxM29OYjFPbk42cFJRekl6VzdsTUNYNmE0d3pybThwc1NXM3Jfay16SnRhcFlOc25nRXRCZnBmSmhodnlSSlhJdzBZ?oc=5",
+   "fecha": "Thu, 03 Dec 2026 23:10:24 GMT",
+   "fuente": "Página|12"
   },
   {
    "titulo": "Con acto y distinciones los médicos celebran su Día",
