@@ -209,16 +209,16 @@
    "fuente": "Corrientes Hoy"
   },
   {
-   "titulo": "Corrientes se prepara para aprobar el Presupuesto 2027: Tassano dijo que “están muy cerca de los números”",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYXVDRHhLd1o3aEdMdDhEYnNkRmVHY1VaTUdfTWJaYXhBWmpQbzZscDBEcG1paFk5VUZjUFNVSjlyM2pQb0UtN2RYQ21wNmNfSHJwTmNheXYxTEZMQU5hc1Q5eHZ3RVlhM0RLN1dQNE9haWhRbVNVZDliYkpXWkRsTHFzUkcwXzlqWGR5UmZCcXdnc2xlRUZxQW5idVduQTBRbVd5SE5ITE1DQlZLU21tUjMyN1VTaGF1NmtwSEQ4dHVKTWJzU2U2S1JZbmhuSHNWOHVnazNJN3g1cElwc2FZUDhRUDhaSDI3VUpXS3dvQVZXYUZ5WDJjZGF1a1I1LV81?oc=5",
-   "fecha": "Fri, 04 Dec 2026 17:27:09 GMT",
-   "fuente": "Impacto Corrientes"
-  },
-  {
    "titulo": "Abren la inscripción para una feria navideña de Hecho en Corrientes",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa29pYm5PWnJtT216MjdoVVRqVWZ0Z1dlZ3ItZUZqMERNRlMzUVkteXZsaFlnck9zbEdfWkJteU0wLW5WaUs5US1lVzRJUVdhaEFrcWVDQi1OSnMtRGdpSEgwVHNtb2NSSktMVGduNTBFa0JtRkM0UkVKOUZsNkM1STdLVWx4NldJM2N6bDZtVGFwR1ZINWxSUkZfMENYQzVla25rbkl5eWp6c0JtTVJn?oc=5",
    "fecha": "Fri, 04 Dec 2026 13:15:20 GMT",
    "fuente": "Corrientes en el aire"
+  },
+  {
+   "titulo": "Corrientes se prepara para aprobar el Presupuesto 2027: Tassano dijo que “están muy cerca de los números”",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYXVDRHhLd1o3aEdMdDhEYnNkRmVHY1VaTUdfTWJaYXhBWmpQbzZscDBEcG1paFk5VUZjUFNVSjlyM2pQb0UtN2RYQ21wNmNfSHJwTmNheXYxTEZMQU5hc1Q5eHZ3RVlhM0RLN1dQNE9haWhRbVNVZDliYkpXWkRsTHFzUkcwXzlqWGR5UmZCcXdnc2xlRUZxQW5idVduQTBRbVd5SE5ITE1DQlZLU21tUjMyN1VTaGF1NmtwSEQ4dHVKTWJzU2U2S1JZbmhuSHNWOHVnazNJN3g1cElwc2FZUDhRUDhaSDI3VUpXS3dvQVZXYUZ5WDJjZGF1a1I1LV81?oc=5",
+   "fecha": "Fri, 04 Dec 2026 17:27:09 GMT",
+   "fuente": "Impacto Corrientes"
   },
   {
    "titulo": "Tassano confirmó que el presupuesto se tratará el 9 de diciembre: “Estamos muy cerca de los números”",
@@ -505,9 +505,15 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-04T22:56-03:00",
+ "actualizado": "2026-12-04T23:23-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "La Misa del Gordo Dan copó el Gran Rex con 4.000 espectadores en una noche histórica",
+    "link": "https://derechadiario.com.ar/politica/misa-gordo-dan-copo-gran-rex-4-000-espectadores-en-noche-historica",
+    "fecha": "Sat, 05 Dec 2026 02:20:10 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "Raúl Jalil descartó buscar otro mandato como gobernador de Catamarca: “Ocho años es demasiado”",
     "link": "https://derechadiario.com.ar/politica/raul-jalil-descarto-buscar-mandato-como-gobernador-catamarca-ocho-anos-demasiado",
@@ -549,12 +555,6 @@
     "link": "https://derechadiario.com.ar/politica/gobierno-javier-milei-desregulo-19-775-articulos",
     "fecha": "Fri, 04 Dec 2026 19:47:58 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El Gobierno y Novartis firmaron un acuerdo para fortalecer la investigación en medicina nuclear en Argentina",
-    "link": "https://derechadiario.com.ar/economia/acuerdo-salud-novartis-impulsar-investigacion-en-medicina-nuclear",
-    "fecha": "Fri, 04 Dec 2026 19:16:48 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -572,9 +572,9 @@
    "fuente": "El Diario de la Pampa"
   },
   {
-   "titulo": "Javier Milei y sus medidas, en vivo: el mandatario sostuvo que no tolerará “vetos” a su acuerdo comercial con Trump",
+   "titulo": "Javier Milei sostuvo que no tolerará “vetos” a su acuerdo comercial con Donald Trump",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTzctZGg1T0lPTXFEMkZoUHFpN2Zld2hoY2ZXVWsxTmExbW41RlJxU0VUem1neG9nQXV2QXNfX2ZDOE4xQzVNZUYxUWZOX2lKRjlyeUdBT2hoc19CRjhTc19OaFFqdWdaTWFjQkJNQ0dDV3Z3enQyWnctd1NLYmFRM08xd2ZEaXZjUURHQklyV0UyZGtnR1ZZMEV1eDlHSDFpckRNLWh3czFoOWRnTElwOGZSMzNJMDZ0LUVySS1iMVoyX0V5VUlNMHF3RXBab2Y0OXRlTTdycjBmUU1n?oc=5",
-   "fecha": "Sat, 05 Dec 2026 01:35:00 GMT",
+   "fecha": "Sat, 05 Dec 2026 02:08:00 GMT",
    "fuente": "La Nación"
   },
   {
@@ -632,16 +632,16 @@
    "fuente": "ReconquistaHOY"
   },
   {
-   "titulo": "Bajan las patentes de los autos en la Ciudad: los ejemplos de los vehículos beneficiados y descuentos de hasta el 50%",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWM5QmVjdUtYQ0JZQUhZWnYtWnI4UjhPazNTMjBjdl91X1liNHRnTGdjdnRmejB0SUw5V3VCakJvWDFzVEtOWlFDWVBBbnV4MGN5cWdEajN4MXBRXzNzeVJHM3N4clRVcUxFMlZPTGNFVHVkSFlPdmFoeEh3eXR2RWVvRTBrRmpjWkJqYlMyYk1hX1REMmxnN0N2WWZOazFZV1pkU04zVkQ3NkFwZXJEd1RYYUliQWY2X2k3T1hqMHTSAcYBQVVfeXFMUHBMbDN4cEVoUlVZbUlQTGhRV1lvejZvY0NwVzJ6Z3dpbU91U2ZnYkhHQWlxUkVsSWMzVHJnZUZGRXFJQjlHRHNURi0ycmc0Sjh1Z24zaXV5VEpNWFNCTmRyaDI3WDFWZVVWU2dqZjBoWGx5OHlsSk5HUzNnaU9jWFNSYTdPX21ISEQ5TlJ4dFhpQlY5WGZwZHpGMkRfci1YS3J5WHBBZmkyRHRqSkJ4NS1jUlc3dzRTZnFmdnR1NG5icjhZeEVn?oc=5",
-   "fecha": "Fri, 04 Dec 2026 22:09:51 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
    "titulo": "La legislatura porteña aprobó una ley para poner viviendas sin herederos al servicio de personas con discapacidad",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOamxVSE5jcnBEVFRrSzlzVURTcmJKYkdnUHhXMGF6VzNSd3NaSlhyVjh1X0NOVlVBX2d5a0xNZWliZElXazJrbC1pS1JGTEN3U0diWE85b3REalE3Q2U1WHdDZWN3NkhhQ1JQck03SHRTWmpRdkRNTE9Vbjd1R3lHYkkzSWxsbmVaYkFDRHhRWGxxZ0FsRzNEY2Z3MjRpYV9qQ0pvTkw5NEVCVFRmaXhTY2hEdWZEUmhMeEFKZXdRR3Z0YlQtYmxIZUdjc2Y5OFlBa05YaUFCQ2ZWNC1ZbDNub1lQSzl3Mk1wSElscEwtSdIBigJBVV95cUxPQzhYc05XZ1Z6anYwRldIZDhOTE9pa0Q3MkZxSi1YVENmakZFTkV5aWNkcW0xQmZ6R2FINHpEc2dnZ0NFakNvQ01lbkNFYnBURjdVU2xNLV8zdkM5MEEzaUxSRXA0X3NXVjB0Y2dxVk1PTlFSRzRsSkU5WmtxeEhHWXgzeFE3eHlnakhFR1I1NHBxUjFTYzJrcE5BVFUzS1dYVEltOEpZcFBNblVNMWdETFdwRTdkWUZUOGRkTUlmcENCcndoZEFKTFpXMUdBbFJYcEItVEpfekNUeXE2NlNySGFMVG96cjNrbmpEVXlnX0NYQlJwNGFSN1BYT21nNXBoNUwyUTJKc0xCQQ?oc=5",
    "fecha": "Fri, 04 Dec 2026 00:03:00 GMT",
    "fuente": "Infobae"
+  },
+  {
+   "titulo": "Bajan las patentes de los autos en la Ciudad: los ejemplos de los vehículos beneficiados y descuentos de hasta el 50%",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWM5QmVjdUtYQ0JZQUhZWnYtWnI4UjhPazNTMjBjdl91X1liNHRnTGdjdnRmejB0SUw5V3VCakJvWDFzVEtOWlFDWVBBbnV4MGN5cWdEajN4MXBRXzNzeVJHM3N4clRVcUxFMlZPTGNFVHVkSFlPdmFoeEh3eXR2RWVvRTBrRmpjWkJqYlMyYk1hX1REMmxnN0N2WWZOazFZV1pkU04zVkQ3NkFwZXJEd1RYYUliQWY2X2k3T1hqMHTSAcYBQVVfeXFMUHBMbDN4cEVoUlVZbUlQTGhRV1lvejZvY0NwVzJ6Z3dpbU91U2ZnYkhHQWlxUkVsSWMzVHJnZUZGRXFJQjlHRHNURi0ycmc0Sjh1Z24zaXV5VEpNWFNCTmRyaDI3WDFWZVVWU2dqZjBoWGx5OHlsSk5HUzNnaU9jWFNSYTdPX21ISEQ5TlJ4dFhpQlY5WGZwZHpGMkRfci1YS3J5WHBBZmkyRHRqSkJ4NS1jUlc3dzRTZnFmdnR1NG5icjhZeEVn?oc=5",
+   "fecha": "Fri, 04 Dec 2026 22:09:51 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "Choque en La Pampa: tres muertos y dos heridos tras un impacto en Ruta 35",
