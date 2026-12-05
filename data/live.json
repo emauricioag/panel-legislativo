@@ -161,12 +161,6 @@
    "fuente": "Medios Unne"
   },
   {
-   "titulo": "Corrientes: emiten alerta por tormentas para el fin de semana",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeVdaZjBNMFhGUjFkblozcGUwZC1kZDNNbjlEQk9zalNuck15M1oyRFJfeDlXUDBmUjRYeE5aWTY0N29oSFhudFlOdHV3NTczUmZGM05QMFJXREI5bEI3TGt5emEzbGhkdWFJWlZ0VG9wdHJvNklGdHhtUlhiS29jUkxDWUwzcW4ybGJ0QUxjendMWlplSFVBS2dsUEFYaDFoTnp2Q0lsNldFZXN6bnh0aE83R0JRTnpqZ0tv0gG7AUFVX3lxTE15V1pmME0wWEZSMWRuWjNwZTBkLWRkM01uOURCT3NqU25yTXkzWjJEUl94OVdQMGZSNFh4TlpZNjQ3b2hIWG50WU50dXc1NzNSZkYzTlAwUldEQjlsQjdMa3l6YTNsaGR1YUlaVnRUb3B0cm82SUZ0eG1SWGJLb2NSTENZTDNxbjJsYnRBTGN6d0xaWmVIVUFLZ2xQQVhoMWhOenZDSWw2V0Vlc3pueHRoTzdHQlFOempnS28?oc=5",
-   "fecha": "Fri, 04 Dec 2026 21:37:21 GMT",
-   "fuente": "Radio Sudamericana"
-  },
-  {
    "titulo": "Dos hermanos fueron condenados por caza furtiva en Corrientes",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ2FFZkl5MkhJOHRJbmVzV3BLY0lmbHN5ellZZ1FUYkhJb2wtcmhwcEJDa0hlWnNqV1RKVE9KbEZvbzR3SDB1TzI0dU8tLThWQnpfMS1Zb0hXR1pmQ1Q5VjNlSU12eVBRaVRITjkzNW9LcG1nMVpPR0ZWeEoycDBQS3FMSEs3bVVJdTVvWnc3TDJPMlphYzlBU2RhNnFkR1h4MnFKMGpTRVJJVE5PTUxtRmVIU3pnZDVNeTkyRmZIRkZFMFR1bTBKaGw3d2dLelFvNXpwNktmTU9xOTg0YU5JTGUtUlFKdi1SbklB?oc=5",
    "fecha": "Fri, 04 Dec 2026 19:35:00 GMT",
@@ -237,6 +231,12 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMjBMSV8zZVYxcnZmZmp3REZCS1oyMDdSZUVfYTNwanpYR19KaVdNVDJZX0xSNnIwSzdleDN5YVQzOEZ4TjdtV2ZHOTJPbkZDM0wyNXJ4X2EyUk9uenczc0RuQnluN3NDVTlxS0o0cnk5WExwdVZSbDh4YVpkT2d4TE9jRWF0WmRBZFlDNFgxYVFDQzZFZWJFRkVlYTRxa3NIdFIzd2d2TGxHZw?oc=5",
    "fecha": "Fri, 04 Dec 2026 15:09:00 GMT",
    "fuente": "VirasoroVirtual"
+  },
+  {
+   "titulo": "Pastera en Corrientes: Rewilding Argentina pide suspender la audiencia pública",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ19WUC1SVng3YW1LMHVqWnlWVEU1bFRpbWNOSERJLWRnX0l2ZUl5cEw0SGZBSmt4Y0NMd0FpYWIxSXBqa0JpdF82ZHpJRWdsUThuWFFfSUx0UHBqZjVHcW55a1pScUd5TDdVdENuOEc1MlRaTDNUb0RNQjJIUldVSHo3eFZldkpEcjktb2dvbS0wcUg4S24yb29XcGxLb05xQTlUaA?oc=5",
+   "fecha": "Fri, 04 Dec 2026 12:44:48 GMT",
+   "fuente": "Economis"
   },
   {
    "titulo": "Pronostican tormentas fuertes y lluvias para el inicio del fin de semana largo",
@@ -505,9 +505,15 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-04T21:11-03:00",
+ "actualizado": "2026-12-04T21:37-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Quirno desmintió haber llamado a romper el Mercosur: \"Rompimos el martillo, ¡ahora hay que romper la hoz!\"",
+    "link": "https://derechadiario.com.ar/politica/quirno-desmintio-haber-llamado-romper-mercosur-rompimos-martillo-ahora-hay-que-romper-hoz",
+    "fecha": "Sat, 05 Dec 2026 00:22:43 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "El titular de la UTA fulminó a la CGT por el paro de 4 horas: \"Es una payasada, no lo voy a hacer\"",
     "link": "https://derechadiario.com.ar/politica/titular-uta-fulmino-cgt-por-paro-4-horas-payasada-no-lo-voy-hacer",
@@ -549,12 +555,6 @@
     "link": "https://derechadiario.com.ar/economia/decathlon-abrio-cuarta-tienda-en-argentina-en-primer-dia-logro-record-ventas-en-sudamerica",
     "fecha": "Fri, 04 Dec 2026 17:35:52 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "Milei asumió la presidencia del Mercosur y pidió mayor libertad para negociar acuerdos comerciales",
-    "link": "https://derechadiario.com.ar/politica/milei-asumio-presidencia-mercosur-pidio-mayor-libertad-negociar-acuerdos-comerciales",
-    "fecha": "Fri, 04 Dec 2026 17:09:07 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -562,13 +562,19 @@
   {
    "titulo": "Milei califica de \"vetusto\" el Mercosur y defiende negociaciones comerciales individuales",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GZ2s5ZEtpLUlpMTVWSlp6M3RIUkdNb0RDMzNudjVxT3daZ0lLcTRHeVJCMFY5WkFUd3pTSWF1cTYwTFNObnY0T2FnaS1fSEVVQTREbVZrWGFFcm9xWlpMRm5tLWc4Vm55bExReDFJRVdpWWUyaHZNeFFn0gF6QVVfeXFMTWdSbWFSc0lhRHhUZ2ZXYkJBM2NwRGdHNmh2cE9Gb3JlWlVkMkZ4SlRJT2NsRmFESHFhemlVWERFVldYWFRKdU1mdUFZOHNybEc0TU9ydVNYZENzUlJDTjZJSmZWRHFxbGFaTUg2cDExbzFMRS11WHlDQkE?oc=5",
-   "fecha": "Fri, 04 Dec 2026 17:42:04 GMT",
+   "fecha": "Fri, 04 Dec 2026 17:06:10 GMT",
    "fuente": "DW.com"
   },
   {
-   "titulo": "Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la presidencia del Mercosur",
+   "titulo": "El Gobierno Nacional y Santiago del Estero confirmaron el avance de la autovía en la Ruta Nacional 9",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR3RsZlYteERjTGstaUFmREE3S1c1c2tvYmE3d3lwc2lCQVZBQWJHMnZiRVRRdUFDRUMwUW5PamFwc0JCUmhrVHRJS0h4MkowSGVSZzNRcEJ5YkhrZXhDRkNPLXdzZk5vVEpTS2VyaTQ1ajVVcWN0YUpKdnJUR3BZZEFiQmF2UVhrQnJYVkRBWVdJQzRNZkk1enp3MnZoRnJiRlhNZnNCZ0d4UWNnNlRxeGNTVjMtQm9ZRTFFb2p2UQ?oc=5",
+   "fecha": "Fri, 04 Dec 2026 19:40:01 GMT",
+   "fuente": "Diario Panorama"
+  },
+  {
+   "titulo": "Javier Milei y sus medidas, en vivo: el mandatario sostuvo que no tolerará “vetos” a su acuerdo comercial con Trump",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTzctZGg1T0lPTXFEMkZoUHFpN2Zld2hoY2ZXVWsxTmExbW41RlJxU0VUem1neG9nQXV2QXNfX2ZDOE4xQzVNZUYxUWZOX2lKRjlyeUdBT2hoc19CRjhTc19OaFFqdWdaTWFjQkJNQ0dDV3Z3enQyWnctd1NLYmFRM08xd2ZEaXZjUURHQklyV0UyZGtnR1ZZMEV1eDlHSDFpckRNLWh3czFoOWRnTElwOGZSMzNJMDZ0LUVySS1iMVoyX0V5VUlNMHF3RXBab2Y0OXRlTTdycjBmUU1n?oc=5",
-   "fecha": "Fri, 04 Dec 2026 23:32:00 GMT",
+   "fecha": "Sat, 05 Dec 2026 00:05:00 GMT",
    "fuente": "La Nación"
   },
   {
@@ -594,12 +600,6 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdU9VNGJRanNpeEt3UTV0UGRyTTFLLVF6TVliVFVva0k0RUk4X1ZYREJ1UDMtc0k3d3pQWGJFNl8yak1uLVVPak1wLUs3ak04VDFYUUtIR1ZkTkI1WnFtLUl6Qy13NExDNzlTRzduTkRvX2ZNZ1I1Yy1jOEpoUWppUmNuMkUyN3E4bFBjNUZhYm05NTRNRzRCRjdHdS1jMlRmVU85bHlVV25UR0UtRVdiZ2VsQV9xcGVjMU93M1M4d0xNVmxtTko2bS1jLUVCZDZEQkhORjAwcnhyNFNWRUxJ?oc=5",
    "fecha": "Fri, 04 Dec 2026 19:07:53 GMT",
    "fuente": "Diario El Día de La Plata"
-  },
-  {
-   "titulo": "Reelección de Jaldo: la Corte sí tomará el planteo contra el artículo 90 de la Constitución provincial",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTTZ5T0puMGoxVWF4QjZNOTVRcnc0bzVST2FXd2ZlS0NScmpYUkhzZE8tMFdlRWpWM0Z5S0RDa3BKVWFWUEl0T2dyWTJzX1c1aVI0cjRvcy1kUGE2bkxSdkZBMzVEY1F5V3cySzd5eUQ1ZFM1QktxUlRkMGpicXlVeHNtcHQ0Wm9EWHlHWDBuZmN0S2Z1TExySDJVeFRPdzNWMWt3WXhiQ0Ffb3c0Zm56YS1OZkt4ajJrUnlYbGlmdzlsQVNOY2dKTDl5VzVmTFlHbFRjVg?oc=5",
-   "fecha": "Fri, 04 Dec 2026 20:15:46 GMT",
-   "fuente": "La Gaceta"
   },
   {
    "titulo": "La legislatura porteña aprobó una ley para poner viviendas sin herederos al servicio de personas con discapacidad",
@@ -638,22 +638,22 @@
    "fuente": "NoticiasNet"
   },
   {
+   "titulo": "Choque en La Pampa: tres muertos y dos heridos tras un impacto en Ruta 35",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2EtVER4dnB3NUhCVmhVamdvVUNzS19lZlJCQ2NuUkpQdUFVZ0lxRUowZFU4Mjc2dWRBN1Q4RmFnZ1JXZUVrZXE5SzVYRGdvWkRmSHpCUmFFODU1dzdKa256Vmk2N01idXhfcXdsY3ZlTy1OM1hMa3RaMnVkVUVadGFzS2Q0dVBxRHhmWXNuLWl3N2pnSy1pbFh1a0Z6TmdYZzVHMmZIdUh5dXlsSC0wMlNGRzlNN01nNmc?oc=5",
+   "fecha": "Fri, 04 Dec 2026 16:38:38 GMT",
+   "fuente": "Diario Río Negro"
+  },
+  {
    "titulo": "Imputaron a Barrelier por coacción contra la mamá de la adolescente, tras el video que difundió desde la cárcel",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2ozVkd4ZGZOX183Q0RDT2VrMWdld3U0ZjdIZ3J1bE5SWThHd3VNbjF6RXJQNkcwNmVxa0xPc3NvUlNERTRjeUw3NnJVaXduX00tMzdxcjhHSU9KckozbDZuVDQtZTdCWFVleE5XVDloV0R3alVHTG9BSmZKX29lNTlFNl9PTjZNRW1yN0FEcXZ2N2pJVkVTZkNhTmY3dndIZFpVNy15enBYOUZOU05YMG50Vk1SX1Bhdnc?oc=5",
    "fecha": "Fri, 04 Dec 2026 15:37:00 GMT",
    "fuente": "La Voz del Interior"
   },
   {
-   "titulo": "Incendio en una fábrica química del Parque Industrial Garín de Malvinas Argentinas",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVVNYzZ2WE5CZFk1NTBvZVNvZVdQUlRaSzd0RzhGLVdqSWVOVTkyUTRHMk1TTVJFaGw4akpya1pUSUpxUEFJeXZWU0h6RHN2V3hxU2R6bno5SEVFeDRydlR3U1poMVBoeUpoRG9BdEVfNUNhc2pNeWVJNlRrRlpLMThFMTF2M3ByZ0lCSUtHZXJCTTdqV2lXX2VaUzZXNkZZ?oc=5",
-   "fecha": "Fri, 04 Dec 2026 16:43:29 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "Otra tragedia en la Ruta 35: ya son tres los muertos tras el choque frontal",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPenlEUFBBVUJSNXROeXJOUEktZi1wMEYydWRYV0p1cHRiUVl3X0pfaGt0WndTTmpSVTZFekxLLThoYkpxUDBOUXhiZ3Z2Vlo3VWxvWVVKTXJkU3FJRk9qNWtNNFJMS182TG9JVWpFVmgxLXRrVUh3MEFEUU5DemFGQkVZdHlfajFZalpRcmVJbGZ3ZTduZHktcU9kcGFNcTFydFNFN2lTNUw0VzJ1emtGZUxza0dsdVpUOWZ5NDNXYlBDNjA4Mmx2OA?oc=5",
-   "fecha": "Fri, 04 Dec 2026 10:33:00 GMT",
-   "fuente": "El Diario de la Pampa"
+   "titulo": "Fin de semana largo en Paraná: la agenda de actividades para disfrutar de la ciudad",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0VsVXZ6RzN5Y19TV3RhWm0wUE9pMlNZeU1qYm9WNmEtZnllajl6V2J0d1dVeUNyYXhVcF9zVWtrZG1VeG51bE02TVBwaXozcGRRQlZXYnNENmJXMVc1RkYxNE80NWx0MDVaMUw0bHJRNWJoQk8wbDVySTBFMHVsSmo3TGxMNENMUENPaVl3cnJpelpkdWdoYjNoUDZfZkhESFpqTW55em1GODh2QVRZTnptUU9YWDDSAbMBQVVfeXFMUHNMcTFxeDkwRDU2Y0dTX3BCTFpuYlN5OGZaX2NZUFlPLTFFZFVDU1BTc19RM3hSNUxXRmpqWExQT2RUbUJqaUcxYzV6VkdWN3JfbXBTc1Z5ODhZd21WZEhGV3BtRG1YR3ZlZlVtT1kySVdERjlFek1DVHBmZWkyRy12M0t4aFJROFRZSkxKRnZYT0pGQzlqNERCOUhXbnBvNXgwNUFUZmVwY2dKT3VJZlZET2c?oc=5",
+   "fecha": "Fri, 04 Dec 2026 14:48:56 GMT",
+   "fuente": "Elonce.com"
   }
  ],
  "finanzas_argy": [
