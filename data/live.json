@@ -233,16 +233,16 @@
    "fuente": "Corrientes al Día"
   },
   {
-   "titulo": "Pasteras en el río Paraná: impugnan la audiencia pública por la planta de celulosa en Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQczFEQWppOFc2cVJmdTdTcmp5amZ6Y2ZYU3pWNUJadGpGR005RTBJcXUwSUFTdHR2ZXVMTjA5ajJzWkNPc01nd0kwUGtXU2o2MEV3NVdLSUx2cFFDbHRwTVAyWFY0b3JRZmlrVG94REVzTy1lal9TbkY4VkY2aG9Ed2FHWW1sZUdZN0llVGdUS2taNmI4UUI1bmJ2cmduZEpCaDREWUZlZl9pVDljTjd5NnlHYWtiQy1zNUw0VVA4TENMOEppNjc2aGJFRWFrOW1Md3VtNk5qYV81ck5WUGFIQkFPdzBQS2c?oc=5",
-   "fecha": "Sat, 05 Dec 2026 11:23:34 GMT",
-   "fuente": "Análisis Digital"
-  },
-  {
    "titulo": "Anticipan cómo estará el río Paraná en Corrientes a mediados de diciembre",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdUZxY00tUzA2R1RhQmwwWTNXMmdDLXM4eEtGb0wwTkJpLVlfbGpIWTVEV0M1OHFzYlRReUpiR2h0NFB2bGlEQ2I4UFhIYTJwWVdzQjFoSC1XZEFNaTAwRlNXcHlvVGdPRmFmQVA1dWZXYWRxUzVnUnozSVpaMXVkcVlEY1k1cFhxR2oydE9LVno5S0RHMFB5c1gxVnJpNzZ2SWxwaW9GazJxdmpxRFBNRHhkbno0cVNYUmcxMkJfM2N2dG9jMUJ4QQ?oc=5",
    "fecha": "Sat, 05 Dec 2026 18:33:00 GMT",
    "fuente": "El Litoral | Novedades de Corrientes"
+  },
+  {
+   "titulo": "Pasteras en el río Paraná: impugnan la audiencia pública por la planta de celulosa en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQczFEQWppOFc2cVJmdTdTcmp5amZ6Y2ZYU3pWNUJadGpGR005RTBJcXUwSUFTdHR2ZXVMTjA5ajJzWkNPc01nd0kwUGtXU2o2MEV3NVdLSUx2cFFDbHRwTVAyWFY0b3JRZmlrVG94REVzTy1lal9TbkY4VkY2aG9Ed2FHWW1sZUdZN0llVGdUS2taNmI4UUI1bmJ2cmduZEpCaDREWUZlZl9pVDljTjd5NnlHYWtiQy1zNUw0VVA4TENMOEppNjc2aGJFRWFrOW1Md3VtNk5qYV81ck5WUGFIQkFPdzBQS2c?oc=5",
+   "fecha": "Sat, 05 Dec 2026 11:23:34 GMT",
+   "fuente": "Análisis Digital"
   },
   {
    "titulo": "Ensanche de la Ruta 43 y plazos para la Autovía 12: los anuncios viales clave de Juan Pablo Valdés para Corrientes",
@@ -505,9 +505,15 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-05T16:31-03:00",
+ "actualizado": "2026-12-05T17:00-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Agustín Monteverde confirmó negociaciones por el Presupuesto 2027 para defender el equilibrio fiscal",
+    "link": "https://derechadiario.com.ar/politica/agustin-monteverde-confirmo-negociaciones-por-presupuesto-2027-defender-equilibrio-fiscal",
+    "fecha": "Sat, 05 Dec 2026 19:39:56 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "El avance sanitario con Estados Unidos que aplasta el avance de bacterias hospitalarias en Argentina",
     "link": "https://derechadiario.com.ar/politica/avance-sanitario-estados-unidos-que-aplasta-avance-bacterias-hospitalarias-en-argentina",
@@ -549,12 +555,6 @@
     "link": "https://derechadiario.com.ar/politica/titular-uta-fulmino-cgt-por-paro-4-horas-payasada-no-lo-voy-hacer",
     "fecha": "Fri, 04 Dec 2026 22:44:28 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "Javier Milei cerrará el acto de la juventud de La Libertad Avanza en Rosario",
-    "link": "https://derechadiario.com.ar/politica/javier-milei-cerrara-acto-juventud-libertad-avanza-en-rosario",
-    "fecha": "Fri, 04 Dec 2026 21:42:07 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -562,7 +562,7 @@
   {
    "titulo": "Javier Milei y sus medidas, EN VIVO: el Presidente va a Rosario para un encuentro de la juventud libertaria",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNGk4RnotYW5OMThOWGR0Vy1rR2ZkWXlyMjE3NFpCT09ncGNqRHEtNlRlOFZ4VE1iN3pHS3VPMnM3T3hDY19Ud29iRHBGWVZfSjRPbmJZS2d1WjJrWHV1XzFpOWY3cEtRSHhETE9ZZzctaXZkdjJfbXBBYjFFSDVId1hWVVcwbFJOd0VLQjVXSVpzRXFFYXBpVm9SSkxFS1NYT25JQ1ZSdDBzRHZ6OUd2bVZORjVlYm4zdTZGZmkzbURhWlRJd2owVVVmVzBtZnp2WUZj?oc=5",
-   "fecha": "Sat, 05 Dec 2026 19:06:26 GMT",
+   "fecha": "Sat, 05 Dec 2026 19:36:56 GMT",
    "fuente": "Clarin.com"
   },
   {
@@ -572,21 +572,15 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Interna peronista: un simulacro para 2027 midió a sus principales figuras y dejó un dato inesperado",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZDZGNVJpRXJaNVRpSlZSTjBaU3pVcDhPWTFick5GeDdpbi1hcTM5MTdEOGZLZ2d5VzZsLUp0Z1E5N0hyamJ4ZHdZQ09KOXA3M243WXdRd1g4SHh5X2Jfc2k1SzdUc0d2UFZmX0NGQ0d0Sy1VVGFsd2o5OWZ5ek1VX0dvOW45dFQ4SDZob1p5OVZCUlFQNWR1SWplcHo3Q2xRTWVVODRvYTRGOHBMMnhrTE16TkluaWc0Ulh0a3BUNVRkZkxTTnBHVnNtMjlUWEYzMXlmMEo2YjRyNUNyQnd4aVVhV2hEcjQ?oc=5",
-   "fecha": "Sat, 05 Dec 2026 16:30:00 GMT",
-   "fuente": "MDZ Online"
-  },
-  {
    "titulo": "Elecciones 2027: cuáles son las alianzas que inscribieron los partidos políticos en Neuquén",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenJZMEpsTHI1d2tZTzg3VzZRU0R5QmxXMEZpcWJRdjNsdVg2STd4Uy1iUXRYeHo4WXlienpQZGNFbTVWYTQyeGRCM0s5cW45VnBGbU4xVjhiRUtiQ2pnVjdoem9RZUdqNGNkdm9ZbWh1QS05LThzckxXZHh5cFpDQXhPaXJRRG5fT3V0RmxRV2gzeWdLcTBDMkdVQXJmVEtxZmkwUlNISjFVQUlkVlcxetIBtgFBVV95cUxQX3NYTVpObUJfLUxfOVdFbjJkZ3pYNHFmOTFUaWVTczNSMWNDN2U2cHFkS285MzF4b3NDNDUyOUJWLXdqcGlSMkxnNDhkYlZjZVlwUmI2eFc0dUZyTC1ETWFoLWJTRHRrQlNfVmZpYjNIYkFnLW1yZm5FYXVyQl9iZVpfcXFtUlRBMzhwcm05VHBfX1MzOG11bWJlR3dMOGRhS1FNSDU3c0s5TnR0bHB4SHZuOUpFdw?oc=5",
    "fecha": "Sat, 05 Dec 2026 11:00:00 GMT",
    "fuente": "Lmneuquen.com"
   },
   {
-   "titulo": "Mapa: dónde desapareció Facundo Becerra y a cuántos kilómetros encontraron un cuerpo en el río Negro",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSWJJWTlRM3diY3BORFJ5Z0dQWGpvbVRneHlkM3IwYXpJOTExbFMxeFVpWUsxZ0FvZDc4SWlOMExIN1YxSnROTElicktLeVJGenNlR0UyU1BqWjJjNm9GS0FTQWxzbXMxbFZSNFRWMjRvVHJVdk9vb3BrRVVSWGlTMFNPNVhxSTY3MmRfc1NTX0ppYWNhMy1OY09UdmFyZWQtX0ZMOFhRWVd6MVAtamQwbW9uMWFjUy1lTk5mM1pUUktyYVE3S19jWFFVYk9qY0xwRnl2aXdicE9XS2lreHfSAeYBQVVfeXFMTWZUNzdacFNub2RKWWZEX3ZPT2RNb2MwNlNJcXNpb2piMkhRdTBKei1SaFpUSHdmVVRlMnktTTJpdDVfYkMta1piM2R5cEVOZmxjaGRKT1ppLTBuTWYtT3lpX2F6NjBCd0JCWUkwTDNaVDV1R0xJVXU1dUd4LWNsWDBNZmFETXd1RXFxQU44OF8wc0tKdUZGRGIwS0xYT1lUVDhTNGppcWY0RVFXVlVXSnp1blJFeExrQU1RUUwxdDczUVQxV0VodjhMQ3k2bVdiaXBkMy1XVHNpMUZmNEROb19SNEFMd3c?oc=5",
-   "fecha": "Fri, 04 Dec 2026 17:20:14 GMT",
+   "titulo": "Caso Facundo Becerra: qué se sabe sobre la identidad del cuerpo hallado en Roca",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYll3eXh3N1h4RTFFcTFFbUYxcnpRODYxMXYxU3k2WkREelpYNmYzVW1YSEpiZUhfQ0RuTUZPLXVtYzR5Z1ZWeXRHUE1mVWh2b1hqQTRzQVFOaG8xX0xlZ1FzU0JLdkF5eXVoaU5RTkV2SUZLTGdSalJVTks1M3g1elhlM2x1R2NXTXF1d3U1empDaW9xbUFZOEgyS0Q4SV9lSThvMklYM2hWU2Z5MENyYmlrTk8yVEN2TVBUa1RSRmlDUdIBygFBVV95cUxPRHNuT1NlZ1hlMkVUMVZZWjNrUFVCbG9DOE9iai00UUNEZm5tbFZzTUxLVlNMZWE5Y1VVSG9jdllCV1VGQVdOWmladklvTHlCVWFtam5iZndNaFZrRlFyUWJUclQ5THBuZzJRY2FmUUxmZXctSEozaGJNbFloZmxqM2pZMy1mVzV5ZlFSQXBFRTJHakdINmtDcDdsT0NVYTFSQWFWNnF0eVA0WVNYakVrQ050VUphX3lYSmthUGNhV2ViNHM5dFNOWUtB?oc=5",
+   "fecha": "Fri, 04 Dec 2026 20:29:29 GMT",
    "fuente": "Diario Río Negro"
   },
   {
@@ -608,10 +602,10 @@
    "fuente": "ADNSUR"
   },
   {
-   "titulo": "Chaco: dieron por muerta a su hija al nacer, halló a la beba viva en la morgue y ahora le bajan la indemnización",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0RnczFIR3V4ZkphbTZjV3JTR1l6UUhnTVRfU3lpQW90VDFOX3BOWVdQRG8xdlgzVGozc0N6QldrZmhmODBzUkwxQjQ3QndzOXg1MUxBWmNEU0lvbTZvVDBnRFJEYVJoMldxWGpma0t4UWV2WldiOThFNkhkbEgtc3pIblJGTEcyeTVfUW4tLTV0NjAyZXoyek1KTFJ4c1FnbG40NHpNZHJRRFhCR1Y5RHNENEpTU3hDWW01cjRDb2dZMEpzbXhxUldUclRZV2FFOGQ1dkt4SERfcXfSAdsBQVVfeXFMT2NEZ3MxSEd1eGZKYW02Y1dyU0dZelFIZ01UX1N5aUFvdFQxTl9wTllXUERvMXZYM1RqM3NDekJXa2ZoZjgwc1JMMUI0N0J3czl4NTFMQVpjRFNJb202b1QwZ0RSRGFSaDJXcVhqZmtLeFFldlpXYjk4RTZIZGxILXN6SG5SRkxHMnk1X1FuLS01dDYwMmV6MnpNSkxSeHNRZ2xuNDR6TWRyUURYQkdWOURzRDRKU1N4Q1ltNXI0Q29nWTBKc214cVJXVHJUWVdhRThkNXZLeEhEX3F3?oc=5",
-   "fecha": "Sat, 05 Dec 2026 12:10:00 GMT",
-   "fuente": "Minutouno"
+   "titulo": "La dieron por muerta al nacer, su mamá la halló viva en la morgue y ahora la justicia redujo la indemnización que recibirá la familia",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQjNBdDRNUGhlMk40N29MdGNNTk9MN0d2VW1iVEE5Q3YxZjJ6TnN2UWhxZW1kODZQT05EbmtxZnA0ejNzUnM0dVBqOUtRa1hFUVl5T1BYMC1CY2JPcTJoYmNpRHk1aHhxcEVpOVowb1hIMHJzQ09abjlFQWhMTjRDeW1DdXZBVDN6akJxcVhVWER6MEl6QXQ5ZW5OOGVES0dJTE53V2NNOGJEbXNPWFJnNThmZnhVQ0ZXRkNuOVY1cGRPOXBsZmRfSWU5Q0JBNHlJRVA1QUxYT1l6X2hhdG05TllzcWd1d1B0VG1IbzU5cFZhLUhGU3MtdnlPclRGNTFVUHl5NC1FY2jSAaMCQVVfeXFMUGQxNEU5RkVxeVJSYVpuZzNlY3IxUDBZMHUyNTJZYnh5VVh6bDVLeUdwSTVvSUFra2ZpTG9icWdtcGJ1cVFoa1FRYk8yNmlBWWRqWE9YN195Z0hYMnVMODlLR2U2bWVDeEZWd2dBeXpRd25XYU1UUkF6a2tZU3BXU19tcVMyUklFcmJJemstbmJHTWpaZDNldHNZbWt4WkJUdS02ekIwVFNTeHpuWXMyNnZTdFNkQWttQjlaWDZqUmJ4V1ZWYTZtS2NDYUFJWjg5bUJoRFhvVXhqcmRjbmtONkEtck5mdzBOVlhvYXZvUlV2bXZtS0hlMGZVZlFBcS1XT2h1Si1XSXlNTUVfMXlfNHJaU1E4N0RuSFNNa1B4Z3NqQUJj?oc=5",
+   "fecha": "Sat, 05 Dec 2026 05:53:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Hay alerta amarilla por tormentas, vientos y calor extremo para este sábado 5 de diciembre: las provincias afectadas",
@@ -620,10 +614,22 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Volvía del trabajo, su ex la esperó en la calle y la asesinó a balazos: el femicida intentó suicidarse, está en grave estado y hay conmoción en Tucumán",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVnUyZ0RDVkNLUmIzaGtiNnl1Vm5PVDlIWG11d0ZySnZJNkU1ajdOekhUWVh4ZjNrbDl0YUhkbVd3a3hwOHFZc1U0emp2RVgyRGc0SHp3blBqVGhnQ1V0cC1xRGJSOHZ1SjhwUDBQZEh5RU1TLTlvWi0teTdSWS1LaXBCVkJmTGh4YWhzSTBub2twTkZoeHNueWVVLXgwcW1LbEg5Tm16NnIxMlBrMGh0SVJNUV83dXd4aGoxS3JrSE4zTXk1VHVVRzV3a2JHUnl6QXEycDBCX2F6a05fN2RRc0dsdU1qeXpVa1Vmd2tR0gHzAUFVX3lxTE01d2NMZDdzM1lIV29DeW9qb2NualFoQmY1NGtfdjA1MVdNQmg3SnpUY2l1TnBWZk4xOERmYkc4em40Rm1sT2xWUkNuUmpFNDdwcHVVQktGWTZ1STdlZko5YzByeFBIVV8yQnNMY1phTWNWQWVPdGlxU2ZOd2tBTkw1a1JQd2d5TEVpdVI2NVMtcjYxdWl6Tl9iZDg3SkRoc1lXQzZTc0lsdDFBNy1fTjBielNKWXRRQXZGa2Z5Vzc5ZFEyWnJqMENsbVlYVDZVdFlUYUpTWV9NaGJiS0lVOXBCeDhzZDdPLThnRXl3S011aExPdw?oc=5",
-   "fecha": "Sat, 05 Dec 2026 04:45:47 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Un hombre y su hija de 14 años murieron tras un choque entre dos autos en Santiago del Estero",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZlprOXdTbURDeHdjeWVWejJnMnJzSGlJV1pUYUlNdWFKY0p4OElqNlNNVjA1UFMycngtSF9RYnFSZWhOMGZJN2V4TzNWdV9Bck4xT1B0b3MtM3ZiVzc2WFdkX29KdFFwa0tJWkxhbnkxY0VGZXY3cTFyTTFfQ2pRY2xsWHVDVWwzY2lBTEZMWmh2RGxCMHJBb0hoMmd6OG5FbHgzbldleWlBLXhyUEhadFJyaUVON01DX2wyRmd1RGtUdy1qeFhuYnNsTHhWckNHU09DZkF6Z1NtSzg?oc=5",
+   "fecha": "Sat, 05 Dec 2026 17:28:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Encuesta: cómo se reparten las preferencias por la continuidad de Javier Milei, según edad, sexo y nivel socioeconómico",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQODR6QkR4dENkaEtEdkh5Vm5OMTUxb2lSZnBrVUZHanN0U2pDVjFFY2NsSm9vR21WcHFadmJ4b1h3SGdLUFFfVWY0OFlOQzlpZVRZMFhWZXZkSW15SDBPNkdoWXhRQ0hONmNra01JRjdtV1lxV1ZZYWRXXzFYcWlYc1BmQW9LOFotXzA2a2VickVoaGhtcWJUM2ltZ0tSU3J6LWEzc1k5TDlhVkUwaUFmeUdWZ3lNMGdWV3NUeUF0LWtaRDZidzhuNi1fQ0p2dXRWMGxBOENuVjM4M2VZQmFEcEswSmd3TE1WdzRkQ2pkRkRZOGs?oc=5",
+   "fecha": "Fri, 04 Dec 2026 17:12:36 GMT",
+   "fuente": "Perfil"
+  },
+  {
+   "titulo": "Desarticularon una red narco internacional que enviaba cocaína a Italia: hay seis detenidos y secuestraron 105 kilos",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPblU4YlFsdDVXX3ktb29LVW9uQnJnVVRURDJLMEQ5T1dHcDN4aVhLdXc5aXBYeTdRSzZtUnpXMGM5LVQ5RVFpNFo0TzVaWlVCMURudHZXV05BYTVPY0lCVENkYTQwUkJYZzBfTEF6aXV6MXNhbUNJRWh5Z0V2d3k4UkpoWmdfLVpzU3loUENKSmJGdFIwaFh3Y3p3MDBZY2tXS3BVeXRhYTlONnJ1T2hYQkcxRXVneFFLLTBtUW1UQm5KUEo5akRiV1JETEZfRGZiZE4xYTBnbC0yMnRZTjVFcFVYMGk5cXpvX0c2czBLX2duX3F5ZlBPOE50eHdldnZI0gGbAkFVX3lxTE5DYTRjOUh3WnhUVjQ4eG1EbERCajJoTTY0TlBlWVRDTkRkYXc0WGtEY0dFMENtdzNYYWx5SGFhSDJMaGRMMWJBQmxqVzhnOHF5NmI3bHN4cm9icjVIa3Jva0l0cWw3azEweDhpaDlzcHRkeUJ1SS1hR25DX3l0dWJ5U0xHcFBMVFJnNUNrVE5vV3YtSXBLbFBneW50OWI2ZUZYeTFFZDJZT0R6OEZ4NndMYXpiZ1ZQaUoyS1NwQ0pmZEgzR2c5YU1sWHp5bGNZOFRFdkNXN1J4ejhXWGdUMzlraUtQUk85ZlEyWGx5OFBFcEphZ0c1YmgwcTZwNFU1NzVpaGRGT2FNRk5lbDVHaUd2VDByUFNoaEtYcnc?oc=5",
+   "fecha": "Sat, 05 Dec 2026 18:23:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Reconquista y Avellaneda informaron cómo será el servicio de recolección el lunes 7 y martes 8",
@@ -632,28 +638,22 @@
    "fuente": "ReconquistaHOY"
   },
   {
-   "titulo": "Habrá paro docente de la FEB el miércoles 9",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdU9VNGJRanNpeEt3UTV0UGRyTTFLLVF6TVliVFVva0k0RUk4X1ZYREJ1UDMtc0k3d3pQWGJFNl8yak1uLVVPak1wLUs3ak04VDFYUUtIR1ZkTkI1WnFtLUl6Qy13NExDNzlTRzduTkRvX2ZNZ1I1Yy1jOEpoUWppUmNuMkUyN3E4bFBjNUZhYm05NTRNRzRCRjdHdS1jMlRmVU85bHlVV25UR0UtRVdiZ2VsQV9xcGVjMU93M1M4d0xNVmxtTko2bS1jLUVCZDZEQkhORjAwcnhyNFNWRUxJ?oc=5",
-   "fecha": "Fri, 04 Dec 2026 19:07:00 GMT",
-   "fuente": "Diario El Día de La Plata"
-  },
-  {
    "titulo": "Atención estatales: el Gobierno confirmó la fecha de cobro del aguinaldo",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU3RRYzhWcWVsYXRpNnp5YnRkTG1ndXFGSTVRVkVKWFpianc2OE1VY2pJLXlWbTBVa0lRV1Zpc2dPckpFbzVMSlhhdlFITHBHbU5KX09ueUVGektlSHhMS2ZvRFJsOF84RFB3LWxUdnJ3cE8yRHEtQkhFQWRmME1mU2FiZ1V6ZkRGZWt2dG9PS1BXTk9RdDIxaldkWUt6VDFXWVhhZmNkek1KS2RfandyYkdxTmdmbVB0ME9IdkhCYy1YMnM?oc=5",
    "fecha": "Fri, 04 Dec 2026 11:14:15 GMT",
    "fuente": "MDZ Online"
   },
   {
-   "titulo": "Alerta amarilla por viento Zonda en San Juan: se esperan ráfagas de 70 kilómetros por hora",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGZZMUhYRWFIZkFPazhpVzllVVF0QUo2eDVtVmpFMDBHQndHOEJzSEtSY1FyS3hUWU4yOW1CSEJITjE3T2lwaHBUQXh1cHBDQmRjaVhnTUpGQVdJQzdvOGFkM2xKNkNPUWRyNU5qaHZVMmxKVGRwUmNUUUxFcG1oRWlOV1U3ZDZjN29DekxlQ0dDZDQ3aTcwRlowd1I5NUk1UjF0VVRqUC14Q1lPNEw5SU51Q3U1eWJhNVFadmJaU0NlZ1U?oc=5",
-   "fecha": "Sat, 05 Dec 2026 13:19:05 GMT",
-   "fuente": "Diario de Cuyo"
+   "titulo": "Volvía del trabajo, su ex la esperó en la calle y la asesinó a balazos: el femicida intentó suicidarse, está en grave estado y hay conmoción en Tucumán",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVnUyZ0RDVkNLUmIzaGtiNnl1Vm5PVDlIWG11d0ZySnZJNkU1ajdOekhUWVh4ZjNrbDl0YUhkbVd3a3hwOHFZc1U0emp2RVgyRGc0SHp3blBqVGhnQ1V0cC1xRGJSOHZ1SjhwUDBQZEh5RU1TLTlvWi0teTdSWS1LaXBCVkJmTGh4YWhzSTBub2twTkZoeHNueWVVLXgwcW1LbEg5Tm16NnIxMlBrMGh0SVJNUV83dXd4aGoxS3JrSE4zTXk1VHVVRzV3a2JHUnl6QXEycDBCX2F6a05fN2RRc0dsdU1qeXpVa1Vmd2tR0gHzAUFVX3lxTE01d2NMZDdzM1lIV29DeW9qb2NualFoQmY1NGtfdjA1MVdNQmg3SnpUY2l1TnBWZk4xOERmYkc4em40Rm1sT2xWUkNuUmpFNDdwcHVVQktGWTZ1STdlZko5YzByeFBIVV8yQnNMY1phTWNWQWVPdGlxU2ZOd2tBTkw1a1JQd2d5TEVpdVI2NVMtcjYxdWl6Tl9iZDg3SkRoc1lXQzZTc0lsdDFBNy1fTjBielNKWXRRQXZGa2Z5Vzc5ZFEyWnJqMENsbVlYVDZVdFlUYUpTWV9NaGJiS0lVOXBCeDhzZDdPLThnRXl3S011aExPdw?oc=5",
+   "fecha": "Sat, 05 Dec 2026 04:45:47 GMT",
+   "fuente": "Clarin.com"
   },
   {
-   "titulo": "Cómo se reparten los US$50.000 millones de Argentina LNG",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWF5RlZOaF8wRHFzZ3p5d0E1Z3hjLUpGanI3TFdWV3B4UnFtQXQ3REdlYWZ2QlhLSkdYQTlvZndtWkJjNmZxb2pvNUNmd3B4TTM2OGtkSVRtMTJHWHhXeFBDUXlmZzZiWDhRY3hPUVNwZC0zQ2FrcVQtSm0zWnExdDI2Mm1BQ3B4QzJ0UTl4SUxaYVNtZzB2cFpwd2NSYmRsMVF2ckg5aw?oc=5",
-   "fecha": "Sat, 05 Dec 2026 05:00:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Habrá paro docente de la FEB el miércoles 9",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdU9VNGJRanNpeEt3UTV0UGRyTTFLLVF6TVliVFVva0k0RUk4X1ZYREJ1UDMtc0k3d3pQWGJFNl8yak1uLVVPak1wLUs3ak04VDFYUUtIR1ZkTkI1WnFtLUl6Qy13NExDNzlTRzduTkRvX2ZNZ1I1Yy1jOEpoUWppUmNuMkUyN3E4bFBjNUZhYm05NTRNRzRCRjdHdS1jMlRmVU85bHlVV25UR0UtRVdiZ2VsQV9xcGVjMU93M1M4d0xNVmxtTko2bS1jLUVCZDZEQkhORjAwcnhyNFNWRUxJ?oc=5",
+   "fecha": "Sat, 05 Dec 2026 04:45:00 GMT",
+   "fuente": "Diario El Día de La Plata"
   }
  ],
  "finanzas_argy": [
