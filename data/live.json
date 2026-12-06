@@ -155,10 +155,22 @@
  ],
  "noticias": [
   {
+   "titulo": "CORRIENTES: Anticipan Cómo Estará El Río Paraná En La Provincia A Mediados De Diciembre",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNlFGSW5FQjBsZm15cFBFdzE3bnNMb1Z2S0tIWGhfWVpsX29HS01tTnl1WVZCWWlmcHRDV0liZGN6QTVyVE95QzRUMW1ZNVNxaV9lbXhPMThhSm8tNXFmenpobWJNYTN0LWVjWEhSTEJZV3BOcG1UN2hLRXB3N0tnWHVESEFTeERMRnJ1YlQ2VFpnTWtHYnpyaTFNZTJqalBCbFpTWkswUzBLSlFjWEM4bjQzZEM5NVQtVGdybFhIWGZyQkJGRHQ2OWFkUUktTTRKUjVvMGlramNET2xtM25QbA?oc=5",
+   "fecha": "Sun, 06 Dec 2026 13:24:43 GMT",
+   "fuente": "Noticias del paraná"
+  },
+  {
    "titulo": "En Corrientes el patentamiento de autos cayó 13% en lo que va del año",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDkyRWs0NmV1eGRzVGV0WjBiSmFwczdfYVAwY3RzQWl5U3d3MlZuYTB2eXZrQjg0M3EtNjdUMFNMSnlDcVlabTJSbTViMG82RXYwdzZ2QldwY1dKS2xrU3NvemU3SkoxRFpLRjR4QkFBMldNOVg2aTltVG5RZ0paaDFGRF9zR083VXhDNlJZYTNPMnFEMm0xaVoycjF5YnZDY1lrZGphdw?oc=5",
    "fecha": "Sun, 06 Dec 2026 11:40:02 GMT",
    "fuente": "https://www.noticiero9.com.ar/"
+  },
+  {
+   "titulo": "Tragedia en Corrientes: un policía murió atropellado y el conductor se dio a la fuga",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUg1dkE1M0lpZndSSzJrNHFoZjBwM1hValNwTXJYRnFhODFPR1JHNERiRTNGeHZkLXZnZ0M4aTJlT2NfbERCWnRsc054UHZsLVFTX1l3QUw1TlFtbm5kUDJZbERYS3BRV2UxUEltdW1rYk0xZjVsUlBSUFdQaUl4RjNUY0xaU3NJQjdkdnJTbHBXblJzWG1CNXdKVEFoRkNjOW4xUWlDVXFXU1hJcDRtbg?oc=5",
+   "fecha": "Sun, 06 Dec 2026 18:22:01 GMT",
+   "fuente": "HolaSalta Noticias"
   },
   {
    "titulo": "Valdés anunció inversiones por casi US$ 200 millones en infraestructura para Corrientes",
@@ -177,12 +189,6 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1FBb3M4RWlvczRCM2VjazZYaTFqcU1iTXNzZ3pKWm9yYk5haDU4X2JYTFRISVB3cFdobzhsM0NQRHNrTWlNY2RxTzBDZ1JhT3pSQTI4U2tJY0tKV3VTNzdtaU9DMmRXT0wxSVQxU0NxV0s3M1U0cXV0YlpCMXZJUTRXUVRQN2ZVVG8zXzN0Rm1VcmtkWjZwY2liWGZaSFZXMUxOci01RlMyM3djaDZwM21uVC16Vy1pc0tUVWZR?oc=5",
    "fecha": "Sun, 06 Dec 2026 17:03:31 GMT",
    "fuente": "urgente santo tome"
-  },
-  {
-   "titulo": "CORRIENTES: Detienen A Tres Personas En Diferentes Procedimientos, Uno Poseía Antecedentes",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWkhtU1dLRWFkM1c4MGFvMTZnSmtZeVo4a1ktLUFTbGxyTGllRjlDbUhuLVp4T2JaWmtVeTVNQ25pOFpvUTFtaVpjUVduWVhuakFhejJwQjNkSlZWaEZmUnVvZUZjRUxQREZ6Q2F0SGpEc0lzZFZzVVJmeU1hX2VJeVRhemNvb1hxY2NKTlN5aGJ1ZHFzUGtBMlNzakZzUTJRelNoNVQxeXY4TnJaQko5YUVhaEIxUjBXVzJRcnVBZEI4bGFpNkRUcUxOMk5rYko4anhMbkwxaFFyUVBDRURKODFBcw?oc=5",
-   "fecha": "Sun, 06 Dec 2026 13:00:55 GMT",
-   "fuente": "Noticias del paraná"
   },
   {
    "titulo": "Valdés anunció una inversión de casi US$200 millones en obras para Corrientes en 2027",
@@ -209,40 +215,28 @@
    "fuente": "Diario Época Corrientes"
   },
   {
-   "titulo": "Se aproxima una tormenta este domingo 6 de diciembre: hay alerta amarilla por lluvias con actividad eléctrica en Misiones y Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSjVCQWVDZGg3NTMwNk01eVNZdm96ZlJCZHdaTVV3SkdXNkpzWFMyeWhoaUhSdjd5d0pxUkhUR0lWUVV4amV6d0Zqalk3dWRMQ3JRaTdoOWlwbVRDX3NCYVY2aGFDalhNUFFSd1JfUmJldXBudlVDQXp1MGxBa1VJdGM3aUxTeU8zbjhlX0xCM1lSN3YtQms5aS1Xdk9UanFHdFRsT3k0eGd4NkNVRWdjZm1OVXN6TmlmVHBzMF8wbDB6V01ZcUZ5cE1BNF9sTUlfejBCa2VhMkFlMjJXSjZYX3Z1Z0xqVFQtY1RNc056T3lucVEyWVVzWTJGWkNOQjM4NTVnM1Y4SdIBogJBVV95cUxNdk5FdkJGTXRrZnBncm05aXRNMm5hVHpSVzlOMmNTQmxGQ283RHhvQUs0WVBwM3A5dDNxTmJjMW1YMmtncDZDTm02UV9pMXczYUVPTy1sZmFKVUxtMFNETXJ5V2p0X1ZkMHg0UFhzZDFIUFNuQ0VDM0pZa0YyeGw2c2VDN3BQVlFuRGJJX1JqRURGcVBfSjFyU2J3LVJkM0VBc1BTMTVvWEJQUjJBSXRYZjY5UFVQbkY4eFV6Y2hCaktJNm5JYlluaTFzV095RTF0QUVDSElEeWRWZU5RZ3NyQlhtNGdrY2FUR29jUnNRTTV1Vl92Mmp0Y240SUQxX3p3ZXN2UUR3SWJXZV9Lbm9IOXNhOXZod21yLVNsdnlySGRvZw?oc=5",
-   "fecha": "Sun, 06 Dec 2026 11:44:54 GMT",
-   "fuente": "El Cronista"
-  },
-  {
    "titulo": "Clima hoy en Corrientes, el pronóstico del tiempo para este 6 diciembre 2026",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaER5dEd5Z3hTNzJ5cnl3YjRkaUtReDRsOFU0cVBMNko3T3VJWENNWlBqMjBGai1BUk9iX1phNUluNzQ1WTNKc19GcE54SlBLems0YzRvNV9tRHplLXdORGhSZEloamFxZmVrTWFLNEFCcU1BOEtPSnB5bm5uUkJ6Mkt0OGU5Z05GUXNiaTdiSjJfTVdXVk9VNUtQWXByOUhYZjB4MXh1VkY?oc=5",
    "fecha": "Sun, 06 Dec 2026 05:00:27 GMT",
    "fuente": "Infocampo"
   },
   {
-   "titulo": "Ante empresarios se anunciaron inversiones en obras por casi USD 200 millones",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWFBS2J2ZUJELXBMa25fUzNGM18wcC14SDZkYlVGbG1TMUhkQW5hakdwSi11dzZxZkUxNGtoZjJ6ZmtoVUZZWlNpYlpGcWc1VHMydWNQUV9WZXpPbERXVHRhQlRkakRZTks3ejRzakZ6NDJETmJsLWp1TGYyYzBiUDh6anFYTzVNM2xOZTRobkxhNHpMX2haRjJ4SkJxQ3BDRm8ybGltN2pJUUhhdmhRaWYxYnFzeGs?oc=5",
-   "fecha": "Sun, 06 Dec 2026 00:59:32 GMT",
-   "fuente": "Norte Corrientes"
+   "titulo": "Se aproxima una tormenta este domingo 6 de diciembre: hay alerta amarilla por lluvias con actividad eléctrica en Misiones y Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSjVCQWVDZGg3NTMwNk01eVNZdm96ZlJCZHdaTVV3SkdXNkpzWFMyeWhoaUhSdjd5d0pxUkhUR0lWUVV4amV6d0Zqalk3dWRMQ3JRaTdoOWlwbVRDX3NCYVY2aGFDalhNUFFSd1JfUmJldXBudlVDQXp1MGxBa1VJdGM3aUxTeU8zbjhlX0xCM1lSN3YtQms5aS1Xdk9UanFHdFRsT3k0eGd4NkNVRWdjZm1OVXN6TmlmVHBzMF8wbDB6V01ZcUZ5cE1BNF9sTUlfejBCa2VhMkFlMjJXSjZYX3Z1Z0xqVFQtY1RNc056T3lucVEyWVVzWTJGWkNOQjM4NTVnM1Y4SdIBogJBVV95cUxNdk5FdkJGTXRrZnBncm05aXRNMm5hVHpSVzlOMmNTQmxGQ283RHhvQUs0WVBwM3A5dDNxTmJjMW1YMmtncDZDTm02UV9pMXczYUVPTy1sZmFKVUxtMFNETXJ5V2p0X1ZkMHg0UFhzZDFIUFNuQ0VDM0pZa0YyeGw2c2VDN3BQVlFuRGJJX1JqRURGcVBfSjFyU2J3LVJkM0VBc1BTMTVvWEJQUjJBSXRYZjY5UFVQbkY4eFV6Y2hCaktJNm5JYlluaTFzV095RTF0QUVDSElEeWRWZU5RZ3NyQlhtNGdrY2FUR29jUnNRTTV1Vl92Mmp0Y240SUQxX3p3ZXN2UUR3SWJXZV9Lbm9IOXNhOXZod21yLVNsdnlySGRvZw?oc=5",
+   "fecha": "Sun, 06 Dec 2026 11:44:54 GMT",
+   "fuente": "El Cronista"
   },
   {
-   "titulo": "La Dra. Natalia Ruiz participó de un congreso ambientalista en la provincia de Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUZ0U08zR1JRbmx5dF96aURuS3BIaHhnWGpQWFZzTTN6MW9sMVlZemhhN3lXalNBeUowRUlYX19VdjZwMW9CYloydExBc0NWaGk1N2Zab3dVaFNRQTZyLVZ3UVVkQXNnbXFKREM3LTJEOExScFNlczNZMDRTX05BVkNub1AtR1F4TnFzQjhRUlYyVDVyZm9mcXhWWlJnem9lMV9Ja0pGR0dic2daSzNuYmhnN2ttcERvaXlnRnRYT05FUQ?oc=5",
-   "fecha": "Sat, 05 Dec 2026 21:13:10 GMT",
-   "fuente": "Semanario Actualidad"
+   "titulo": "CORRIENTES: Detienen A Tres Personas En Diferentes Procedimientos, Uno Poseía Antecedentes",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWkhtU1dLRWFkM1c4MGFvMTZnSmtZeVo4a1ktLUFTbGxyTGllRjlDbUhuLVp4T2JaWmtVeTVNQ25pOFpvUTFtaVpjUVduWVhuakFhejJwQjNkSlZWaEZmUnVvZUZjRUxQREZ6Q2F0SGpEc0lzZFZzVVJmeU1hX2VJeVRhemNvb1hxY2NKTlN5aGJ1ZHFzUGtBMlNzakZzUTJRelNoNVQxeXY4TnJaQko5YUVhaEIxUjBXVzJRcnVBZEI4bGFpNkRUcUxOMk5rYko4anhMbkwxaFFyUVBDRURKODFBcw?oc=5",
+   "fecha": "Sun, 06 Dec 2026 13:00:55 GMT",
+   "fuente": "Noticias del paraná"
   },
   {
    "titulo": "Valdés anunció la construcción de la Ruta Provincial 68 entre Garaví y Virasoro",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaHFnVWVKcmw3cVRtaUozSFlDT3JhclpmbE0xQUJiQVFSUW9Rb0hYN2xfb25UMXVOUXM3Nnp5aXpfS3N1QTVzZzI5b1J0by1rbTU4TG9CbzRwa1dEVE9vMC1uSzBQb2EyNERqSnJMRDY1cDFhdnl5M0VVRkF0OV80WWRNamlMSVlEcG5KVExCWUc0TTNrbTJyWnQ4ZFlqbnZBY1ZxaWlwZjh4ZUp5d3R1Q25pUzBhcTFtTV9YcQ?oc=5",
    "fecha": "Sun, 06 Dec 2026 14:12:01 GMT",
    "fuente": "Corrientes al Día"
-  },
-  {
-   "titulo": "CORRIENTES: Tres Allanamientos, Tres Detenidos Y Más De $ 4,7 Millones Secuestrados",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTW50MXRLa2phemdRcXBLUnNGTl96WWNPa0hmdWNBaWg4NkhJTWtXeFhfOHlkb0x1TGpvYmFOeldLRE1LMzVZaVZvOVNKQ0FrZXZYaW9sLWM1WGFDNWl3UTRRODVyZU9DZlZVdDdkZ1NHQmVrWjhTWGQ4bE9hTC1FWmpyc084MnVEa1FVbFl5am5HaWNOTTd6RTBtcGZIRUZyVVprTjZZZUZvOXJ5QVpnd3pvMzNJUHRrSW5MZG4tM1d3LUxvYWNlYlFpUlItNEJ4Ykh2RUlR?oc=5",
-   "fecha": "Sun, 06 Dec 2026 13:35:28 GMT",
-   "fuente": "Noticias del paraná"
   },
   {
    "titulo": "La Legislatura celebrará la diversidad cultural con la gala “Raíces – Sinfonía de las Naciones”",
@@ -255,6 +249,12 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQk1GQVlmQWlMTXdQMS1VRU9IMkU3TmNOc01xbjNfZDViME9mV2NvdDdqVHFma0lMbjlqUTdKYjUwc1g1bzZlbUN4SWJhRzhONWZsTThVZFNBaW90Y1UzaHIxRjlFWnp4TllpR2FIOU9OVjdLR04yV3A0d1A3LVgtQTJwYUpoUHJlSW5QV0FJWWpLQjBmNWNqTUUxRE40N3JieVNUN0dWMVVqWVNI?oc=5",
    "fecha": "Sun, 06 Dec 2026 03:02:48 GMT",
    "fuente": "Diario Época Corrientes"
+  },
+  {
+   "titulo": "Ante empresarios se anunciaron inversiones en obras por casi USD 200 millones",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWFBS2J2ZUJELXBMa25fUzNGM18wcC14SDZkYlVGbG1TMUhkQW5hakdwSi11dzZxZkUxNGtoZjJ6ZmtoVUZZWlNpYlpGcWc1VHMydWNQUV9WZXpPbERXVHRhQlRkakRZTks3ejRzakZ6NDJETmJsLWp1TGYyYzBiUDh6anFYTzVNM2xOZTRobkxhNHpMX2haRjJ4SkJxQ3BDRm8ybGltN2pJUUhhdmhRaWYxYnFzeGs?oc=5",
+   "fecha": "Sun, 06 Dec 2026 00:59:32 GMT",
+   "fuente": "Norte Corrientes"
   },
   {
    "titulo": "60° Fiesta Nacional del Folklore Correntino: apertura en Santo Tomé con Valdés",
@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-06T15:04-03:00",
+ "actualizado": "2026-12-06T15:32-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -566,6 +566,12 @@
    "fuente": "La Nación"
   },
   {
+   "titulo": "Revelan que la AFA giró $ 2.200 millones a Real Central, la empresa de los presuntos testaferros de Tapia y Toviggino",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZTQtdlZMWGQ2SGtnSXd4UEdFaTVuSlBqdlJkZXAxZ011QV9FZ0FDMHBSRndVb3BmdVBwN0NaalFwNHdvZHJLWEcyWmRLcWRFdWFqMUxiNXViSmc1R1Z3N0ZLa1FhdW1GMzlzdnJYNDZfNUFQTm9qYWhwQ3lKQVpucjlmT0dyZUNua2RaeVUydndDNHlvczktbmVaREFYZWFRN3hxRnVlOXZoam9hVUFMbzhGd0hYbzk3bk5zSHNHejJXMFR5akNXZF80ZmZvSXlPcC1VcU9B?oc=5",
+   "fecha": "Sun, 06 Dec 2026 13:52:36 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
    "titulo": "La economía en el tercer año de Javier Milei, en 10 gráficos",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3VwNFZpSWdZaVp5RnJxaFdrWnZjOFprMEZaQVprX3RQaGtYQWJqM3NITU1nMENGckZ6dE1ncXpFN09BSnYtY0hhYmpoNndqanhHVmVkVXV1TmRPZlVIQ21Cbno0MTZ2bFhIcHYxQS1IZkRRZTJ5SDJVU29MVHZ1M3FsbW5YRkU5cHViZVVaRy1BVnYtRHJxZmp3?oc=5",
    "fecha": "Sun, 06 Dec 2026 09:00:22 GMT",
@@ -576,12 +582,6 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNEhPeVpCRVBaN2pPQ2RCNmVUMm1QVHNyUHAwQVJ1b0JLTkdOcWs3T1ppdkV2SDlOODU5eGRkekpwV04xZW5BR1lFNDZPdmQtdlc1MnNpdWJDLUtoWHFWTGswaFFMenEwX0JXS29ESml5UVV1blhMRzViNDMyZ1JKcVNaUUo3ZkdsbWJRbTJLMUlXNktSZUdOam02VjFQNXJTZWxhanU5M21HNjZKbm9SOXdIQXFsMmMwMFc4MXYtNUlaVlk2cV9rc2pyVUc?oc=5",
    "fecha": "Sun, 06 Dec 2026 14:34:29 GMT",
    "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "La empresa “dueña” de las mansiones de Pilar le facturó casi $2200 millones a la AFA en cuatro años",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWGJ5ODBHQk9tSnViRXlnRFVSU2xxSkZJX2pkd2JGckJ6WkdCN3cwTmc0bjljdlpoR2p2bzBHaXNKWEM2WEFvaktjaW1PdU1Faml1Q3FpdnNjT2R0OUtrT0R5VU1YcmtudFdiN1dZY1E0NzF4cUtXd29RTkdXZ0w1ZmpJaV95S2Fzb1V0MW9QNVh5UHg0SjF2YVFPVDZZNVRmU0hWdW9RNV94Q1pQd0QwRzlGUURndW1EVkdqSkstVHd0TXFwa19qU0JpQ2NCYkR6ZjlhOTU5blZ6UWp2SHFZ?oc=5",
-   "fecha": "Sun, 06 Dec 2026 10:46:00 GMT",
-   "fuente": "La Nación"
   },
   {
    "titulo": "Videos: Damas Gratis y Ke Personajes llenaron de cumbia la Fiesta de la Cerveza",
@@ -608,10 +608,10 @@
    "fuente": "La Voz del Interior"
   },
   {
-   "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y Tecnología de Alberto Fernández",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVHRXZE5yQ2c2SndEbWV5NU90aWY0VWotREVEQ2JXMEZjcGU3NTAwTFVqSDhoYUxMTzJaUEgwbXlqaHhKQlREcjcxVy1lM3BVaGpfaVc0eWc5UkhwTkpkdllia084eEs4RXFvdjhKZjA3Wk9IeGFPdkdZLXoyVEN2RmR4TnVSYVRTSFM1ZlJXel8xcEdkVVVseEpCckRmVXlQR2FsTnFraVpxZHJyTV9BUnMxUFplSFptbF8xQ3pkYw?oc=5",
-   "fecha": "Sat, 05 Dec 2026 23:17:33 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y expresidente del Conicet",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjRVbC1nWTZFYWRCOVZyTEF5R2QzRnplUE9pRGc2NWJLeDdtcENjSGs5emFORHdMa2JGUWcyUmtCbmpFQjk2aUx3aHFaMHpxTFRUeDBiTnNvZkpFYTQxXzZ4S3VRVW5YNkpEckt0d0ZwLVBfN3JRMzFLcEhFMkQ4N2pRN1RnbFBh?oc=5",
+   "fecha": "Sun, 06 Dec 2026 10:15:56 GMT",
+   "fuente": "Perfil"
   },
   {
    "titulo": "Buscan a una turista que desapareció en una excursión en un cerro en El Calafate",
@@ -620,10 +620,10 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Javier Milei arrancó la campaña con un acto de la Juventud de LLA y arremetió contra el kirchnerismo: “Nosotros o el pasado”",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaGpYaGtvWFhjNXp2Um9WYllSQ1ZvbGdteTM5QnNvT1p4S3FhQ2ptUGNId3lrenM4NlRFVG5pVTRRWWxoTUwweHpCUTVDbTBFanJYeW9JdzFoWWFSVVh0eGlEYTlPVktxNE42bWJFRlloR1dVZElOaTBlMExvMGRLMWV4QkdSTU42cGh2VDBZM1U1bmNJQVdiWGQtU01MUjFHZlExcldNNEFHYjZiYnQ5WWQ5ODFlQ0NMUVV2T0dwV1cxekJqd0lYbEFRVUk3Rm5yVnpJcHFXSnFweVpiTlJZc2tWMA?oc=5",
-   "fecha": "Sun, 06 Dec 2026 01:26:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Accidente fatal sobre Ruta 40 entre Junín y San Martín de los Andes: murieron tres personas en un vuelco",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc3RITmR4MHVUUW5IeUUwbWV4d0VqR3RXbzMtdlFNOV9QVGlaekUxcjBiSlVpWXpVdEpGTEdmS05EQkROdmJxNEx5MzlqX003VVdqc2pMMkxGaEVQeTNrS3phcks0LWgyZHFmM1JhWjdueGljNTlpLU5GcGthNUR0NTR1UVR3SVZzZUdpcUZCbGRYMkZYZVBpc1Z6ODB4UWY0OWNmQkM2Wm1ISWY2RUlVWjExVVNGY1hRdmxhYzVxbTQwRk95NUhIYUlQbmREUVNMR21xLXVCTlRIZGFVSDV1eXhGempCWmg4MzlFMnhwbEdfbV9lMWfSAf4BQVVfeXFMTWM2em0yM2Nud2hMTUtTeG5PQkpDYTNXSFc2WTRrQnIzS2dzWkkteUtfdXlpQURiQV9sOFFnd2VTTkFPM2drM1JqTVJzTWhRV2VHaW9XUHJDSm1mQWJRdEFJRUpuX09nbDBkaEFlbEt6SC1kWkJRTy1vZlpHM1Q1eG9CX0FsMThmaEE1Rk11UUp2cHZ5dk5INW41bUJkYUxna0Z2NGlXanBNQnNTQlNzSjY1ME1ienowcGljc09ybVdPMUhTNTdySUNfczZuOTVlZm9nYm1xdFoxeThPTVNBdU9oVFUyZlkybjVYeGpuSmhOUTlnNkFJVW10dFRNREE?oc=5",
+   "fecha": "Sun, 06 Dec 2026 15:50:28 GMT",
+   "fuente": "Diario Río Negro"
   },
   {
    "titulo": "“Lo hizo por despecho”: lo acusan de haber entregado a su familia y podría afrontar una condena por robo",
@@ -638,15 +638,9 @@
    "fuente": "Ambito"
   },
   {
-   "titulo": "Accidente fatal sobre Ruta 40 entre Junín y San Martín de los Andes: murieron tres personas en un vuelco",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc3RITmR4MHVUUW5IeUUwbWV4d0VqR3RXbzMtdlFNOV9QVGlaekUxcjBiSlVpWXpVdEpGTEdmS05EQkROdmJxNEx5MzlqX003VVdqc2pMMkxGaEVQeTNrS3phcks0LWgyZHFmM1JhWjdueGljNTlpLU5GcGthNUR0NTR1UVR3SVZzZUdpcUZCbGRYMkZYZVBpc1Z6ODB4UWY0OWNmQkM2Wm1ISWY2RUlVWjExVVNGY1hRdmxhYzVxbTQwRk95NUhIYUlQbmREUVNMR21xLXVCTlRIZGFVSDV1eXhGempCWmg4MzlFMnhwbEdfbV9lMWfSAf4BQVVfeXFMTWM2em0yM2Nud2hMTUtTeG5PQkpDYTNXSFc2WTRrQnIzS2dzWkkteUtfdXlpQURiQV9sOFFnd2VTTkFPM2drM1JqTVJzTWhRV2VHaW9XUHJDSm1mQWJRdEFJRUpuX09nbDBkaEFlbEt6SC1kWkJRTy1vZlpHM1Q1eG9CX0FsMThmaEE1Rk11UUp2cHZ5dk5INW41bUJkYUxna0Z2NGlXanBNQnNTQlNzSjY1ME1ienowcGljc09ybVdPMUhTNTdySUNfczZuOTVlZm9nYm1xdFoxeThPTVNBdU9oVFUyZlkybjVYeGpuSmhOUTlnNkFJVW10dFRNREE?oc=5",
-   "fecha": "Sun, 06 Dec 2026 15:50:28 GMT",
-   "fuente": "Diario Río Negro"
-  },
-  {
-   "titulo": "Súper Niño en Argentina, EN VIVO: hay alerta amarilla por tormentas en la Costa Atlántica y gran parte de Buenos Aires",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWnZqdzZZbXU5bURoU01TMUszRUo5NE5iSC01VGFiTUJESm9SM05GWWVtY3hlUmx0emhfNWFfOFFGT1hDMmoxb0llWXE4X0JzUGVEOHFUUlUtN1U2TzBMNkpTdVRpNkYxSWFGLVJPYXNlQWdQdDlkLXppTUJPZGlBY0JYTVpNVDVmUF9CWkc1TGs3NlgzOXhSbmVsQUoxLTRrc3F4UWQ5a0tabmdRa0pCUURPX3hCWG1wbGpTR0c2QmZDdDVGX1ZwTkJ4WFdKTDVPaHN5c0dIeEg?oc=5",
-   "fecha": "Sun, 06 Dec 2026 14:15:49 GMT",
+   "titulo": "En un acto con jóvenes, Milei culpó a la oposición por la economía y dijo que ganará en primera vuelta",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNHc4WUhqdE1lR2JDSlV6aDlYeVYxZ3dZazlKLTdoeWhsU2xiNnQ3bGJUaUJUOHpRWV9hTk9wVl9UVDFqNHQ2NGx1bjhzN2VYaGJod2txdFE4MjJYcHhVS25TWjBBWk1JckY4OEh6NTRsVjVaODVxZV9vOFdMSWVjdXpIX2I1Q3ZPT00zYjZiSFVXd0txZWRfdkVaR3lnTjdaWnVwNXhvMXQyQnpjM3hVWlVTNGRCX196Wms2LQ?oc=5",
+   "fecha": "Sun, 06 Dec 2026 00:37:40 GMT",
    "fuente": "Clarin.com"
   },
   {
@@ -654,6 +648,12 @@
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMXRyQWxiNnIzeUZaMTE4ZVM1UWpJeFRncUEwV01fQ001OUFFcFdpNWo1M1dIX2NuM2tsZkJPeHB1bnh4LXNuTFZSR3hrT0dGUnFQQ0dNeFhVUk5hTTUwMnY1ZFM4Rk13LXl1NUtQMVFlSmgxZENNRjhlbWR2U0tLRVo1MGRLbmpfSmZ5aUJXU1NRQXc4TVE1bXhNRFVwVzZVYVdMRlNjM2piSUlUNGRjZnlZSGw4cVhwemJPWldyX3hCejFZVnAzQTVIVnd6RDd3VU9UeUtjUGp5S1haTHhud1VQRWxoM01SZkdLOFczaVI3cTNwbEZuc3NR0gGUAkFVX3lxTFBDdkRSdE1NOFk3Qm5hMnQ3emw4eU5qZmpDczBUZHNRVFlIbTJZN0M5ZFJUdkFQN09ZLXNhc0IxVFA1SWYwVWtWYXh2am1fTEJJODhHUGFvTWkxeGd2R2JBQ0tJVzV0Z3lseXR6ajVHOGxKUmU2VHdMYzZOWFhCbGZFM1BUQXVMNWNxYjhJN0dic1dIODZKV0dRU1R6LWFNczRrX2tIYkVLSGxQSjAzcnBhcVlvMW9VVkJ1Qjd0VWp0YVVRTjJvM3RFamF6Y1B1LXdkQTlGUzNheGdtbGFydlc3d2dPYXlSSkJBSGQ1NVhCeFlBOWpITEhZMHJuMmZ4RldIdU5vYWUxQWZGMHRvek1ISGlRTw?oc=5",
    "fecha": "Sun, 06 Dec 2026 10:52:00 GMT",
    "fuente": "Infobae"
+  },
+  {
+   "titulo": "Clima en Buenos Aires: el pronóstico del tiempo para este domingo 6 de diciembre",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3Zma0REQlhhNlBlU1FXcXI3NXQ0VDFxR0pSb2h5dEpJV19MM3V4ek52Mkc5X1Ffd05ZZHRiTXNlMVZsNUFnX3dJQlAzNW42Mkcwb042MGp1dWJSZk5VM0ZrSXpQMjJnUlVxeXAyeDFCUk9jOFRxOHFoeWJuU2N0aU5SVUZVbzFpWVhHelZSTXA0X0wxRDZjS3FkaEs5RXB4TXlZZ0JrcFY3cGgwWGJVTTNUa1NQc05jdGZn?oc=5",
+   "fecha": "Sun, 06 Dec 2026 12:11:58 GMT",
+   "fuente": "Página|12"
   }
  ],
  "finanzas_argy": [
