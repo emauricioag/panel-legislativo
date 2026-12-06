@@ -503,9 +503,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-06T12:43-03:00",
+ "actualizado": "2026-12-06T13:13-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -572,6 +573,12 @@
    "fuente": "La Nación"
   },
   {
+   "titulo": "“Que vaya en el 2031”: la contundente frase de Waldo Wolff sobre las chances de que De Andreis compita con Jorge Macri en la Ciudad",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNEhPeVpCRVBaN2pPQ2RCNmVUMm1QVHNyUHAwQVJ1b0JLTkdOcWs3T1ppdkV2SDlOODU5eGRkekpwV04xZW5BR1lFNDZPdmQtdlc1MnNpdWJDLUtoWHFWTGswaFFMenEwX0JXS29ESml5UVV1blhMRzViNDMyZ1JKcVNaUUo3ZkdsbWJRbTJLMUlXNktSZUdOam02VjFQNXJTZWxhanU5M21HNjZKbm9SOXdIQXFsMmMwMFc4MXYtNUlaVlk2cV9rc2pyVUc?oc=5",
+   "fecha": "Sun, 06 Dec 2026 14:34:29 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
    "titulo": "Milei habló en el Congreso de la Juventud de LLA: \"Vuelven para ser más chorros y más corruptos\"",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT1E3NWR6VmdHUmNBNjVyUnZfUVcxODZ5SnRHNWRmbHdQN0N6WFQ3YndQc0hUdC1NcVA4NV81aEktY0JIanl5REphUnlGVVZZd1l4TnR1SERQU1FBdU9qY3RTdi02WjNoRW00RWVIbDkzRHRoRFR4NFpwS2hfYzFMYWh2VExxVkt2N0ZKRmE4T04wb2dqZHBpSE5DXzlwWUE3MVlCVUVwWE1tTnRjSDJzaEhXVmU?oc=5",
    "fecha": "Sun, 06 Dec 2026 04:47:11 GMT",
@@ -584,10 +591,10 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Tensión con Chile ahora por el buque que hará Punta Arenas-Malvinas: un ex jefe de la Armada reclama escoltarlo",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMFFtSzNQb1d0akJ5SG9rcFBSeThJVVg4S1dVYzRjV1NKTF9HTWl0REMtSkN5ME1iOXY3SFg1azNtcnJJLXBrLUlJLUZBbkhGM0lFcE5Wd1hfSkpmZDRPZXNEczlidmt6YnpHVzNhVFNsUHhDX1RHLVg0aUZDWGItZzl0UmR6U1JYcUJVdzhRQVV6d2RwM2ZuTm92STZkZEVnVVhZQjNabHR5WWo5aE5ybS1pWUpLdmU2OVRjNnhFWk9jUnVhaFE5czFtRUlnMzgtc1E?oc=5",
-   "fecha": "Sun, 06 Dec 2026 10:00:22 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Elecciones 2027. De febrero a octubre: el mapa electoral empieza a tomar forma",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFFpdWRZV1RkZlNHWEFpNFBpMkx0OS1MSG4wMWRaNnR0dXpDRklCRDNFdGxETVJsV05RT1VueGNQZHNIeFozc2N6WUlsQ1dMRE1fazBkQ2p5bVFLeFJKVnpvMWkxLWZtSW4teUMxR0ctZkd0MWR5ZGpHdlZrTWdoUmdwZnJKbTBHQkhVNEZmTEZlZDVVcFFsVmdkUzJ5SFNIU3BGbg?oc=5",
+   "fecha": "Sat, 05 Dec 2026 19:41:57 GMT",
+   "fuente": "La Voz del Interior"
   },
   {
    "titulo": "En un sábado histórico, 55 familias fueron beneficiadas con las políticas habitacionales de San Luis",
@@ -602,10 +609,10 @@
    "fuente": "Diario El Sol Mendoza"
   },
   {
-   "titulo": "Murió el exministro de Ciencia y Tecnología Roberto Salvarezza",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWdZT3FHVHJhVEp6ZGR5alVCUjA3Vnh1NGU2dHJLRUlGZzZzV21jSlphQS1Nd0Z4bnVCdWtKaUozX3lsRzFldjdwWmpHTkdHU080cXFsSmlSYXVHVWp2OW1mMXk1dU14cUZCQUZjR0RmdVR0aHZqQk1fOE9HTnd6YTMxZG1XUnJNVE9OX1NTWHZqWlRUUk13THpkdzNNb2FVSFk3Yw?oc=5",
-   "fecha": "Sat, 05 Dec 2026 20:53:26 GMT",
-   "fuente": "Página|12"
+   "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y Tecnología de Alberto Fernández",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVHRXZE5yQ2c2SndEbWV5NU90aWY0VWotREVEQ2JXMEZjcGU3NTAwTFVqSDhoYUxMTzJaUEgwbXlqaHhKQlREcjcxVy1lM3BVaGpfaVc0eWc5UkhwTkpkdllia084eEs4RXFvdjhKZjA3Wk9IeGFPdkdZLXoyVEN2RmR4TnVSYVRTSFM1ZlJXel8xcEdkVVVseEpCckRmVXlQR2FsTnFraVpxZHJyTV9BUnMxUFplSFptbF8xQ3pkYw?oc=5",
+   "fecha": "Sat, 05 Dec 2026 23:17:33 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "“Lo hizo por despecho”: lo acusan de haber entregado a su familia y podría afrontar una condena por robo",
@@ -614,10 +621,10 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeHRITDVBNUNXYjUzdmRKdl9yVFVMa1ZEZzNTcGxJcmZoeU1tbl94N3pMSEFjcDBPbFc3ekE5NlF5b0RqcEF6V244VHRtXzVaX1U0QUNET2d6bXZwUVJ2SnkyZDB1VGIwMHV3UFU0bmRnLURBdlRweFhkMXVIaXZybmlCaFpLTi0zZ0kxM3loekxvWF9Wc0lmVkQySEVaVFB2bWxJWjB0RjA0RjNseW42MUQycnIyRzh2TjJWMFFXcE84Y3N1eFRKeWpxVXYwZnlncUR0WUFMU3U?oc=5",
-   "fecha": "Sun, 06 Dec 2026 11:14:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Buscan a una turista que desapareció en una excursión en un cerro en El Calafate",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkFCSzQwUjhKNV9Qa3NHVkpEVExuRmoyZW41Znc1b29NbTlwLTFCc2UwTGh6MVNYd25KeFpzak8wOVV5SGdiV09iRXRBNV9tZlhBRDVfcDJWbUZtWW41a1ZDVVRMejdqVmJKN21vRjJHbzJ2cVk4SEg3VnBvVzhpcEdwOWR2alBPWG9CMXVtVjVENk5VckcxRlRIaFI2ak5JMDRTSzN2Qks2bU9jNmVRMFNHd2FuMFRxdjhXSA?oc=5",
+   "fecha": "Sun, 06 Dec 2026 13:27:08 GMT",
+   "fuente": "Página|12"
   },
   {
    "titulo": "Mercosur al límite: el fin de la paciencia de Lula da Silva y la amenaza comercial que inquieta a la industria",
@@ -626,10 +633,10 @@
    "fuente": "Ambito"
   },
   {
-   "titulo": "La rabia de Javier Milei y los números que amenazan con derribar el castillo libertario",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0FIcndtVXl0Ujh0aWVtR0l5N1lISVpWR21TUk54VG1pUVRJX1BONzFLNnNOMFNjaUs0TmNWbno1cE9OTkQ1SS03ZmdPNEo5Q3NDaG9kdkFBUnJjTEFRdmE4TjhCUV9YNG0ybzJtSGNYVkI3NjZWaFNPSXJkc180ODRzTDRqUFV1R0ZGdk15SnJMbElGUnZQRHJrSGp4VmVNcGtJUTdralQ2QUxSLTBvNHlmMUY?oc=5",
-   "fecha": "Sun, 06 Dec 2026 06:54:17 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "El desafío más sigiloso para la próxima elección",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXZrc2FEdVZQRHdIYTZtS0N0dzhzM09YMEhvdEJvTjdqZ09kajVhRzM0ZU1YdmNDaGlTRnBjYkM5alZQYkR1anlIVTVvcDBuTlNCbU9JakxhZy1FdHFXanNoX01BZ0Q4b04zVm41UmRJXzdzeXNZUjFEYVBHYkl3UmhLU0RnT1RWa3lKN1d6Q05oZWhLdUd4Y08zT1lMNDQ?oc=5",
+   "fecha": "Sun, 06 Dec 2026 06:47:33 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "De Paraguay al conurbano: una encomienda con 73 celulares destapó una red de contrabando que movió 37 toneladas",
@@ -638,22 +645,16 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Clima en Buenos Aires: el pronóstico del tiempo para este domingo 6 de diciembre",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3Zma0REQlhhNlBlU1FXcXI3NXQ0VDFxR0pSb2h5dEpJV19MM3V4ek52Mkc5X1Ffd05ZZHRiTXNlMVZsNUFnX3dJQlAzNW42Mkcwb042MGp1dWJSZk5VM0ZrSXpQMjJnUlVxeXAyeDFCUk9jOFRxOHFoeWJuU2N0aU5SVUZVbzFpWVhHelZSTXA0X0wxRDZjS3FkaEs5RXB4TXlZZ0JrcFY3cGgwWGJVTTNUa1NQc05jdGZn?oc=5",
-   "fecha": "Sun, 06 Dec 2026 12:11:58 GMT",
-   "fuente": "Página|12"
+   "titulo": "Tragedia en la Ruta 40: tres muertos en un accidente cerca de San Martín de los Andes",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYUZ3c2J1bjZRX0VYSmxhWko3MWpQc1hFYmxfYXRQYTNiTHMzajdCZUZ5LTR2elVnS09vbnJ0Y3d1X0ZGQkpQSE9JalNLcG1MUEszeEtsS1RFQURiQ2tSMHZuaGxLR090WUp5QTZ2WE51OFdsaE5JZUg4cFAzbHVKUnA2ZDhfQm95dGw2dDcyVDBpaWZMYm9qYm1tWm90OGh2OHJESkFnRkRmN2pkOWgxcEFQOTBOWENWSVHSAb8BQVVfeXFMUE9FTHJKaUEzVVBLb1hUbTFrVUZVR2k3MWdLOGZDSW0zMkMybUZrWDVpLXEyLU9PY1FEaVI1STFkVVVKRlRlNTBxaGd5WXNPMkticEVsTWZGT2NoaXNPMWNid2phdkluSXFWNHRPZmZCYjFXajF6Rmx3dXRVYUpFcHYyelA1Mk91WE9mSS1tR0oxRGNMT292THRUUEpZXzJ0N05IeFlDdmhfb2twWjhYTUFWZW5tZndaQ2R5VTFQRDA?oc=5",
+   "fecha": "Sun, 06 Dec 2026 13:40:00 GMT",
+   "fuente": "Lmneuquen.com"
   },
   {
-   "titulo": "La Fiesta de la Citricultura vivirá una segunda noche cargada de música y elecciones",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQellwRkFQVVpkRHlXVE5tYXY3Q2pLdzZpRFo2X2JJQVJoeWdHTVJqcWtaWXBNckxnZ0dTQkNPOXhBVVdKb3JQYzFlNlQ2VmhmOVg5ZmEyMS1BbW0xYU1sa2k3aFZ0SEVaNHJMYlFaRmJQVUh2bW9IR09yd2tHN3A4M2xjeFhvMm5YUGtyY1E1RFlCcGpTREsza1dyY3hWOGtSeTNnVkZvTkEyWEJOa2R3azRGcW5LZmYyMmtnNWtqeGFGTEVJalHSAb4BQVVfeXFMTWJsMVdBWW1ja3p5c19BZHVXcW9adWhyMTBUcWFFa3ZlRmJVc3AyalFLTElGNndnWlctd0JIS0h3YVluTEE3WHg3T3dlVjVxc3Jzbk5LWWFYM1lTWVhGa3pBbXhscUFQZXVBamw5d0k4V2hleDlqd3RiN3FaU0FSX0NKOWN4WEdxSlEtNEJmX29nbW5oZTk3Z1lFWFBYZ045dDZ5WFBnclZwS3BYalpyOFBDUTZ1Y1FrczU1SkcxZw?oc=5",
-   "fecha": "Sat, 05 Dec 2026 12:20:00 GMT",
-   "fuente": "Diario Río Uruguay"
-  },
-  {
-   "titulo": "Tragedia vial sin fin: cinco muertos en distintos siniestros sacuden a la provincia",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZkZrT002NE9EaV9oNzJianFMdmNVLTFrY2RVcmhrN0piTXJVR0ZTUEFUZlgwTkhtazZvS1paVFh3R05Oc0d1N0FxcGVwQ2loU19QZlFLaEtCYS1fa3pHb3lmN3g1YWRzOU9tWWt1YlJuMzJCWnVtYUVrOU01UzRURzhzOElpMUhaZkFUXzZyaHBEaTRHbktib29nTVp1NVdXbXJzSmd6ZW83RHFoWnRfUmdPamozT3dHNDZDejZaaEppdzNxQ1NhczREdk_SAdYBQVVfeXFMT2VaaTUwOW1RNjFLVlBwb2ZvZ0FyT2I3Z1NGOG5fQWM4TUZlM0JJb0ZwMGNOYzlxZDhMZUszNV81V1Z5cUFOXzdtWmZMbVhhblVTbzQ5c1Z0b0FydGxnX0dqYVJ5VDNRS1ZhQmxnYy11amR1eHdqRjk2VFBDZGUxWDRFdFBoaEw2b0hYX2ZKQzIwRXpOTjdKV052c2JyRkNjVk43UGJtQWRsc2VodzhYdnZvSzd2YXllQmVaaDRNd0hiNmU3Y0dOQTEwWERGMzRHOVNkeFZMdw?oc=5",
-   "fecha": "Sun, 06 Dec 2026 09:00:00 GMT",
-   "fuente": "El Liberal"
+   "titulo": "Súper Niño en Argentina, EN VIVO: hay alerta amarilla por tormentas en la Costa Atlántica y gran parte de Buenos Aires",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWnZqdzZZbXU5bURoU01TMUszRUo5NE5iSC01VGFiTUJESm9SM05GWWVtY3hlUmx0emhfNWFfOFFGT1hDMmoxb0llWXE4X0JzUGVEOHFUUlUtN1U2TzBMNkpTdVRpNkYxSWFGLVJPYXNlQWdQdDlkLXppTUJPZGlBY0JYTVpNVDVmUF9CWkc1TGs3NlgzOXhSbmVsQUoxLTRrc3F4UWQ5a0tabmdRa0pCUURPX3hCWG1wbGpTR0c2QmZDdDVGX1ZwTkJ4WFdKTDVPaHN5c0dIeEg?oc=5",
+   "fecha": "Sun, 06 Dec 2026 14:15:49 GMT",
+   "fuente": "Clarin.com"
   }
  ],
  "finanzas_argy": [
