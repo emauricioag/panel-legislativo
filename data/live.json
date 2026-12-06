@@ -503,9 +503,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-06T03:15-03:00",
+ "actualizado": "2026-12-06T04:15-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -566,21 +567,27 @@
    "fuente": "Perfil"
   },
   {
+   "titulo": "El desafío más sigiloso para la próxima elección",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXZrc2FEdVZQRHdIYTZtS0N0dzhzM09YMEhvdEJvTjdqZ09kajVhRzM0ZU1YdmNDaGlTRnBjYkM5alZQYkR1anlIVTVvcDBuTlNCbU9JakxhZy1FdHFXanNoX01BZ0Q4b04zVm41UmRJXzdzeXNZUjFEYVBHYkl3UmhLU0RnT1RWa3lKN1d6Q05oZWhLdUd4Y08zT1lMNDQ?oc=5",
+   "fecha": "Sun, 06 Dec 2026 01:50:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
    "titulo": "Marcela Pagano dijo que desea que Milei no logre terminar su mandato",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOC14V0pEc3c0QWdWME90dmFMQVNOOHpjNEMxQjB0YnRIOUVLaVFRRWZZRXR0a3BfY3ViUHBZdE5JZnA4VWVCVTZaN2x3ZjFBbzdfOUswZTBIazVJN2ZycWQzdDBMQ3g5b3BPOUh4dHkzTGJXVDBSVWlESVpIMmQ5Z0NXNkJHakh5aS1zQ2NNN3lqcVk4RkFPaGdLRndXSmVTVDN4UjdNR01WLVVEQVQ4VnJHZ1BCaXY1VEE?oc=5",
    "fecha": "Sun, 06 Dec 2026 01:36:00 GMT",
    "fuente": "La Nación"
   },
   {
-   "titulo": "Roxana Monzón presentó un proyecto en repudio al discurso de Milei en la Cumbre del MERCOSUR",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc1dDc0ttQkVmV1lWYzVFcnRCMFN2czIwaGlKNklyZ1NueVRTYUlaOE9pV0hvMjc0RGs1b3dWOUFEc3RiOEVLQ3dKNExuVE1lS1BScXY0Y0p2Y3l0WXQxSEw0M0RPaW9HOUhueXl0TzRVRm1yU0k1elpOWTFrVngxNGRKT00wNTdnc2VxcUpLUXZjenJ6UTJXYzRLaG9ObDVjS2pERXhaRzhySDQwWk5PWnp4ZUxuYWZ0QXdHUElFa3dFOThudkFXa3FQek4?oc=5",
-   "fecha": "Sat, 05 Dec 2026 12:48:43 GMT",
-   "fuente": "Página|12"
-  },
-  {
    "titulo": "Resultados del modelo expulsivo",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tTUJEWlRoZ1hUbGpWeFBaSDlUSHlGUDgzTkd5bmc4bkh3UGQyanRMZGNadVNVQ0hyZGZzWUI2bThMc2dtelllczVCUEdHeldyYTkxcEtUczdFNEZhZnhnTnpiTlpMWU9sZ1FuV0kwVnFmeHQzcWR5SXJsaw?oc=5",
    "fecha": "Sat, 05 Dec 2026 20:41:31 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "Roxana Monzón presentó un proyecto en repudio al discurso de Milei en la Cumbre del MERCOSUR",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc1dDc0ttQkVmV1lWYzVFcnRCMFN2czIwaGlKNklyZ1NueVRTYUlaOE9pV0hvMjc0RGs1b3dWOUFEc3RiOEVLQ3dKNExuVE1lS1BScXY0Y0p2Y3l0WXQxSEw0M0RPaW9HOUhueXl0TzRVRm1yU0k1elpOWTFrVngxNGRKT00wNTdnc2VxcUpLUXZjenJ6UTJXYzRLaG9ObDVjS2pERXhaRzhySDQwWk5PWnp4ZUxuYWZ0QXdHUElFa3dFOThudkFXa3FQek4?oc=5",
+   "fecha": "Sat, 05 Dec 2026 12:48:43 GMT",
    "fuente": "Página|12"
   },
   {
@@ -600,6 +607,12 @@
    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSHNDNVcyLXMySzFRdGxWMEplWWZocFNuaHdjU1FmVXBIS1lZN3FFMXV5ZWwta1UxTGh2Z1kzN0RZcC13Uk9zV2RSUGZET1NjZGJ0VXpNNjFTRDVHeTI2d2xUZE1YOTlfS3hwUGN2ZnhhVmwzNldWZjEzem1ONXEyOUdud1F1LUxTSENoVWxqOFQ3QWlCVWVyd1o3TVVGSmozNzJuUzRlRTViM3JiV2lndW5uWGtRS0l5N3FMVGZ4cVNhYlc1SURIanUyMGZfX0VuY29pbFIyWlFhdU5mS21TV3c2eGpVeWt5QXVrTkRUcWRxWVNvcXFCOFVsMHB0NlQ0ckVzTXZtLXZvQmRGYnVYZDVQTXJkMmdP0gGzAkFVX3lxTFA2SnZHOUdqbE0wc1NoNFdSd0JFbWJhWUtqR1dEX0g2NHBQTnluNi1pX0VTaXpkM2NBSUlhUDExZzdzSGd3QmtnVDBBTUpYX215TjBjLU43MTJnVkxRZmNZMmlydFNDXzdyM1dfOUltRlZ4UDYwUUkwem05bWRFbzBHaHFLSGZ4UFFZWm5OR1V6NEtLZWJaMGpQNlBLcTgzbFhqQTNrVERKTWlxLWE3NHpvM3JRUEROSVV0N05sa0hCTm9IaWxsMFZ0dU9IZHotYm13dXZkaDF5ci1PdFN2MzVVM2JVRHFmbHRSQWtCVUdzdXZMbmNiN1VFUm1iVU8zWTZSem9UNXJXbkRSZC10OFh6U2FYUFQ1cXhUYWpkMkdvRmJUODdWdzZnU2N1dHNqbTAzT3c?oc=5",
    "fecha": "Sun, 06 Dec 2026 00:23:00 GMT",
    "fuente": "Infobae"
+  },
+  {
+   "titulo": "El Parque San Vicente fue una fiesta: más de 20.000 personas bailaron al ritmo de la cumbia",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTzlKcm5xNVdNY1NWbS1TUDZRblUwcW12aGxmdXFpS0pUXzNDTU5OU2hlX3l3anJmQmtkNzlaQUZLVEJxTlJwY1owb2JnSnRjRjVWWWRTa0s4bWhoVkdmd3NZelhCMnFZLTlEVERlWi1RN0hRV0pTRGZFS0lTRHZjdjN5UlFWZnlJaDF6cGc5STMxSk9wOEZDblAwX25nUzhVM05qWFBSQjdPWW9rRDl6N2JET3hTVUpIVzdFdQ?oc=5",
+   "fecha": "Sun, 06 Dec 2026 06:05:44 GMT",
+   "fuente": "Godoy Cruz - Municipalidad"
   },
   {
    "titulo": "La Fiesta de la Citricultura vivirá una segunda noche cargada de música y elecciones",
@@ -626,34 +639,22 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Impresionante choque frontal en Ruta 237: traslado aéreo de una persona herida hacia Neuquén",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3RKNEN1eW1SLXQ2a3IxS0ljeU1LMFBuTE9jdlNDYmd0N1pveVE1TGlQM2tULS1BY1RDTWUzRG9qLWpMbndTNEs3SFZQWGM5ckV6U0c3SER0aWlpN3JqYTdsNmZwX19TM2dWaGc3dDJnSGZWR3hrVWhQZGVHZ3RQbzJnWC1kdjU0QlU1dUhsRkl2Zm83QTBKbHNkaWtPVTVYVmxLaHFINU0tRmFkTFN0SmoxMEE2dEtKd3otam1JQ21FYWU10gHKAUFVX3lxTE93RlVhUWJjRVZ2VUVBeDJzS3pBNEc1RzdkanFxUUFqUXZtcGVoVTcyeDRBNmlleGxzVDYxUGh2aDVnNlFBQ040cFREdHRKSmwtNExoR1FPZlgwMnN1akJSaXRibkpUejdVeXJOYjBtM1VlVnJhVUNPWWVRaFBlR1FoZk1YdkJQZ1JDNDBKOFhEVG9LM2V0aU5jM09nTEVpOWhmNjJkN0p4SWFIMkltTXQxWXNtTzdpaU56cjdvODZXN2FDNjVNSW9RS3c?oc=5",
-   "fecha": "Sat, 05 Dec 2026 20:03:00 GMT",
-   "fuente": "Lmneuquen.com"
-  },
-  {
    "titulo": "Abrió un supermercado británico en Malvinas: exhibieron un retrato de Thatcher y descartaron vinos argentinos",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWxHQ2s5bnRqY0VEd21fd1pkSHNTNHd0bmNUMVpLUkc3R3ppS2JmRmYxckhlamduZzVjNzQ5SDFXX2ZHQUh2ZTlpM25mRjZOVjZpSDNQOHFSUXNJUW1nV28xdXE5UHZ0empVSkNsaFJVOVFVTVdyVzlfQXluZ1pYWEFXRm5TWl9meVltRUhfbmVTSktsbXZoR2ItWnJDN0VETFd4aVRpT01nZTRKR29BNHJNTXI0TDJIb3lNSThsYmF3bk5yS0Jz?oc=5",
    "fecha": "Sat, 05 Dec 2026 20:58:10 GMT",
    "fuente": "El Litoral"
   },
   {
-   "titulo": "Fiesta Provincial de la Cerveza: todo lo que tenés que saber para la primera noche",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaU9EYWNhRks4dkpBWV9nSi04VnBpSHVXcW5kX2dlV3Awc1R5X2J1M3lrMEd5MVZ4b1ctTFVhb29JaXdQb2ZxRnhSRWxDaEpLMlo4Sm5YcnBtRE4wbUpqN19lYVM4R3FXTEhXNC1vcF9FY2tHZzVjbnpQRnNZV1ExVTJ2RW5scThqWkNoQndIRnNfXzVNSTIxbllHMVY4ckx2RTFabktHaFIybDhiQ3pN?oc=5",
-   "fecha": "Sat, 05 Dec 2026 12:33:42 GMT",
-   "fuente": "MDZ Online"
+   "titulo": "Impresionante choque frontal en Ruta 237: traslado aéreo de una persona herida hacia Neuquén",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3RKNEN1eW1SLXQ2a3IxS0ljeU1LMFBuTE9jdlNDYmd0N1pveVE1TGlQM2tULS1BY1RDTWUzRG9qLWpMbndTNEs3SFZQWGM5ckV6U0c3SER0aWlpN3JqYTdsNmZwX19TM2dWaGc3dDJnSGZWR3hrVWhQZGVHZ3RQbzJnWC1kdjU0QlU1dUhsRkl2Zm83QTBKbHNkaWtPVTVYVmxLaHFINU0tRmFkTFN0SmoxMEE2dEtKd3otam1JQ21FYWU10gHKAUFVX3lxTE93RlVhUWJjRVZ2VUVBeDJzS3pBNEc1RzdkanFxUUFqUXZtcGVoVTcyeDRBNmlleGxzVDYxUGh2aDVnNlFBQ040cFREdHRKSmwtNExoR1FPZlgwMnN1akJSaXRibkpUejdVeXJOYjBtM1VlVnJhVUNPWWVRaFBlR1FoZk1YdkJQZ1JDNDBKOFhEVG9LM2V0aU5jM09nTEVpOWhmNjJkN0p4SWFIMkltTXQxWXNtTzdpaU56cjdvODZXN2FDNjVNSW9RS3c?oc=5",
+   "fecha": "Sat, 05 Dec 2026 20:03:00 GMT",
+   "fuente": "Lmneuquen.com"
   },
   {
    "titulo": "Volvía del trabajo, su ex la esperó en la calle y la asesinó a balazos: el femicida intentó suicidarse, está en grave estado y hay conmoción en Tucumán",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVnUyZ0RDVkNLUmIzaGtiNnl1Vm5PVDlIWG11d0ZySnZJNkU1ajdOekhUWVh4ZjNrbDl0YUhkbVd3a3hwOHFZc1U0emp2RVgyRGc0SHp3blBqVGhnQ1V0cC1xRGJSOHZ1SjhwUDBQZEh5RU1TLTlvWi0teTdSWS1LaXBCVkJmTGh4YWhzSTBub2twTkZoeHNueWVVLXgwcW1LbEg5Tm16NnIxMlBrMGh0SVJNUV83dXd4aGoxS3JrSE4zTXk1VHVVRzV3a2JHUnl6QXEycDBCX2F6a05fN2RRc0dsdU1qeXpVa1Vmd2tR0gHzAUFVX3lxTE01d2NMZDdzM1lIV29DeW9qb2NualFoQmY1NGtfdjA1MVdNQmg3SnpUY2l1TnBWZk4xOERmYkc4em40Rm1sT2xWUkNuUmpFNDdwcHVVQktGWTZ1STdlZko5YzByeFBIVV8yQnNMY1phTWNWQWVPdGlxU2ZOd2tBTkw1a1JQd2d5TEVpdVI2NVMtcjYxdWl6Tl9iZDg3SkRoc1lXQzZTc0lsdDFBNy1fTjBielNKWXRRQXZGa2Z5Vzc5ZFEyWnJqMENsbVlYVDZVdFlUYUpTWV9NaGJiS0lVOXBCeDhzZDdPLThnRXl3S011aExPdw?oc=5",
    "fecha": "Sat, 05 Dec 2026 04:45:47 GMT",
    "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Caso Facundo Becerra: qué se sabe sobre la identidad del cuerpo hallado en Roca",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYll3eXh3N1h4RTFFcTFFbUYxcnpRODYxMXYxU3k2WkREelpYNmYzVW1YSEpiZUhfQ0RuTUZPLXVtYzR5Z1ZWeXRHUE1mVWh2b1hqQTRzQVFOaG8xX0xlZ1FzU0JLdkF5eXVoaU5RTkV2SUZLTGdSalJVTks1M3g1elhlM2x1R2NXTXF1d3U1empDaW9xbUFZOEgyS0Q4SV9lSThvMklYM2hWU2Z5MENyYmlrTk8yVEN2TVBUa1RSRmlDUdIBygFBVV95cUxPRHNuT1NlZ1hlMkVUMVZZWjNrUFVCbG9DOE9iai00UUNEZm5tbFZzTUxLVlNMZWE5Y1VVSG9jdllCV1VGQVdOWmladklvTHlCVWFtam5iZndNaFZrRlFyUWJUclQ5THBuZzJRY2FmUUxmZXctSEozaGJNbFloZmxqM2pZMy1mVzV5ZlFSQXBFRTJHakdINmtDcDdsT0NVYTFSQWFWNnF0eVA0WVNYakVrQ050VUphX3lYSmthUGNhV2ViNHM5dFNOWUtB?oc=5",
-   "fecha": "Fri, 04 Dec 2026 20:29:29 GMT",
-   "fuente": "Diario Río Negro"
   }
  ],
  "finanzas_argy": [
