@@ -503,11 +503,19 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 503: Service Unavailable",
+  "nacionales": "HTTP Error 503: Service Unavailable",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-07T15:19-03:00",
+ "actualizado": "2026-12-07T15:46-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Chiqui Tapia busca meterse en las listas del peronismo para conseguir fueros y evitar ir preso",
+    "link": "https://derechadiario.com.ar/politica/chiqui-tapia-busca-meterse-en-listas-peronismo-conseguir-fueros-evitar-ir-preso",
+    "fecha": "Mon, 07 Dec 2026 18:31:29 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "Máximo Kirchner le exigió al peronismo definir sus propuestas comunistas de cara a 2027",
     "link": "https://derechadiario.com.ar/politica/maximo-kirchner-exigio-peronismo-definir-propuestas-comunistas-cara-2027",
@@ -548,12 +556,6 @@
     "titulo": "Horacio Marín demostró la magnitud del proyecto de LNG: \"Era un proyecto cuasi imposible\"",
     "link": "https://derechadiario.com.ar/politica/horacio-marin-demostro-magnitud-proyecto-lng-proyecto-cuasi-imposible",
     "fecha": "Mon, 07 Dec 2026 13:45:20 GMT",
-    "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "La Argentina de Milei cerrará el año con el mayor superávit energético de su historia",
-    "link": "https://derechadiario.com.ar/economia/argentina-milei-cerrara-ano-mayor-superavit-energetico-historia",
-    "fecha": "Mon, 07 Dec 2026 13:09:40 GMT",
     "fuente": "La Derecha Diario"
    }
   ]
