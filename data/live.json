@@ -257,12 +257,6 @@
    "fuente": "Corrientes en el aire"
   },
   {
-   "titulo": "Valdés anunció obras hídricas, renovación de la plaza y mejoras en el acceso a Itatí",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSzgtdFBaLUNwRW1xSWZfWlFDWGdlZ0ZMbGFFeVFrUzVFb1VFZnVtMklucEQwanJqVkFjY0VzU0V6OUJLamVxMm85SzRqMXVpRGxwOUtHeHBmTmxsV3NWRkZ0WFRzTnN4bHh0QlhVUWwwWmdjU1VIcXRWWXNHWGVUUFFRbDNicHo5d0RNbVJVMWctVENmWXNGRU5QdDNqcXlpbkl5cThDbFZ6anktTnVmMTMxaFFlR1VxTnNJ?oc=5",
-   "fecha": "Tue, 08 Dec 2026 11:02:52 GMT",
-   "fuente": "www.noticiero9.com.ar"
-  },
-  {
    "titulo": "Itatí cumplió 411 años y Valdés anunció obras de infraestructura claves para la localidad",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTmpCdWFpUjZPUFV0MmNlLUNCWGMzQlZwdUI3dlhQM1NKaEZoeHBGeGRMZDVrbDVsYkUwbzZTX2VzNmZhV2V0OHhlREZnMEhySENPdlJDVGl6bDVUQWhYZlhiMVpXT0FYUXNiSkdrREF5My1iM2FVakt6X2ZyMzBDdnNmaWg4UWRIX3lyLW9uYjlyVU5NcVVjZ0wwcl80U1ozS29lNHhNUUUyU3liRzVSeDRQSmdJT0lIUDdWMU84OVdfTXA5aXhRbGxzUnJ2cnNwM01ielRXSTNmd2ZwdlE?oc=5",
    "fecha": "Tue, 08 Dec 2026 11:07:00 GMT",
@@ -273,6 +267,12 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNHByT1lJWnJkZnk0S2QtWnNUamU5WGQxRDBNNTZYX2lxUjY0UjlWQVpvYkhtd1A0SVRTRVprSFpuT0hHTC1IRjB0YWNCaTNlaFBVdi0tSzNVNV9MZ0pQUUdYMWRSNHZLRk9GdjlQYm9UdnFCS0hmaWVuN01JY0pOdUJSRUN1X1hZaEpmSkx4Y29fbC1wOVI2TzdJalg3eF9WRWEwN3hTSl9DQzFqZVVxaEgxRDZSX3Itb2RXNQ?oc=5",
    "fecha": "Tue, 08 Dec 2026 13:48:10 GMT",
    "fuente": "Corrientes al Día"
+  },
+  {
+   "titulo": "Valdés anunció obras hídricas, renovación de la plaza y mejoras en el acceso a Itatí",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSzgtdFBaLUNwRW1xSWZfWlFDWGdlZ0ZMbGFFeVFrUzVFb1VFZnVtMklucEQwanJqVkFjY0VzU0V6OUJLamVxMm85SzRqMXVpRGxwOUtHeHBmTmxsV3NWRkZ0WFRzTnN4bHh0QlhVUWwwWmdjU1VIcXRWWXNHWGVUUFFRbDNicHo5d0RNbVJVMWctVENmWXNGRU5QdDNqcXlpbkl5cThDbFZ6anktTnVmMTMxaFFlR1VxTnNJ?oc=5",
+   "fecha": "Tue, 08 Dec 2026 11:02:52 GMT",
+   "fuente": "www.noticiero9.com.ar"
   }
  ],
  "expedientes": {
@@ -505,7 +505,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-08T13:56-03:00",
+ "actualizado": "2026-12-08T14:27-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -560,10 +560,22 @@
  },
  "nacionales": [
   {
+   "titulo": "Milei y la economía imaginaria: “La calle está que revienta por todos lados”",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdk1qd3owS0VnbHYzZlNQT1FmMkRzYklid3RsZFl4NWJVQXl5aUFzYTlBNExwR1BvRndiMU1FbHhncndDUG03R1lPXzNhTGJ6THEzRGc5MmdkVml6SF9IX0hUNTl6REJxQmRLSlhfUFRLMk5mUlJ4RkZ6alBXYlBuLUtZc0EzaE9QUnVyLWRyVzVRTUZ1b05DVVlmWEFNV2hUSUVVWDFiZEs0OUpNdlEzWUR3SQ?oc=5",
+   "fecha": "Tue, 08 Dec 2026 16:20:34 GMT",
+   "fuente": "Página|12"
+  },
+  {
    "titulo": "El canciller Quirno respondió los dichos británicos sobre el fallo del Tribunal del Mar: \"Si ellos están preocupados, nuestra estrategia es efectiva\"",
    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOck03YzgyeW1MVjVYLTdpQm92RGhDeFc4dUhMLWdlVE1MWGhhR2NjRHhwT0QyWWl0T1VfMmlEQnotclR1dng4cUh5RXRCM3Y1MnJIemsyUWYxRVZZSVhVV3l6bVhBNFFJcmdmbm5ObWZSNGJMeXBPY0ZMSktrWTg0ejJ0NDJkd2xjaGhaQ1M2NmdpalQ2YUlzWGNQYTQ1MXFiazFSbW1ablZ4Nm1ZWnlUSUZaRmgwVWJvSVBCMFJXQW1yMmczOFBkYXpXWlNhRU5reGhYakpFbmNudjV5TzZwUTdRME1QSmVmZV8wTzFyWDc3R2QwT0txdkhtdkdCRlR0R2dFZVZNdHdGblJLOHh2ZXZBQ3JsaG5YRFHSAbQCQVVfeXFMTXpaN1dhaHU0RzZsdUdsX2N0SjludERMMEtLN21EVHBub25Ia2MtRUI3TjRYcEhpTFprM2tEdThORThCcmRNM3dJeXpjR21LMl9rWjc3Ym1lM0l0VFVrdzVUaENCTzB0cHNOYnIxZ080QVZnN290TnFCNEZGZ2xua0kwd1dpR1BsMDd0ZkFvbG1faTdWVHBod2x0Wk9oLTNUcGZaWGVuc3ptUlpjRlZNZzlQYzlDTy1mLVBZSGx1cEtwMVJEQzlpdDNxLW5yV3pxNHh4QWpRNDc1aHZFSUZ1T1FkMkZMeVF5aWwyT0FXZEVzU3VrcUtGcVk2LVNfaXhPM1gzdTc2d3pqVWVHTDdqMF9Ib0w3Q1NIblA2T2IzWHZRUm5UNXBkd2hjZ09ZZzhjdTFrZ2U?oc=5",
    "fecha": "Tue, 08 Dec 2026 11:55:00 GMT",
    "fuente": "Infobae"
+  },
+  {
+   "titulo": "La encuesta que mira el peronismo: empate técnico, segunda vuelta y la condición básica para volver al poder",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQanpON1lnR3VSTDN6OXhYYjBKLXpsbTZDOXhjVnlRN3JTZFktRkJHWHhvemI2X0ZfSDdNYi1UbTYyN3NTSnFMQmYyNnpZdVlyR2U4Si1xOWdNVjl3dUkzNHJTeDZVajdrMmoxLVN0UEE0c3NocktpSnBBME5KQVN2NmlQcUVLV2JNWFhnbUpXZG9QUGt2a2dqTmhrdnRKZjJWRmtjWnZBODhESGRMczNOMjRTMnE3dlZid0pveXRVdHFSQTVqUTBOQm1OOUZXa3Z5d2NNOWQ0S1B0MV8tT1loRlh3VG0?oc=5",
+   "fecha": "Tue, 08 Dec 2026 16:40:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "Javier Milei, EN VIVO: \"Karina y Macri se llevan bárbaro y se nota\", dijo el Presidente de cara a las elecciones 2027",
@@ -572,28 +584,22 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Argentina cayó ocho puntos en el índice mundial de libertades cívicas y se aleja de sus niveles históricos",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNDQ2RGtlc0p2eG84Q1ZnVlRrUGl6MVR2SUVpeVN3TDVWVW50dFp2blhLMmFZTC1TNjFSa0w2Zk1YajVZWHluaFEyalk2c1dBRXFRejNjWGVxdEh4bDJJTkxQU1ZwZzNnaGRKUUZKa0YwMDI0Y3RyMGE1a2VrVHNNOTlLd01ZM3RfeUhxV1NDWWtmdnU4bTRia1k3dndSTHl3QXRCNFkzVGVvMk1VemhHeE1KVWE3NDFzbDc3dGNkd2VBWjRWTjZfU3B2TUlSUnpWYjNmNdIB2gFBVV95cUxPdUw0TzN2M2hUX1hwYThXSXM2XzIya2t2blBoRjMyZWV4UTZLZS12a05kRDlWa3B2WFlicXYwRk9JT2xZM2ZXNnlHXzBIeFoycDU0S3d1SmlFWGVtRFQzZWF3NTgyUEpMVFRIS3AtNDQ3RC02aHNETEppdTNwQjVoc05SSGRXZGg3dHJ4TWVRUm9RTmtwS29VX29KbTlrUENhdk9oN3JHVGp0RlJVdWs1QkJWTEhneWlLRm9fVTlOcXZfVUthUHVmUTBOWkowV3J3cDBrYlFQZjFDUQ?oc=5",
-   "fecha": "Tue, 08 Dec 2026 12:26:00 GMT",
-   "fuente": "Ambito"
+   "titulo": "Ataque incendiario contra la sede departamental del Partido Justicialista de Rosario",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzNXMk5ua09SUFdOZ2FnY1Fla3BlRVVyQTdhS0Y2SXhLRHMtenZmWnlNUWsxLXRHRkxmb3oxNTNpMU9ueXJQSzdnaWprZG0xWjlXeGlOSk9hRHJyTHNxak1FMDhtclVNOVkwa256Q3NiajlDbDhqT2tXaDBoOUhEWjJSNXI2UUx4VmpxMVRfeVc0a0xSQWVVYVVoS19ndUdhS3BPTHBzdkpkR0kzVmRnUXptNll3MjNBZEF5QjkzRdIBvwFBVV95cUxNSzNXMk5ua09SUFdOZ2FnY1Fla3BlRVVyQTdhS0Y2SXhLRHMtenZmWnlNUWsxLXRHRkxmb3oxNTNpMU9ueXJQSzdnaWprZG0xWjlXeGlOSk9hRHJyTHNxak1FMDhtclVNOVkwa256Q3NiajlDbDhqT2tXaDBoOUhEWjJSNXI2UUx4VmpxMVRfeVc0a0xSQWVVYVVoS19ndUdhS3BPTHBzdkpkR0kzVmRnUXptNll3MjNBZEF5QjkzRQ?oc=5",
+   "fecha": "Tue, 08 Dec 2026 13:04:00 GMT",
+   "fuente": "Rosario3"
   },
   {
-   "titulo": "Un intendente radical llegó a La Plata a pie para promocionarse como candidato a gobernador bonaerense",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc3RPZmFvcVNJWVAxRHlKUFhwUm10TE5ZVW1nOE1nNWJzZUNlQXJQYjgwdkhKSU1xMGRma1AtcEhIS0gwdEhLNHhkdWl4Z2cyRmJCVzlRRTdTNWVnT1VYMUZ4dUFQekhFWkNEcl9PQU4zbm5DSGtERTNMTnc2WTFHTFRpZVlxYlEwN0J4N1hWQ0VoYXVVaDRrZl9MVXowTGJHVWhoNExkYV9fOXVoWU5rMDhqMWFnTG9KbXdpcTBjUnBTTzRrOXZaUDZmN2RhcFlEYVNkb3VqcWY?oc=5",
-   "fecha": "Mon, 07 Dec 2026 20:29:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "La Justicia desplazó de su cargo al jefe de la UATRE y suspendió las elecciones",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV3hhcTdsekNCb1ZTOWpjLTVzRmdBeC0tVkdGWWthMHBPQkVfRUtaYnVBeHh4bDdwNTRDa3U1T201VE1ETk1ENVpFeFIzUzFTVFhWdVB4aFZVNERNcHdmLUNnNk91QVhHSlVHUXJJM2xicEk0ZUJGZHhKR0UxVEZwUHZQcmFobVptbzNlc2ZGSWR2YzExNjNJbzFlRXNJS0hYT2t2cmdRSlZ1OFBERUhrOHJ3bUVKQVo0dUVuaUU5YWVVYWx3SzcxSWVvY1gxRHZPQVFNbDc2eEV5OHlvZzRGSXp1UjVkUkE?oc=5",
+   "fecha": "Tue, 08 Dec 2026 12:33:28 GMT",
+   "fuente": "Diario El Día de La Plata"
   },
   {
    "titulo": "La Iglesia pidió al Senado bonaerense que apruebe con urgencia la Ley contra la ludopatía",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZm9VYTk2Vm5HbDVxR3lUdGFhYV9KOTdFRDJ1ZXVPRE9ON3FkVHFhejhadzRKamNLaVJCS1dRR3doa1BQS2h3ZXBhbW80SFhNb210RUd0bXJHVFotNVVjbFVId0xQQ09FTlZpV3ZIcnIxSVNmM19XWmM3Q1YwT3czQmpmOF9MTVBhamdVU05XU2RoN1FpLW8tU0MzUHdjc2JzOEpMZldhb2VMajJXRGVweUw1c01tdURiMVV0RDA0QVVMTlAxbE5udmZPWkdZa08yd2d4UXFwdmwzRm9uOGN2TjloVkRSUl9ybWhIYlJQUHAzNk9m?oc=5",
    "fecha": "Tue, 08 Dec 2026 13:48:43 GMT",
    "fuente": "Diario El Día de La Plata"
-  },
-  {
-   "titulo": "Javier Milei encabezará un acto para celebrar la reforma del Banco Central",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUHduZFJGZ1ZNd3B1cVlWUXd5aUpEMWNPVjNodUZOVGtJZS1maExSeE04dlpwTzlfYWRTZnRpeGZpWkVBSVF0TmlXU1gyd3lyOUtQUW9XVXNuSVFNUllWSldYMEgxS2JoazQxcDdULWd5M19uSUdHajZjZlU4aUNwMWNkT2h3WktxMkcyTGFDQ1pNeEM2b08zRnBqR3BPUmNxbE5kaUU1VFNnNk5BeGxQZ0pVbmJGRS1VODJaSkJVTUwwb2haaU90LWFtMTU5OFd5aTdFNTMwUFZ5RTR6QTZIalpsNms?oc=5",
-   "fecha": "Mon, 07 Dec 2026 21:35:56 GMT",
-   "fuente": "El Litoral"
   },
   {
    "titulo": "Feriado con lluvias y rige un alerta por fuertes tormentas para el miércoles",
@@ -608,10 +614,10 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Rescataron con vida a los seis pescadores que se habían extraviado en Traslasierra",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdnRiZzBFa3V6Y0tWeTRtemZYVExIakhCN19DenViQzJleFRNU2haR3hsR1REY3FHVG9sNEEtSm53eFdGOGVsV3B2ZUlqVUdtV3pGT1RzWFN6UFEtRExxaXVQR0l3SFFkcndyOVlpVERWam53V0g5czZ6UlhncHhsV1lYYVZFVFBzSWc0bEhWelJjS01rQnN6N3Vqb2hPclNvbjdaNjdwNkd3RXN1VjM3X1BPbUNKU3UtR1VhT2h5SQ?oc=5",
-   "fecha": "Tue, 08 Dec 2026 15:11:28 GMT",
-   "fuente": "Página|12"
+   "titulo": "Córdoba: encontraron con vida a los seis pescadores que estaban desaparecidos en Traslasierra",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNEtzZ29VLURLeFZqOHdLRUNTTlpvT1hlbkMya3dEYktncE5xY0tlSWo4U3I3ZzdvSGx5cXIySHNsY1ctc0NuUThQRFFjTkJPcWJuSlR1Q1IxMjlvVXlqVEJTb285QmNqSmgzbFJGZ1Z6bWJQTXVOaUN0RUVTV2lzcVo3bVlzSVdSZmx5bjFETk5yLUdZN2JpMEFYQmFvck8wUGdCU0s3S0IzYUhEUThycm5RX29HQk5KN0NKNVlmVnVLODVYVWNkTzVsMFZWYi1qckw4cThkd3M?oc=5",
+   "fecha": "Tue, 08 Dec 2026 13:33:55 GMT",
+   "fuente": "El Litoral"
   },
   {
    "titulo": "Playas bajo agua y camalotes: el impacto de la crecida del río Paraná en los clubes de la ribera de Rosario",
@@ -620,40 +626,34 @@
    "fuente": "La Capital"
   },
   {
-   "titulo": "Hay alerta naranja y amarilla por tormentas para este martes 8 de diciembre: las provincias afectadas",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY1pZaDlmNUVGRnJ0eThrd2JTR2FJUXFqa25QUllVT0RpUnMtQ3Z6eVVwRmlRNElRdWtYcVBacmdfSjBqMFBwU1YwUVhqZkI0TG5fVWVRSjBqWW4wU001QW9vZW1NYXFGVUdIeXRKSHlSVzc4OV9Nd1FodU5iTlZMa2owS3N5SUluOHdIZzY3N0s4clh3X0hJbEgzRzVYQTJmbVR6WXZrZ3B6NFdxdW5zV2tJcmtWRHBCXzVVbENwVG9LZWZHN01RS2huSzhvdkd1dHh1R1NFaldzR1Bvem5PQmtmcEM?oc=5",
-   "fecha": "Tue, 08 Dec 2026 13:47:00 GMT",
+   "titulo": "Milei, cada vez peor en los ránkings de libertad de expresión: Argentina perdió ocho puntos en el índice de libertades cívicas",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlMzUE5QMGpQYU9JYXFDMmxSNWNjVkpHMmZraE9ONHNxOVNXa2hCa0pLTlltREVVZkxrYVlVMWZ1YXNmM3AzQXVXekgwT2dtSGkwSFFDNlFmeWZpdkIwMnEtNXlvRVhBdWU2emh2RS1xaWtRa01kdzhIRGxOdnRLNmowSVRjZmdJcTRMYkppbDRtY2FVUUs5cjVqOFQ3YVRLMTJXNmphcFhKV0phUVpsTkJSTHpZOXhYZ1hEcVZETkdvYjA0MVBxcG5sTHFCWVFOLTg0cXFjUXEtMl9vZU1XM2pVczRTbFV1NmlJ?oc=5",
+   "fecha": "Tue, 08 Dec 2026 01:19:07 GMT",
+   "fuente": "El Destape"
+  },
+  {
+   "titulo": "Extraño episodio en la casa de Jorge Fernández Díaz",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTnR5YXhhNzBnaG9lclVRSnBpLUw4QWRMRlhsMGhFcFRMbnNFNm9DM21KQmlpazF6RmJfQ09WYUdvTElWNmxpYlVpUWVoZTAzcTJDelFqMXlFWkUzSlViRXJlUTQ2QmRDaEpmNFdabDlKVzFuRVZBaW9rNng1SjJ1cUZhc0ZDVkItVWVieG5qMDF3LVB5ZGhMZ1p4TW90VkRBcXcw?oc=5",
+   "fecha": "Tue, 08 Dec 2026 12:00:00 GMT",
    "fuente": "La Nación"
   },
   {
-   "titulo": "La Justicia intervino el sindicato de trabajadores rurales y apartó a Voytenco en medio de graves denuncias",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcDNzYnFHYzdWaVlJR1NkRDMyNHJablY0WnpyaVFYdTEtSlRXM3JTRnkySm0xaDN3ZEdtZTF2eEN2bEltdV82dkhFSGxIZURvMGF5aFhFZjJwSmhoa1ZycXZSUnJneXZITlRfN3ZwQUNCTlJiVlVHZnV3TEdjdi1CN3k2SU5fQjdZaXVuN3VldUQ0QWZQYzUzZGRKbkpYb21pV1BzYXpndlN4OEFxazRmRFVodHFCOXNRSUZvU0dKcUZTTnM5M2h1SXlFMUVmdHFfUHhLazFoTHFvVVB1Mkw4NHRucnMtMXVZUmfSAYQCQVVfeXFMTUlMYVBjR2xaS2RJYldUU183dUJDZnNvUHllczctUElVLVl1U1dyRTlTd2dwY1pUelVxLU41QkdoWXNkcTNEWTNvbHFJRmR2SC13ZVRvLTVmVFVQM3YxQUxIVmNSTG5QS0RjNWVmRmVJLUFjV0JBSy1BRFZHZXZaSGtOLXptVDU3UmFZMU5JNUR1akZVdkpFQVhQVUk2Wm9kYU4tNTRfamw1NG1QVTBvdnlJMDBiTFhiSUlPNkU0eVo2ZXlKanAxMFFydkJlcEYyd2x2SDVlMmRxR1FENUdpd3Q4RU5yZ1pMR0RhWU5vSzUweVlCUnBTUFNkdURLMG4xY3ktNFA?oc=5",
-   "fecha": "Mon, 07 Dec 2026 22:43:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Peregrinación a Güer Aike: el pronóstico cambió, máxima y mínima temperatura y qué sucederá con la lluvia",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRWFzZ01DVWFHY004U0J4UExYcFphR3VxdU9CSEw3cjQ3OVJ5ZXo1TklRTnpQRWNaY3MwX2J3SHF3VEdwX3I5bjRib3ltUVFxM3RWS09JeTFOcDZKRjNacFU3aHlKUHVpVVNicS1MaGN1UUpEZUVKRWVRMHdwYWhZMUZjQW5nb2FBWVJxZFloNHVfRWpSTzBodkhNV2ZCSWFJUWZtRHE0QUZnWDlaSnJRMmt3OFU5dFMxRkV5OG1qRDR6MTB6Q1l3eGVMRWJ4ZzFQb0hXYjFMTkdNZm9UUy11ekt3?oc=5",
+   "fecha": "Mon, 07 Dec 2026 20:42:05 GMT",
+   "fuente": "Diario Nuevo Día"
   },
   {
-   "titulo": "El Gobierno apuntó contra Lula tras la cumbre del Mercosur: “Brasil nos quiere de rehenes”",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTVSWW9YZEVyZ2hodzJ5SkVjaTJoeUc1TzFka0xSaUQwRjhCdFJYQm1pQ0Jqc1E5QXNtZFd1SlpnSnVfZ2RJc04tVVU1VVo3aV9zeUp6Xzc0ZEkxRW1PNWdMajJaRDZYOG13ZU10SGR2ZnNWaE1iaHJFOWxXS0lJc3F0aEtTdWl5dXpaQmtSY3pVZ2U1YXR4Sk1Ha2F4U0YxRHF4UGREWGZrVDRPa0NKdzlFNkhndUZRTS1FV0RieHFYM2FMUF9VNEsxUWhBbk5ta0JB?oc=5",
-   "fecha": "Tue, 08 Dec 2026 12:55:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Alerta naranja por tormentas severas, granizo y ráfagas de hasta 90 km/h en cinco departamentos de San Juan",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXB1bEZQSFBpVFBGX3A0MFdwMGJ4UTVKUXNqdU5BMzZEam9LMEJ4OHh0ZHlfamNNNFdRQ2c4TXlRR09RMG9aZjc5ZUxBclZMNWEwNVJOR00tQVc0MzhacEVVVEt1clpYaDdZQlg5RXhSUDRKY2FsNHp3X1dHN1lDRkhLbkRfUk50WDVmeXl2aThVWmwzeGtKeDB2UllyOUJrM3ZtTzNpR1M3NEJVajlfSnZFT25vdW9KV2dyWUFTZGFfczlIckE?oc=5",
+   "fecha": "Mon, 07 Dec 2026 17:18:16 GMT",
+   "fuente": "Diario de Cuyo"
   },
   {
-   "titulo": "Tensión en la Fiesta de la Cerveza: intentaron entrar por la fuerza y hubo incidentes",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeER5a0RRNlVueVNFeUtUbkhIRHR0LWFDLVNLd2V3TVZMeUtydlNLNFJUQk1rVmduSmdlNFlITElQclRmUUFwVGZkMlJqemd1eEY2ZDFKdW9VWlV1bGdZT3hSWEl0bWVMM3ZwLXhNRXRUZ3NVdGVLYmlhSV9lRGFFLXYwbGVoWmFKa1dWV3JvT3haYktZVFBPbUZnZnJzV2dOX0pCa180c2NRLVZIRHhLS0s0VzYtOFBuREE?oc=5",
-   "fecha": "Mon, 07 Dec 2026 18:04:39 GMT",
-   "fuente": "Diario El Sol Mendoza"
-  },
-  {
-   "titulo": "Un apostador de Tandil ganó más de $5.700 millones en el Quini 6",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcHVYWklGOTA2Z2dXVEZZdEM5dU52NnRSTkVSZ3pFb1BteTFERUR0Rm9EaFlCVFBuendyUUJnVnp4Zm9CQU1mUVRYLWp3WHlhd19fa1lwb1AzQUE2bXA2SE9lZnVlQ1RmSURTZVVjZmdDdFM0VlRQVl9QUTFOdUlPc1RQaW1CQnBxaG8yMkY4LTRFREc1S3dFOFBvQjljZw?oc=5",
-   "fecha": "Mon, 07 Dec 2026 15:48:00 GMT",
-   "fuente": "El Eco"
-  },
-  {
-   "titulo": "\"Desaparece el riesgo país\": Milei abrió la puerta a recomprar deuda si continúa bajando el precio de los bonos",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVHNkRFpJU3VYWFV1a0ktbEUyeWp1QlBuRG5Pb1hCcmdKRTRBcVhrNjdPZC1JeEcydUtNUTUyRUU1UEVOb1F4NGpCSHdqVnFQRXZweFB0Zzc3OWFwVGVaM2tGMEx5U2daSWdRR0RzUnpBbENFWVZsNVl6X1NSbDZRQWpzZFZzZ0YxVzU0eWxwOHNjOGZTVWpKMDVPM2lEcFZFM1FCV3BNOWtmdW5IQU1lMGxNclg2VnhpcTNaRE5KdGtqYVh1LVJNeDNQYk5Uenc5MXc2V1BrVlpLQ21IZDFZYlBnTm1xYWJi0gGDAkFVX3lxTE9zNDFFbk9ORHJvSVJuVU1CeXVLdm4yV3F6SkR6NVpuSEYxM3N2N0I3TElGU2RrbjRQVm85bjRpUnpGWnBjZkZTSVg5YmRlWHY1UkZWN2VWb2VuX21aR1lvdG9QdV9ZVVBaNEx1QWprTkNLWEN0MHZDVC12cG1tenoxRzdBdF8yUGFPdUE5TmVOUlVYd3MzcGFFV0F4UVhOclR1b3NSbjdGc3VIclp3Z25tMzVlUnJic1lEVkstamI5b212b2tJUXVJV1VEdTR4U2FxVnE4UmJ5bV9VWTBoaS1EQjVYYmtkMXdpX1F5YXkwSEI4cFFSUG0tQnBBNWZZX242WVU?oc=5",
-   "fecha": "Tue, 08 Dec 2026 15:19:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "El Gobierno redobla sus críticas a Lula y plantea que el Mercosur \"es una pecera con productos más caros y el que más pesca es Brasil\"",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUXZHQW5sak9ONVJmV3RfNnhwQTJ2YklfTGFtYzlFZ0pQZjJDU3NCMnd0WVd4X1hIdzVXMHBfdHdMeTZXV3FQdk1fQXFSZlV1VDY0eTduVTBKQ3p0OW90a3ZqcVk2Q2FOVFE2Z2NYUzZPQV9vd2x5UV9TazdHMEI4ZWpqU0N1R21IM3BYdHlxWFhQZHViQURhQmJPOXU1aHVGcVRSc3ZjY3dtMGVDaUtuNXBCckt0NWh6NGtCdm8xN29MVk0tZlJIcDJ3T2NpRzR0QUNv?oc=5",
+   "fecha": "Tue, 08 Dec 2026 13:50:53 GMT",
+   "fuente": "Clarin.com"
   }
  ],
  "finanzas_argy": [
