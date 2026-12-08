@@ -504,10 +504,9 @@
  },
  "errores": {
   "noticias": "HTTP Error 429: Too Many Requests",
-  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-07T22:56-03:00",
+ "actualizado": "2026-12-07T23:57-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -568,22 +567,22 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Pablo Quirno solicitó que el proyecto de Ley de Soberanía Nacional se vote “de manera urgente”",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTVY4UGJiU1FQZTZBdkdSTDkxbVowTlBuUUh1UXk4UmxXdVlOMGs0UjM0UnJyX0MzWDhQUFVQU240STl2M1RHUThMdmZCaGt0OHlFcF9KaTZtX2xfWkdRSkxBVmpreWl6UWYwZGdRMlVoSHlTcXpMYkFUTUpnLTNDRTVRcTFESm82My1RMVBfVDNYRVAwejZVNk9CblVKNUtJR3JpNlZ3eWdPZHVoZmtuQ2NMUlhtTDVnaXIteW1sbjNfeGhna1g5QktDbXJ3Tnk1QUJaOF9EQXZULTFiN2c?oc=5",
-   "fecha": "Tue, 08 Dec 2026 01:26:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Milei encabezará un acto en el Banco Central para celebrar la aprobación de la nueva Carta Orgánica de la entidad",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMi1GZFNDbTNwTGtpdWZqTV8yQUVNWVpWdFlIeEpFbHV1eVpsdFRZdFBBajZfNE5RdWlGdjBLWHZyUmlZQ3J4c29KWXdkQW5FWnkzak81U2ZqOFVYWktyQ0NzeGFwYzRjTExHY05WbDJ5Snc1eWppMm54RHI5RG9TdUlyRlhxMUtONHpFOG1haGxVOUlLbVlDcDVKVlVaSVB2bVoyaE83c2FrYmRHb1RONEFyNUUxd1dFQ2xNeGFyUk8zQVN5UEdaU09RMElwREVhUm9qX0RRXzhOT2V3MDFud0hNdHR1eENKVng3SE9IWdIBigJBVV95cUxQMWcyajRNNFFDV0UzTzdsWEJCZnlQQmZrNWxUc2RuaFg2SDAyTXZkNTdDeEpXWTZBcXVjWlAtNlN6SGdwd1BvYy1OYnZjaTVlY1RXaEhPdkw3bHF6T1MwdEpwLThZamZXVnpUNlBhcXVNbzhHTGN3OGpZR1Z6Qy1kVUZsOVRBTW5XUjJIMGV3RmNWMG9kZGdTcWFxNXZoSG9FOUNPb3hmMW9VSExfdmNyYkh6SHhwdGpXZUphbjJDTDh5MWhOXy1FZGpNdE1WZWxGZU5zRUFBaEVNOXhGS3BXLUdWRllYZUVKTmNWWGEzN3pJNHo3aE1DZUkzZVhtcDBuWmZRZ2lLQ0k0Zw?oc=5",
-   "fecha": "Mon, 07 Dec 2026 18:51:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
    "titulo": "Crisis en uno de los gremios más grandes del país: la Justicia apartó al jefe de la UATRE y suspendió las elecciones del sindicato de peones rurales",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUDFWY0hZMWR0alh2Q0pRdW5Xd29zWFdNOURuYWsyNG1yQkxLU2RFeTRUMWtYYVc1SkpSQkxFeHJOZHU0UFFGM3EzQ1FtaHdURnl1T1NzWTZEVUZVdFR1X2hqMlRjWXpMVFdKWnNkS08yQnNiWjdVZmdCV1djc2pzWHE4cElXc3VLUi1hcm5qMWI4WjBsVHNaSVR4VVNhbVF0c01oVjBKT0lDZWRISEh6bHdMem1XMG9iNDVuQXg1WUdidXBPaWw2VDlVRFdGclNvd1dyRDg1VDdtdGlWUGdIbWlLRGQ?oc=5",
    "fecha": "Mon, 07 Dec 2026 21:48:57 GMT",
    "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Javier Milei encabezará un acto para celebrar la reforma de la Carta Orgánica del Banco Central",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEM4WE9pTHA1bUZKZUpBVlp6Y1dFdTNoMzI5UlJrYjA0SHVuOVZKcGpKczhMZ3NoRFhkUHRsUVlCMUw5MWh2enJtcHA0Nkg2SHBhZEdGT1JQTmJUVGttZlZ6dzktOU5na01EbC11RHJTcTRjcXhBZ2p6QXFZMVU4bTg1c1FGYjBMNkRiRjdSMlQ4WmdFZU9zMi1kcFNOZXhCZmxqd2JFdE5kZUx3QnBfNE95SnJmUFpqc3AzS3ZlM0Q0eG0tWkHSAdoBQVVfeXFMUGItUW1HMTVPSUtlZE52aWRaNlQxaHlORk9iYURLZ20zM2VSdkhETVFpcmNHSjM5QTJtZjFEcGE2SVR1aU9DdTViYXc2d1ZKbWs5eEJOVHdieHBaa0VHVmN2SV8wY3Fva1hYREFrdXlDYXdGcnUtenRheW9XUDNROEZHem00UmF0Z2IxN1Z5MU1qZ2tuY3lQX3J0dXkwTEpnTW96TDN4aTFwWFdqZ285a2E2VUdZaUttaUdLd0JTc2V1RlJIbk45X1FZT0g5M2tiUll0dGhlbVlyenc?oc=5",
+   "fecha": "Mon, 07 Dec 2026 19:16:03 GMT",
+   "fuente": "TN"
+  },
+  {
+   "titulo": "Pablo Quirno solicitó que el proyecto de Ley de Soberanía Nacional se vote “de manera urgente”",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTVY4UGJiU1FQZTZBdkdSTDkxbVowTlBuUUh1UXk4UmxXdVlOMGs0UjM0UnJyX0MzWDhQUFVQU240STl2M1RHUThMdmZCaGt0OHlFcF9KaTZtX2xfWkdRSkxBVmpreWl6UWYwZGdRMlVoSHlTcXpMYkFUTUpnLTNDRTVRcTFESm82My1RMVBfVDNYRVAwejZVNk9CblVKNUtJR3JpNlZ3eWdPZHVoZmtuQ2NMUlhtTDVnaXIteW1sbjNfeGhna1g5QktDbXJ3Tnk1QUJaOF9EQXZULTFiN2c?oc=5",
+   "fecha": "Tue, 08 Dec 2026 01:26:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "Tensión en la Fiesta de la Cerveza: intentaron entrar por la fuerza y hubo incidentes",
@@ -592,16 +591,16 @@
    "fuente": "Diario El Sol Mendoza"
   },
   {
+   "titulo": "El intendente de PBA que busca ser gobernador cumplió su promesa: caminó más de 350 kilómetros en 21 días hasta La Plata",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSHREWTV6NFBYaGxzRWJNNk5KbnNoQlFqOHUwczRDcnZnNW5CU3lMZzA3ZEhvZC1kMHRmVlJBSUVkWnUyNVItTTBRZ1NfdGVDaThBZnR5R0RZMWhTdGxNNzdQY3AzMkRFZ1pKNXBLLXpGTFZCdk5kN2ZFUXNHdUdERE42Zm0zbE9yUXZycDJ2aHdVd2FTSFRfWjhSbUxuVC1fSW9GMGtFTGhfblN2cTY1TDhjcG1fYkhoa3kyUk1kVWNJM1RibnpIS2NBRDdxLVhCejd4dmk3TTEyOUhFMlhqdVhJaTNyLUI3THZZM0ppSW1fMExnNUxB0gGSAkFVX3lxTE81QXRnYjBKTE5yMElYZGYtWXVvbG1NNkgtVnIxMXByTE1xbmNIdy1TZXdLcDJ1ZVRrd0pNUjBRdHRYdmhVSkExQ2poZHdMZnRueG5rUVNiSHBXdGpNdzlHWjJFY1Z5UHF3cU1nWU1CZGhqRlJYbXM2T0Rkai10YTNGTnd3aVEyblBNZ2lyakxuem1BeTNiQ1pNc18tRWJTd3Q2OV8tQ1FuMktpUk14cTkwQ01LRDRSbl9iUGJiMW4zN3JPRDYxWktNMUdqcU1GRFpyeHV0emJOVUNMOUV2VjFvOTU0eVprbmhRZ3ZNY0ZWT0wwZGdPQ2xBc2xVR0g2OWk3TlRObHZxRjdFTFQzUHdrMUE?oc=5",
+   "fecha": "Mon, 07 Dec 2026 22:53:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
    "titulo": "Un apostador de Tandil ganó más de $5.700 millones en el Quini 6",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcHVYWklGOTA2Z2dXVEZZdEM5dU52NnRSTkVSZ3pFb1BteTFERUR0Rm9EaFlCVFBuendyUUJnVnp4Zm9CQU1mUVRYLWp3WHlhd19fa1lwb1AzQUE2bXA2SE9lZnVlQ1RmSURTZVVjZmdDdFM0VlRQVl9QUTFOdUlPc1RQaW1CQnBxaG8yMkY4LTRFREc1S3dFOFBvQjljZw?oc=5",
    "fecha": "Mon, 07 Dec 2026 15:48:00 GMT",
    "fuente": "El Eco"
-  },
-  {
-   "titulo": "Tras 400 kilómetros y 22 días de caminata, el intendente de Los Toldos llegó a La Plata y busca ser gobernador",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUm1zelotTWJTbTBoNmU0YURwX3ZYQng1X3VuZ0FVTGdrR0FOalNlckRGTUxScmxZaDhYVFlITlhWTFBwSTVNVXMtNEs0Z2ZIalVQZjVxdTR4TVJ1V3Jzbi1BWEdIdWt6cVhtcEVaQmlsMGhrd0YwV0Vra3lic1RyOG1TNVVhRHVxTTdmNF9iUloxTEszWlRjWVV1TWRYZnU2VlM5TlhoMS1PMWJ3c0J0dzc0VTRWajJSU19VdXNYX05jWVpEX0RRX1ViVU83Ty1KQVJtVDg5Mm53OUcxb1c1VXh0T1N3OTdxeTZCRWpiOUYwbGZNWUJkNXZGeVA5clNBOE9UM0ZUXzRXYlFsbWFUNV9XMA?oc=5",
-   "fecha": "Mon, 07 Dec 2026 14:04:00 GMT",
-   "fuente": "Diario El Día de La Plata"
   },
   {
    "titulo": "Alerta naranja por tormentas severas, granizo y ráfagas de hasta 90 km/h en cinco departamentos de San Juan",
@@ -622,10 +621,10 @@
    "fuente": "Tiempo de San Juan"
   },
   {
-   "titulo": "Cierra la churrería que se hizo famosa por venderle a Messi: \"Hasta los empleados se querían ir\"",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVVBVblk0UjEyXzRXQWZBZ2phUFBPMEFGZVRad0hQZWhHQnR4cklRS1o1X0VYNnJfdU94SjdrUm5TOHVCbnFqcFBEVUsyMVNYbHo3MGlDWmRiLVVaLUYzcVR2MVRobnBaQlgzaW5sWUo4MDBiYV9tU3k0c2dOelBkdGFjaEM4aGE4eGdGTXdOSGV5WXRtaTA1dkVLemhLU0JUSnpPb2l1TDJ1YnRzYnRtb1Z3X2JoQnVXcEFtSzhuME44Uk1TWko1b2FiLUJwLTROVEV0ZNIB7wFBVV95cUxPZmFzN3FjLVpaNjJvYzFNeVc5T2pVT0NfX3lBNVFZYlFWc1hMeDF6bF9ZSjN6d3pKdjdIUjBWUmRTTE9XWTJVaFYxSTNIbmtDTVpNQkFkTXRjSUFuZTV6cTRISnJJVExERnpXd2dIVnBkYkkwUXl2LTVMUHFXa293UURJOXQ4RjY1c2VWcGhRZkpXV1llVWhrWHRrOUw5bEFVNzJDOVVaTXBBUzhzOUVrci12WGlmUE5iVGU3eWhkTkpTUW5WYVNPWWJxNzJfLVk1XzBSUVdaczhfR1l2NEFOVlVzLTRJcWUzRmhGZlhVOA?oc=5",
-   "fecha": "Mon, 07 Dec 2026 18:46:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Cierra la churrería que se hizo famosa por los pedidos de la familia Messi: “Fueron estos dos últimos años muy difíciles”",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSXYweUNIX3o1QUdRTVdMUTE3OENxRnNBdWZwbGZweDBXYnJkOTNpYnRENzFVaUlHZlg4YjlmaXR1bDd3Q2ZQTjQweGprVkFudGxhWU9EQWNVYnROZWVkSzhBOE1DSWZVMGg5ZEUyTmNKaWlFNlJweDJFelBySS1HOVBRam1KV2pfcXVVNGhEbUcyOFdVcjlOX0dJbHpMQkQ5Q3J0aW1fNGpRMEdGRnl3SHR1TmtuV01fSkt6TWlFUFlqaFplb19kMF9VYjdFVHpRREI3ajZuell3c1RJbVNMOV9rVQ?oc=5",
+   "fecha": "Sun, 06 Dec 2026 20:40:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "Un jurado absolvió a Cornejo y a Segura por el asalto a Farmacia Gutiérrez",
@@ -634,28 +633,28 @@
    "fuente": "Diario Jornada"
   },
   {
-   "titulo": "Elías Suárez confirmó cuándo se definirá la pauta salarial 2027 y anticipó qué pasará con los bonos",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa19TT0FwbXRUX1REYjJUOW93U0M3TnZXbDNQVmZDYVdPZ3N5Qks0d0Q0c3lyb1I4ZXJLaVBQaUJkLW9IT0dxSWpOcDk5cGxnT0NuVjVNLS1BUUE1WjRybUpLTHFybDdKMm9nbktVZ015UkozRTZIU0VvckwtVzZWb2h6TzN6SWRZSjB3MEFnZ0FpN0RaQ040VnJFMTYxdFJ4Wng3eXBXSWpUZXAzUG9SYVp2dXpzREs2TlRWRnhWcTZQX09MODl3?oc=5",
-   "fecha": "Tue, 08 Dec 2026 00:19:38 GMT",
-   "fuente": "Diario Panorama"
-  },
-  {
    "titulo": "Atención: habrá cortes de tránsito y todas las líneas de colectivo cambiarán su recorrido por el encendido del árbol",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTHltS2dtVm9pQVZXYVd4ZnpXNllGSDlocnhOSVpVeW1mczhMWlhBNUFvTkdPT0JBa2xUVjh3S3cxT3AzWC1halhhRWlaOXdmRzM2RGtwWklJRlZBd3gyT1lhTHdRNE1uUEt3T3UyVVE2WXlvNDRRVmNGWXN0OU1nRXFzTkpleGUxdGo5MTI4dGM4ZUt1Ty1NRVladG1mV0czdnpjaXFwODQ2bVZVLWtUMXpFZFkxdXhjeEgwNGkwd29xUURCY3NUcVVtM0NCZEprZ3ZSRVBuRDRMS2tvbXpMU184a2ZGZTg1YmhWVUNjcFNyU1RZ?oc=5",
    "fecha": "Mon, 07 Dec 2026 20:47:00 GMT",
    "fuente": "0223.com.ar"
   },
   {
-   "titulo": "El río Paraná salió del nivel de alerta en Santa Fe después de casi un mes, pero se abre otro escenario",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZU9zT0oxWmItT25lQXJFOVZodWZhSUdzLWVFNGJRZkZQSWtkcEQtYmduTElScFI2TzhlRXlmQTQ3V0JmN0dKMXNuMjVFYl9lU1gybHhISWNvWGZzenM2Tmt2ZmxvTDRfQ0pOZXh2cHhxYmxZSEY3ZUlBeWlUN1RYMWtLcV83VkZhbU1XWHllSnk0aU1ibEdWU1czMXNxV1dsZENmSm96XzRna3NlUTg0d0MycDR2eHdpTWVVTGdZVVNhN2xfLXZQVmY5REpzM09nSlFRR3oxWXdTdTA?oc=5",
-   "fecha": "Mon, 07 Dec 2026 15:33:00 GMT",
-   "fuente": "Aire de Santa Fe"
+   "titulo": "Elías Suárez confirmó cuándo se definirá la pauta salarial 2027 y anticipó qué pasará con los bonos",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa19TT0FwbXRUX1REYjJUOW93U0M3TnZXbDNQVmZDYVdPZ3N5Qks0d0Q0c3lyb1I4ZXJLaVBQaUJkLW9IT0dxSWpOcDk5cGxnT0NuVjVNLS1BUUE1WjRybUpLTHFybDdKMm9nbktVZ015UkozRTZIU0VvckwtVzZWb2h6TzN6SWRZSjB3MEFnZ0FpN0RaQ040VnJFMTYxdFJ4Wng3eXBXSWpUZXAzUG9SYVp2dXpzREs2TlRWRnhWcTZQX09MODl3?oc=5",
+   "fecha": "Tue, 08 Dec 2026 00:19:38 GMT",
+   "fuente": "Diario Panorama"
   },
   {
    "titulo": "Quién es la turista desaparecida en un cerro de El Calafate: suman un dron a la búsqueda",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa2NweDByQUhoV253WEF4bkNCNEVKcUNBVkNVejlRRHdnQXAtSWhfYlhCcVBjTi0tcEFtTFBPNGQwenZfVEZNWG9ycnJGNEdJLV9PNkVNYnBIcWVNd1BuWVZVOGotZGltREJGelY1ZU1GOTllR3ZseEFiX2VSZHdxYnZPQ3hDVEpnWlZEbFkwZ1JPZGVUbk1Ua0pxTGJLVW9rdzZjZlIwR3o?oc=5",
    "fecha": "Mon, 07 Dec 2026 21:54:34 GMT",
    "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "El río Paraná salió del nivel de alerta en Santa Fe después de casi un mes, pero se abre otro escenario",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZU9zT0oxWmItT25lQXJFOVZodWZhSUdzLWVFNGJRZkZQSWtkcEQtYmduTElScFI2TzhlRXlmQTQ3V0JmN0dKMXNuMjVFYl9lU1gybHhISWNvWGZzenM2Tmt2ZmxvTDRfQ0pOZXh2cHhxYmxZSEY3ZUlBeWlUN1RYMWtLcV83VkZhbU1XWHllSnk0aU1ibEdWU1czMXNxV1dsZENmSm96XzRna3NlUTg0d0MycDR2eHdpTWVVTGdZVVNhN2xfLXZQVmY5REpzM09nSlFRR3oxWXdTdTA?oc=5",
+   "fecha": "Mon, 07 Dec 2026 15:33:00 GMT",
+   "fuente": "Aire de Santa Fe"
   }
  ],
  "finanzas_argy": [
