@@ -31,37 +31,12 @@
   "fecha": "2026-12-07"
  },
  "bo_corrientes": {
-  "modo": "directo",
+  "modo": "noticias",
   "items": [
    {
-    "organismo": "Boletín Oficial 02-12-2026",
-    "link": "https://www.corrientes.gob.ar/29248/boletin-oficial-02-12-2026",
-    "detalle": "Archivos: Sucesorios 02-12-2026.pdf, Anexo BO 02-12-2026 - AOSC.pdf, Anexo BO 02-12-2026 - Leyes.pdf, Anexo BO 02-12-2026 - Municipalidad de Empedrado.pdf, 02-12-2026 v20.pdf"
-   },
-   {
-    "organismo": "Boletín Oficial 01-12-2026",
-    "link": "https://www.corrientes.gob.ar/29241/boletin-oficial-01-12-2026",
-    "detalle": "Archivos: 01-12-2026.pdf"
-   },
-   {
-    "organismo": "Boletín Oficial 30-11-2026",
-    "link": "https://www.corrientes.gob.ar/29238/boletin-oficial-30-11-2026",
-    "detalle": "Edición publicada"
-   },
-   {
-    "organismo": "Boletín Oficial 27-11-2026",
-    "link": "https://www.corrientes.gob.ar/29230/boletin-oficial-27-11-2026",
-    "detalle": "Edición publicada"
-   },
-   {
-    "organismo": "Boletín Oficial 26-11-2026",
-    "link": "https://www.corrientes.gob.ar/29219/boletin-oficial-26-11-2026",
-    "detalle": "Edición publicada"
-   },
-   {
-    "organismo": "Boletín Oficial 25-11-2026",
-    "link": "https://www.corrientes.gob.ar/29215/boletin-oficial-25-11-2026",
-    "detalle": "Edición publicada"
+    "organismo": "Radio Dos Corrientes",
+    "detalle": "Diego Santilli oficializó cambios tajantes en el Conicet",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNakx6Vml0aXVZSXBpU2dnUmRJWjBTTkxpU2taZmh5ZXU4ejhxVFVhTnZiMlFRQWJPeUlPUFVKMzRWU3F6ZzlvSS1laUp4aGJzM0U4NTF4Yk1nQm96VGtuTHA2VXM4M2p6Q1VUQ2VzX1BhM19MQ05tNnJFOVBRWF9JZExrLWtuUmotOU1kd2dKeGF4NDJ6UVE?oc=5"
    }
   ]
  },
@@ -161,6 +136,12 @@
    "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
+   "titulo": "Rige alerta por tormentas fuertes para Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQakpWT1dEc2dFU3hrSmM1ZV95Uy03MHgzcVV0NDZUcGZkQnFUNGtJS0RsaXlZQ3V1LWMxV2psQXFBUWVGcEdzZ1JTWm5LVEZIQkZremZNY09FNlJld0dYQUNHa0pSbnJfc19hUW9xQ09kRVBmazJTalBVSHItTmduVmV0Mk1UandNZzBhREp5S3RyUV9DdFMySQ?oc=5",
+   "fecha": "Tue, 08 Dec 2026 23:45:46 GMT",
+   "fuente": "República de Corrientes"
+  },
+  {
    "titulo": "Corrientes registró las tasas más bajas del país en homicidios y delitos contra la propiedad",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVhvakhObW40OWM3VnE0bnNJQkdRNEZFOWJZeXdIaWthNU8zWUJmVGVHWU9UUFJUUjlweXhGY3Y2dDJBVFFONTVVX203WHVZcUlpSTRoZURpZjNnbG9FeW1UbThkM3dhTHk1MENYZEdpNHRqWnlEVlR0Z0J2NTZWZjhGWGdjRDFwZDBBYzhfRi1qZXVDd0dpS2cyb2tPSGJudVctRVlRRGtrVXR3QzdOWmVEbXV5cWl6N0k3UG9vQXlnWmFNbm1N?oc=5",
    "fecha": "Tue, 08 Dec 2026 23:35:20 GMT",
@@ -171,12 +152,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUjQ1eHRpUWM4RlYtVUM0MS15RFU2V3Y3Ui05WTRJd0FkbVpIQ3J1V0ZUT0ZYdm5hNnE4cy1VcDNWWjJWMTExOEcwRmVQMXFWdmw2YV9MT2NEaW9wbk5QbWtSOXR4REp2UFc1czJVb3N3eVY1XzJWX0JqZFRaVlJsOXVVOFNNSGItUnpiblM0QzBWTnRYVjdKTDg0M1JsM2g5SVV5X2l1QWdma1p2enVnRjBEZlJwY0ROczFWMC1BeXBacjZqcUpFYTlFM2N3SGFjNFE?oc=5",
    "fecha": "Tue, 08 Dec 2026 13:22:50 GMT",
    "fuente": "Perfil"
-  },
-  {
-   "titulo": "Rige alerta por tormentas fuertes para Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQakpWT1dEc2dFU3hrSmM1ZV95Uy03MHgzcVV0NDZUcGZkQnFUNGtJS0RsaXlZQ3V1LWMxV2psQXFBUWVGcEdzZ1JTWm5LVEZIQkZremZNY09FNlJld0dYQUNHa0pSbnJfc19hUW9xQ09kRVBmazJTalBVSHItTmduVmV0Mk1UandNZzBhREp5S3RyUV9DdFMySQ?oc=5",
-   "fecha": "Tue, 08 Dec 2026 23:45:46 GMT",
-   "fuente": "República de Corrientes"
   },
   {
    "titulo": "Corrientes lidera el ranking de las provincias más seguras del país",
@@ -257,16 +232,16 @@
    "fuente": "Corrientes en el aire"
   },
   {
-   "titulo": "Itatí cumplió 411 años y Valdés anunció obras de infraestructura claves para la localidad",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTmpCdWFpUjZPUFV0MmNlLUNCWGMzQlZwdUI3dlhQM1NKaEZoeHBGeGRMZDVrbDVsYkUwbzZTX2VzNmZhV2V0OHhlREZnMEhySENPdlJDVGl6bDVUQWhYZlhiMVpXT0FYUXNiSkdrREF5My1iM2FVakt6X2ZyMzBDdnNmaWg4UWRIX3lyLW9uYjlyVU5NcVVjZ0wwcl80U1ozS29lNHhNUUUyU3liRzVSeDRQSmdJT0lIUDdWMU84OVdfTXA5aXhRbGxzUnJ2cnNwM01ielRXSTNmd2ZwdlE?oc=5",
-   "fecha": "Tue, 08 Dec 2026 11:07:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
-  },
-  {
    "titulo": "Valdés anunció obras hídricas, renovación de la plaza y mejoras en el acceso a Itatí",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSzgtdFBaLUNwRW1xSWZfWlFDWGdlZ0ZMbGFFeVFrUzVFb1VFZnVtMklucEQwanJqVkFjY0VzU0V6OUJLamVxMm85SzRqMXVpRGxwOUtHeHBmTmxsV3NWRkZ0WFRzTnN4bHh0QlhVUWwwWmdjU1VIcXRWWXNHWGVUUFFRbDNicHo5d0RNbVJVMWctVENmWXNGRU5QdDNqcXlpbkl5cThDbFZ6anktTnVmMTMxaFFlR1VxTnNJ?oc=5",
    "fecha": "Tue, 08 Dec 2026 11:02:25 GMT",
    "fuente": "https://www.noticiero9.com.ar/"
+  },
+  {
+   "titulo": "Valdés anunció una defensa hídrica y nuevas obras de infraestructura para Itatí",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNHByT1lJWnJkZnk0S2QtWnNUamU5WGQxRDBNNTZYX2lxUjY0UjlWQVpvYkhtd1A0SVRTRVprSFpuT0hHTC1IRjB0YWNCaTNlaFBVdi0tSzNVNV9MZ0pQUUdYMWRSNHZLRk9GdjlQYm9UdnFCS0hmaWVuN01JY0pOdUJSRUN1X1hZaEpmSkx4Y29fbC1wOVI2TzdJalg3eF9WRWEwN3hTSl9DQzFqZVVxaEgxRDZSX3Itb2RXNQ?oc=5",
+   "fecha": "Tue, 08 Dec 2026 13:47:39 GMT",
+   "fuente": "Corrientes al Día"
   },
   {
    "titulo": "Juan Pablo Valdés acompañó anunciando obras para Itatí en su aniversario",
@@ -505,9 +480,15 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-08T22:42-03:00",
+ "actualizado": "2026-12-08T23:13-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Agustín Salvia, cuestionado por la manipulación de las cifras de pobreza, fue profesor de la escuela peronista de la CGT",
+    "link": "https://derechadiario.com.ar/politica/agustin-salvia-cuestionado-por-manipulacion-cifras-pobreza-profesor-escuela-peronista-cgt",
+    "fecha": "Wed, 09 Dec 2026 02:04:48 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "Boom turístico en Mar del Plata: un balneario ya vendió el 80% de sus carpas para el verano 2027",
     "link": "https://derechadiario.com.ar/politica/boom-turistico-en-mar-plata-balneario-vendio-80-carpas-verano-2027",
@@ -549,12 +530,6 @@
     "link": "https://derechadiario.com.ar/politica/milei-compartio-convocatoria-fuerzas-cielo-acto-en-banco-central-vemos-en-bcra",
     "fecha": "Tue, 08 Dec 2026 19:39:29 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El mercado cree que Kicillof no llega a las elecciones de 2027 y Massa ganaría la interna peronista",
-    "link": "https://derechadiario.com.ar/politica/mercado-cree-que-kicillof-no-llega-elecciones-2027-massa-ganaria-interna-peronista",
-    "fecha": "Tue, 08 Dec 2026 18:40:45 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -568,26 +543,20 @@
   {
    "titulo": "Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del entretenimiento”, dijo el Presidente",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORnFXZUE3RGFtcE1paTB2WnRSNnR1M3JSWjdfbEZ5eWE1LVhOdWVMbjhOV0YzRC1JZE8tV2N0ZGdoUmM3Wm96aDdRUEJKWE9RM1NDeFNZdGt6ci13TjJoaTZXRm1hOThfNXV3SjRMYV9vN1JnSmo2dmtoY0FpTW9KWTZQTjJGZEs4eUFBcEJTcm1xMzZVbVh5Q0pWalhIX0RKd3gxeFRpTThIa2dTem9MSzNQeG5ZWEszNjVZcXdWSlliYWlJRHRuNVBVNUtQb1N2eW9Z?oc=5",
-   "fecha": "Wed, 09 Dec 2026 01:23:00 GMT",
+   "fecha": "Wed, 09 Dec 2026 02:00:00 GMT",
    "fuente": "La Nación"
   },
   {
-   "titulo": "Tras la polémica que obligó a suspender el acto en la UBA, el guerrillero Santucho será homenajeado en un gremio estatal",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ1NOU09mVDZoWHdMQVlndUZtMV92RFJfbFg5T3U3cm55NVUwc2JZb2YtWFlNS1Vqa2RLa25HckRsMm9tSjhNU1V0RHdwejh6dWp6Ri1HMGs3M01RajdkN3ZKZG5KRnB1S05pU1J1THJqUi1fTnltRTh4RWxfaU5tN25qc1UxbTYyeEN2ZkgwSGNfTERCU2xlYkdKQXFIT3V3eUpBeWlZWXl5amN5SE9BMUFvaGRfc2JrTE8wNkJEMzJKdnJsdG5vejZlVjE?oc=5",
-   "fecha": "Tue, 08 Dec 2026 19:54:25 GMT",
+   "titulo": "Tras la suspensión del evento en la UBA, ATE anunció que realizará otro polémico homenaje al terrorista Mario Santucho",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaDN1THpQRTVnaE1fNDdQdDRxUVFOeENqYkJBSEdOY3JaMzhmejhUT01YSzlYZmoyMGZSWFozTkhyTHJkSGRHVnJCZ1QtdTVtSVVlb25nVkR1NVRSb1NaYmdOUWNRSmhJU25PNEVHZDRUZnVJaWItUmlHcnItaXRrSWN5M3ZPdFBkUmJyeHFfWE84aUJ6RUZ5eW9ncGJwNUdQR2lVZkhJMzdqX01lQTNPWDc5bzdKenBnVFdSdXFzUWIxaFV1V2pzUEVUTF9yQk1ZdXl3akU1bEZiV0ktcUQ4THlJVko4Wkxnb2RPOEVlRmhQSG1H0gGPAkFVX3lxTE9sRE5sczlJU3p4bnBYVW9qYy11NUNCOWRNcm1BM0RzekotLUdqSHRGMnhtX1JjYWtoN1NqOURtSm5uS2hFMHVXdnlrRG9MZk12U1JUMXRwVXQzaVpjRzBYU01VSlVncm5PVElYRmN3d3lPSHI2R0FyY1QwQkdycWtJa0JrckJkWHNlVXJHcF9qV0tJYngtS0ZWRVNfaVNNWHo4MHZEMUdPQ3FVcmw1NWMtaW1RcVBZU002OTIwZXp5Nm43U1NmMTNlbHZsU0VJb0UyLWZVa0ZwaFA4ZXFEbXdVRDdFbWtJbElYdHM3QUc1c0FCQXZkVGd1dlA3ZEtacTBzYTkyRzBieENvRzlsUXc?oc=5",
+   "fecha": "Tue, 08 Dec 2026 18:27:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "Javier Milei volvió a cargar contra Agustín Salvia por el informe de la pobreza: “La UCA debería tomar medidas con este impresentable”",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS0RCTkFUaHN6R2lIWDZ1bzFEOFBiVnFqdFBhVFd6M2JZZGtIaE9iNVhfQm9pZXc1SUJlYlNoSk5mNmIxblVuZk5tb19nY2xJVWFNLUlQQzFpLVhhc0ZSUlAxSHYtWGFzTGRnbWtzMUNLcXBvSXVqVEFGRlIwbzZUc25kTUZqN0FTQ0g5NHBCR3JicXZKVFpUeVE1UTNEamdwMGx4UXJNMEc5SDl6VktKbmxteFYtX01pYlVlbkZydnFObzBxTWxMTy1FZlhZaHZyc0NYaGlXcGozM2RrMGRDbQ?oc=5",
+   "fecha": "Tue, 08 Dec 2026 16:05:03 GMT",
    "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Tras el desplante de Karina Milei, el Presidente invitó a la agrupación militante que responde a Santiago Caputo al acto en el BCRA",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSmN3TTczVlhWTmU1TjBaNGhKYW9Jb2g5VEcxWk1lZEFRRG0xVkNsQ0xSamVsS3dFWmdQYmJUZEJsYXl5X1EzQlg3cmhmZDR3WXVyLXppZzZlT1l5WGxlZXhnQXFPWEhhNWJzOHZaVnZlMFJxUF82dk4tTE1MVmdxWjBaaGdzeGRjZS11UHlNRERLZnkzZ0FtMWhDM0dITnp2WGU2bXA2QTl6ekhCNnZIaGpyTVFHV0gyNHJnbFZDTXREQm1DNnZqSEgtY001MXhuX181UXZpejJkLTJGaFE?oc=5",
-   "fecha": "Tue, 08 Dec 2026 21:49:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Marco Lavagna defendió la medición de pobreza de la UCA",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmJPSm52N1RTbkpMY2JSWmNlcEFUTEZBWTNkMUpmSUpvMjlhT2Vqa3RpR0I0SnVKejJVSGg4OEtBU2RuQVU1MEV3czgtajhVMERIYlVCSXJmSGlLd2Z1YzI4LVVVWHFUSHRLd051MjNZRjhDZW5kazFkM1R5dXJsTW53RE5rSHBoUFpZSXBWbjZnSEVFYzBNa1ptaw?oc=5",
-   "fecha": "Tue, 08 Dec 2026 16:03:50 GMT",
-   "fuente": "Página|12"
   },
   {
    "titulo": "El Gobierno vuelve a cruzar a Lula y acusa a Brasil de tener una “doble vara” en el Mercosur",
@@ -597,15 +566,21 @@
   },
   {
    "titulo": "Alertas naranja y amarilla en 19 provincias para este miércoles: que sucederá en Entre Ríos",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWFVeHh4RzJSTlpoM1lUNl9TWllsY0MyY3RlbG9wRFJodDlqdmpZTThfUDhpazRHNG9EcXBrbmlWQTF4Z3Q0elEzSXkyTHpraENOQXNpMWN0VWJUdXVTVXRNZjhWYzFYYlVIZHJTWkxKNU1TSkdEVWd6c3ZJTjdSSEhGdEFZQ0pSNWZ0NXJOcUljREpKczBwQmxHSTdxUWVLZkJnNFh4ZjQwNnIyRkRYQkh2TTI1NGxPMS03RkZPS0tESUFT?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWFVeHh4RzJSTlpoM1lUNl9TWllsY0MyY3RlbG9wRFJodDlqdmpZTThfUDhpazRHNG9EcXBrbmlWQTF4Z3Q0elEzSXkyTHpraENOQXNpMWN0VWJUdXVTVXRNZjhWYzFYYlVIZHJTWkxKNU1TSkdEVWd6c3ZJTjdSSEhGdEFZQ0pSNWZ0NXJOcUljREpKczBwQmxHSTdxUWVLZkJnNFh4ZjQwNnIyRkRYQkh2TTI1NGxPMS03RkZPS0tESUFT0gG-AUFVX3lxTE9mVzZTVzkxalQ2MUFsUEt5OHJaVm9WT1ZFQjZOYnpXUXhQX0ZNUGFPUC1DdjFZS3lpQWVZWGo5S3R3U2JtLVdBVDV3dUpjcHdjTGM0ajgtVktNVG1YYVZiMjhEQW5sUlZsSTBhSTRaQzhranMzd25xX3gyVXZxSF9HdFlFSWx3VnlqdUpuS3BKX2tXN0dwWm9EYWFuVGJfbFRXUExZWFRBc0JaT0F2ZUxhUFpYakZQTWhoeXJuZmc?oc=5",
    "fecha": "Tue, 08 Dec 2026 22:07:51 GMT",
    "fuente": "Elonce.com"
   },
   {
-   "titulo": "Encontraron el cuerpo sin vida de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcFhtVjEzbzI1bWtrbzNBWGdKaF91SjZVWmJyZFdaSW1TeE9PUV9xRHE1dmMtdXNMSlhobnA5Um9KcndCc0ZLRWZHdjhzQVdjUktDY0RUYjg3ektvM1R0dTRGY1NwcGNyNGNpX1N2Tkx1U3g4aHpKM2tiVzJJdm5iT3BJSTVFbS0wc1VFLXNjMkVhQXc5cTczakV0QklPb0trTy1wT1pRQWZLQ2lLTHAxSTZ4SzlwNzh6UmdZRTJLUmtpNGI5WWlxdVUyT240XzVpRlHSAewBQVVfeXFMTUkxUEZSUUtyWkdFcXdkbTdoaWNQUmtKYWc4OHhxQ3Z2UE15Zk4tRnVqRy1hZDI5Y00tbEthT3FsUHBaczQ3ZjNqYW5WRWNpU0dqM0U3OVZBaVVodGNEQkVFX08zQ2d1QnhzWHZhUW5TQ3BIQ0I2cGJ3ZF90NGQ0WGFsVWx0WlZiNTdBSVo5ZlJKRmxlREhTc01Eakdkbi1ncjByYURWd1oxb2duRTljY2Nvc1ExN3R4a0t2S0duNFpCT3VsMHhGYzY3dnhZV2tzNVNVQ05NMXVTelZvNVpBcE1sUXdBN0xtWEh6S2c?oc=5",
-   "fecha": "Tue, 08 Dec 2026 18:33:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Tras el desplante de Karina Milei, el Presidente invitó a la agrupación militante que responde a Santiago Caputo al acto en el BCRA",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSmN3TTczVlhWTmU1TjBaNGhKYW9Jb2g5VEcxWk1lZEFRRG0xVkNsQ0xSamVsS3dFWmdQYmJUZEJsYXl5X1EzQlg3cmhmZDR3WXVyLXppZzZlT1l5WGxlZXhnQXFPWEhhNWJzOHZaVnZlMFJxUF82dk4tTE1MVmdxWjBaaGdzeGRjZS11UHlNRERLZnkzZ0FtMWhDM0dITnp2WGU2bXA2QTl6ekhCNnZIaGpyTVFHV0gyNHJnbFZDTXREQm1DNnZqSEgtY001MXhuX181UXZpejJkLTJGaFE?oc=5",
+   "fecha": "Tue, 08 Dec 2026 21:49:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Encontraron el cuerpo de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXdXRS1zdnA5UXQ3SU1qY1JfYm5QeWhJVW5abjRPMEszelpnNXVkN0RfYjhHUVRWTTRJVVN5Vmh1UnB2Ym5XQ3ctemRnZHR6S2xCR1RmRW1Fa0J3d0NCenpONjlITU5rOU9CaEdYMHpWWWJwUTQwV2xFb2IzZFh1SFpnUTd1NjZ2Z1BfNU01eElOQ3A3NTRBYXdCc2Q3b2k1OE05RzJuS1ZDTko0Tm5KRkw5enRCZl9BT1RnRzBJM29GdUlpQk1MVg?oc=5",
+   "fecha": "Tue, 08 Dec 2026 18:57:15 GMT",
+   "fuente": "Diario Río Negro"
   },
   {
    "titulo": "Alerta entre los gobernadores por un cambio en el Presupuesto que pasó inadvertido en Diputados",
@@ -620,16 +595,16 @@
    "fuente": "Cadena 3 Argentina"
   },
   {
-   "titulo": "Motín en un instituto de menores de Lomas de Zamora: hay dos detenidos",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUxxTldORFR5aHdSaloyMlJocGM3aWdHdzNyVlBFNDg5cWxkcjZ1NFVsb3YzZlhOaXowTE9HdHk5bE9jZGdhS3BYZk8yTTg2NlNwM0FjQVNYRF9HSXVwY29RTjQxZjRETUJ2SURYRXhhOVZMUE56YzNxUDZoRVE2cEQtT3lVaUdTOURNbV84MVdYa0NoeUdGd0F3QjVEWThYanB4emRYU2ZrX0x5UDZlY196R0tqbncyRTJUdg?oc=5",
-   "fecha": "Wed, 09 Dec 2026 01:06:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
    "titulo": "Milei adelanta la campaña electoral y desembarca en la provincia de Buenos Aires",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkJaMk1mWGcwMjVoSjd0eURmTC1EYnZjRXIzZWU1N2RHN1lKd21LNWc3cjdwRGZyN0RfUzdLRE5pbWZXY242TGp5OHJUWU51R2tybUhBZ1BKSDRFWGxvSkpJU3FUaDJsSE9EMG13VHZTdjJPWE03WlpkS1llSkNYUWFzNTFRaVJEVjVMMC1oN2swOHhHVVFjRkdXamZVemw3M2NySTBBM3E4c29WVFZCVTNUOUJxdjBFbUVJMA?oc=5",
    "fecha": "Mon, 07 Dec 2026 22:01:00 GMT",
    "fuente": "Página|12"
+  },
+  {
+   "titulo": "Así comenzó el motín en el Juzgado de Menores de Lomas de Zamora: los videos que compartieron los detenidos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2hmV1NoSWZkWmphemQxQU9Maml1bWFtVGo3WDY4Yi13Rnkzb1VVdDJDNTVHcjhMTVVaX1plbWpSUXRnREItSHB3Vl93ODlVRUl2N2xUdUc5WEdDWEhxWnBTUmNPWEV1YWlzZWhQMzM4QTZfR0JuVm9YSjl1M3J3R2tWOEtreGp5ZnVNTlVPZklRX3BkQlZLaXRzZWJXZXZ1NXRwZUxVRld2SWlUcDdWMk5DbkM2b05uNEhlMjI4cGFEZ9IBxwFBVV95cUxPMVk3OURLTFNVSjl3QVFfWGJpMzJOdk03VGNaQ3N0bThTRnV4ZXR1UWE5aE9qSzJSVGRtbTQ2cWk2TTFPOTZ4dlYzVEQzRXVHUlI2Y3Y4YXotbVBMVFdnamhuMDI3aU5acVhWM0FmYTdvcmJ4Y0hCWTJIUVJ0MzB1Y0pwajdpU2Ixc25LZktwN2o2Zzc3aEJBZDltQkZ4c09vSTdNLTczWTBySThNNjdjNl9aak4wVnQ0a3RqZW5UdWlIYk5aY213?oc=5",
+   "fecha": "Tue, 08 Dec 2026 22:05:10 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "Peregrinación a Güer Aike: el pronóstico cambió, máxima y mínima temperatura y qué sucederá con la lluvia",
