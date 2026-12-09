@@ -232,7 +232,7 @@ def hcd_ordenes():
         if not bloque:
             return
         txt = re.sub(r"\s+", " ", " ".join(bloque)).replace("\u200b", "").strip()
-        m = re.match(r"([a-z]\.\d+)\.?\s*(.*)", txt)
+        m = re.match(r"((?:[a-z]\.)?\d+)\.?\s*(.*)", txt)
         if not m:
             return
         cuerpo = m.group(2)
@@ -251,9 +251,30 @@ def hcd_ordenes():
                         "leconte": "Leconte" in txt})
         bloque.clear()
 
+    # Las ordinarias numeran "a.01." bajo "a) SECCIÓN:"; las extraordinarias, "01."
+    # bajo títulos en mayúsculas ("PREFERENCIA - LEYES", "PODER EJECUTIVO:").
+    plano = not re.search(r"^\s*[a-z]\.\d+\.", t.replace("\u200b", ""), re.M)
     for linea in t.splitlines():
         l = linea.strip().replace("\u200b", "")
         if not l or re.fullmatch(r"\d+", l):
+            continue
+        if re.match(r"^(Esc\.|Dra?\.|Lic\.|C\.P\.)\s|^Pro?secretari|^Secretari[oa]\b", l):
+            cerrar()
+            continue
+        if plano:
+            if re.match(r"^\d{1,2}\.\s*\S", l):
+                cerrar()
+                bloque.append(l)
+                continue
+            letras = re.sub(r"[^A-Za-zÁÉÍÓÚÑáéíóúñ]", "", l)
+            if letras and letras.isupper():
+                cerrar()
+                if "REUNI" in l or l.startswith("ORDEN DE"):
+                    continue
+                seccion = l.rstrip(":").strip().capitalize()
+                continue
+            if bloque:
+                bloque.append(l)
             continue
         ms = re.match(r"^([a-z])\)\s+(.+?):?$", l)
         if ms and ms.group(2).isupper():
@@ -269,7 +290,7 @@ def hcd_ordenes():
                 continue
             bloque.append(l)
     cerrar()
-    m = re.search(r"(\d+ª\s+SESI[ÓO]N\s+\w+).*?\n\s*(\d{1,2} de \w+ de \d{4}[^\n]*)", t, re.S)
+    m = re.search(r"(\d+ª\s+SESI[ÓO]N\s+\w+).*?\n\s*(\d{1,2}º? de \w+ de \d{4}[^\n]*)", t, re.S)
     titulo = (m.group(1).title() + " del " + m.group(2).strip()) if m else rotulo.strip()
     s2 = texto(HCD + "/sesiones/informe-del-orden-del-dia/")
     inf = re.findall(r"href='([^']+\.pdf)'[^>]*class='item-lista'\s*>([^<]+)", s2)
