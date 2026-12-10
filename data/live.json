@@ -488,11 +488,19 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-10T09:04-03:00",
+ "actualizado": "2026-12-10T09:31-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "El campo argentino sigue traccionando y reactivan un gigante aceitero en Rosario tras invertir USD 100 millones",
+    "link": "https://derechadiario.com.ar/economia/campo-argentino-sigue-traccionando-reactivan-gigante-aceitero-en-rosario-tras-invertir-usd-100-millones",
+    "fecha": "Thu, 10 Dec 2026 12:15:46 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "El Gobierno de Milei buscará avanzar con la suspensión de las PASO y la Ley Malvinas el próximo miércoles",
     "link": "https://derechadiario.com.ar/politica/gobierno-milei-buscara-avanzar-suspension-paso-ley-malvinas-proximo-miercoles",
@@ -533,12 +541,6 @@
     "titulo": "Javier Milei EN VIVO: el presidente encabezó el acto por la reforma de la Carta Orgánica del Banco Central",
     "link": "https://derechadiario.com.ar/politica/javier-milei-en-vivo-presidente-encabeza-acto-por-reforma-carta-organica-banco-central",
     "fecha": "Wed, 09 Dec 2026 21:05:34 GMT",
-    "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "Los militantes de Las Fuerzas del Cielo se acercaron a la Casa Rosada y Milei los saludó antes del acto en el BCRA",
-    "link": "https://derechadiario.com.ar/politica/presidente-javier-milei-saludo-militantes-fuerzas-cielo-antes-acto-en-bcra",
-    "fecha": "Wed, 09 Dec 2026 20:58:26 GMT",
     "fuente": "La Derecha Diario"
    }
   ]
