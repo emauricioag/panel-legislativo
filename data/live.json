@@ -12,18 +12,18 @@
   },
   {
    "casa": "Bolsa",
-   "compra": 1658.7,
-   "venta": 1658.7
+   "compra": 1657.3,
+   "venta": 1660.3
   },
   {
    "casa": "Contado con liquidación",
-   "compra": 1755.4,
-   "venta": 1755.4
+   "compra": 1756,
+   "venta": 1756.4
   },
   {
    "casa": "Mayorista",
-   "compra": 1619,
-   "venta": 1628
+   "compra": 1621,
+   "venta": 1630
   }
  ],
  "riesgo_pais": {
@@ -531,9 +531,12 @@
   }
  },
  "errores": {
+  "bo_corrientes": "sin ediciones en la página",
+  "noticias": "HTTP Error 503: Service Unavailable",
+  "nacionales": "HTTP Error 503: Service Unavailable",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-11T11:49-03:00",
+ "actualizado": "2026-12-11T12:16-03:00",
  "medios": {
   "derecha_diario": [
    {
