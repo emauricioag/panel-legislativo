@@ -27,8 +27,8 @@
   }
  ],
  "riesgo_pais": {
-  "valor": 911,
-  "fecha": "2026-12-09"
+  "valor": 923,
+  "fecha": "2026-12-10"
  },
  "bo_corrientes": {
   "modo": "noticias",
@@ -183,16 +183,22 @@
  ],
  "noticias": [
   {
+   "titulo": "Récord de lluvias en Corrientes: una localidad registró el mayor acumulado de la Argentina",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbFhjMXpOREN6WW9walA1RW9kUjNpZFozaGVwOFlXY2dQdDNxOWFuSTJkLWNkTkFuSHF0QjRac1FNZzVqakx6UW51YnpFeVRiRFZEZ1l2eGd5cy02X2hmYlFKSGNYdUFudGFqN3QyYmg4QmlhQTlwMzVCSnU2T3Y2RFVNd1JCc2lMVS1OazdOLXQyRjZjU3JmOGZJdXJpajZ1cjVRb3BLekxhaXVNR25WRGUwby1MQ3dOVW5YVmZhUXA?oc=5",
+   "fecha": "Thu, 10 Dec 2026 22:58:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
+  },
+  {
    "titulo": "La gente puede esperar: Una ONG logró en Corrientes posponer la audiencia ambiental de una planta de pasta celulósica que promete generar más de 10.000 empleos",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVhMb3hlczBmWUQ3MXY1MjNvdUVjOFBRMTlsaU96NjZ1YmxJSWRlWV92WHN4bzlrZVlETU1BQkIzMEhHX1F2VTB6RWdzMURRNHhEZklKVjg5WnNaLUQ0dVU2S2otUlJFTUNKVUc4a1J5eGJNX1RRSVhlbnVnSVVXZkJMTVA3S2s4ZDhOQnNJYm9EVjNlMlpQSjNyQmNVVnZoWUpwbjBhQ1dEX2ZyN0Z5SjVTbGp3RjdXSGpQNUpHd2tMem5rUklSOVQ4LVhmRndVLWFEbE5JQzRSUTlQYXVXaHBNOC1hOU90eWFBV2JpUEZyQ01DQW41c2JaWlYzM2pDMWJacmNtTjhGbUlHellFbjhHdw?oc=5",
    "fecha": "Fri, 11 Dec 2026 04:17:05 GMT",
    "fuente": "Bichos de Campo"
   },
   {
-   "titulo": "Récord de lluvias en Corrientes: una localidad registró el mayor acumulado de la Argentina",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbFhjMXpOREN6WW9walA1RW9kUjNpZFozaGVwOFlXY2dQdDNxOWFuSTJkLWNkTkFuSHF0QjRac1FNZzVqakx6UW51YnpFeVRiRFZEZ1l2eGd5cy02X2hmYlFKSGNYdUFudGFqN3QyYmg4QmlhQTlwMzVCSnU2T3Y2RFVNd1JCc2lMVS1OazdOLXQyRjZjU3JmOGZJdXJpajZ1cjVRb3BLekxhaXVNR25WRGUwby1MQ3dOVW5YVmZhUXA?oc=5",
-   "fecha": "Thu, 10 Dec 2026 22:58:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
+   "titulo": "En once meses, el Registro de la Propiedad Inmueble inscribió más de 6.120 compraventas en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEJ2eHRhdG1WX1lYeXpPSy1NYjNBYkh2bmt5M0FlVzhPcVVlVFdMNDVFMlZVbjVlVjRvTlZ6LTJvNnRxSHdBYW1kV3FlXzU3STg3WGxDaG9fMWVSa0c3TTc0U3M2RkQxcTZsQVlUaWZON2lwY25UZEdxMy0wdTJYZ3FaZFlrYWVSXzBCLXZEYnZaWmFad0N1cGltTU1mQ3hHaXJLYTFWS0xqdjBYR2tTUHAwdUJBM2xvTXhVSnEyMkdMTzdhcURUTmpRdDJRSkE?oc=5",
+   "fecha": "Fri, 11 Dec 2026 11:50:54 GMT",
+   "fuente": "Radio Dos Corrientes"
   },
   {
    "titulo": "Es Ley el Régimen Integral de atributos Ambientales y Mercados Ambientales de la Provincia",
@@ -211,6 +217,12 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdDR6RV82UGotTld1d3AwVGVPNGhfOUwyTE1MYlRNQXYyYUltQTNBLTgtZjJCWEFGY3FBNlh2LVh0cS1fMHpvTTFmcEMweHFrbEZ6T0FITmFoS0p6Yk1fNzMzb0o5d2l3Mng3NXdGaHZ2UlZlX0otNC1mWWh2V1NxZXFnVzZwZEVpY1hoSE9LTzgyWmtidk1udjhLWHY1M1JzWVhWV1lYVml0bkpONXdBSVdsY21RRElMQ05fMFNBWHlnQmdLWmlqMg?oc=5",
    "fecha": "Fri, 11 Dec 2026 11:00:00 GMT",
    "fuente": "La Política Ambiental"
+  },
+  {
+   "titulo": "Se renovó el alerta por tormentas para Capital y varias localidades",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVY0emJxcFQ4Ri1XUmhmbXJJMEctN2RNUHVoSDJnRFdMWG9PNUV4d3o2UFNhTzc2X2NUS2JqWkJKSXVnQmZ5T1cxV0g5N0UxbWlOWHYzSFVpRGxSR0E3VjhrYy1RTWhmZTRCQ2pvWENrZGhKV01aX3pwY2RmdnFkbU96VmlXRGcwazdhOTFaZjhTcjZCTWdBNU9vTG43aHEzYlJha0std1gzR1BCNFplN250RmxoTlN3cGZyay1HN1JldlZP0gHEAUFVX3lxTE9VVjR6YnFwVDhGLVdSaGZtckkwRy03ZE1QdWhIMmdEV0xYb081RXh3ejZQU2FPNzZfY1RLYmpaQkpJdWdCZnlPVzFXSDk3RTFtaU5YdjNIVWlEbFJHQTdWOGtjLVFNaGZlNEJDam9YQ2tkaEpXTVpfenBjZGZ2cWRtT3pWaVdEZzBrN2E5MVpmOFNyNkJNZ0E1T29MbjdocTNiUmFrSy13WDNHUEI0WmU3bnRGbGhOU3dwZnJrLUc3UmV2Vk8?oc=5",
+   "fecha": "Fri, 11 Dec 2026 09:56:20 GMT",
+   "fuente": "Radio Sudamericana"
   },
   {
    "titulo": "Los giros automáticos a Corrientes cayeron un 4% real en noviembre",
@@ -243,34 +255,22 @@
    "fuente": "www.actualidadparana.com.ar"
   },
   {
-   "titulo": "Las transferencias automáticas de Nación a Corrientes registraron una caída del 4%",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnpqWG5WR0dhSER1ZHhFbjh3TFFiYXZUSTBqd21yZHBEa3p2LUp1NkRYUXpfNS1CNWZuYVZpaS15Uy1KM28wMHpxWnViV290N29OakhOV3pKZTlqY19haEFTYlNNcVRoT3QwcklUdkVISDB5SUVuZVpMUkMwcTZXWlhmdnFGa3ZVUkkwX2VORDZralNCMHBBOTJDNy1teS1qNEw4VGltRGJaaDNzbGhWSU9DYTNITUk?oc=5",
-   "fecha": "Thu, 10 Dec 2026 21:59:00 GMT",
-   "fuente": "Radio Dos Corrientes"
-  },
-  {
    "titulo": "Presupuesto nacional 2027: las obras que Corrientes tiene que seguir",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkZqV3RsUFlSVWRuV2ZNSTZZckZ6aXFkb29HQmhtcHJCdWJFR0hqeVo5OHgzZUJMVnZBVmVweHdXQ1BsR0UzelM0QXlHX0JpRWd6dms5ZGxrYllYeXBESHVKRU5ZWjNVYll3MXBRMFdlTWxyX1Rjdl9SbmFfV2xjZmlvRTFXOU5oQ1BlTnZtT0J2MWNBVlJrVm9VZl9BT3M1c1VkWXRXcFZUeVdLcEMyb3ZWS2g0NDBaNXlaeW9rcDN4UQ?oc=5",
    "fecha": "Fri, 11 Dec 2026 00:31:18 GMT",
    "fuente": "Identidad Correntina"
   },
   {
-   "titulo": "Alerta por tormentas en Corrientes: ¿A qué localidades afectará?",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOODhiUXc4SWtwMTRiNmE2a2NzdmJCZGp2ZkIwbWsyM0ZUcGN1M3dpMlJtY3BoTEwtS3lNTzg5NWRNdTJmSjRQNFlNdnM2SkZ0VURqUEdjbjh0alNEYlpFSDREYVA1UjJLdWpyVzFaLXZ0VEttR1hMVnZEaV9XUjg1QlRFLTN0d1VDWUFtelRZTGM1QjI0Ykh5aUdoNF8zZXEzUzZSVFkzbmZXRUZ4YWJ3eVh2djFxb25jSTFPN0VXd9IBvwFBVV95cUxOODhiUXc4SWtwMTRiNmE2a2NzdmJCZGp2ZkIwbWsyM0ZUcGN1M3dpMlJtY3BoTEwtS3lNTzg5NWRNdTJmSjRQNFlNdnM2SkZ0VURqUEdjbjh0alNEYlpFSDREYVA1UjJLdWpyVzFaLXZ0VEttR1hMVnZEaV9XUjg1QlRFLTN0d1VDWUFtelRZTGM1QjI0Ykh5aUdoNF8zZXEzUzZSVFkzbmZXRUZ4YWJ3eVh2djFxb25jSTFPN0VXdw?oc=5",
-   "fecha": "Thu, 10 Dec 2026 22:17:22 GMT",
-   "fuente": "Radio Sudamericana"
-  },
-  {
-   "titulo": "Clima en Corrientes hoy viernes 11 de diciembre: lluvia ligera y cielo cubierto",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeHBzRGNlQmpRQlZ0akllTkJjdEpvYVcxUmdfbExvUzdHT29OQWFtOTEtSjRLOVJYLWc5NWpkaUY4c2NSUGNLSHZpb2JnRlVJQXJCZmkxMDRQOTd1QXJya0JENVVMVng0emdpbGdzQXFGeVRERGVjcnpKYmNRU1RxTThfN3o1aDdZblMyRUhVTkN5YkNlcEVRZ1d5VmlhNjJQbGl1bFhQYm5EaDJ5UUF3VDBQMTQ2Z0o1RktUc0U5a9IB0wFBVV95cUxNMTB5YWx2QmJfNXc3cU1HTVFVZjFJN184NnpSbUdsd0V4OXUxakVpZVNUc2FrU0lGSmY3ODQwZ3FYTGsxbWg4MWtWLS1TT3MtWTQwWFBqMFhmSUpjcUZORXZTVXF3T1V3OW5DMHg1b19nRDRnNlpQT0cyQXJQUGtNS1Q3VHNSdjBrNHY3TmNTalFpc2ZIdGZJbHBReDhPdkd5eXN6ZTFsSURDeS0xblRTckZMaEZOcFdnQko5NTY2SjM5XzREd2JMTFFvSFBBSGVjYTB3?oc=5",
-   "fecha": "Fri, 11 Dec 2026 09:03:01 GMT",
-   "fuente": "TN"
-  },
-  {
    "titulo": "El Senado de Corrientes aprobó el pliego de Horacio Ortega para integrar el Superior Tribunal de Justicia desde 2027",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcGRaSzBpZnJWc2tKX2VuSDB0TDQ0b1VnZ3RleDE5OFlWVzBfeHdVVEd3VmdENy0weXdGdng2WElNOElSU3lXZ29KQXBJbVd3MXJIb2VkeTg2dnNwNl9ENWpqaTIxUHBkZm52cGltT1hMai1BZEs2ajExNTdzejZfbkFISXUyYlFHZERyZC1DdGptOUkxcl9IdjhHWmloWWxlSGdOQnBYWi0zemNXQllGUUVkM293LVV0X3dTdGlJcVg3Ym9DMmYyOERvQlZkeTN1V1JueFE4VDdiVnNEWnFwZk1mMlBBbTZFN2RsQ3dSTjhBV3E2S2RZOGVONHRHbGhETldXME93?oc=5",
    "fecha": "Thu, 10 Dec 2026 21:55:00 GMT",
    "fuente": "El Litoral | Novedades de Corrientes"
+  },
+  {
+   "titulo": "Las transferencias automáticas de Nación a Corrientes registraron una caída del 4%",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnpqWG5WR0dhSER1ZHhFbjh3TFFiYXZUSTBqd21yZHBEa3p2LUp1NkRYUXpfNS1CNWZuYVZpaS15Uy1KM28wMHpxWnViV290N29OakhOV3pKZTlqY19haEFTYlNNcVRoT3QwcklUdkVISDB5SUVuZVpMUkMwcTZXWlhmdnFGa3ZVUkkwX2VORDZralNCMHBBOTJDNy1teS1qNEw4VGltRGJaaDNzbGhWSU9DYTNITUk?oc=5",
+   "fecha": "Thu, 10 Dec 2026 21:59:00 GMT",
+   "fuente": "Radio Dos Corrientes"
   },
   {
    "titulo": "Polémica por ARPULP en Corrientes: Valdés defendió el proyecto y Rewilding pidió frenar la audiencia",
@@ -531,9 +531,11 @@
   }
  },
  "errores": {
+  "bo_corrientes": "sin ediciones en la página",
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-11T08:45-03:00",
+ "actualizado": "2026-12-11T09:11-03:00",
  "medios": {
   "derecha_diario": [
    {
