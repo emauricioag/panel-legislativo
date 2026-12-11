@@ -34,11 +34,6 @@
   "modo": "noticias",
   "items": [
    {
-    "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno oficializó la prórroga por 20 años de la licencia de Metrogas para distribuir gas natural",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZW1FendFZzdmcDRHeWo1TndIYXJHMDVTV0xnckFvQnozZTRLS0QyRWI0QWZiSi1jM2h3RjRGd3BDU0tfcEU3bm5sQTRFVXhoR0toRVdJMF9FT2VQNGxUN25Ld09OTFJPaXRMbURNVWZyQ29ISnM2ZDNVZHhSVDBjRlZlUktENFhILUNvUU1iSnM0Z3JOQV96Um4tVjQ0RmxSSXQ2YUNZZExreUQtaVFDUUdqQjltTU9Ba21QQncydXh0azBaNVNQV0pjVkJTRVBQZFUwNUdyVmFrRnZLVEdEcg?oc=5"
-   },
-   {
     "organismo": "República de Corrientes",
     "detalle": "Pruebas Aprender: por orden de la Corte, el Gobierno autorizó la publicación de los resultados de cada escuela",
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM2VxOUJmQzhZUHpaSnQ1Y1NkX20tWngyazhpbjBua3ZwWC1yZF9NMHQ3ejFEVTFLVnl1U2I1azJjSkJyaE5CUXJoR1g1SE5RODc1N3NtNEluRWJxVE9FVVhJeEFqajdyR3JHNDdXeDlzdXREVGVxUkstUHROTWpmQ2lEbnRWcEZQeUVzWV9iZ0d4ZzN0U29TRHhfVUlfWXZoOGRTWVZuUGUwa1RrM0JoaWQ2S1RpSGx5UEVacUNjb0x1MDVDZXNMekRvbkxjMThHYVVvaHhET2dvNkVfdHpZQ2Q2VHBQc1E?oc=5"
@@ -47,6 +42,11 @@
     "organismo": "Corrientes Hoy",
     "detalle": "Milei habilitó por decreto la publicación de los resultados de las pruebas Aprender escuela por escuela",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWc0LTBmeGsyYmpVV2lDTlJxZzdqc28yQ2tHbFRPSkp6NFpZN3cyWFd2YlJxME9yNGF6WTVORURwUE0ySjdSV0tmc1BtV2ZVeXBuVXNkUXNWb3RsZnBibF9Jc0V1Z1VKVlZZMkpRVHJFSzlha0J6ejhHZzdHaUhGa1c0NTB2aDE4UlI3ck1JOGZpNU5qbU84emM1SzlFc21PUmRxOHlVVmlMbXY2dlgyLTl1cTFpS2YzTFFvMjlJbW4zWWpBWkJBbU8zS19rQjBzeV91d1ZjUWptQ0ctaloxWXp3?oc=5"
+   },
+   {
+    "organismo": "Corrientes Hoy",
+    "detalle": "El Gobierno oficializó la prórroga por 20 años de la licencia de Metrogas para distribuir gas natural",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZW1FendFZzdmcDRHeWo1TndIYXJHMDVTV0xnckFvQnozZTRLS0QyRWI0QWZiSi1jM2h3RjRGd3BDU0tfcEU3bm5sQTRFVXhoR0toRVdJMF9FT2VQNGxUN25Ld09OTFJPaXRMbURNVWZyQ29ISnM2ZDNVZHhSVDBjRlZlUktENFhILUNvUU1iSnM0Z3JOQV96Um4tVjQ0RmxSSXQ2YUNZZExreUQtaVFDUUdqQjltTU9Ba21QQncydXh0azBaNVNQV0pjVkJTRVBQZFUwNUdyVmFrRnZLVEdEcg?oc=5"
    },
    {
     "organismo": "Corrientes Hoy",
@@ -195,22 +195,16 @@
    "fuente": "Corrientes Hoy"
   },
   {
-   "titulo": "El RENATRE realizó jornadas de capacitación sobre el sector forestal en Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTi1FQnZodzFCZXQ0cUFjMjY5SDlnWEQzd2tWY0dyTDNxZXdQNVRVZHVVV05lTnNoS3FwMXVuYTJqcXVOYVJpUlkxaVp6SUJWNlQzcUNJUGpYNEdIOHcwS3kxb0VkY2h1RW10MktPckQ0ZGpDT0xmZUkxSHctYTFlUUMtU21haDBRWS1vZzJmeTgyMlZOTWlHV1hES3RJRkxndDUyNGdvb25YNURuUUxn?oc=5",
-   "fecha": "Fri, 11 Dec 2026 15:12:57 GMT",
-   "fuente": "Registro Nacional de Trabajadores Rurales y Empleadores (RENATRE)"
+   "titulo": "El 40% del PBI provincial: en Corrientes, el campo y la agroindustria generan casi US$2400 millones y demandan más de 77.000 puestos de trabajo",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYWRaQ0d3eWZWWTdFd0NmS0xMbXd6akFwSWthRXdxYXMtbzQxSEZ4VDJDUGQtU3E4VXZOU0RTT0VtaHZZdFdTT2JkREw2OF8ycXEzUDhHdnpUYTdkb0kyR1E0U0diZTEwcmdTNzVDWm4wTGZndGF6eXhHS0phc0lJLUlGaVlpZnpmc3JDd1RYcnBVNTFDYmFpbDZyc2oyYVhIUEdNeWxheU14RGxOT2k4Qm0zQ01vNDAxcVJOSjlaSzJvVTlzZGRyTmVvQUZpbVkzb04zclpNaDM2OFRBUEgwWWY4SjctS05m?oc=5",
+   "fecha": "Fri, 11 Dec 2026 14:58:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "El Gobierno provincial y el Banco de Corrientes lanzan las promociones de fin de año con descuentos de hasta el 50% y cuotas sin interés",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcndKRElDV0hRQVZrYTF4eVV4bUpnemcxdjRKYTRVVm01NzFzTlNrTE1xWjZydUsyTkRLeHdQUWFkN3B4S0t0Q2ZVSFg0dXpqVWlpNEN5eElCTmczRW1FQ2tqalMwOFVXTlFYNjVmdVBGcXFoTEdoVnBMVHdPakdfZmd2VUJnY3hKcE5DZ2FpQmhtTEQyZmJxT2RWUGRxeDZuZzZpTDJPdUtKd3dRVWp3MXh3ODRjcTFqZ2dYNXRrZUhCVlRXZ3Z3SExBM0JZUzFnUGVvY3JYT0wyWU5sYkxnRHpHWWhhTWFNX0hURXBfakhwYUtNX1ZVQVhCMjYxZlhpVEdWQVdYalVuSFhQVF9UdF9RX25qTkJEeEdPSg?oc=5",
    "fecha": "Fri, 11 Dec 2026 19:37:00 GMT",
    "fuente": "El Litoral | Novedades de Corrientes"
-  },
-  {
-   "titulo": "El 40% del PBI provincial: en Corrientes, el campo y la agroindustria generan casi US$2400 millones y demandan más de 77.000 puestos de trabajo",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYWRaQ0d3eWZWWTdFd0NmS0xMbXd6akFwSWthRXdxYXMtbzQxSEZ4VDJDUGQtU3E4VXZOU0RTT0VtaHZZdFdTT2JkREw2OF8ycXEzUDhHdnpUYTdkb0kyR1E0U0diZTEwcmdTNzVDWm4wTGZndGF6eXhHS0phc0lJLUlGaVlpZnpmc3JDd1RYcnBVNTFDYmFpbDZyc2oyYVhIUEdNeWxheU14RGxOT2k4Qm0zQ01vNDAxcVJOSjlaSzJvVTlzZGRyTmVvQUZpbVkzb04zclpNaDM2OFRBUEgwWWY4SjctS05m?oc=5",
-   "fecha": "Fri, 11 Dec 2026 14:58:00 GMT",
-   "fuente": "La Nación"
   },
   {
    "titulo": "CORRIENTES: Aplicaron En La Provincia Una Millonaria Multa Por Un Transporte Irregular De Hacienda",
@@ -245,7 +239,7 @@
   {
    "titulo": "Una noche mágica: más de mil personas vivieron la Gala de Fin de Año de Pisa-Pizuela junto a Topa",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdk5MQzZlSUlINVBQazE3OFA4NEtUTDNUc0RRcTRPQ1lqeW5jOXU4aUhTU0MwSDRpVzIzazhncGUyblJCZjBBV1ZFRW1tU2J3SVJadUQ0YVBfUjJVSHI5RURRRF80el9RUXVUdnpOelc2RklURGNuX1JLTnFGTnBYSjN4cDlGaUhuYzRUTklZc1B1YXBfdGotQWpEcHZJbGw1WnprUGFFcGxreHhOenZiZW9MZk5pLVR2YVBIcXd6SmJRRGg0MEwtekhsUHYyZEg4d1lwS29n?oc=5",
-   "fecha": "Fri, 11 Dec 2026 16:30:32 GMT",
+   "fecha": "Fri, 11 Dec 2026 16:38:21 GMT",
    "fuente": "La Red Corrientes"
   },
   {
@@ -267,6 +261,12 @@
    "fuente": "República de Corrientes"
   },
   {
+   "titulo": "Corrientes participa de encuentros nacionales e internacionales para impulsar el turismo",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMkFmR3ZhUHlaYk5Pa3cybGJMcmdEdlUyZ3BRMG4xcFRlQ3JQTUswRGE3cmFUR09PMUNhOVZGZlZxY1JGMEpIYmhDQ2xvRmo3U2RBMnVoQTRqeGg4SW9RdUVlUFQyX2drLTg0Ni1qd3BNU1ZjNDV4aklaei1sTXkwR2gybHhES3ZUVFdpbzA0SVpBTWFuOTVXdkRPNEVKaWRVeXFSSjhEUVN4bW9TbVJ6X3NNbGNDNVRlWG9jUE5NNnJCZUZfbmg3Vm9vY3o0aEN0c0JHb2NjNHQ1THRU?oc=5",
+   "fecha": "Fri, 11 Dec 2026 14:42:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
+  },
+  {
    "titulo": "Karina Milei anunció que LLA competirá en diputados en Neuquén",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZEhZUnRTSkxUSmQ3LW55b1VoYkxienlBdmR3X1V0Y2JaUVl1LXNEbVBPMWo5SmlaVEI3MmZDNzYzVVFfVmJwNG5jZXp5ejhiWG1UMHVjU1RqZmhXYlF1RmZUYWZTWnRjblFkM0hjS0lIb3RhVVAwMGY5NkdWQlhGQk9aeDB6QzVlTjU4YXFQcjFoSEw3MlJPRkdSUzBRbDFVRmNLa0w4NGsxOTg?oc=5",
    "fecha": "Fri, 11 Dec 2026 21:38:52 GMT",
@@ -280,7 +280,7 @@
   },
   {
    "titulo": "CORRIENTES: Valdés Confirmó Que El Bono Para Los Estatales Será De 600 Mil Pesos",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS244a095WTJsX0pKdmNQZjVPaTNwM0QtdE5IMDl3TFVQaVdncXltcUwzNmJPaHFIblM0cmNtbnhGM2YzZHVNQm90TDdGanZkNU1XMXRXZk1mcDBiTEh5RkdzblI2V0tsNS05QkxFMlZoQzRZOXh6YWJsdmdGTEVRR2c4MkxiQjAtaHBCbmtoVTVJQVNWZmdtcm85YkJHeUpmcm1yc2x5SDN1ZkVCemxXNkluUGNNOTdRblVUelJNUEtURTY5TWpPTTRBTXZKR1RkRnpMbzltYw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMmhSb09qZFkxNl8wbnZHNGEySUM4VHRRWG5ERS1fSFUybGdtQVh3c2YybGZVR19fWkhOMGY4TEdjX1VPRGJCdlZHMjIzTUhYd0ZsTE5ScEp2MW5lT2ZzYWhFdTRoWGx2dlF2QWZ4bGtMLThITWhlSkVHYUdXeUdybzNGWE5ZbFhBbThIVEt6cW5GQ0c0c3pEY2JoOHFxTnhkYXFCWDQzeERLeTcwQ3FIOTlJRzNOLU9WbFVXTXZSOEJjdTZtTGZ1QlI4bW1nX2J6WVIxS29oNGg?oc=5",
    "fecha": "Thu, 10 Dec 2026 10:14:54 GMT",
    "fuente": "Noticias del paraná"
   },
@@ -533,7 +533,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-11T19:18-03:00",
+ "actualizado": "2026-12-11T19:45-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -588,28 +588,28 @@
  },
  "nacionales": [
   {
-   "titulo": "El comunicado de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcionario del PAMI",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYXJMV3V3MEVCa0VCbG9ndzUyNVlPaHFmTlZobEhlRUxtNEhZOHNwUHJWVWhna2tsWkpVSTJSam11MHpjVTR3RjhPZ1F6aG5HNFhtdmx0N3pndkI1SEdIUjFJN1I4TUpsOE15WElOdkM4TWd6QjAzT0hfLUctQWNBVHAxZzV5aS1ZeUJqbUdqUHJycWlBaEZuYjF5aHNNRlJFUUtjeXhrQUhjajVwNy04WkNPdzFzS3ZnWXV4UUpTbGVmVzlvMkRIdHVmQ25TZ3RmRnBqcGdpZy1iem0yRlF6M0hGYw?oc=5",
-   "fecha": "Fri, 11 Dec 2026 14:46:00 GMT",
+   "titulo": "Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Mar del Plata",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkNRdkdTMThmUWJPenR4VWxoNUZFaC1rQ0JlQWxmRGxJS1V6ZHFJSG5heVV6MjNkM1E5LU14Q3cxTzFKOG4ybi1USTlmZDhna09aby1xMG9QdDVmMzNPbmwtcExkZ0V0Rld0Z2VTUDQ1dTFmd0MtcWxJblN4ZFJnZEFXTDFRVGFaUlg0VHJkcDFlZTVyQ3FVN01GdWFkLTB3SE0zMFZpdkVuanNCQWw4WVJxNnAwcjRFRHFTTldjMnI1NjNaV0F3NFhObVZjZmlRVzBidFA2Ynhnc3M?oc=5",
+   "fecha": "Fri, 11 Dec 2026 22:15:00 GMT",
    "fuente": "La Nación"
   },
   {
-   "titulo": "Milei en Mar del Plata: “La militancia y el clientelismo quedaron del otro lado de la historia”",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYzh5Ym9qS1NlQzN5bXZGSVFnblJ6QXhfdEdoeEZQMG11aHo3bVpIOUJ0MFFtcTk3bGg2cXpRNEZtX3hlY25VeThXWFBESE0yS2lFRnY4U0Q0VE92enlKeTFfWDEwbnMxTWt3eWpEOUxiV2ZwOUVzVnFKNzRrY2tvQnQ1bDQwVU9kSzJlZEdYZ3ZPUDN3M3BXT2ZlWFZFQ1YzelZhQXpxZDFQR0VqTmZ1a0NOVHdZOXFGbGtLQXRqYWhfY1NLTzBjc043cVk4cTF2WjVv?oc=5",
-   "fecha": "Fri, 11 Dec 2026 15:01:37 GMT",
-   "fuente": "Perfil"
-  },
-  {
-   "titulo": "Mar del Plata: un libertario amenazó con una motosierra a manifestantes que protestaban contra Milei",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY05Zb3VCVzd1TE53d1dFMlpzaEFabUs1aUw3d0piaFZYbGlUai1SR2FnaWg1azg4RnJaaFFHU1REUFg3a1UyTTQ2ZWhtWFRwb3NSaUdUOGdTT0EyWlFHNzNfUTZ0ZjhyMy1hM25vSmZQakRMSmpscTlmR2tmV1htXzd3T3JXV1ZPR19rUmtlUFJ5WmZHSFlweTlPdEE1MmZpNE9pdW5Xa2ZvYXNWUGwwZ3VHc1NvOVVSeEpob3Q2MEIzV1BacDdMcDJpdXM1NUQwakd2TEV3?oc=5",
-   "fecha": "Fri, 11 Dec 2026 15:52:12 GMT",
+   "titulo": "¿Corre riesgo el oro del BCRA?: el Reino Unido amenaza con represalias por las sanciones a las petroleras en Malvinas",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbm5XM2RWRFJMRU9SdHpYSVRodkw4bmpGbEdEc20yYzR0cU9pYU9ENWtfWjV1cnI1SVNZV29ham5Ea2xlMWhmS2NCYlQ4NVBkVjFnXzlUdjZWWmZ4bXItdTlfekphWEVwZGJnRHF6cGlmX3lRdnZMLVFUa1o5cmNGSm9XMk1pX1dmMUFvbmlMSDA2SXYwR3ZlLXJlV21OMllNakxDUEZrZmpXTVZockRHRnZSbzl5OHBRbW15emJlbEZyZEVxVWZHOUZ2ano3ZURXU2k0TzBiSmxUZ3dWSVVtamF5a2E1US1Xa2c?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:37:01 GMT",
    "fuente": "Página|12"
   },
   {
-   "titulo": "Milei no tendrá candidato a gobernador en Neuquén: LLA irá solo con listas cortas en la primera elección de 2027",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNlNJcXkyNHU4aFlZWkJjSDZOYTZ2LW9qa0x1c2dWQThTcFYxbWV5UU0zTXpCVjRpNzN6VmhUX0ZrcVQybnNIRGVBWHpySGVtWXROS2FoSnIxQ1RWREtDV2ppc2JibVZEa1JzeVo4X1ZEN3dUQ1NCRjh5S1hmWlhNUXJqR0FVTWFEdE4tNTNHUGlqR2FpWHcxdlcwZnFZZUttR09qLW1lN2pBdnlpdTl1TGFwME9QQnZPMjZrUDNEYklzUi1jVVoxajlUeUhHZw?oc=5",
-   "fecha": "Fri, 11 Dec 2026 19:38:54 GMT",
+   "titulo": "\"Las denuncias falsas matan\": el mensaje del diputado libertario investigado en la misma causa que el funcionario de PAMI que apareció muerto tras un allanamiento",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdDQzLU5wYkdpSWRISWNTLXNfX3VrSVY1RkhORzd1MlBFVEhDUGU5cWRua1FKTVgzUHVGYzRmSEcxUERhQUI1VnBSRXd6QkVVZG1id2M0OWdrLVNDMkZWR2JObjN4c0JwYnRJaDdIMVdmUzlQUzRxcnh3VVg2S2U1SkVwbU5Ubi1nUFhwRUR3OHJrbm54bldfUlRhNTdFeS1YR0RIcmJ4LThHVzU5alJRdEtQdjU2NkVrQXNGM3FEQ0U2Y0FUMWxGR1hUaUluaTBFUmY0X1J0Y3JnTm9RcnJrR3E5OVFUNVdzSlNhR29sWVp2YW1mTTJsZ3UyVzdoQnc?oc=5",
+   "fecha": "Thu, 10 Dec 2026 20:59:57 GMT",
    "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Un militante libertario amenazó con una motosierra a manifestantes en la previa del acto de Javier Milei",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTzdHaUhyREcyMDJwVnVXOUpSYS1rVFpkQUlOVGNOSUJyNXRuc1JibEZyMk95ZWh3QWxfNDN4Nnk1TXJaVmtDWEctSTJlcE50MmNhZWVMZlRpdEo0U1RYZzZMenpWbnpOMWxYSzFtVjBrdUpUQ2NoTHIyN2hONEd4WXZjVWc1Sld4ZTUxUUswOTNSTklqZEJBRTB5NGxLQUl3eHZxZEpZcTRHUEprX3RjYkNHUkNpOTdLRkE3ekJldElXZHdSYmgxU01iTU9TdkR3TXFGWTVlQWpyVGJhSE80amJqMA?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:35:58 GMT",
+   "fuente": "Perfil"
   },
   {
    "titulo": "El Trapiche fue elegido como el Mejor Pueblo Turístico del Mundo",
@@ -618,15 +618,15 @@
    "fuente": "El Diario de la República"
   },
   {
-   "titulo": "Marco Lavagna pide una nueva ley de estadísticas en medio del debate por los datos de pobreza",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPem9ueVFNRGNYMzllSzhDX3czWU9EZkk5UGx3eThTeS0xSC1iaDkyTmN0cmJjd09IQ1JiYmxIQko2UWxhNHc1c1ZLdW9DeW1SUHBTNUhrUEFCU0U4UW9zUVdVV21xbzBpV25oanhhaDRjNDJaazFfZzNyZnlfc2xLaThuRkUxNlFaM2dBb3BxcktZRWNGUnFXMXFHSWdKbXljRm1mOGIwZ3dhT3A5SkwyaXZNYWM5R25adWN5eGRB0gHDAUFVX3lxTE40VXJFTVkzSTgtaWNBTnZieWFJLTczSHhfOUZMLXhELWpYaXNqTUZBNnRWcFVqd2UwNTNIcER1eHc0WkpIUU1ndUl2dUlrVm56bDZlak1ZdzFXUndrejZfWFl6THcydVljMkpXZEo4R1RHb3RjbUFrMXpZNlFsdlRLd1FnWnYyRHdWcHAzcVhIRVQ0X1VZTkNDajNXZFFTUjVGdTNzZXAtVDNQOGZpTmotY2lEWDQtQnB0WjVMYzc0Qkp4MA?oc=5",
-   "fecha": "Fri, 11 Dec 2026 15:14:00 GMT",
-   "fuente": "Ambito"
+   "titulo": "Emiliano Yacobitti fue electo como nuevo rector de la UBA",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS1ZkZDdyb3BnSTk4dElNS3pzeXlGX21XR3FGMFJ0UUF1N1N1VmNUT1o4NVdCS1lDdTZNOHppQVpFOVBldkM3TjFKazctNWpfVFpFNTlBSm5RYl9zcmFJaHlyZkdIaHFkeTlnRmxjZk9oemRwUHhjNEE0aWszQ3NXY2FSaFVLR1NwZE9JWjQyT3dROGl6X2dPTmV5QXN2QQ?oc=5",
+   "fecha": "Fri, 11 Dec 2026 17:40:34 GMT",
+   "fuente": "Página|12"
   },
   {
-   "titulo": "Recambio en la UBA: Emilio Yacobitti fue electo como nuevo rector",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXBBQTRJNXVYTWZQUVM4TVp5WnA4RFZsXzVCOHpHem1lcTcya2VueHZqWG02N2VpRElWMFBmcldNLXlOU2hpUjZ1eTA4NHlKdHlVWkJJVjAwejVBU3Z6NnlYYnJpYmpGZkE4dnBoa29iZWhCSUh0SGlUNnNqc05Qa1RZQkRxY09GbmZjRlZZWVBBY2Y4OGJRUGIySVdGVnhuTWNka183ZWRkNDNKd005Rm1rckl0LV81d2drbDJ6ZHN5ZDlDd1I3Q1k2LUxMNk0xSGxiZTFkTWlJQkN3dUNyV0c0RHE?oc=5",
-   "fecha": "Fri, 11 Dec 2026 17:16:00 GMT",
+   "titulo": "Inquietud y preocupación entre quienes miden la pobreza tras los ataques de Milei a Salvia",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVNKVlVtOTV0T3EwYm9GLVYxNHV4LXBSajJlS2RONC1leHNZb1JEVkdOcVdjYWNONlJNdWtHaGw4OEFSVW1WUDNJbGV4NGVydHhyNlZ3amk4aFpSY3ZLemQ2Q3hZSERPVm4xZF95bjZlalllZ2ZldVJyTThadFFoaktHTEdoUDFfaDM2N0Z3VmRIaVROMUtQVko4c3Azd0haT0FtaVhjQTFMSFNBZENYWHFaU3NnMTh6cUpyZTEyMHVuMmRYSERheS1yTXdPLU1TWnM5SjAzdw?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:05:00 GMT",
    "fuente": "La Nación"
   },
   {
@@ -636,22 +636,22 @@
    "fuente": "El Economista - Últimas noticias económicas y financieras"
   },
   {
-   "titulo": "¿Corre riesgo el oro del BCRA?: el Reino Unido amenaza con represalias por las sanciones a las petroleras en Malvinas",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbm5XM2RWRFJMRU9SdHpYSVRodkw4bmpGbEdEc20yYzR0cU9pYU9ENWtfWjV1cnI1SVNZV29ham5Ea2xlMWhmS2NCYlQ4NVBkVjFnXzlUdjZWWmZ4bXItdTlfekphWEVwZGJnRHF6cGlmX3lRdnZMLVFUa1o5cmNGSm9XMk1pX1dmMUFvbmlMSDA2SXYwR3ZlLXJlV21OMllNakxDUEZrZmpXTVZockRHRnZSbzl5OHBRbW15emJlbEZyZEVxVWZHOUZ2ano3ZURXU2k0TzBiSmxUZ3dWSVVtamF5a2E1US1Xa2c?oc=5",
-   "fecha": "Fri, 11 Dec 2026 15:37:01 GMT",
-   "fuente": "Página|12"
-  },
-  {
    "titulo": "Una calle en los tribunales de Retiro lleva desde hoy el nombre de Alberto Nisman",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnk1ZTFYSGtUWHBEcFZkRlM0WTJUNDA2QU1GZGs4UWxUb3dzNGdQcHY2NWJHUWlWXzI2eVBQM09GWGNJaUFLUExKS2QyMzE1d2tDYmdldVhJd3NTUS12dzctcTZpM0RzMmNWNlBsc3hWNWU1d2Rac2c2Zk5BRlQ3c2hJQW9wakJlbTFIUzB5cTZoRHJJT21rTzFKejJmQm1sMHRKa1d4X2FNY2ZVT3ZpMjNPLWUtYmdqVnR4S0Y1Wll5TFN6RVVB0gHiAUFVX3lxTE40NU90dG45OElOaG9jcjRaTUFxREtNdHRkcEMzbTd1ODg2dnpMcmkxYzl4UVFvR2Mwemo2Um1IcXdkWnU5Y0tnNmppS3pyZU40SFpoRk5GT0M4SkNvd2lBdGVhbnRSaGtWdWM2Tk1oOWE1b2E4MWVrY25TM3NJcklieTFsWFFtQUhtRlYzaGNDTzVkXzdMRVVHMkdqM05lSkRMMEdkX0wtc1NkZ0x2dHRuQXdrRkJFR21nSWhpNUhmUHRCVmphWUpUX204eGxnZ0s1QXphaU1ZZDJfZG5SUGJmUWc?oc=5",
    "fecha": "Fri, 11 Dec 2026 16:58:00 GMT",
    "fuente": "Infobae"
   },
   {
-   "titulo": "Indagan en La Plata a los seis policías detenidos por la presunta recaudación ilegal en recitales",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ0txc1NkTkdSeld6OVEtTUxrN0Zkc2ZlM2ZDanJlUFd6dGF5RTdZbUxZYlVCUENTVVZHRk1UbFVsd0MzQWYyaVMyZFcyVHJELUE4WnQ4MDZaUEFDM2NUUm42SVN0dTFFbjBxV0x2ang2ck43Y1BEVkZYV2czWWpLVnFHVjNRT3p2MTAwMk4wZW1UZVpKTEhUSzhib0E2dndIcWdqMHFHTUJEaGRZN3Rxak9YaUZYdllpOVluaE4xd0Z1ZzlzdE9FcUE5bTJScmR0eFFHLWZURmlqQWlzOHlsb0R1b09oM2c?oc=5",
-   "fecha": "Fri, 11 Dec 2026 18:36:29 GMT",
-   "fuente": "Diario El Día de La Plata"
+   "titulo": "\"Rendiciones en formato papel\": el mensaje que complica a los jefes policiales que se quedaban con el pago de las horas extras",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeEFCelhjaVRnYVNMejgzVktQYS1haG84WWs5TDQyUzd4QzM5VGJRSWhoWWs4VGxGTmpnelloR3VzdTZhVTY5X2N2Xy1mZzFSRlltTDFINXBScUtURGhpeVc3VE5lRzdYUE1jNWhHMkRkY0ktQ3Fkd1VXV2hqb0Jlb3BkWDBsRzk5emh3NVlfTHdrVFlraEQ3d3JuT1RzTnlNaHRLRGRzTnB2ZFhjSWoxNHN1TC1qemU5emtlenh2eG13eERoOWJJTnRRSmxlUUNObzloVNIB2gFBVV95cUxPTDlWVnBpeTRTZi1KWks4VmQxNWFpamRCNmpxRUE0V29Fa1dVWFotWTVJTndxUHRQZnZ4cWpUNjV2TlUzU0Z0eE1NY1JSRFBFSmQzRnhSX1drUE1rZzRZcVY0THB2cEppYXZoU1BCMDhOeFJQaExiak5YWk5aMVJhbXRRYlJQb3BmWUowU1NaQUFIQWNRVTIwN2lCMS1aOHZoNFk2elROQ2syTFpxZV9aWVdsN0RoSS1xc2cwbVVoV3F5U0RQTG5hWWcxRk1yYjRBOEM4VGl3c1NnQQ?oc=5",
+   "fecha": "Fri, 11 Dec 2026 20:15:54 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "El buque chileno postergaría su viaje a las Islas Malvinas en medio de la tensión con la Argentina",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaGFFWHhlYnJNbHgyc3ltUEt4cVlyc2xXTTV5WkdFdENxWlFsd1RmYUt3YzJ4STd2TVJjSG9sZWQ5dDZ4MThBQUhVdko1a3RrZmc0SnA4R0txQWpxcmdfWmNQVkRKTUlYbG1HcDdFazZjam9pWm9RcDQ0X0x6LWxRWDdoWXQ3OGRqbnhxTWIwTkVZb2hBU3QzTDdSMVJjNUdkMjMxcVd3bjk3Ui02X0pRQzZpX3BBbUtJeHNJUnRtRDBfc0xiaG1wdkFtVm9weVpLZXpz0gHnAUFVX3lxTE55VWIzVG1vcndQdkZGN2VySDV0WWdtdl80WURZZmNITVEzNkplcWtEelhTekJUYlFxUWktMkFZNl9EQVhULUYzVm0wZGxSMXV4bEEydDBVaWxZSDJyY09xT2tqRU1JVzRQVmdMYWVVMm85eHlpcTdDWjRYMlhnUk5lN0FvMUNESVRwSG5yT0ViMUc1VGtJVG1ySElNY19OYmFmMWZRNnUycXYzUFhDMzJyc2k5Zll4VXFBUlZBMVY4cXh2TjAtN1lmVDVKeU5oYVJITzFNMlo5YWttQm1iV2lCb0NiMGFBQQ?oc=5",
+   "fecha": "Thu, 10 Dec 2026 16:50:39 GMT",
+   "fuente": "TN"
   },
   {
    "titulo": "Martín Redrado subrayó que \"la reforma del Banco Central es la más importante que se hizo en la era Milei\"",
@@ -678,10 +678,10 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Hallaron el cuerpo de Umma Callo, la nena de 9 años arrastrada por la crecida del río Anisacate",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDFYaEpUUXZ1Q2RXWmRheEZGbV9HLU1jOTdRTmp4MnhxVVNlcnNKQWotTlFoSDd3bFlLejllMWJ6OXZ3N2tKVkh1U2NIakQwMjZOTmF1QV9aVko2d294ZTlMMFJSTE1BZ1Q0NmdfT0FCel9WWGxzVE1IWUJkeklzdkl4OTZvOE5HZU1Ic3dxdmQtSU5QeUlxLUtDb1RxdHlWTDhhdmhmcENERWJFdmdxVExUbDF6ZXJYa1BQUGNKbkFPTnPSAcsBQVVfeXFMT3NYREp6TDdDTm1NTDJCSzhoR21BZlY2V0J5dTlZRHplblBRaC1qLWRwRXpEQnJ4Z0Jua2NRdklpZjZtZDA2Ykd5aU1LYkp0c3piWGRaOVl6a0Ffb2JZTFptM0JsTThRdTNWNm43WFhBMzZDZDE4d09oNG9VOHQ3NzFrTFZsXzR6TnUzVk1sMzJYYkFwVVRlalRldWRkUUhpYXVwazctUzFsaGRUOVctb29iYmVRVE5sZUtUNWpnbEx1QlpDVl9NSEF6b0U?oc=5",
-   "fecha": "Fri, 11 Dec 2026 14:04:13 GMT",
-   "fuente": "Diario Río Negro"
+   "titulo": "Revuelo entre los libertarios por la versión de una candidatura de Nadia Márquez",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbU4zVGJNVkdiR25mUmdkOTU5bEswNVBwVnRUQ183UnlHMVN6Z0owQVdTSF9DWTl5M1pRVEdJSkVBR09SOEdTVWQxZ09TMUZKTk44Y3YwWWVHZ25iTnJmNzh0SUlXdm16NV9qSkw1TzBFMmxiU2NpWm9VTVdyQzk2SFVlTDhWQUJIZE10dHBvRnB3YVc5T2lmRmE4VVVGbDVnejNpUE9IdHF5Rk5fUjZYZ0lQbUlXaUJ0LVJQUjQ1MU3SAcMBQVVfeXFMUGwwVmhzSWRyN2VSTm9XTHlpbGVUYkdGNTRPQjA5WHdWZDVwM3BoaFU0WERPRi1yVlcya0VzaEVlb0k2eHFJRW9oZHBheW1MWkUyS2Jpc215MFZGWFZTTm00OEd3MHRxYlFqMnZnU040NElPeC1MczdQQ3dnaXFXUWdsNFptcDFHRHZ6UnJwOTExUFZnNWpGSy1FemhpaEFJRFJDVU02UWlQcVI2dkduT19jdDhnS3hRR256TEtoaVR4UnZB?oc=5",
+   "fecha": "Thu, 10 Dec 2026 15:21:10 GMT",
+   "fuente": "La Política Online"
   }
  ],
  "finanzas_argy": [
