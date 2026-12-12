@@ -531,9 +531,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-12T08:19-03:00",
+ "actualizado": "2026-12-12T08:45-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -588,16 +589,16 @@
  },
  "nacionales": [
   {
+   "titulo": "Feroz interna libertaria: el diputado Jairo Guzmán apuntó contra Santiago Caputo tras la muerte de un funcionario del PAMI en Santa Cruz",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZWxVNzdEamNLTjk4emV0ODhoaHM4dzBqNjFIQW9oQkhuTTNsSmRGVWdmN0xrdno3UWtGdmdBX1dDUFkwdkhHVlB6eVVXOEd0MlM5cjdWMjR2QVJIUmd6eWtoN3A0NVBZUzhyeDN4VWdkam8zaWJrRUtJNDBiU2NvRXhNMEtoUTdRdGY4ZE56R09pNFhDdnhQdFI5NGI1Z3BpU290bUdVSDRjQ29hb1ZtUU4tZ25fRXB6cENwY0dkV2pmdTVtbnp5NVNsUVFVVm1zU2ZWaVF5MW5ZNGlwb3VYMkRaOWNEV1JqTFE?oc=5",
+   "fecha": "Sat, 12 Dec 2026 02:01:09 GMT",
+   "fuente": "Clarín"
+  },
+  {
    "titulo": "La relación con Chile: Kast redobla la apuesta contra Argentina y Milei cambia el embajador",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONnJPOXJDTzJXVDVyRUFaYTlPamljbjlpaXRpdUs3TDJsRzg1Y2xNM2NLUXA0aTZjbkM2WUZyTXZGa0lURExLQi1yd1Z4NnM3UEFia0ZnaUFpX2RvazdfTWhoNFNKal9XbVYyaENYNzJjSUZRcmJ3SUlZQ1ZEMW1MUzNhVUhESUtBMnhmNEsyTFVQbVotX3ZLTTROYXVhMWRaVjJzdFNocXZNcEpIOWNxTXI5RlF0LXdfcFE?oc=5",
    "fecha": "Fri, 11 Dec 2026 22:23:45 GMT",
    "fuente": "Clarín"
-  },
-  {
-   "titulo": "Duro comunicado de La Libertad Avanza de Santa Cruz por la muerte de Maximiliano Kruger, el funcionario del PAMI",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGl4anZfWnVlS2ZubUc5dHpXTFBFRkY0N0tkbzdsZ1FxbENDRlgtVUpENHM0N0ZCajk0WTBzMEw2bmdLTTVSUFoxTGdJUVpIUy0xRm5aR19IbTMzVTlYWVk5X0hBUmxFaC1kTm5lWEdxWWtFS1lsUWlIdjdjeFdfSF9wVmVNTU5GUFpRQ2lHRnFzeTdveTlxZHMtaTIyVnBfWUwxNnBZRnBFeVBTUk55a0FFWjlBcHhlbUJTN1Y5TjBVdjlFVXlQNXd3OThSQnBtWnp3?oc=5",
-   "fecha": "Sat, 12 Dec 2026 06:44:00 GMT",
-   "fuente": "La Nación"
   },
   {
    "titulo": "Nuevas encuestas: cómo está la pelea para gobernador en las dos provincias más anti K del país",
@@ -618,6 +619,12 @@
    "fuente": "Agencia de Noticias San Luis"
   },
   {
+   "titulo": "San Juan, bajo alerta por Zonda y tormentas: anticipan una tarde complicada para este sábado",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV1JLZ1RUUVNWVGZpMjYycmp6ZlNxeE5vRlJIX0hhRGl3UEItSldPNi1Jdi1nbTBBcGJOTDBwMWc1N1d3b0tZVHRaNmpsS2owUW5sc2NaNXl6S05KczVmMUo3a1NkV0RBQ085UHhTVFhIeGhBajdTT0dDbTZUTUE3a2NWY09MWTlDTEY1WG5adUJhRGN0UENXM0F4T1VnYVAyRDhodlVtTElaRVhSQlBJendmeFlYVEdUR0RrNHllMG1leHVBR2ZBQVJtS09LT1pmcVpqa2RySmhwdw?oc=5",
+   "fecha": "Sat, 12 Dec 2026 01:22:00 GMT",
+   "fuente": "Tiempo de San Juan"
+  },
+  {
    "titulo": "Puerto Pirámides y El Trapiche, los dos pueblos argentinos que entraron al ranking mundial de Best Tourism Villages 2026",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRmlvV0txbEZaUUd0TERpSUd6WEEtOHRZakdNTXR1UDZpdkhfN21vclJRbEViWnhpNGl2NXBhOFE5T3ByOVE0R1E0am9VRUY0cTRtaE9PTnU1YkZVR0VHZVZyTXhNa01BYi1MUFFjVzlmaXY5emJFS0pFb3phNDhOWFdZazU1R2h6OGl1YXpGcnNobXExZkkwajFVdFJjYVRFczRiUWR6TTQtSHFYdkVFbU5iQmR4a3VScE1BcDVHbGhBTld0YjZyZWduQ0g4dDU5VjJURW1UQnU2TjBPbmh3Ry1UeGZXQ3Z0NFBiLXhDMlA0ZXF6Tlg4?oc=5",
    "fecha": "Fri, 11 Dec 2026 12:33:40 GMT",
@@ -630,34 +637,22 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Emiliano Yacobitti dio su primer discurso como rector de la UBA: “Que nadie vuelva a pretender dividir el movimiento universitario”",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbVRiRFVPY3BYczdNVG0tTlcyWDByNmRZb2xVY1cza3VuWXlLNThYZXkzRjlEa2NNZENPeDN3U2psWlhwRmpXd1BYbzNkaWpmSXo2bDBOMmZ0d2FjWlRMU3p4T0t2TXMzZGxtR000XzhsVDJhQ2hjRHVTSzBNVXdmLUt6UGgxUHVMZ19lbUF2OEdaRnpKc21WSk16aGJfbEs4UkJmT3lDWk1ycmJFcWNfa3lVWlJiNm9KekMwSlVBZjZkbjU5Q3Y5QWJTQ3YybzNJdE04UDlsMUFyek82eW5RTVF0S29JbXNhRVNUZVI2SktlOE5Ka1I00gGLAkFVX3lxTE85V3l0MlFVY1NEUnhMTG5BcWhsSDJHRzI0NXFTYkVjR0lBbVlSQzdSc1I5MS1UMnRHNE5WQ2wtU1VSYTJxVVRCVloxeVhtUi16VFB3QVNXN19XSGtrOGFBdWl1NzBvU2lHMVNyUGJOU3Y4WEVlRFZSczNxbmw1cTBXUjR0eEtYOG1yQ3FyTVY0bzZwOUVxcjRqRm9UUlNfdWZJWGU1RWhjWXktQWY1dHN0UlhoYkxFVjQ0OVhkbGdScXZidmNVbFo0RHRkcHlnalc1QVNIZ3A2MXZRQ1NLOWI1RnY3c1Z4NjVSNjNqay0yQ3o0T2M1ZWF4bnVaYnBGS3ctOEh3VzlJa1JmTQ?oc=5",
-   "fecha": "Fri, 11 Dec 2026 20:57:21 GMT",
-   "fuente": "TN"
-  },
-  {
    "titulo": "Guillermo Francos: Estoy convencido de que Milei va a ganar la elección",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGQ0Z2Rib2NJdU5jNE5zWnBsanRGRmRfNHgwSFJ1RkUwMVpIQ3RySWRkQ0xjRExIQ3dQNldlWHU3SjU2QVhQSnhZOEV2Z3g1ajRBeEtLZkxLRmRsVXk2VV9qelU3WWpGT3hLRkcyaUlPTGE2UVZlbGRzVVFySzNESzZxWU5yMzF6ejlOUVJkMlluOUxjWnpMbXBmd3g0ZXpsQWprQ29MNA?oc=5",
    "fecha": "Fri, 11 Dec 2026 13:14:36 GMT",
    "fuente": "La Voz del Interior"
   },
   {
-   "titulo": "En medio de protestas, Milei inauguró un Centro de Formación que ellos mismos vaciaron",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM2Y3d3U4OWd5VTRjektYb3BtVHhRMTdydUdJUUo2XzBLQS04X0Iyald0RElWLTh2R2ozSktwR1h5UTZKVTZZY3FkdUZhbzlvZmFCWlR3ZDduMkpTd05Cb2N4M0Z2ZHJEQlN6V0xyVmgzX1Frd09HTExuWUR4cS1LT1g0NDl3Z09JNk5wWUM1S19DMmMzME0wTTM5elVkVXdkcUdQZHd0V0JqM20wMkFQc1g2dkNoRDJhMjJCeVNXTWM5Z2s?oc=5",
+   "titulo": "Emiliano Yacobitti fue electo como nuevo rector de la UBA",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS1ZkZDdyb3BnSTk4dElNS3pzeXlGX21XR3FGMFJ0UUF1N1N1VmNUT1o4NVdCS1lDdTZNOHppQVpFOVBldkM3TjFKazctNWpfVFpFNTlBSm5RYl9zcmFJaHlyZkdIaHFkeTlnRmxjZk9oemRwUHhjNEE0aWszQ3NXY2FSaFVLR1NwZE9JWjQyT3dROGl6X2dPTmV5QXN2QQ?oc=5",
    "fecha": "Fri, 11 Dec 2026 22:01:00 GMT",
    "fuente": "Página|12"
   },
   {
-   "titulo": "Inquietud y preocupación entre quienes miden la pobreza tras los ataques de Milei a Salvia",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVNKVlVtOTV0T3EwYm9GLVYxNHV4LXBSajJlS2RONC1leHNZb1JEVkdOcVdjYWNONlJNdWtHaGw4OEFSVW1WUDNJbGV4NGVydHhyNlZ3amk4aFpSY3ZLemQ2Q3hZSERPVm4xZF95bjZlalllZ2ZldVJyTThadFFoaktHTEdoUDFfaDM2N0Z3VmRIaVROMUtQVko4c3Azd0haT0FtaVhjQTFMSFNBZENYWHFaU3NnMTh6cUpyZTEyMHVuMmRYSERheS1yTXdPLU1TWnM5SjAzdw?oc=5",
-   "fecha": "Fri, 11 Dec 2026 15:05:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Martín Redrado subrayó que \"la reforma del Banco Central es la más importante que se hizo en la era Milei\"",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZlpTakNXdVRUYVdGR3ZvVEFCMGFhRmdvamFuc0JZbEUya3U2c2E3WnVhZmFSWHhTUUVUZmpVT3V5dDc0RVBBRXVfR2oxOXVXSmRYYkVENXJuMUpLZ3JQTVoxc2p0N0NWMnN4cXlwQkY4Tkp6MHZycUpOVFljX3ZnanIyNk0tRWE1emNEdldVZDVtRU9LZGNINkJaRjVPSmhEbDR6YzVOUGRPdF80VkV6UjZSd0RZb1NHTDRXOEF6ZU1Pb3dNZ1Q5MnNTZkN0Ml9aNnJQZ254enZIZ9IB3wFBVV95cUxNOUdBOEdDVjFYRGpWZURvb1g0SHJ5WFJKX0RxZkN2YjBCSDU1bkYteEhWZzFQS19BdnpiTzhyWFJCbGxwemN4M0VOU2loUmItSUNhN2JhY3ZZZ3VoY0lCVzZNTkxnYXA1azhBTTdtdTJybHZLdDBqdWNaekdfcTdEY1M0b0l6TTB6eVNabDVqLTRPSEhzbjQzcjRIZlJsRHp4Mk1kS2RhcnJ6YXRfaWJkRDFlcU5VeUhmLUNSQkJNVzJnaHQ2bTktZVpiVkFhQnMwaFJhZnBrV3dtTGxDcUhV?oc=5",
-   "fecha": "Fri, 11 Dec 2026 16:40:24 GMT",
-   "fuente": "Ambito"
+   "titulo": "Entre protestas, Milei fue a Mar del Plata y, en medio de la tensión por el índice de pobreza, destacó la gestión de Pettovello: \"Puso fin a quienes veían la pobreza como una herramienta para hacer negocios\"",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNS1pNNFo1X1RoVF8wMGZSUHg3a3VEa0xPZ0o4cVg5cUotdFZ3clR6M1ptMjYwNTRoSjNBbzlFNXlUR2k2eXpZSFZtamljTFZpNGJZbUNEQ25MMm1ySld4ZW4ybmM0UXNJZmJycjRmeWhIR1pHUU50X3Q1R3NUVXZ1XzI4T0tFUngtY0N5SUtHWUdmaDc1TFA3dDlVRVI0X1hyQzhkdVk2c1FlQzdqNGdOVVV3Ql91M2hfMDFVTnRGYm1fQl9HdktaMndVUjF3a3duU1dEREMydU1DOGVqS25jTGkwNG5Wa2JZa2M4SXJqQ05MWmxPMGdlaUlmdmZ4eXRMVks2VngwLWVyd01HSmc?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:06:55 GMT",
+   "fuente": "Clarín"
   },
   {
    "titulo": "Echaron al jefe de la Fuerza Aérea, a meses del escándalo que generó con Chile por decir que el Estrecho de Magallanes era argentino",
@@ -666,22 +661,28 @@
    "fuente": "Clarín"
   },
   {
+   "titulo": "Martín Redrado, economista: “La reforma del Banco Central es la más importante que se hizo en la era Milei”",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVEdiTEdoYXU0YzFmRndvWE9xMHA5RnJlQXNha21aQVktVWJUR1JudEZuUDNRbkRST0F6UjFVellVbW1mTkRSZlgtZkFqclBIOHN3bUtmS3Z3RERCWllMeDMwNWt3UExtdWo4NGtEVy1yN2RZbEY1VGdTYmtocG9CN3hSdVc1c2RMRzJJSDZ0ZkZxRGZUNjZvSXFmcU9jS3lTdHFkZXp6YVZkSHFSOUItWlRWVXhyWS1FUkNsaGdKQkFKcFg5VmVBdk9UU0prX3lJNVQzcEpiUTVXaklzRVFhLQ?oc=5",
+   "fecha": "Fri, 11 Dec 2026 13:34:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
    "titulo": "Quién es el médico de PAMI que intentó prender una motosierra en un acto de Javier Milei durante una pelea con manifestantes",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWTh6bDcxVFplQkFPemtPNWNfLXpvOXZvcXRfYkRwcHRUMm9wNi1INXVfM0lTU19FeXZZM2Fib0daZnBsb3Jpb1M0MFdBRDFycEJWaDg0QnhGbmtBZmlKSXJrV2FCeXppRXUyOGNoUWhZMWlnUFc3cGRqVFliNFdpZ29IMFItM2ROSjlINWF6WExibmt6MUxnTFhaSzV3VlVpTzZuM2hzamw1UzZYSWRZME5RVEZTenNkS0lEel9iVEZvSVBVc2hyUUs3R2tQcERFcWR0MkR4U3NhUlVMdXl1cVVjOG1KbDlXOUxJR2JFRlNtNTNWQmfSAYoCQVVfeXFMTURGdV9QOVdMVC1mem9sUloyN25rU2t6Qjg0Y1dJVzhRUk1sMC1NVXZnSkR6T0FwSmpCMDZGUzhIeUxVMXB5Q01WNGdDUl9tcjV1OVcxYWhsYlVTTHdKbkhOd0s2N2lGVXZ6cUlqY1BDQmcwLWp4WHhrOF9OWmJ0Z2hBWjdnZXdpMGlrSmNsVl82M2ZfMU5wNjhqaE9KOEN1b2hqMDFuVnR0TGVnS21kYmwyamZvXzJLRTRwcVYwbENNdE1rczVOeWNDVDZ2emVhdWxLSWwyRlRMMHZmbXlIMHA0OVE0TXNRSFpGNDhHR2tNcHk2UTl3YkVZbFZQLVFSdjhQc25IeDZMY3c?oc=5",
    "fecha": "Fri, 11 Dec 2026 22:20:37 GMT",
    "fuente": "TN"
   },
   {
+   "titulo": "Marco Lavagna pide una nueva ley de estadísticas en medio del debate por los datos de pobreza",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPem9ueVFNRGNYMzllSzhDX3czWU9EZkk5UGx3eThTeS0xSC1iaDkyTmN0cmJjd09IQ1JiYmxIQko2UWxhNHc1c1ZLdW9DeW1SUHBTNUhrUEFCU0U4UW9zUVdVV21xbzBpV25oanhhaDRjNDJaazFfZzNyZnlfc2xLaThuRkUxNlFaM2dBb3BxcktZRWNGUnFXMXFHSWdKbXljRm1mOGIwZ3dhT3A5SkwyaXZNYWM5R25adWN5eGRB0gHDAUFVX3lxTE40VXJFTVkzSTgtaWNBTnZieWFJLTczSHhfOUZMLXhELWpYaXNqTUZBNnRWcFVqd2UwNTNIcER1eHc0WkpIUU1ndUl2dUlrVm56bDZlak1ZdzFXUndrejZfWFl6THcydVljMkpXZEo4R1RHb3RjbUFrMXpZNlFsdlRLd1FnWnYyRHdWcHAzcVhIRVQ0X1VZTkNDajNXZFFTUjVGdTNzZXAtVDNQOGZpTmotY2lEWDQtQnB0WjVMYzc0Qkp4MA?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:14:00 GMT",
+   "fuente": "Ambito"
+  },
+  {
    "titulo": "Karina bajó a Nadia Márquez y despeja el camino de Figueroa para reelegir en Neuquén",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFZwOHl3MEtTOE0tZ01ZOXI4ZFo3M2VNbXA5R0pZRTM2cXpJU3NfSk9LQ3o2VlZXX0F2TWNXSnZuZXYxWER3UzNUci14b19GamJESklLc1ZmM1JWVDFzemlYaE1EQ2w2VjBrYUY1VVZOSmhyUmRTLUp6SU54LUpiVExfNE1kd09tYXNPVzFpNjVXaFFKOFdfSTgta2V6YmJqdE5JeHlUY1YxVGljRktRZ05mQ2dweWxqN2FOREQxYzBWZ9IByAFBVV95cUxNeHRuXzM1SjlVbG9IcEQ1dmxnc0hTbHJjMGlUZEdUX1NsSmdBdWpleTJ4dGl5SzdkZDJsNGhrY3RUVTRBNUgyZlpOXzVwT2tzdkNLVzFyenRSNFgtazFDcGd5UGlmMEJlUE9QSWpndWY1WmZPMFFkTVZmdXBvX2hPSnpYZEVpMUE3RllhR1I2UHhLWDVhMUNTRHpYSjZGUkVzTGdNeGNEYzBBQ3czcGJYT3lYdGFqMnNHQVJCSGdGTjQyTEszNmtTeQ?oc=5",
    "fecha": "Fri, 11 Dec 2026 19:50:37 GMT",
    "fuente": "La Política Online"
-  },
-  {
-   "titulo": "¿Avalancha de calzado chino?: el Gobierno levanta una medida clave de protección y pone en alerta a la industria",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeS1wSEU5VUZ4cUJYNzE2Vkpoc2tJVTlDTnRxZllNWG5PcVNSLUthWVVVeFdoMEZkclpMN2FHR1BiX3hXT0RFLWhlYU9sb2Ixa1B6VFZrVFV4VzhhUmRJZi1QN3Bmc19xblR5RF96clJ4dU94a1JXMld4T0VEaU1NVTBtUU5IODFOMzFCbW5MeUM5blFreU5qVnFteDY0NFc5S0pXMl9NdURraTI4VGIxUXhVNzlMOFV0STVERGstbGJGTlQ1d01iNHBpR0M4aTN0YjBpZWVURGw3a0Z2SWRUcU9ZNGFLbkx3QmfSAYQCQVVfeXFMT3VrZ3hPZU4wTU5tcVpiQmJMZEhqbWRRS1lQeGtYNm9qc1FPcm5CY0xOdDNyNkZuTk5UQmJ0UUR2Rkg2ZnRkOVFtY3hxVVhjbHR2N3B6bjRUTEtXQ2hhbHhtUzZpaE5CVVVPVmhaVEdXclRGbW5RXzdhYWZwZUNUUzB2bi1IUDk3RUlwNkVsbHhTVDFGOVM0Rzc4NHNOcW9uUFVTWF94MldjTVpSNDhjSFdHWGVtazBtZmx0QnMwanBsbWQ3d2NGZ1ZLYmlTeHM0QTlqS3N5eWFMVE4wN2d3WDcxWTFjem5NbVlGZmMyeG52eTNXb09nZDA3aHpKM05RbnZJamo?oc=5",
-   "fecha": "Fri, 11 Dec 2026 18:04:00 GMT",
-   "fuente": "Infobae"
   }
  ],
  "finanzas_argy": [
