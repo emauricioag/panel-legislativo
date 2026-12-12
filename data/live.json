@@ -531,9 +531,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-11T21:05-03:00",
+ "actualizado": "2026-12-11T21:32-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -588,6 +589,12 @@
  },
  "nacionales": [
   {
+   "titulo": "Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Mar del Plata",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkNRdkdTMThmUWJPenR4VWxoNUZFaC1rQ0JlQWxmRGxJS1V6ZHFJSG5heVV6MjNkM1E5LU14Q3cxTzFKOG4ybi1USTlmZDhna09aby1xMG9QdDVmMzNPbmwtcExkZ0V0Rld0Z2VTUDQ1dTFmd0MtcWxJblN4ZFJnZEFXTDFRVGFaUlg0VHJkcDFlZTVyQ3FVN01GdWFkLTB3SE0zMFZpdkVuanNCQWw4WVJxNnAwcjRFRHFTTldjMnI1NjNaV0F3NFhObVZjZmlRVzBidFA2Ynhnc3M?oc=5",
+   "fecha": "Fri, 11 Dec 2026 22:45:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
    "titulo": "Valenzuela pidió que Kicillof y el ministro de Seguridad den explicaciones por el escándalo de la Bonaerense y le contestaron que la denuncia la hizo la propia Provincia",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONl9zd3Q2TFd4Um8zYWFUNjg5a055Z1NzUXpWTW5DQlZnOEcwTVFwbHJ2Mmp2cER1NUVWa3BZeWFMcS1vblVUSElfTzc1aHQzenc1dVRtTEFibDBQS1ZMRDk0LVcxTExUR0Z5dkEzNWo2Ti14ZDU5SUR4NTl5ZG5mY19sOFNfX0liazJRNS12NXBNdG1ZQ3B3SGhfMDlpTndJdWYzNkRqOXlOSW81THBsbnozOXlITVNIVExzbzBieFhsa2tGQW13eUZCLXdnZzg0X1hIa3d3WTkxUXh3blpHUENMb2RJdHhEYmJxOE9oZHlPVFhDWDBZcVdSak55UGJFN0FRdkhlOA?oc=5",
    "fecha": "Fri, 11 Dec 2026 21:34:33 GMT",
@@ -600,10 +607,10 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Mar del Plata",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkNRdkdTMThmUWJPenR4VWxoNUZFaC1rQ0JlQWxmRGxJS1V6ZHFJSG5heVV6MjNkM1E5LU14Q3cxTzFKOG4ybi1USTlmZDhna09aby1xMG9QdDVmMzNPbmwtcExkZ0V0Rld0Z2VTUDQ1dTFmd0MtcWxJblN4ZFJnZEFXTDFRVGFaUlg0VHJkcDFlZTVyQ3FVN01GdWFkLTB3SE0zMFZpdkVuanNCQWw4WVJxNnAwcjRFRHFTTldjMnI1NjNaV0F3NFhObVZjZmlRVzBidFA2Ynhnc3M?oc=5",
-   "fecha": "Fri, 11 Dec 2026 20:15:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Guillermo Francos: Estoy convencido de que Milei va a ganar la elección",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGQ0Z2Rib2NJdU5jNE5zWnBsanRGRmRfNHgwSFJ1RkUwMVpIQ3RySWRkQ0xjRExIQ3dQNldlWHU3SjU2QVhQSnhZOEV2Z3g1ajRBeEtLZkxLRmRsVXk2VV9qelU3WWpGT3hLRkcyaUlPTGE2UVZlbGRzVVFySzNESzZxWU5yMzF6ejlOUVJkMlluOUxjWnpMbXBmd3g0ZXpsQWprQ29MNA?oc=5",
+   "fecha": "Fri, 11 Dec 2026 13:14:36 GMT",
+   "fuente": "La Voz del Interior"
   },
   {
    "titulo": "Murió un funcionario del PAMI de Santa Cruz tras caer de un sexto piso: estaba denunciado por presuntas coimas",
@@ -612,28 +619,16 @@
    "fuente": "Ambito"
   },
   {
-   "titulo": "¿Corre riesgo el oro del BCRA?: el Reino Unido amenaza con represalias por las sanciones a las petroleras en Malvinas",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbm5XM2RWRFJMRU9SdHpYSVRodkw4bmpGbEdEc20yYzR0cU9pYU9ENWtfWjV1cnI1SVNZV29ham5Ea2xlMWhmS2NCYlQ4NVBkVjFnXzlUdjZWWmZ4bXItdTlfekphWEVwZGJnRHF6cGlmX3lRdnZMLVFUa1o5cmNGSm9XMk1pX1dmMUFvbmlMSDA2SXYwR3ZlLXJlV21OMllNakxDUEZrZmpXTVZockRHRnZSbzl5OHBRbW15emJlbEZyZEVxVWZHOUZ2ano3ZURXU2k0TzBiSmxUZ3dWSVVtamF5a2E1US1Xa2c?oc=5",
-   "fecha": "Fri, 11 Dec 2026 15:37:01 GMT",
-   "fuente": "Página|12"
-  },
-  {
    "titulo": "Emiliano Yacobitti fue electo como nuevo rector de la UBA",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS1ZkZDdyb3BnSTk4dElNS3pzeXlGX21XR3FGMFJ0UUF1N1N1VmNUT1o4NVdCS1lDdTZNOHppQVpFOVBldkM3TjFKazctNWpfVFpFNTlBSm5RYl9zcmFJaHlyZkdIaHFkeTlnRmxjZk9oemRwUHhjNEE0aWszQ3NXY2FSaFVLR1NwZE9JWjQyT3dROGl6X2dPTmV5QXN2QQ?oc=5",
    "fecha": "Fri, 11 Dec 2026 17:40:34 GMT",
    "fuente": "Página|12"
   },
   {
-   "titulo": "Guillermo Francos: Estoy convencido de que Milei va a ganar la elección",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGQ0Z2Rib2NJdU5jNE5zWnBsanRGRmRfNHgwSFJ1RkUwMVpIQ3RySWRkQ0xjRExIQ3dQNldlWHU3SjU2QVhQSnhZOEV2Z3g1ajRBeEtLZkxLRmRsVXk2VV9qelU3WWpGT3hLRkcyaUlPTGE2UVZlbGRzVVFySzNESzZxWU5yMzF6ejlOUVJkMlluOUxjWnpMbXBmd3g0ZXpsQWprQ29MNA?oc=5",
-   "fecha": "Fri, 11 Dec 2026 13:14:36 GMT",
-   "fuente": "La Voz del Interior"
-  },
-  {
-   "titulo": "La UCA respaldó a Agustín Salvia tras los ataques de Javier Milei por la medición de la pobreza",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZU5pQkVFSVVXUElSOWFWS1p2S3BaRzg3Y2FUM1RyMnZtaFpDblIwU01fVXdwZUNBTG1ZX2JyeHV5R0RUZlc1VWx2YW9Zc3VkYXRlOG5HMFBlTGVMRTJnQzRxdHRfREZaWU1JdlZyMXZIQ1R0bTd5Nm1fa2VkbzRwUjlGbngxUWpnR2NKQTJaazFfdWhPakh0cE1nMkpxR09vTjd2d2JRVldBWDFxd2NwRWhKVUVWdw?oc=5",
-   "fecha": "Thu, 10 Dec 2026 23:20:58 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Inquietud y preocupación entre quienes miden la pobreza tras los ataques de Milei a Salvia",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVNKVlVtOTV0T3EwYm9GLVYxNHV4LXBSajJlS2RONC1leHNZb1JEVkdOcVdjYWNONlJNdWtHaGw4OEFSVW1WUDNJbGV4NGVydHhyNlZ3amk4aFpSY3ZLemQ2Q3hZSERPVm4xZF95bjZlalllZ2ZldVJyTThadFFoaktHTEdoUDFfaDM2N0Z3VmRIaVROMUtQVko4c3Azd0haT0FtaVhjQTFMSFNBZENYWHFaU3NnMTh6cUpyZTEyMHVuMmRYSERheS1yTXdPLU1TWnM5SjAzdw?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:05:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "Puerto Pirámides y El Trapiche, los dos pueblos argentinos que entraron al ranking mundial de Best Tourism Villages 2026",
@@ -642,16 +637,16 @@
    "fuente": "Perfil"
   },
   {
-   "titulo": "Quién es Pablo Scocolla, el militante de LLA que irrumpió con una motosierra en la protesta contra Milei en Mar del Plata",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNk9fSF9lZ0x0ZlZ3cmZiYnQ3SkU4RnRoS2NDS0lBcFRqaEI5WHZnNFJCdi1ZRmlqT1lvN25qc3o1TXlqLWZrbEk2eHh1dVdmUjQxQUg2WTBRQjNQVmdWOVFyQVEySXpPRmNSck96UnhRcjFsNlpMclFGc1ljODVLRE0zNEwyWHYxRkc0WlJWN00zWUtjcVpNSzV5U1lzdENuWU5IMEJUUEZfdG1KdFdEWUNhTlMwSXlaWW1OOXBIbUFlc3BwS1U5WHhUZHRpem1YTzRJd1NLRk9zLTBFQzNVUA?oc=5",
-   "fecha": "Fri, 11 Dec 2026 19:56:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "¿Corre riesgo el oro del BCRA?: el Reino Unido amenaza con represalias por las sanciones a las petroleras en Malvinas",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbm5XM2RWRFJMRU9SdHpYSVRodkw4bmpGbEdEc20yYzR0cU9pYU9ENWtfWjV1cnI1SVNZV29ham5Ea2xlMWhmS2NCYlQ4NVBkVjFnXzlUdjZWWmZ4bXItdTlfekphWEVwZGJnRHF6cGlmX3lRdnZMLVFUa1o5cmNGSm9XMk1pX1dmMUFvbmlMSDA2SXYwR3ZlLXJlV21OMllNakxDUEZrZmpXTVZockRHRnZSbzl5OHBRbW15emJlbEZyZEVxVWZHOUZ2ano3ZURXU2k0TzBiSmxUZ3dWSVVtamF5a2E1US1Xa2c?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:37:01 GMT",
+   "fuente": "Página|12"
   },
   {
-   "titulo": "LLA no presentará candidato en Neuquén e irá con lista corta en la primera elección a gobernador de 2027",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdE5IakU3Qkl2MGV1dk56Y3d5b3dIaTVEeUh6ZzNCYjB5Sk5GQ0pWN0RPSjBQWkxPTlZSRE5LeFdNdlhlWnU2LXRtUWJScXplNl9hWnhWLW9kVTk0emVjRjFNTWRqX0poUDBRR1U4bmZ6MnpJSURTRVN6MUNRdHJvYk13QUloMTBnOEZ6YzY0Zy1hb1BheUQxUW9ndFFfelFIaGN5UDlial9Hc0NrdGJOZ29OelhRVDhhYWtQR2xhWjNiWXlMeUstbjcwQjVTZktTdWpja0pjUk9ZbHRsRFBSaWQzVFREXy1nR0ViZ19hTdIBigJBVV95cUxQSU8tUHU5QUc2M3ItYXVoNVFWektzekpDREtPTkxYRG1UR09Ubkh5emNpT0J5LWs5ZV9aRll5cXdwZDIwX19NRUpVS0ZMMVBtcnVUbGkxM3FEQ1hTOEFrdWFvYXg5SEh6YWVYX0U1QjlvQ2pCN2daOHUxQi15U2dsRXVpaWNmenYzRl9jZzlNWW9ZYjBDYnNQVS0zeGZFNE5lMUwyak80MGtOZDZLeGwxMzI1b3VQbDRyZDRlSVd3Q3JjVElEaHRnRkZqaG04VVVIQURvME9BeFdIeVE5NWNTSzY5RF9OMHBldmRCWFk2eWdiN3V0aEFYMm1tWnNhdExXNzRfQmhnZkJqQQ?oc=5",
-   "fecha": "Fri, 11 Dec 2026 20:51:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Es médico y fue echado de un hospital por “conductas incompatibles”: quién es el militante libertario que amenazó con una motosierra a una protesta contra Milei",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeUZ6b0VYQmlXTTlsMzdpOUo5MHBsRWdKUUtETjJjRjJrZV9acFczcDZXakZrRFJnangzQi03N1ZCZHc5a216aVFZSlFka2V5amF5T2tOcy13dzRtMFdmNEhSZ0EyeHRKUEhwc0lzLVB6a0p3UG5tYWJaaXRKOW9OVERKdEN1THd6VWV2b2dNUlNzWFJJazNVcUVmUFM2ZzBBTXFjSm40WkZoTnFobF9WTnpUWTMzV1ZxenpyOGJGb190QnU5NUtfOHBZdjJ6bXpZYXV3VzBqTlZoWDhqWjJDOUQzX3Fldw?oc=5",
+   "fecha": "Fri, 11 Dec 2026 19:59:50 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "La reforma del BCRA: independencia para endeudar",
@@ -660,10 +655,10 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Seguí en directo el sorteo de 900 viviendas de barrio para San Luis capital",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnlSaXVONnVtc1JnSVRDSFVBOGUycnJlVUN0b1VLMFBFelJkM1NfUHhIQ0VRanAyUE5XeWx0OVh1OWVYb2N4Y1VIU0ZWXzJRczFtRjFFZk8yc1V0ZENQTDdHeVdPYXF4RUxPMXZCb0VVeERsbTJFVWdkTDh6U0JHSVZJakM2LUw1d1RqWWdkM2R2TWx2blNSYXJHd3VXSzlVVmw1c0doZms2WUs5LWNqbWFZTUtwN04wYzJfbXhJSQ?oc=5",
-   "fecha": "Fri, 11 Dec 2026 10:56:00 GMT",
-   "fuente": "Agencia de Noticias San Luis"
+   "titulo": "LLA no presentará candidato en Neuquén e irá con lista corta en la primera elección a gobernador de 2027",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdE5IakU3Qkl2MGV1dk56Y3d5b3dIaTVEeUh6ZzNCYjB5Sk5GQ0pWN0RPSjBQWkxPTlZSRE5LeFdNdlhlWnU2LXRtUWJScXplNl9hWnhWLW9kVTk0emVjRjFNTWRqX0poUDBRR1U4bmZ6MnpJSURTRVN6MUNRdHJvYk13QUloMTBnOEZ6YzY0Zy1hb1BheUQxUW9ndFFfelFIaGN5UDlial9Hc0NrdGJOZ29OelhRVDhhYWtQR2xhWjNiWXlMeUstbjcwQjVTZktTdWpja0pjUk9ZbHRsRFBSaWQzVFREXy1nR0ViZ19hTdIBigJBVV95cUxQSU8tUHU5QUc2M3ItYXVoNVFWektzekpDREtPTkxYRG1UR09Ubkh5emNpT0J5LWs5ZV9aRll5cXdwZDIwX19NRUpVS0ZMMVBtcnVUbGkxM3FEQ1hTOEFrdWFvYXg5SEh6YWVYX0U1QjlvQ2pCN2daOHUxQi15U2dsRXVpaWNmenYzRl9jZzlNWW9ZYjBDYnNQVS0zeGZFNE5lMUwyak80MGtOZDZLeGwxMzI1b3VQbDRyZDRlSVd3Q3JjVElEaHRnRkZqaG04VVVIQURvME9BeFdIeVE5NWNTSzY5RF9OMHBldmRCWFk2eWdiN3V0aEFYMm1tWnNhdExXNzRfQmhnZkJqQQ?oc=5",
+   "fecha": "Fri, 11 Dec 2026 20:51:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Con abogados ligados a Peter Thiel en la operación, se concretó la venta de una megaestancia en Mendoza",
@@ -672,16 +667,22 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Choque fatal en la Ruta 7 en Centenario: qué se sabe del conductor de la camioneta que murió tras impactar contra un camión",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQXA3NGpuaUg3SC11OW5wYkJSZlY3NUhoS085VnY5eF9GcmM2ZlYtRkptZUlvVy1OME1udTNMOGtTRGVKR0UxVVdDTEhicFR6V2d5c3FHZ1RvRGNiZFdWT0o1NHJQb1gyMzNEY1U4VlJrbl9JSzN3dmotaUg3Q2JmRGhPa0dRZ3NiY3BCdURBbzBIZHlLVGlqNkZnam1VcG5GOTdTWnJJRDVFZ1NOcER5M2RJQlIxbG5fMzVIZnRvT3pPTEI2VTNiS0I1Q3pvTTlDdUxTT3gxc1Z4OXfSAeABQVVfeXFMTnctRUtXUUFGd1k2WmZtN0g3OEctX3hZRS00QTFmeHVZeDZSYWNQWGhtdVRkMDFmMmhlU1U3blZpRHZEYl9qbzFqbzVVTXlNeVdKLTlUeUxBekNlbnU5dGp0NS1OSUNRWmlXdXpFMUpnTHZFMVo0NGdsZGlBTEgtdm5hTXJ5cE9taGd4dnZMdndPQTlLellGcDZ0eU9NV3NVaEs1ZmtrZGI4cE9VeFN2a0RPNlNLaC10dzZYYkdydV9GM0FwclpVc0JIY1g2UVlnMy1Udld5WHBqYi1ZZnVVaEc?oc=5",
-   "fecha": "Fri, 11 Dec 2026 22:54:00 GMT",
-   "fuente": "Lmneuquen.com"
+   "titulo": "Seguí en directo el sorteo de 900 viviendas de barrio para San Luis capital",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnlSaXVONnVtc1JnSVRDSFVBOGUycnJlVUN0b1VLMFBFelJkM1NfUHhIQ0VRanAyUE5XeWx0OVh1OWVYb2N4Y1VIU0ZWXzJRczFtRjFFZk8yc1V0ZENQTDdHeVdPYXF4RUxPMXZCb0VVeERsbTJFVWdkTDh6U0JHSVZJakM2LUw1d1RqWWdkM2R2TWx2blNSYXJHd3VXSzlVVmw1c0doZms2WUs5LWNqbWFZTUtwN04wYzJfbXhJSQ?oc=5",
+   "fecha": "Fri, 11 Dec 2026 10:56:00 GMT",
+   "fuente": "Agencia de Noticias San Luis"
   },
   {
    "titulo": "Una mujer contrató a un sicario para matar a la expareja de su novia en La Plata y fue condenada a prisión perpetua",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc0tTZEZDQXNHaHhUZlRhcGQ5VGJJSDRpd3FvYUZNMnFCdG1XR0hmYjhJTmtveVRMTk5wdjhzV1pBcTR2Y3NaY0xwNGRxOVNQMGVMdlVZSnpDNWwwS2ZUSTBRVXBRXzY1bVVHRktNN0xTUXF2ZTc0c3BEUVVzRmpUTER4M3VjV01qQTd3Yk9CaFFMMlI2VHdLbnpkRm1YZDhxdEhqSmE3QkVmQmFSSkxDYm5FcnZZOG5FTkRvOTRvcWxpV0lqQ2QyNWp5Z2ZHay10bmtvcEY5cFQ2elpVYUNPWnFJVmpnWkp4MkdsbldB0gGCAkFVX3lxTE9GWGlkd0pxZXIzZWx0bXoyM0Q5a1hGVEExM045RWIxMi0yQ2w0ZVZTc0VBS1ZGZGxUQVV4TG0zMGllcXFjZTduS3BIVUIwMi10UkswSWtpWGRQbDNFVi01S3A3aHVjVjZLMlA5dGRFNDF3NWdEV0doWkwzdDBQX183OUt0U05XTjRDMlNXRlJrckJjVm9ucFpLVnZoU2U5d21XMHpjamlxQlNJOEZDd3hobnJhcXJ0MHcweUp6WFpFbE1sUGRMWDdkQkctc0JiSVoyMG9Uek1Sb2dIRGN5YWVRT3hYM1llS214ZWllUk1zazNqR3ZmZkR1YWVvMmZxRWtwUQ?oc=5",
    "fecha": "Fri, 11 Dec 2026 21:06:10 GMT",
    "fuente": "TN"
+  },
+  {
+   "titulo": "Rechazaron el ingreso de un diputado español a la Argentina y denunció \"autoritarismo\" de Javier Milei",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUXVVeG45OE94eUxvSkMtMHVqeVYzWl9Hd3BmeFdFb3ZYSHdaLWdhX25BNUczRG9zZ2swNXBuRDZTdkV3djBCYlRjcHNLN2t3ejg3TGF4U0ItdE9WVkt2YUE5cHFYTkYtdmliWGFDVnFlZnpub2llRHpFYlh5UkhMNHRGRkt5XzRiRWhlelJuakZzemlkV1dTdzNPMzBfNy1meU1CeElpcGY5Q1RtQklfYkJDY3k1M0psR21JemlPZ2Zhak5rRXNiOGxRalhmUdIB0wFBVV95cUxQdXc3MnYzN01JOXJXNFRpUDh1ZkpmWXF3RzJqaU1vSENfT0tMcmdUbHhxSTIxQnFoSXJLM0V5MW1Sb2oxQ1JfeF9pQTV1cldUNkxXcUZISVhQcUEtbm5KVWN4Z0tHcUZDMDhPZkxCR0FHTFF1NjN2Z2h1NThyMV9TcnpLR0dGdDg0VkpFSWowYnJEOFdwSW1zLUJnZ19NQlRfcmNYWlBGVUV1b24zQWNhS0U0MFpPMUNWVGYzNGdmcExhbjZ6dUl6Z0dTU2ZRUWdpX3VN?oc=5",
+   "fecha": "Thu, 10 Dec 2026 23:11:00 GMT",
+   "fuente": "Ambito"
   }
  ],
  "finanzas_argy": [
