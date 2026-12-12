@@ -60,6 +60,11 @@
    },
    {
     "organismo": "Norte Corrientes",
+    "detalle": "El Gobierno oficializó la fecha para votar su reforma política en Diputados",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVUzSXBYc25USDhkZUlwaG1jWkJta0l4NzhrZXM1ZEZVVEFLb2FhTGduQkd5TFdub3FPVk9sMm5uSGU0NW5MbU94Xzd3YjF5QlZRQXlZNFhweVNuTjlCeWJDcXZ0VFA5cTlLaWhZUW1OZjZSY2lTU0s1blRWT3IxRW5GMjBRVmQ5MmxicnU2a3lKSHJOOWEtNlBweTZMQjhNNFYzRHdhMERHb2pTMWJ4TDY4STY?oc=5"
+   },
+   {
+    "organismo": "Norte Corrientes",
     "detalle": "Pruebas Aprender: habilitan la publicación de los resultados por escuela tras un fallo de la Corte",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ2NkR2FfYWJPM2lUN0RDb2QxdGZfNWpBZ2ZIR2RSbkFRV2RPYzhLSzVVNUxRYnZ5MWI0aXRNRnN1QzZfTDFrZjlHYXBuX2c0NjVWUmRWSGZmTEp2cGN4MndCczJSQ3p5d3hlQXhIcW5SMlZwQnpoWFhNN21NVlVuUE1yV0pfNlJpQTdaWWRJU0tidnpPYmNZT2QyUGVyNy1MU01QOS1GMnR5YlhDRTVYTUdHYXlKNldTd2MxQnZQMzhJbXJiX0tZZkJzRHJWNE8zUHc?oc=5"
    }
@@ -183,10 +188,22 @@
  ],
  "noticias": [
   {
+   "titulo": "Polich felicitó a más de 500 nuevos cabos que egresaron de la Policía de Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSEhCUjFZdkgwRWdHQVhFUm5GajlrMHNPVGFST3BTRGhCZDExRHBQcmRYQUF3bXFNUXBTTDZEZmphZVBfY2dGSkpQN25VaU9weDA1MDROazRBLW13ZHoyUDExWUZkclVMWEVsbXQ3bVpQYktleWVYZkZDRjJSVW12dDlrZjRqcG40Xzc0elhDMllsei15Q3ViRmJIUlpxcmMxTWlOTkRjREdFbzNMQWRIN2liMFhVQVlqZjIxYQ?oc=5",
+   "fecha": "Sat, 12 Dec 2026 03:03:02 GMT",
+   "fuente": "Municipalidad de Corrientes"
+  },
+  {
    "titulo": "La Provincia de Corrientes comunica que se encuentran habilitadas las tarjetas de Primeros Latidos",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX1pBMWI5TmhlRW5oQzlkVmM0c0hnQ2RxS2VNb0p0ODhEelVmaDVya3ltWEZIMDl1VE9vLXpzejBsdFFjeFdxNnJsZWo0Ri1jTVJqM1RaZk1KUlV4Wl9PNGM3U0lFbnZKQUFxT2ozQnZuSjdQeVlfeldadmZodjZoMlZEcjBtQ2ZxMnJmak1NTUN0ZnNEV2tpNElhbGt6UFpHbkpmYXpWTUM5eDNHWm56Ym1neHBrLWFYMnpVaUtmVXp0VlpHcS1PaE1NdlprZw?oc=5",
    "fecha": "Fri, 11 Dec 2026 21:42:26 GMT",
    "fuente": "Radio Dos Corrientes"
+  },
+  {
+   "titulo": "El RENATRE realizó jornadas de capacitación sobre el sector forestal en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTi1FQnZodzFCZXQ0cUFjMjY5SDlnWEQzd2tWY0dyTDNxZXdQNVRVZHVVV05lTnNoS3FwMXVuYTJqcXVOYVJpUlkxaVp6SUJWNlQzcUNJUGpYNEdIOHcwS3kxb0VkY2h1RW10MktPckQ0ZGpDT0xmZUkxSHctYTFlUUMtU21haDBRWS1vZzJmeTgyMlZOTWlHV1hES3RJRkxndDUyNGdvb25YNURuUUxn?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:12:57 GMT",
+   "fuente": "Registro Nacional de Trabajadores Rurales y Empleadores (RENATRE)"
   },
   {
    "titulo": "Raro caso. En una provincia vecina a Corrientes hablan de un extraño animal",
@@ -219,6 +236,12 @@
    "fuente": "REALPOLITIK"
   },
   {
+   "titulo": "Itatí y Paso de la Patria serán las más afectadas por otro repunte del río Paraná antes de Navidad",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU1JGTjBGYzE2UDhsWmtLYnVBSnp1b2l5WWZsQ1AyeEtvMzRtYU5BNkVOa0JQZzgySktYRG82cXFmRmZQVFFBb0JlUUtSV09kQ2p3cTlPdmJEcVlZS3ZZMlRIMTFXcWNwRlo3N1RFZTZkTUdhajdfbFkwNjZaVmhBQkRHYW9FMXRIZ1duY3Z3MDlkNmh1YjBHUkJMYTJEX2RLRkE5YVJqY0RDVjd2dWxUTEVhc0JxdWRVRllMbExIdnZqcnRuczYyeEtlYWYxa1plQ0VN?oc=5",
+   "fecha": "Sat, 12 Dec 2026 01:18:58 GMT",
+   "fuente": "Norte Corrientes"
+  },
+  {
    "titulo": "Intentó escapar de un control de Gendarmería y fue detenido con más de 27 kilos de marihuana en Corrientes",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZWIydF95U1ZiWWhVelRCNjMxTTQzcHVqb0dTdHlYQ0p5bTdtdnFIcnJjbW5tTUYtSTZqSGlUU2dpOVhYNTlPWDRUeDRsVkhxaUdVak5NaDNvVm9vQW52R2ZCMjBCdDRlbVJrTWdUb2FSZ1lXSjRJODVJRXNQa0Jpd1ctLUJDT0VnUVBtYTljNXFLYWFhd09PNlM0cmhSVk12OWhiTFBvLVA2SWM0ZzlQVVNqTG9GOUJTcXJwYm0tQ010c1ozSDQwVHBGeGhESkU1Q3VLZEFpT1hjWFBLSHU5RWYwT2pJY2VmSW1UazhxUVB5TjA2?oc=5",
    "fecha": "Sat, 12 Dec 2026 02:07:00 GMT",
@@ -243,28 +266,16 @@
    "fuente": "El Cronista"
   },
   {
+   "titulo": "La Provincia lanzó su ecosistema de transformación digital para simplificar el acceso a trámites, servicios e información",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KNmpuXzBNNnY5UmoyX3hseUViVmdmcHk1ZTRBREVlMERCNl9wd0JXZHhRWVN2SzdBVzNlc3BzVUJGbk1tSFpFS00zcjdnQU53VHpNZ3NTa1Z4akE3dnVBYzZBOHNsQmo4LTViN2s4MUZOYTJKRllkTQ?oc=5",
+   "fecha": "Fri, 11 Dec 2026 14:14:58 GMT",
+   "fuente": "Monte Caseros Online"
+  },
+  {
    "titulo": "Corrientes aprobó una Ley para valorizar su patrimonio ambiental",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTmJ0eTNLQmJxS0otT1N3cFZ3U0ZOWnNZSmdtUG5MZl9obmllOC0yOEdQeTVrblAyTjRNZzl0UHRkWlQtcEx0T1NvWG1yU1huakxobE9lS1JPaUdKU3MxMnRRTUdqV3NibmZjODNtbEhrZTh0TmlwTms5UzVjdkNwQ2FpYUxSYlRjcEo3M1BuMHdPVHYwUmFydjdIUS1TeE4wX1Q4UEU5TEg?oc=5",
    "fecha": "Fri, 11 Dec 2026 16:13:10 GMT",
    "fuente": "Corrientes al Día"
-  },
-  {
-   "titulo": "Meza: \" El crédito del BID nos va a permitir hacer grandes inversiones\"",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2pmTkFIeVkxaW5iYjFjY3ZwejFJelhrMFRBWDQ5QzFyeXAxT3QydVIxVGJFR1g3RnpISXQ3cU9malJNQnZMZkg2V1N5WFJabG5QcU5STk9UeGhOejJmbUNtMlhEb3UtdWNDLWM4dzJxQl9zcS1haWx6dElxSFpoR0xueVozaUVldnhWUElPYldJcWJqZGJjWkJrVk9QQjBXRHl2Rkh3YWhhWEFsUWJXQWRCTnI?oc=5",
-   "fecha": "Fri, 11 Dec 2026 13:15:26 GMT",
-   "fuente": "La Red Corrientes"
-  },
-  {
-   "titulo": "El Niño: Chaco puso a seis localidades en alerta naranja por la creciente del río Paraguay y el Paraná aumenta su cauce en Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVXItMUhHX0psaEdMV1dMYVFtZlUzMmxBVjZONTMyaXBqV2YxeUhNLVFKSVh0T2tSeTJOaUNSejRwNVlJUUVHUXhIV0JwOUNqYmxDdzQ5OGRkSEthTnUxTkhFNFNpcU1aRGZSTzUwZ3ZZV3BrZzlaQU41d0E2V0lpT3pKejNoY2loeWpZREExckFRT3pyQk9KbFdvdWJUTXdlTUNlSm40Q1NEa1AzTmJQSVo4QXd3Mnh0Vmt2TDZKSVZaalR0eV9VUVd2Njh6VTE4eGxBazNVYUkwVnpSUG1QQjJaRjlUeWZZYUlCWnNadC1zTzNHN0pUTjlHWk5URmcteWxjVHpwTm3SAaMCQVVfeXFMUDU0SWE1MWRjdmVlTGlTU190VUdacDFNTnNLOFVrVG5SNkpLWmVNY1NVVEp2R0Z6MXMtSVlid2dqVmVVc05WOVB3UXRPZmNFemxWRVg1djlzLWMyTDdiSm9xcENrR1NRZHM5OFlNOEhRUTZBTWpZRlpDaGs0ZjVLaHZ0WFpYM1RBRjkwUmZxdUJleTBTY2wxdGEydG5zdzRzRm1fWVJIZWZiTG9BTnF2X3JEdmdEczZZQ3BRcDV4UXUxUlh1a1UtQzhKTTFrOTlYZXhVQl9Bc1lzbUwybWRQeWdGZkdtN2dtcU03UWlRY0N2MlZzamFIY3JiN1NkTGVGMFlFay10Vzlac0dUSUZicHYwTmxPM2tHYUJybDFqQlBMbTJB?oc=5",
-   "fecha": "Fri, 11 Dec 2026 21:03:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "Corrientes participa de encuentros nacionales e internacionales para impulsar el turismo",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMkFmR3ZhUHlaYk5Pa3cybGJMcmdEdlUyZ3BRMG4xcFRlQ3JQTUswRGE3cmFUR09PMUNhOVZGZlZxY1JGMEpIYmhDQ2xvRmo3U2RBMnVoQTRqeGg4SW9RdUVlUFQyX2drLTg0Ni1qd3BNU1ZjNDV4aklaei1sTXkwR2gybHhES3ZUVFdpbzA0SVpBTWFuOTVXdkRPNEVKaWRVeXFSSjhEUVN4bW9TbVJ6X3NNbGNDNVRlWG9jUE5NNnJCZUZfbmg3Vm9vY3o0aEN0c0JHb2NjNHQ1THRU?oc=5",
-   "fecha": "Fri, 11 Dec 2026 14:42:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
    "titulo": "Karina Milei anunció que LLA competirá en diputados en Neuquén",
@@ -295,12 +306,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWlN3eFdFbXUwWVZSN000OTJla2s0NkxRUV9MUHkyYnBMZmpJMUNjZ2tTZU5DS1c3aXlENXU4YV9LRG13SWw2M3JlbEVqQ0lSVFBzQzJFVVJZSW1wNGRXUkFlN2lnVEpkd05HVjA4dDR1cTVzRkhRVkJBdzZsdGJqdzdTY2FfX3A5RW5iSzVoYkU5YTdvVDU1QWRZZ3VLZG5jVFpkc19Sc3JBLUhsTkhKcTE5RDZWZTlxR1VqeFNna0hlOVN2dlRXeEJXNXhLWFFJbEduZkRtRDAyMFhxZ1FtSEJoc2VnNWlw0gGDAkFVX3lxTE83RUhNbEZ3SGJ6dWlQRGRVSDBEeW5pMm5qdVlMaE9xcGdUSTMxSFVmTlR5d2pCQkFicUphek1DX3VQUFJQX0hJRHZZb0VSRldCV0R6R2VkMlZTUlBUeEZKRVF6eDYySTJGNDFlR0NueUtpUFBzUVBOakhHSmF2b09MMVo4UTFuV2tuOEE4X1RZY0pnWlIzUTQzY1pGM2tBTjdKRjVpUHIxMG52MUJZaUR6Y09XS19YbVBleE16aV90T3psYzd0RXVxWG9CS1M5LWlJVG5aRVVIRkdacGtFX3Mwdy1GeksxU2F2SVB3alhpbmtGek1BZjA2ZWFZYV85djBCRlE?oc=5",
    "fecha": "Thu, 10 Dec 2026 20:01:00 GMT",
    "fuente": "Infobae"
-  },
-  {
-   "titulo": "Valdés confirmó un bono de fin de año de 600 mil pesos",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUFzY3lTV2g4VXBLejdUOUdhVHNObkVtX1BCUWVXckVLUTU0Q0wzWXdjcHhqR1VvZ0M2UmV0QU1DanR5SVpadWVhbV83LXhUaHdMaVJ4aTE3YmRJeFRiVklUaWNfbnZ0b1Jma2VzZlhYQzBHM3FPdTZkV2ZkbUMtNVozMG12UC1veUg4THZmR3ZybmljaFJGNngxc290TmZNVW9lRUJR?oc=5",
-   "fecha": "Thu, 10 Dec 2026 03:38:14 GMT",
-   "fuente": "Corrientes en el aire"
   }
  ],
  "expedientes": {
@@ -533,9 +538,15 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-11T23:20-03:00",
+ "actualizado": "2026-12-12T00:18-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "El Gobierno de Milei designó a Ricardo Gabriel Cappabianca como nuevo jefe de la Fuerza Aérea Argentina",
+    "link": "https://derechadiario.com.ar/politica/gobierno-milei-designo-ricardo-gabriel-cappabianca-como-nuevo-jefe-fuerza-aerea-argentina",
+    "fecha": "Sat, 12 Dec 2026 02:55:42 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "El Gobierno de Milei expulsó del país a un violador y asesino paraguayo condenado a prisión perpetua",
     "link": "https://derechadiario.com.ar/politica/gobierno-milei-expulso-pais-violador-asesino-paraguayo-condenado-prision-perpetua",
@@ -577,12 +588,6 @@
     "link": "https://derechadiario.com.ar/politica/ucr-presento-proyecto-que-congreso-repudie-campana-digital-gvp2027",
     "fecha": "Fri, 11 Dec 2026 18:37:58 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El Gobierno anunció un proyecto para incorporar nuevos aviones Hércules a la Fuerza Aérea Argentina",
-    "link": "https://derechadiario.com.ar/politica/gobierno-anuncio-proyecto-incorporar-nuevos-aviones-hercules-fuerza-aerea-argentina",
-    "fecha": "Fri, 11 Dec 2026 18:06:08 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -592,12 +597,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWThUaWxEeTY4Y0owZmxkeU1jTm5xOVUxaWxyOFBxX3RXUDJaOTVKd0JyVFJ6LW0weGFQZk9kb0ZwZDctR2lzQkNqR2xXeFpSTWI4bjFqNU40ZUwweXN5a0xJRTNWaVRONXJ2LU9UQ3NxV3liaHVpZVlQaU5QVkMwUlpDdDJ0UEgzblh3TXhrWS01bnh1Wmpueg?oc=5",
    "fecha": "Fri, 11 Dec 2026 19:23:00 GMT",
    "fuente": "Página|12"
-  },
-  {
-   "titulo": "Valenzuela pidió que Kicillof y el ministro de Seguridad den explicaciones por el escándalo de la Bonaerense y le contestaron que la denuncia la hizo la propia Provincia",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONl9zd3Q2TFd4Um8zYWFUNjg5a055Z1NzUXpWTW5DQlZnOEcwTVFwbHJ2Mmp2cER1NUVWa3BZeWFMcS1vblVUSElfTzc1aHQzenc1dVRtTEFibDBQS1ZMRDk0LVcxTExUR0Z5dkEzNWo2Ti14ZDU5SUR4NTl5ZG5mY19sOFNfX0liazJRNS12NXBNdG1ZQ3B3SGhfMDlpTndJdWYzNkRqOXlOSW81THBsbnozOXlITVNIVExzbzBieFhsa2tGQW13eUZCLXdnZzg0X1hIa3d3WTkxUXh3blpHUENMb2RJdHhEYmJxOE9oZHlPVFhDWDBZcVdSak55UGJFN0FRdkhlOA?oc=5",
-   "fecha": "Fri, 11 Dec 2026 21:34:33 GMT",
-   "fuente": "Clarin.com"
   },
   {
    "titulo": "La relación con Chile: Kast redobla la apuesta contra Argentina y Milei cambia el embajador",
@@ -624,22 +623,16 @@
    "fuente": "Perfil"
   },
   {
+   "titulo": "Ya están disponibles los resultados del sorteo de viviendas en San Luis capital",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRzVvYnNCODB6eTZoQkZHbkFyeDZQTXJNQkF3NncxcnJlNTNMaUlWWEhWRDNKaHNrSEZDNHNCNlRaZWRSNDRQRTNsaTdvbDlIQkpQd243ejdjNnFMRDByWW5RR1VjZTRLbXhFbXV4SXVpc18wbmZnZ3VLTndvdGNWR2RSenh1bWMzQXhfREU5Y1Rqbm05bU91aFU2NHlQVnU5MGNBUG1lRmNXWWZJS09oVEd0cXBSWkJxem02UXJac3dBc0dx?oc=5",
+   "fecha": "Sat, 12 Dec 2026 02:41:00 GMT",
+   "fuente": "Agencia de Noticias San Luis"
+  },
+  {
    "titulo": "Guillermo Francos: Estoy convencido de que Milei va a ganar la elección",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGQ0Z2Rib2NJdU5jNE5zWnBsanRGRmRfNHgwSFJ1RkUwMVpIQ3RySWRkQ0xjRExIQ3dQNldlWHU3SjU2QVhQSnhZOEV2Z3g1ajRBeEtLZkxLRmRsVXk2VV9qelU3WWpGT3hLRkcyaUlPTGE2UVZlbGRzVVFySzNESzZxWU5yMzF6ejlOUVJkMlluOUxjWnpMbXBmd3g0ZXpsQWprQ29MNA?oc=5",
    "fecha": "Fri, 11 Dec 2026 13:14:36 GMT",
    "fuente": "La Voz del Interior"
-  },
-  {
-   "titulo": "Marco Lavagna pide una nueva ley de estadísticas en medio del debate por los datos de pobreza",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPem9ueVFNRGNYMzllSzhDX3czWU9EZkk5UGx3eThTeS0xSC1iaDkyTmN0cmJjd09IQ1JiYmxIQko2UWxhNHc1c1ZLdW9DeW1SUHBTNUhrUEFCU0U4UW9zUVdVV21xbzBpV25oanhhaDRjNDJaazFfZzNyZnlfc2xLaThuRkUxNlFaM2dBb3BxcktZRWNGUnFXMXFHSWdKbXljRm1mOGIwZ3dhT3A5SkwyaXZNYWM5R25adWN5eGRB0gHDAUFVX3lxTE40VXJFTVkzSTgtaWNBTnZieWFJLTczSHhfOUZMLXhELWpYaXNqTUZBNnRWcFVqd2UwNTNIcER1eHc0WkpIUU1ndUl2dUlrVm56bDZlak1ZdzFXUndrejZfWFl6THcydVljMkpXZEo4R1RHb3RjbUFrMXpZNlFsdlRLd1FnWnYyRHdWcHAzcVhIRVQ0X1VZTkNDajNXZFFTUjVGdTNzZXAtVDNQOGZpTmotY2lEWDQtQnB0WjVMYzc0Qkp4MA?oc=5",
-   "fecha": "Fri, 11 Dec 2026 15:14:00 GMT",
-   "fuente": "Ambito"
-  },
-  {
-   "titulo": "El Trapiche fue elegido como el Mejor Pueblo Turístico del Mundo",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTy1CbzFrT1F1WEkzQXJmYnpLX0FRNUtONzFucGlrNFAxeUoyZks0YXFSYXJLWWdIVFRqSzJrMFllclM2d3hXRG5KZ1laY3YxTHZ1UUtBM2ROQnVnczJyR29LTVp3cGVIREZJcnFNeG5kZkVQcUI0RjZmY0FFSEdPTk13bDU0djFkSmZ3SzlfREdpcHBEMDBnd3lnLUVpN0QzS0ZsUUNGMEZkQngtNGpnSmwyX0htNU1lXzFaQ1A5bC1MYWs?oc=5",
-   "fecha": "Thu, 10 Dec 2026 23:24:02 GMT",
-   "fuente": "El Diario de la República"
   },
   {
    "titulo": "¿Corre riesgo el oro del BCRA?: el Reino Unido amenaza con represalias por las sanciones a las petroleras en Malvinas",
@@ -648,10 +641,34 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Javier Milei y sus medidas, en vivo: “Son sicarios de la verdad y asesinos”, dijo el Presidente en un nuevo ataque al periodismo",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkNRdkdTMThmUWJPenR4VWxoNUZFaC1rQ0JlQWxmRGxJS1V6ZHFJSG5heVV6MjNkM1E5LU14Q3cxTzFKOG4ybi1USTlmZDhna09aby1xMG9QdDVmMzNPbmwtcExkZ0V0Rld0Z2VTUDQ1dTFmd0MtcWxJblN4ZFJnZEFXTDFRVGFaUlg0VHJkcDFlZTVyQ3FVN01GdWFkLTB3SE0zMFZpdkVuanNCQWw4WVJxNnAwcjRFRHFTTldjMnI1NjNaV0F3NFhObVZjZmlRVzBidFA2Ynhnc3M?oc=5",
-   "fecha": "Fri, 11 Dec 2026 23:48:00 GMT",
+   "titulo": "El Trapiche fue elegido como el Mejor Pueblo Turístico del Mundo",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTy1CbzFrT1F1WEkzQXJmYnpLX0FRNUtONzFucGlrNFAxeUoyZks0YXFSYXJLWWdIVFRqSzJrMFllclM2d3hXRG5KZ1laY3YxTHZ1UUtBM2ROQnVnczJyR29LTVp3cGVIREZJcnFNeG5kZkVQcUI0RjZmY0FFSEdPTk13bDU0djFkSmZ3SzlfREdpcHBEMDBnd3lnLUVpN0QzS0ZsUUNGMEZkQngtNGpnSmwyX0htNU1lXzFaQ1A5bC1MYWs?oc=5",
+   "fecha": "Thu, 10 Dec 2026 23:24:02 GMT",
+   "fuente": "El Diario de la República"
+  },
+  {
+   "titulo": "Entre protestas, Milei fue a Mar del Plata y, en medio de la tensión por el índice de pobreza, destacó la gestión de Pettovello: \"Puso fin a quienes veían la pobreza como una herramienta para hacer negocios\"",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNS1pNNFo1X1RoVF8wMGZSUHg3a3VEa0xPZ0o4cVg5cUotdFZ3clR6M1ptMjYwNTRoSjNBbzlFNXlUR2k2eXpZSFZtamljTFZpNGJZbUNEQ25MMm1ySld4ZW4ybmM0UXNJZmJycjRmeWhIR1pHUU50X3Q1R3NUVXZ1XzI4T0tFUngtY0N5SUtHWUdmaDc1TFA3dDlVRVI0X1hyQzhkdVk2c1FlQzdqNGdOVVV3Ql91M2hfMDFVTnRGYm1fQl9HdktaMndVUjF3a3duU1dEREMydU1DOGVqS25jTGkwNG5Wa2JZa2M4SXJqQ05MWmxPMGdlaUlmdmZ4eXRMVks2VngwLWVyd01HSmc?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:06:55 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Quiénes son las autoridades de la UCA que respaldaron al sociólogo Agustín Salvia",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1JvQ2dKbHR4RDNTV0h1OFpNMlNfVmRscjZFcUZEQ19VUEJSVWFrS3pWUWlLS2Rrb0FzOVphb2t3NFFIejZ2S1Zzc2d2Q0hfZnhXcHppcExSSldZTDVydzlPZGdra3VNWnJRdjI5bkNWWFJRdFdOUVVUaUtMdEY1dGdsdXZkREhFcURRTWR2NUJjWjNyZ0tCR1BzZDI4QmxqX0xKUnMyWVAxQ3JyV0RuVHI0akxDOHg1dmFUc29vdEM5YWZxdVJYd1FLOA?oc=5",
+   "fecha": "Fri, 11 Dec 2026 01:06:00 GMT",
    "fuente": "La Nación"
+  },
+  {
+   "titulo": "Kicillof habló sobre el escándalo que involucró a policías de la Bonaerense: “No vamos a tolerar corrupción”",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRjFkNjczWVpZY3ZjeFNGekhSZ0lEajlXZ1NzeEx2eHFRcUgtT0FESmE2bFJtSzQwODk4Y01CXzV0cXJFd3pmOVFUT2hoeE44bkFJbHdpT083TWw4S1dfNEJQSWpoaUdXMXB3cHN5YWd2UWFsNFBrU2M2ZHVDdE16aFB0NGl3WGlTb2lUQjZIUG80b2ZZS0FqdHB6cVpfQnE2M1B2STE0MnRaX0ZjYkJEZ19CZlNhN2IxMXRxZTNEX0VOV3QtODA2eXlKV2R5NnhJV25xakhJWkNFdmlnaDdpbDBwaFdrYTVGRjRlQ1M4ZjVJeknSAY4CQVVfeXFMUGtDUW9CaGx6VmZneEo5MTBBSG9hdDczeUU4ZXBPTDdiT0dYZWg0WWc4QnpYUmpSTzJwVVpIcHpqVnJxRXFfRjdGV256VkJ0OWdhZWpnazFhSFIxdHVNNEFUZkY4MVFGS01WRHVneW5lTE4xVllYOEdzR3dmZ2FNdUUwSFRaYzNESjU5UXExdW9QV2tNUmI1RkZBNUlsYUFtMzJ0akdCOXRfUEt3ekFHM0I3QzlMUG8wM2tZaTJ4UGhqUHE2bHhtcHlUdEl3NG5pWi0xVWMyQWpReHJueTFPQUNfTlNfak51MzhaR2NKNWZyRnMwNGZKbm9yMnpqWkZ4ZVVhck9xM2RMN2tUazFB?oc=5",
+   "fecha": "Fri, 11 Dec 2026 20:29:07 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "Tensión en el acto de Milei en Mar del Plata: detuvieron a un militante libertario que intentó prender una motosierra durante una pelea con manifestantes",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNejlnVzRLeFYzU1hLNGhxMHkySGppN3dETlFXUDFGdTZDNGlxYzRwdFJqRHVDU3d0NVR2eFlQTnRVbFh4UnBuRXprc0laeHA1TWdodkpYcEZZWEI2ZDBuSVJ3TkZmei1xY1Z5OVpoalRheEZrNFBuTkNsZ3E2Zmt0WmNGOHpKRjJ0UUUtQWtQLXVFUUVJd3IwbVJ1UFFSSmMxb1VtY2l4WTBSc2RCNl8xS2hsaUcyZGNpVllHeFpqMUF5YjZySFo3WllZeC1Ba1NVbWR1QndmTTlkOUh1RU5nWTlyX25SbXppS0FNa1Bua3VRQy1nNUVoVFNLONIBjwJBVV95cUxNbFJScnVrTXlIOUlZQnpPcGpFWk9lUE9FRy0wbnR2SHFTaVRtT1lWWDhxakRzLWZla3p5YWFJTFE3ZU5PajVCZHU4aFI5QnFMcFZFVVg0UWVZNWVBbnRKVlVDZ2wyNVp6ZTdHZE1JVHV2REswVEtmT0RZeFhnVUxpZjlpNkVDMjBUMW9kT1haQW4xTXRNQmxvaklHOFVXbVhQbVNYZl9FeDVldDBCWm9CdVpYU3U0S3R3bUJwaUhHVy0wOXlQbmpNNEZlWV9LRDlBOHdqeC1vR1B3U1B0b1d3SV9FVVQ5aG5NeEM5YmdxakxqcUthTWJZUmFnbGFPWk5BTWNIemJoazRRTFV4MGZB?oc=5",
+   "fecha": "Fri, 11 Dec 2026 15:21:13 GMT",
+   "fuente": "TN"
   },
   {
    "titulo": "La reforma del BCRA: independencia para endeudar",
@@ -660,28 +677,16 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Un militante libertario amenazó con una motosierra a manifestantes en la previa del acto de Javier Milei",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTzdHaUhyREcyMDJwVnVXOUpSYS1rVFpkQUlOVGNOSUJyNXRuc1JibEZyMk95ZWh3QWxfNDN4Nnk1TXJaVmtDWEctSTJlcE50MmNhZWVMZlRpdEo0U1RYZzZMenpWbnpOMWxYSzFtVjBrdUpUQ2NoTHIyN2hONEd4WXZjVWc1Sld4ZTUxUUswOTNSTklqZEJBRTB5NGxLQUl3eHZxZEpZcTRHUEprX3RjYkNHUkNpOTdLRkE3ekJldElXZHdSYmgxU01iTU9TdkR3TXFGWTVlQWpyVGJhSE80amJqMA?oc=5",
-   "fecha": "Fri, 11 Dec 2026 15:35:58 GMT",
-   "fuente": "Perfil"
-  },
-  {
    "titulo": "Karina bajó a Nadia Márquez y despeja el camino de Figueroa para reelegir en Neuquén",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFZwOHl3MEtTOE0tZ01ZOXI4ZFo3M2VNbXA5R0pZRTM2cXpJU3NfSk9LQ3o2VlZXX0F2TWNXSnZuZXYxWER3UzNUci14b19GamJESklLc1ZmM1JWVDFzemlYaE1EQ2w2VjBrYUY1VVZOSmhyUmRTLUp6SU54LUpiVExfNE1kd09tYXNPVzFpNjVXaFFKOFdfSTgta2V6YmJqdE5JeHlUY1YxVGljRktRZ05mQ2dweWxqN2FOREQxYzBWZ9IByAFBVV95cUxNeHRuXzM1SjlVbG9IcEQ1dmxnc0hTbHJjMGlUZEdUX1NsSmdBdWpleTJ4dGl5SzdkZDJsNGhrY3RUVTRBNUgyZlpOXzVwT2tzdkNLVzFyenRSNFgtazFDcGd5UGlmMEJlUE9QSWpndWY1WmZPMFFkTVZmdXBvX2hPSnpYZEVpMUE3RllhR1I2UHhLWDVhMUNTRHpYSjZGUkVzTGdNeGNEYzBBQ3czcGJYT3lYdGFqMnNHQVJCSGdGTjQyTEszNmtTeQ?oc=5",
    "fecha": "Fri, 11 Dec 2026 19:50:37 GMT",
    "fuente": "La Política Online"
   },
   {
-   "titulo": "El Sosneado: un magnate argentino, empresarios de Mendoza y allegados a Peter Thiel compraron una megaestancia de 328.400 hectáreas",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNckEydjQ4anpfdkdOQjhpOTBIM2Z4dUJ1LVVla296Nzg3aXJVaUZwV1hMY2R5SVdJWlc4ZUxqREZOS21QUkVBeEtHcEo1Q3hmQUFiaEpFRGZrYTdSRUJJLXJacEJveVcwYjREUFRMczJMLWYyTnAzLUJacDdxekpOSS1SYkVNaW1QczJUZUo2RWMtWnFBUENrSUFlWmpteWVoZWVZV2lIazdiWVlwMkhRcmVJbk1Ya1ExQW4wMjc0bkZwbUZPT0RGbUFHeVlENWVmY0lFMmtyN3p6NzZZRG9KZEI2Z0I4SnBtUG9mRWIxeEc3Q3c5RDA1X1R0eXdvb2o0Z3Q40gGeAkFVX3lxTE1BdXprdWFCbWhSR2RfbU9COXQwX2tjV1dNVDMzd3dlNGdPSHZSbDg4WWdMSFNXcG1UangwWTlNMmp0eEc3UjRxaU5rSGZHRUo3TmhZbUNkanFhbnd5RWJOQTRBLVJqQnRFUFpvMzJ5a0RkTzhteUF6ejB3QnBseEVld3N6VkI0ZEpjMmhWZnBZdzNFQTZDRW40ejdRN3VuaExoY0FUTVAzM3NRM19vNEItN1lFc2tnTFU5dkptWjBzYVBMT21kaW9vQWRrYXJRVkJhY0YtV1dIYjFpd2k5R1VjVVRxZ2xabHplZUpMZHIwU3VpY2dHRjcyNHNmb2VXYWREYjFEb1ZZX2JGcWtPNzViMEhiamJHMS1HUmFQU1E?oc=5",
-   "fecha": "Fri, 11 Dec 2026 14:52:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "Javier Milei visitó una empresa marplatense de equipamiento para la industria energética",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRndIQTAxcmFzRk9uUElVQ283c0wxU2dLdWxROXlMRDNxSlM4NXFwOW51RlB2Z1JuMkpqbnIxc0NfYlN4RlAwUGdkQnVKbDZORGJGN19oNFp6RWU1UEpzOVA3NFRKaGVmZWwzc1Z1c3JfelRid1RMc0ptcUU2X0VTYUNWTF9DWExjNkNIczF5NjVKNC1Jd05MQ19Id2luVzYwMHRrM29DaWpHSmpMTTdock55NTJnRkM1RkE?oc=5",
-   "fecha": "Fri, 11 Dec 2026 21:03:34 GMT",
-   "fuente": "Diario La Capital de Mar del Plata"
+   "titulo": "Con abogados ligados a Peter Thiel en la operación, se concretó la venta de una megaestancia en Mendoza",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR1BuR1VTOUViZ3h2WWp6TmUta1UzZG1Nel9sLXlHdFFWSjExMFBMMk85dDlDeFRseFZ1NjFrSjI3NzdlQ2V2a01RWGFWVlFVaG42VS01OHczUlNUejdndUtjdERVWkhpRjZVR3hlbFFIQVdrT0xmZExxZlVKVGJDT0JyM0ZtS3lDb2diOVY4djNwQUxHSmNYQ2I5U2ZDVnJ0SnJlOXZFM0stRUFRajBzTG5WaDUwTW4xeGhWWXFTTTR1UQ?oc=5",
+   "fecha": "Thu, 10 Dec 2026 22:43:46 GMT",
+   "fuente": "Clarin.com"
   }
  ],
  "finanzas_argy": [
