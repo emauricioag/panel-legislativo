@@ -541,11 +541,20 @@
   }
  },
  "errores": {
+  "bo_corrientes": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+  "noticias": "HTTP Error 429: Too Many Requests",
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-13T10:04-03:00",
+ "actualizado": "2026-12-13T10:31-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "La imagen positiva de Javier Milei supera el 45% y el presidente registra un fuerte apoyo",
+    "link": "https://derechadiario.com.ar/politica/imagen-positiva-javier-milei-supera-45-presidente-registra-fuerte-apoyo",
+    "fecha": "Sun, 13 Dec 2026 13:14:55 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "Bausili y Caputo entraron al selecto club de las duplas económicas más duraderas en la historia argentina",
     "link": "https://derechadiario.com.ar/economia/bausili-caputo-entraron-selecto-club-duplas-economicas-duraderas-en-historia-argentina",
@@ -586,12 +595,6 @@
     "titulo": "Javier Milei lidera la intención de voto y supera por 16 puntos a Axel Kicillof, según una encuesta",
     "link": "https://derechadiario.com.ar/politica/javier-milei-lidera-intencion-voto-supera-por-16-puntos-axel-kicillof-segun-encuesta",
     "fecha": "Sat, 12 Dec 2026 16:46:35 GMT",
-    "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El Gobierno de Milei designó a Ricardo Gabriel Cappabianca como nuevo jefe de la Fuerza Aérea Argentina",
-    "link": "https://derechadiario.com.ar/politica/gobierno-milei-designo-ricardo-gabriel-cappabianca-como-nuevo-jefe-fuerza-aerea-argentina",
-    "fecha": "Sat, 12 Dec 2026 02:55:42 GMT",
     "fuente": "La Derecha Diario"
    }
   ]
