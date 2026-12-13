@@ -34,11 +34,6 @@
   "modo": "noticias",
   "items": [
    {
-    "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno de Javier Milei prepara un decreto de Defensa y condiciona su publicación a la Ley Malvinas",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ191dlFWbmFxTnNuLVhuQmlfX3ZpajM2b05IeXVPMWVNVUpMQ1BNMnVOYVZMaWk5alZfMUpNWjc2NE45clV4LWlTcTNSVGR0eDJ1bk14MVpPbjQ3Y1psUkdUQjFJZGhnUjBRSUhTWFh5WlFsMTR6bjVBTG95cGlOajBWSzNUT19TckRwQmt2Mkh1OUFMYU44T0JXdFBObWRHNGVyTkdyUTNOMnJDbllET0FYYm8zTTlWZElpb1dMSTFodWFpeWVFbE43aWZoQVc1Mi1SSHZxdVRKZEdhLWlLZGtn?oc=5"
-   },
-   {
     "organismo": "República de Corrientes",
     "detalle": "Pruebas Aprender: por orden de la Corte, el Gobierno autorizó la publicación de los resultados de cada escuela",
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM2VxOUJmQzhZUHpaSnQ1Y1NkX20tWngyazhpbjBua3ZwWC1yZF9NMHQ3ejFEVTFLVnl1U2I1azJjSkJyaE5CUXJoR1g1SE5RODc1N3NtNEluRWJxVE9FVVhJeEFqajdyR3JHNDdXeDlzdXREVGVxUkstUHROTWpmQ2lEbnRWcEZQeUVzWV9iZ0d4ZzN0U29TRHhfVUlfWXZoOGRTWVZuUGUwa1RrM0JoaWQ2S1RpSGx5UEVacUNjb0x1MDVDZXNMekRvbkxjMThHYVVvaHhET2dvNkVfdHpZQ2Q2VHBQc1E?oc=5"
@@ -50,13 +45,18 @@
    },
    {
     "organismo": "Corrientes Hoy",
-    "detalle": "Milei habilitó por decreto la publicación de los resultados de las pruebas Aprender escuela por escuela",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWc0LTBmeGsyYmpVV2lDTlJxZzdqc28yQ2tHbFRPSkp6NFpZN3cyWFd2YlJxME9yNGF6WTVORURwUE0ySjdSV0tmc1BtV2ZVeXBuVXNkUXNWb3RsZnBibF9Jc0V1Z1VKVlZZMkpRVHJFSzlha0J6ejhHZzdHaUhGa1c0NTB2aDE4UlI3ck1JOGZpNU5qbU84emM1SzlFc21PUmRxOHlVVmlMbXY2dlgyLTl1cTFpS2YzTFFvMjlJbW4zWWpBWkJBbU8zS19rQjBzeV91d1ZjUWptQ0ctaloxWXp3?oc=5"
+    "detalle": "El Gobierno de Javier Milei prepara un decreto de Defensa y condiciona su publicación a la Ley Malvinas",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ191dlFWbmFxTnNuLVhuQmlfX3ZpajM2b05IeXVPMWVNVUpMQ1BNMnVOYVZMaWk5alZfMUpNWjc2NE45clV4LWlTcTNSVGR0eDJ1bk14MVpPbjQ3Y1psUkdUQjFJZGhnUjBRSUhTWFh5WlFsMTR6bjVBTG95cGlOajBWSzNUT19TckRwQmt2Mkh1OUFMYU44T0JXdFBObWRHNGVyTkdyUTNOMnJDbllET0FYYm8zTTlWZElpb1dMSTFodWFpeWVFbE43aWZoQVc1Mi1SSHZxdVRKZEdhLWlLZGtn?oc=5"
    },
    {
     "organismo": "Corrientes Hoy",
     "detalle": "El Gobierno oficializó la prórroga por 20 años de la licencia de Metrogas para distribuir gas natural",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZW1FendFZzdmcDRHeWo1TndIYXJHMDVTV0xnckFvQnozZTRLS0QyRWI0QWZiSi1jM2h3RjRGd3BDU0tfcEU3bm5sQTRFVXhoR0toRVdJMF9FT2VQNGxUN25Ld09OTFJPaXRMbURNVWZyQ29ISnM2ZDNVZHhSVDBjRlZlUktENFhILUNvUU1iSnM0Z3JOQV96Um4tVjQ0RmxSSXQ2YUNZZExreUQtaVFDUUdqQjltTU9Ba21QQncydXh0azBaNVNQV0pjVkJTRVBQZFUwNUdyVmFrRnZLVEdEcg?oc=5"
+   },
+   {
+    "organismo": "Corrientes Hoy",
+    "detalle": "Milei habilitó por decreto la publicación de los resultados de las pruebas Aprender escuela por escuela",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWc0LTBmeGsyYmpVV2lDTlJxZzdqc28yQ2tHbFRPSkp6NFpZN3cyWFd2YlJxME9yNGF6WTVORURwUE0ySjdSV0tmc1BtV2ZVeXBuVXNkUXNWb3RsZnBibF9Jc0V1Z1VKVlZZMkpRVHJFSzlha0J6ejhHZzdHaUhGa1c0NTB2aDE4UlI3ck1JOGZpNU5qbU84emM1SzlFc21PUmRxOHlVVmlMbXY2dlgyLTl1cTFpS2YzTFFvMjlJbW4zWWpBWkJBbU8zS19rQjBzeV91d1ZjUWptQ0ctaloxWXp3?oc=5"
    },
    {
     "organismo": "Corrientes Hoy",
@@ -211,16 +211,10 @@
    "fuente": "Primera Edición"
   },
   {
-   "titulo": "Provincia y Banco de Corrientes lanzan descuentos de hasta el 50% para las fiestas",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObkVvMkxDSzZidm5YWHV2QmpYaDkyekI4bFZaUTVDVjhKUW9yWnh5NmZtT3hvZ3RLd3VMNEI5SE1XNU1oYzVXdkhUc1lsNW5zRHI0cEktS0tTelZpZW8xLVpBUVJEcDV5c1BGUGF4T2xSU2xqXy1RMjB3Z3lIZGRUcjVsbTlIejEza2tBZWd1dWduOWs2WDdmSUlpVTFZLWxrNk5ob05JeFBmU1VMd3NIZmo0UGtCMFNueFA2c3VjdG5hclE?oc=5",
-   "fecha": "Sat, 12 Dec 2026 21:36:59 GMT",
-   "fuente": "Corrientes en el aire"
-  },
-  {
-   "titulo": "Se aproxima un diluvio este domingo 13 de diciembre: hay alerta naranja por fuertes lluvias con actividad eléctrica en Misiones y Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNUJuMEp2cnZseFpFTDliVFBhYl9CU0thd1A0bmcyQkhseXI3eHBrZTcyNk1hbW84cVVaOWtPbmdCaDRLbktJcUVRUGdaYXVZSVdMdlgweUZEV2Qzd1dVZURsQjZYZ1FNVENnRmVtOXE3b1l6Q200LXI4ZlRnRk5SR001QXdHal9hV3k4bnViMXIwSkYtMGRmb0hadmVjV2NoNWl4am5QbGYzYmlodkgxQk5aVHJ3UnlhbnBqdjRyd1QzbGRyY25XanZJRC1EMzVyeFBRc00zQldHN29BZ09kZy0zZFV6V1N5SUduYTRqMlBGa1hkS0c3ZzVMUk91eDR5alBfU2FlZVBfd0JlRGlZ0gGqAkFVX3lxTFBMSEhzWXRzMGF6X0FvZ2V3OHc4Q3BMTVRoNUdfM3pIbWtrNFNLekJMaFZlT3owallPbFR5cTNsdzByYWJxb05WRDBlRUhidzdOdUxCYXJUMDd4M2p4MVdDalNlTUQ5T1BYZDRWQTd3M0xoRC05RFVNT0psMGJ0dzhSOFVGbjItNGJ5cHpsS015d3VPNW1wQm5sOEx5c1IzWGJGQkh0bTFMMWZSY1lNU0lKeTgtd2ZLVnR3TGNIY0ZoZ3U2dU9zX0pGUmoySm1ORWFqNEltRU9scDB6WkJIM1EwelJwTDI5akFuWEMzemFqbmRPb3dtajZqMzluOXM0V2tpbW1WRnRkbHdYUlg4bC05QjBIMGh1b09PTlBpODY0UHFFcGNSZS12R2c?oc=5",
-   "fecha": "Sun, 13 Dec 2026 11:45:54 GMT",
-   "fuente": "El Cronista"
+   "titulo": "Solo Corrientes, Neuquén y Santiago del Estero logran mantener aumentos de salarios públicos",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVmNnWEw5ZEtyZndETTlZVTdjXzFUZ0pld2NSZVJQU2Roc1RkYTYyOFI3Q0ZINWVMeUpST0JJYkdGRHlSbXl6Smg2amlEWklldVdZODVvamNLTFhZckhvRjVkMlltaGtGLVFQeDRzT0JkNWR4OUFEQk11T3NJazdqZ0EzUG9jcXlwNWdTeGJrbzFxNmlta2I3SzAzZ3hYS3NsT3FRdGlMU0MtU0ZjSHA0ZzFnMUJadVNGNm10eGtySTM1enh4b2RSbDFqYk40eXpuaTAtSEdtdnNXQ0VoYmZsQ1BvM2o?oc=5",
+   "fecha": "Sun, 13 Dec 2026 02:52:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
    "titulo": "Segundo caso de sarampión en Neuquén: dónde vacunarse hoy",
@@ -229,16 +223,22 @@
    "fuente": "Corrientes Hoy"
   },
   {
-   "titulo": "Solo Corrientes, Neuquén y Santiago del Estero logran mantener aumentos de salarios públicos",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVmNnWEw5ZEtyZndETTlZVTdjXzFUZ0pld2NSZVJQU2Roc1RkYTYyOFI3Q0ZINWVMeUpST0JJYkdGRHlSbXl6Smg2amlEWklldVdZODVvamNLTFhZckhvRjVkMlltaGtGLVFQeDRzT0JkNWR4OUFEQk11T3NJazdqZ0EzUG9jcXlwNWdTeGJrbzFxNmlta2I3SzAzZ3hYS3NsT3FRdGlMU0MtU0ZjSHA0ZzFnMUJadVNGNm10eGtySTM1enh4b2RSbDFqYk40eXpuaTAtSEdtdnNXQ0VoYmZsQ1BvM2o?oc=5",
-   "fecha": "Sun, 13 Dec 2026 02:52:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
-  },
-  {
    "titulo": "La recaudación propia de Corrientes registró una caída del -4,9% en el periodo enero y octubre",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObTF0VXU2eTNHNUpxck9nT2kwQkhWX09wWEFFVVZidXdTaXkyV1QtSlRMbEZVZS1UQzJHcVplTXdmaVQxNVdzbWxqbTVwNy1qT2RPRWVxeG51Nm9zT0stMEhqYURkUUdGbUZHVUZrVnBkeWMzLWxRNmRiLXRkSy1jVHkzRUVjSFpqSVZldjNWU05iVUg0SElCRmZGR2xPbldVeUdQMm9ySHZBVXRJMGVPTW1KZ1J3VDk4TExrakZucEE3OW1tY29ONjdIb3JsQ3NfY3M3WWZyQQ?oc=5",
    "fecha": "Sun, 13 Dec 2026 03:29:02 GMT",
    "fuente": "Momarandu Corrientes"
+  },
+  {
+   "titulo": "Se aproxima un diluvio este domingo 13 de diciembre: hay alerta naranja por fuertes lluvias con actividad eléctrica en Misiones y Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNUJuMEp2cnZseFpFTDliVFBhYl9CU0thd1A0bmcyQkhseXI3eHBrZTcyNk1hbW84cVVaOWtPbmdCaDRLbktJcUVRUGdaYXVZSVdMdlgweUZEV2Qzd1dVZURsQjZYZ1FNVENnRmVtOXE3b1l6Q200LXI4ZlRnRk5SR001QXdHal9hV3k4bnViMXIwSkYtMGRmb0hadmVjV2NoNWl4am5QbGYzYmlodkgxQk5aVHJ3UnlhbnBqdjRyd1QzbGRyY25XanZJRC1EMzVyeFBRc00zQldHN29BZ09kZy0zZFV6V1N5SUduYTRqMlBGa1hkS0c3ZzVMUk91eDR5alBfU2FlZVBfd0JlRGlZ0gGqAkFVX3lxTFBMSEhzWXRzMGF6X0FvZ2V3OHc4Q3BMTVRoNUdfM3pIbWtrNFNLekJMaFZlT3owallPbFR5cTNsdzByYWJxb05WRDBlRUhidzdOdUxCYXJUMDd4M2p4MVdDalNlTUQ5T1BYZDRWQTd3M0xoRC05RFVNT0psMGJ0dzhSOFVGbjItNGJ5cHpsS015d3VPNW1wQm5sOEx5c1IzWGJGQkh0bTFMMWZSY1lNU0lKeTgtd2ZLVnR3TGNIY0ZoZ3U2dU9zX0pGUmoySm1ORWFqNEltRU9scDB6WkJIM1EwelJwTDI5akFuWEMzemFqbmRPb3dtajZqMzluOXM0V2tpbW1WRnRkbHdYUlg4bC05QjBIMGh1b09PTlBpODY0UHFFcGNSZS12R2c?oc=5",
+   "fecha": "Sun, 13 Dec 2026 11:45:54 GMT",
+   "fuente": "El Cronista"
+  },
+  {
+   "titulo": "Provincia y Banco de Corrientes lanzan descuentos de hasta el 50% para las fiestas",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObkVvMkxDSzZidm5YWHV2QmpYaDkyekI4bFZaUTVDVjhKUW9yWnh5NmZtT3hvZ3RLd3VMNEI5SE1XNU1oYzVXdkhUc1lsNW5zRHI0cEktS0tTelZpZW8xLVpBUVJEcDV5c1BGUGF4T2xSU2xqXy1RMjB3Z3lIZGRUcjVsbTlIejEza2tBZWd1dWduOWs2WDdmSUlpVTFZLWxrNk5ob05JeFBmU1VMd3NIZmo0UGtCMFNueFA2c3VjdG5hclE?oc=5",
+   "fecha": "Sat, 12 Dec 2026 21:36:59 GMT",
+   "fuente": "Corrientes en el aire"
   },
   {
    "titulo": "El peronismo se movilizó a Santo Tome y convocó a internas para marzo",
@@ -259,6 +259,12 @@
    "fuente": "CHACODIAPORDIA.COM"
   },
   {
+   "titulo": "Verano con mayores controles sobre las rutas de la provincia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHR6dlQ3NEtIaDNfdDZRczd0LUtTVExTSlkwamdidEhDeThYZ0lOMlZKVVM2V1BUQ1FhVFNxUHpQZEtELU9lcjU5RFVJLXBSYXE4RFRBb1pNNGJOLUtHUnFScUVWUHc5dUdYT1N1ZF95bml5em4wdUZkdklKWkVocW1BeUpDS1BtbUp2TDJrMmtZLUdZaE1CS0dFRDE?oc=5",
+   "fecha": "Sun, 13 Dec 2026 03:03:18 GMT",
+   "fuente": "Diario Época Corrientes"
+  },
+  {
    "titulo": "Egresaron 571 nuevos cabos de la Policía de Corrientes y distinguieron a unidades",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOFBaMGpsNk9YZ0J0MkFsNkJmLXRWVW5BaHk5STh1bGFHMW9ZeE1nZ1d2a2lfakpRYWJNZE41dWRWMjVDdFN2TnFnMVVyR0tYRzQtam52U0pOZXdSSHNoWGFDS2w1X0xOQmwxZHlYOV9QWG0tQXpiNlFDdXI3VXBmeTZveUJZRU5OTGtwUWx4blA0dWYyVUhIbXJqOFR4bU5kQmE2RGdBQlhNUXA3SkNNV1BHdldFV0lxUkZwa0ZzcEdadnhTVGc?oc=5",
    "fecha": "Sun, 13 Dec 2026 00:42:49 GMT",
@@ -275,12 +281,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdDdQR19sM3NsTTdZZ1RYdzhuQVdjaGZfMjVvQWJMUHduTk9OQUNLVFFiNHFqVTlRNGlpN3NfMzhQaG8xRXVzblQxQndqcGRhMlZZelo3UHZfcUNuRnFENElLczBxMUY5SmNMOEFJV0NRZmZIV0VoSG92QXFlbFZUVU1MOGVRQ0JONXFDTlppOFYxeF8tUzFKc3F2WQ?oc=5",
    "fecha": "Sun, 13 Dec 2026 14:06:51 GMT",
    "fuente": "República de Corrientes"
-  },
-  {
-   "titulo": "Las tormentas dejaron destrozos en Corrientes y Misiones sigue bajo amenaza de fenómenos severos",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRy1JQVprYmdyeFg1SEp5VXN2Z3VoRzJITUU1Q0dqanRUdGlobXpSLTBqZ0s0TG9VQ2JsXzBQZHhTeWF6dGI1N0dyekU1RFhvVWRKWXVBblRCYU9naDNIcUFLZDg3UDZ3Z2pTUUNjTTBVeW9ick01YW1lRXNBd3NkN2JwUU40c2prbm1XT210VFdtd2EtcDZadHZQaU5jaGFVQWtiaGtVNVlxbmMyNDVR?oc=5",
-   "fecha": "Sun, 13 Dec 2026 11:10:07 GMT",
-   "fuente": "Primera Edición"
   },
   {
    "titulo": "Valdés encabezó el egreso de 571 nuevos cabos de la Policía de Corrientes",
@@ -543,7 +543,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-13T11:25-03:00",
+ "actualizado": "2026-12-13T11:52-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -604,12 +604,6 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Milei adelanta el modo campaña tras el revés en la pelea por la pobreza",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYjVlT3hobllqR1JLeGdaZjNINndOTWZ1aUV5LWFUVTlPNmROb1ozT1NUVEdHLXhVWlJ3eWk1cjlFNlJyTFRiUjFtRVBtNGsxbFU0bFkyV1pkRkU5UTYteHRqeGdaallzbG9RajVoSWtURXhZTlZuZ1lNUHlDWW5fd0VILW5HOGhhUk84VnhOLThUT2l3T2lTZXY3VlVCTWRlelVtRmNHci1waHo3b2xiRjJuejhDcXPSAdIBQVVfeXFMUEpHSWxTMTVrVVhtdDN2Wm1uemo4TGtOOWNoajBCVF9la3dlYnJkX2tXTW9YWXhfcmRTRmJyNThMTjZCdkppMDAzQlp3cHVMTFlDTlM1ZTZEOHhsVmxkaTlzWXZDUU1Lb1h2dzBqaTJxbjl0WUxnT0VyYWNuUGs2b2diVVh3bm4tQnd3cXZ1TG5sY0pYY2lERzMxelNoU0NUNnBxcFVVaWhRdVpZX1c2dnp2azkzbnVSY0NGV2RzSzhsSUt4OWMyRk1acnQxc1FLZjZ3?oc=5",
-   "fecha": "Sun, 13 Dec 2026 05:44:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
    "titulo": "Lijo acumula causas de alto impacto político y mantiene su ilusión de llegar a la Corte",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSjg5M1VMdHluTGVDelkyWW1OWTVHaWdzWFlUUU1sRXhfNl9vQ2ItYmtIMFlOanJxc2NhOHMyM0gyMHFXSUN1SFJaSHRia1VBM3hMWlhMbFhibl9yLVFsdTNvTGlNeUFwTzhGN0ptV0R2THJJdDJ2eS03UFRLU2VKNndyd2pHLUJBRGxsLXdVRURTVy1zcTdXaTlRLTZ1cHplYzBieXJnallWc1NyVjJpTzhyQkR1RmlwV1hIX0VnRUdvWHIwNnZBQnYzRlY5cU1RaDQ4?oc=5",
    "fecha": "Sun, 13 Dec 2026 10:24:00 GMT",
@@ -628,16 +622,16 @@
    "fuente": "Elonce.com"
   },
   {
+   "titulo": "Milei adelanta el modo campaña tras el revés en la pelea por la pobreza",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYjVlT3hobllqR1JLeGdaZjNINndOTWZ1aUV5LWFUVTlPNmROb1ozT1NUVEdHLXhVWlJ3eWk1cjlFNlJyTFRiUjFtRVBtNGsxbFU0bFkyV1pkRkU5UTYteHRqeGdaallzbG9RajVoSWtURXhZTlZuZ1lNUHlDWW5fd0VILW5HOGhhUk84VnhOLThUT2l3T2lTZXY3VlVCTWRlelVtRmNHci1waHo3b2xiRjJuejhDcXPSAdIBQVVfeXFMUEpHSWxTMTVrVVhtdDN2Wm1uemo4TGtOOWNoajBCVF9la3dlYnJkX2tXTW9YWXhfcmRTRmJyNThMTjZCdkppMDAzQlp3cHVMTFlDTlM1ZTZEOHhsVmxkaTlzWXZDUU1Lb1h2dzBqaTJxbjl0WUxnT0VyYWNuUGs2b2diVVh3bm4tQnd3cXZ1TG5sY0pYY2lERzMxelNoU0NUNnBxcFVVaWhRdVpZX1c2dnp2azkzbnVSY0NGV2RzSzhsSUt4OWMyRk1acnQxc1FLZjZ3?oc=5",
+   "fecha": "Sun, 13 Dec 2026 05:44:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
    "titulo": "La apuesta electoral de Javier Milei, los pronósticos fallidos y un nuevo enemigo",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnB4b29oN25udEtXQTRnMlFpcW0yLUpkX0xKVHdPY2tfTVNBN2tOdmhvVGZVTnpVeWtmNVZlcHJ4UnVUMTYyXzhJMFkyZmliaVR1Mno0bHVYU2RwTFh5ZDZKSDNNOG1BdmpPaVNFUGdpR1JFRFFlRjRfM1Y3bEZTOEg2eDZoZGdMdlIzQzBhYk4zZ2JmbjlLN29FODR4U3JCUDNfWEQ3RDRPRk5NcER6YjJGRWN2dw?oc=5",
    "fecha": "Sun, 13 Dec 2026 06:03:31 GMT",
    "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Habla por primera vez el padre de Tatiana Fernández, la trabajadora sexual asesinada en Retiro: “Mi hija no me defraudó”",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWHlyYUJLNnB5Y21PV0NJVXFoRFVFV3RCaTYxbDRNMEFrM3JoYndjY1FpMzhxUlJCNk5oUmZJNDFGaDc5a2E0X21PTFpNeTdUcDhIQ0hHSFhUZ21VMWNjNWlUTUlSMkN2enhhdG9DMS1KM2hULXk5aEZMVGJESFdvR3k2cWFhQTRyMFVkMF9LOGRNNTBNWTV2UUR4dHIzdWctT2VTclJkYk05YVI1QWNRRlBtOTR4RkJYSWZvN0liQlh0c3NTWndVYWZQSktLenBwVHpEYkUyRkVkMTFrX3htRVhiN2NlcWFaTzk5M3JtNG5EVzJKQVdCcEtkSHFoM2tUTlHSAZwCQVVfeXFMTlVEWS10ZlNVX1c2bkVWQmNaSHNkX3NBQmI0ZHktMFJrMGE5NVdqN3Y2ZUd4ZUhYS0l5SzloMnpxYUtIcWxGMzhRZllTS1RuWkdxX285dVVoQWdOY1RUWmZMNWxsT1F5VzhVMENWd0RFdU5CZDdHaWMxTGNfU3hDM25LeXg1bEZKVW1sQWd4dlBsbGhsVE1BZ09Rb2FqZVlabEsxLUlob0Q5U2lhTDNwb2VUbmp5SGFSUUFOWDNrbEpGaUI2dEpJczcyenYwRmRTQUw2REdVai1aLS1BajFOWE9QU3RiYUowNjNtcmtvZ29aVFJUOHJmQzVoZjFKUjI5aVl1dkhvb01yVWVYMFA5YnZjUVN4QXNWYmlzSFA?oc=5",
-   "fecha": "Sun, 13 Dec 2026 04:53:00 GMT",
-   "fuente": "Infobae"
   },
   {
    "titulo": "Tormenta en Santa Rosa: cayeron más de 106 milímetros",
@@ -646,16 +640,28 @@
    "fuente": "La Arena"
   },
   {
+   "titulo": "Habla por primera vez el padre de Tatiana Fernández, la trabajadora sexual asesinada en Retiro: “Mi hija no me defraudó”",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWHlyYUJLNnB5Y21PV0NJVXFoRFVFV3RCaTYxbDRNMEFrM3JoYndjY1FpMzhxUlJCNk5oUmZJNDFGaDc5a2E0X21PTFpNeTdUcDhIQ0hHSFhUZ21VMWNjNWlUTUlSMkN2enhhdG9DMS1KM2hULXk5aEZMVGJESFdvR3k2cWFhQTRyMFVkMF9LOGRNNTBNWTV2UUR4dHIzdWctT2VTclJkYk05YVI1QWNRRlBtOTR4RkJYSWZvN0liQlh0c3NTWndVYWZQSktLenBwVHpEYkUyRkVkMTFrX3htRVhiN2NlcWFaTzk5M3JtNG5EVzJKQVdCcEtkSHFoM2tUTlHSAZwCQVVfeXFMTlVEWS10ZlNVX1c2bkVWQmNaSHNkX3NBQmI0ZHktMFJrMGE5NVdqN3Y2ZUd4ZUhYS0l5SzloMnpxYUtIcWxGMzhRZllTS1RuWkdxX285dVVoQWdOY1RUWmZMNWxsT1F5VzhVMENWd0RFdU5CZDdHaWMxTGNfU3hDM25LeXg1bEZKVW1sQWd4dlBsbGhsVE1BZ09Rb2FqZVlabEsxLUlob0Q5U2lhTDNwb2VUbmp5SGFSUUFOWDNrbEpGaUI2dEpJczcyenYwRmRTQUw2REdVai1aLS1BajFOWE9QU3RiYUowNjNtcmtvZ29aVFJUOHJmQzVoZjFKUjI5aVl1dkhvb01yVWVYMFA5YnZjUVN4QXNWYmlzSFA?oc=5",
+   "fecha": "Sun, 13 Dec 2026 04:53:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
    "titulo": "Video: un grupo de vecinos encontró a un hombre de 68 años abusando de una nena en un descampado y lo atacó a latigazos",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeGllLVFqc21sSEdQZ3lQOXJuWW9iR0t1cUhwWDcycmJHYnYwSUs1cnlIdDFka1BNLThwUDBodmNROFpkVmhocXJQMHpkcjQ0TjBpZ2JkYWNVRHBiN3dGbC1fMVpVTVpZWGNmRDZReWFJTVZZajA5YVZnMTdzT0R6cThGdXFvY2tZSy1aWHlpNTNTLWk2LVRfN1RfQTNWY3RjdERvN29tTEdRODJCVzVqSXJuOTdQMThsMTRkSTQxMUZfeHBKdmNhbmhuTnQ0NEFabzVKOWVURFR0WWNTU0o3VEMyLUFPR3F6ZEg3RmtmTm1RREpM0gGIAkFVX3lxTFB4YVVFWkxibXlPZ1RzbElsWnphcTJkWHdQUlBCU1BmaUNGNk1ZUVBJbFh6MDlJeDdwaFhfcExYbUF2SFJCREx3cUdKWV9IZXptZUlwOEpqajdFM2xrbXZJMk1yeGdZRTczbjBtVE1URVJoNUJtM0tuTG9ZdG4ySXpWTk02VFA5dXAwX05YVlVxbENhdmNhMWdmdThIRWlLV3RUdXhqOHZLYllkdl85QlVGTXowX3hFWFMtdjJjM2tfUVJYRUE3QkZBekJhNGlVbVQyNU1QU1VLNHNRYVZMVjhMazg5VWJUQk9idkF5djV6bUhOc3Y4eGxmNzZaMllfRDdZeldVUDNSdw?oc=5",
    "fecha": "Sun, 13 Dec 2026 10:20:19 GMT",
    "fuente": "TN"
   },
   {
-   "titulo": "Chocó en la autopista, se fugó y lo detuvieron en pleno centro",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmJKQjVmb2YwZllIcnlraFZBT3ByT2ZMd0J4eThjZmpfNXZUbHRVSU5KcVc0bVNiUzVUb1cxVks0eTEyRUlRbkdoMkFMLVFpeFdaOUMzRVEyQ2tjUHFEczllV2U5MGJTclpCOFp3OUJyTjlYVEYwSHMxSEJsR0lJbDV1Ymlib3BxTmRJOHNTU3NpZmdrMEs1S0RCdG8?oc=5",
-   "fecha": "Sun, 13 Dec 2026 10:34:33 GMT",
+   "titulo": "Alcoholemia positiva: la conductora que chocó y huyó en la autopista estaba ebria",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWDVsT0dERTdRb1dZc2dmR0RJSFRVcEtIYk1hWVVEcTB5ai1yTk1DbWt0Vl9xSG9hdXhTQzVPSEJwUzM2Z2ktRnN1d0JJYzc1aU84MGFhMW1UYU9kdng2RnFhVmRtck95NzBNOE9seF9ua296YjlhMGg3VjdEMlA5Q1BCaFhFYUtJMXhnakVPSllFWko0V3FhTFlzWGQxRy1iM1VPeDNFaFh1MkwxbDlycQ?oc=5",
+   "fecha": "Sun, 13 Dec 2026 12:29:05 GMT",
    "fuente": "Diario Panorama"
+  },
+  {
+   "titulo": "El momento en que los 18 argentinos deportados por EE.UU. se reencontraron con sus familiares: “Estoy con el corazón roto”",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRnh6VzFSZE00MHNUSWlwUzJDU1V4bWFlWHZzaWt3VGZ3U3cwTFlrMHY3WDF5b0NsOXJ4clRzZE9mWjVDaHBmaExra1RQOTRyQnMxck5jSzVrN1dLSGJ4Tzl1aG5QVDFKcnpLdjJBVFk3eXU5cE1RQl93RnZWelFXanduNzJlMmJEVW1UN0hOTnBfc3l5NmJSdTNzNUtCUjQ4anl1ajJxaFNWYVAyZVN2VTVjc1hJSG5WZ3Jza2xmZDZNaHVROHRLUjRLNnJMVXpxRmtDaElQNDRqLU5CRUpMWQ?oc=5",
+   "fecha": "Sun, 13 Dec 2026 03:38:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "Santa Fe monitorea la crecida del río Paraná y sostiene la asistencia a 330 evacuados",
@@ -670,28 +676,22 @@
    "fuente": "El Diario de la República"
   },
   {
-   "titulo": "Brutal accidente en Colón y la costa: dos vehículos chocaron y volcaron",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQV9NR3RBOE5XRE1yYUViZC10Y2RMWk1jZ3pGMEMwSDdyb2xBQl8xTjh0YTBBaW5NUjZJWk1SRzMyXzJDR09fbGJZLUFhYi1OdlRYRW10OE9VMlNwdWVSRUpPc1Fja3hmbHVCU1JqVDJGRmV1OEMzaDRiOUdBZnVYSFVsektUVTdSUmlreXVWeUtUcXI4ODZVVUZEYlVOeHE0eG9JMTBWdkoxUUxWRUFOT1JlOTVmZG95?oc=5",
-   "fecha": "Sun, 13 Dec 2026 11:48:00 GMT",
-   "fuente": "0223.com.ar"
-  },
-  {
-   "titulo": "Violento temporal en Córdoba y San Luis: cayó granizo y rescataron a un hombre y a su hijo arrastrados el agua",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcTdmUTlaZ0pmR0ZpTVF2enpmRHRrQnBWQkV0cjBOb0ZOMGZoVmUxcEZTS2U1LS1wRVNJWXYtdVo2N0Q3eHd3enQxYTJuWG9aQ0tXbUVURVZPaVpPV1EzOXBpSGlfQmJMNklWWS1LeE1aYlkyRVVxRnI5YjM0Z3ZzX0ZSTm9CeXNwN3ItUlJPb2hqSThCMmttdW5xSDBvanh0U2tOaFVaZWJoY2FmMlctajFPVllJTWs5N3czRGRDakFwYWY1RXEtdjhrOHlfbU85a0xR?oc=5",
-   "fecha": "Sun, 13 Dec 2026 00:28:22 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "La odisea de los argentinos deportados por el ICE",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1NKN1kxUmI3SmVrQnJNYjNBUVltcU1XTkxsVkNINjk0eGJsSXduQTlpRngydDNremVoblZEVGtYcjF3eXpmNFA2SHAxcUZMQU45LU1xazZFY2hkN0ZRUVlSa0JkbmpPd1RsWl9iS2gwY25MVW1pWnU5OWptYkl6aG45MGZ5VG00bEVSNVgxV3g4eVU?oc=5",
-   "fecha": "Sat, 12 Dec 2026 22:01:00 GMT",
-   "fuente": "Página|12"
+   "titulo": "Hasta cuándo seguirán las lluvias en Buenos Aires, según el Servicio Meteorológico Nacional",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNDhRM05XLXV0ZnNxLXI5ellzRGhSLUd6UHIyNFFSTmJibjltbEE5SnY0VFUtOWtlczNmZTNaaUlkSkZ4OUZGQkhBSmE1OVVkNzR6VFB6bFZUakIyRDZURUl6UFhuMGFSVUFpdXA2SjNra2xEYlVPSTNtcktoLTEwS25vM3lfOU1XS3BKLWdaTFkwcnFISUlUQXc3ajYtRGVQTHJ2WUxDOWJKMTR6MWlGSG1GNWxGR2YweW5ZRExOSWstTjRQQmfSAdoBQVVfeXFMTlVMMFFFNlVXWW1lZGIxbVRMVUx0UWFKczZQdlRJWnJ6UVdrNG0wOHlRZkZhMzMzTnF5dXlqNGpnSk93bzZFTm1LeWVpbFNpVlF0YndvZDgzdGFKcWM3Q1lqaDZqWFR6enJXajVaQ0hDeVE1MnVrT2p5NEc1U3B1SHVFTlJwaGdvNldabTVaS3dGXzFNMWtHZkJkSk5qVWl6SVRwcFdhdnlDalpSakVPNVR3ZkhzTVpxcWtmMWpVSjRMWWNzWjIxekcxdnYtcUZQMDNWaWVnNGZIMnc?oc=5",
+   "fecha": "Sun, 13 Dec 2026 10:11:45 GMT",
+   "fuente": "TN"
   },
   {
    "titulo": "Milei, en la final del Abierto de Polo: \"No tengo ninguna duda de que voy a ser reelecto\"",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmV6TXZTODI3eWl3QlNzS0xfZEQ0cHpYSGlMQl9IbkV1SzdaQnhicGJQMDhGWVFNZ05pR3hQOXZIekZGQVNjdHI1U0xHaWU4SmdKdHN1Q1JTZ2lGYmNFZ1FvYl9nVGo3NDFMREtKdFA4cHUtM2RPX2hzSWpJUkNYcVlMVVJpaTZhTlBfNXBkTWg2ZUwxN1JuWWs2S3dkRE0?oc=5",
    "fecha": "Sat, 12 Dec 2026 23:43:02 GMT",
    "fuente": "Perfil"
+  },
+  {
+   "titulo": "Brutal accidente en Colón y la costa: dos vehículos chocaron y volcaron",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQV9NR3RBOE5XRE1yYUViZC10Y2RMWk1jZ3pGMEMwSDdyb2xBQl8xTjh0YTBBaW5NUjZJWk1SRzMyXzJDR09fbGJZLUFhYi1OdlRYRW10OE9VMlNwdWVSRUpPc1Fja3hmbHVCU1JqVDJGRmV1OEMzaDRiOUdBZnVYSFVsektUVTdSUmlreXVWeUtUcXI4ODZVVUZEYlVOeHE0eG9JMTBWdkoxUUxWRUFOT1JlOTVmZG95?oc=5",
+   "fecha": "Sun, 13 Dec 2026 11:48:00 GMT",
+   "fuente": "0223.com.ar"
   }
  ],
  "finanzas_argy": [
