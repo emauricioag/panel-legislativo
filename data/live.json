@@ -12,13 +12,13 @@
   },
   {
    "casa": "Bolsa",
-   "compra": 1663.7,
-   "venta": 1666.9
+   "compra": 1658.9,
+   "venta": 1672
   },
   {
    "casa": "Contado con liquidación",
-   "compra": 1761.4,
-   "venta": 1762
+   "compra": 1759.2,
+   "venta": 1764
   },
   {
    "casa": "Mayorista",
@@ -541,11 +541,26 @@
   }
  },
  "errores": {
+  "bo_corrientes": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+  "noticias": "HTTP Error 503: Service Unavailable",
+  "nacionales": "HTTP Error 503: Service Unavailable",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-14T16:45-03:00",
+ "actualizado": "2026-12-14T17:12-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Argentina, Singapur y Polonia defendieron el libre comercio y criticaron las regulaciones en el G20",
+    "link": "https://derechadiario.com.ar/politica/argentina-singapur-polonia-defendieron-libre-comercio-criticaron-regulaciones-en-g20",
+    "fecha": "Mon, 14 Dec 2026 19:53:23 GMT",
+    "fuente": "La Derecha Diario"
+   },
+   {
+    "titulo": "Javier Milei habló ante la cumbre del G20 y destruyó el estatismo y las regulaciones",
+    "link": "https://derechadiario.com.ar/politica/javier-milei-en-g20-regular-condenar-sociedad-pobreza",
+    "fecha": "Mon, 14 Dec 2026 19:52:07 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "Gracias a las inversiones en el RIGI de Milei, las facturas de gas podrían bajar en 2027",
     "link": "https://derechadiario.com.ar/economia/gracias-inversiones-en-rigi-milei-facturas-gas-podrian-bajar-en-2027",
@@ -580,18 +595,6 @@
     "titulo": "EN VIVO | Javier Milei llega a la Cumbre de Líderes del G20",
     "link": "https://derechadiario.com.ar/politica/en-vivo-javier-milei-llega-cumbre-lideres-g20",
     "fecha": "Mon, 14 Dec 2026 15:28:29 GMT",
-    "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El ministro Caputo se reunirá con Scott Bessent para fortalecer las relaciones comerciales entre Argentina y EEUU",
-    "link": "https://derechadiario.com.ar/politica/ministro-caputo-reunira-scott-bessent-fortalecer-relaciones-comerciales-argentina-eeuu",
-    "fecha": "Mon, 14 Dec 2026 13:38:29 GMT",
-    "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El Senado modificó el Súper RIGI para que proveedores importen maquinaria a tasa cero y el proyecto vuelve a Diputados.",
-    "link": "https://derechadiario.com.ar/politica/senado-modifico-super-rigi-que-proveedores-importen-maquinaria-tasa-cero-proyecto-vuelve-diputados",
-    "fecha": "Mon, 14 Dec 2026 12:55:25 GMT",
     "fuente": "La Derecha Diario"
    }
   ]
