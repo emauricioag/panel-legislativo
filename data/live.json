@@ -34,6 +34,11 @@
   "modo": "noticias",
   "items": [
    {
+    "organismo": "Corrientes Hoy",
+    "detalle": "El Gobierno de Javier Milei prepara un decreto de Defensa y condiciona su publicación a la Ley Malvinas",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ191dlFWbmFxTnNuLVhuQmlfX3ZpajM2b05IeXVPMWVNVUpMQ1BNMnVOYVZMaWk5alZfMUpNWjc2NE45clV4LWlTcTNSVGR0eDJ1bk14MVpPbjQ3Y1psUkdUQjFJZGhnUjBRSUhTWFh5WlFsMTR6bjVBTG95cGlOajBWSzNUT19TckRwQmt2Mkh1OUFMYU44T0JXdFBObWRHNGVyTkdyUTNOMnJDbllET0FYYm8zTTlWZElpb1dMSTFodWFpeWVFbE43aWZoQVc1Mi1SSHZxdVRKZEdhLWlLZGtn?oc=5"
+   },
+   {
     "organismo": "República de Corrientes",
     "detalle": "Pruebas Aprender: por orden de la Corte, el Gobierno autorizó la publicación de los resultados de cada escuela",
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM2VxOUJmQzhZUHpaSnQ1Y1NkX20tWngyazhpbjBua3ZwWC1yZF9NMHQ3ejFEVTFLVnl1U2I1azJjSkJyaE5CUXJoR1g1SE5RODc1N3NtNEluRWJxVE9FVVhJeEFqajdyR3JHNDdXeDlzdXREVGVxUkstUHROTWpmQ2lEbnRWcEZQeUVzWV9iZ0d4ZzN0U29TRHhfVUlfWXZoOGRTWVZuUGUwa1RrM0JoaWQ2S1RpSGx5UEVacUNjb0x1MDVDZXNMekRvbkxjMThHYVVvaHhET2dvNkVfdHpZQ2Q2VHBQc1E?oc=5"
@@ -45,18 +50,13 @@
    },
    {
     "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno de Javier Milei prepara un decreto de Defensa y condiciona su publicación a la Ley Malvinas",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ191dlFWbmFxTnNuLVhuQmlfX3ZpajM2b05IeXVPMWVNVUpMQ1BNMnVOYVZMaWk5alZfMUpNWjc2NE45clV4LWlTcTNSVGR0eDJ1bk14MVpPbjQ3Y1psUkdUQjFJZGhnUjBRSUhTWFh5WlFsMTR6bjVBTG95cGlOajBWSzNUT19TckRwQmt2Mkh1OUFMYU44T0JXdFBObWRHNGVyTkdyUTNOMnJDbllET0FYYm8zTTlWZElpb1dMSTFodWFpeWVFbE43aWZoQVc1Mi1SSHZxdVRKZEdhLWlLZGtn?oc=5"
+    "detalle": "Milei habilitó por decreto la publicación de los resultados de las pruebas Aprender escuela por escuela",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWc0LTBmeGsyYmpVV2lDTlJxZzdqc28yQ2tHbFRPSkp6NFpZN3cyWFd2YlJxME9yNGF6WTVORURwUE0ySjdSV0tmc1BtV2ZVeXBuVXNkUXNWb3RsZnBibF9Jc0V1Z1VKVlZZMkpRVHJFSzlha0J6ejhHZzdHaUhGa1c0NTB2aDE4UlI3ck1JOGZpNU5qbU84emM1SzlFc21PUmRxOHlVVmlMbXY2dlgyLTl1cTFpS2YzTFFvMjlJbW4zWWpBWkJBbU8zS19rQjBzeV91d1ZjUWptQ0ctaloxWXp3?oc=5"
    },
    {
     "organismo": "Corrientes Hoy",
     "detalle": "El Gobierno oficializó la prórroga por 20 años de la licencia de Metrogas para distribuir gas natural",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZW1FendFZzdmcDRHeWo1TndIYXJHMDVTV0xnckFvQnozZTRLS0QyRWI0QWZiSi1jM2h3RjRGd3BDU0tfcEU3bm5sQTRFVXhoR0toRVdJMF9FT2VQNGxUN25Ld09OTFJPaXRMbURNVWZyQ29ISnM2ZDNVZHhSVDBjRlZlUktENFhILUNvUU1iSnM0Z3JOQV96Um4tVjQ0RmxSSXQ2YUNZZExreUQtaVFDUUdqQjltTU9Ba21QQncydXh0azBaNVNQV0pjVkJTRVBQZFUwNUdyVmFrRnZLVEdEcg?oc=5"
-   },
-   {
-    "organismo": "Corrientes Hoy",
-    "detalle": "Milei habilitó por decreto la publicación de los resultados de las pruebas Aprender escuela por escuela",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWc0LTBmeGsyYmpVV2lDTlJxZzdqc28yQ2tHbFRPSkp6NFpZN3cyWFd2YlJxME9yNGF6WTVORURwUE0ySjdSV0tmc1BtV2ZVeXBuVXNkUXNWb3RsZnBibF9Jc0V1Z1VKVlZZMkpRVHJFSzlha0J6ejhHZzdHaUhGa1c0NTB2aDE4UlI3ck1JOGZpNU5qbU84emM1SzlFc21PUmRxOHlVVmlMbXY2dlgyLTl1cTFpS2YzTFFvMjlJbW4zWWpBWkJBbU8zS19rQjBzeV91d1ZjUWptQ0ctaloxWXp3?oc=5"
    },
    {
     "organismo": "Corrientes Hoy",
@@ -212,7 +212,7 @@
    "fuente": "Monte Caseros Online"
   },
   {
-   "titulo": "Doble alerta por tormentas en Corrientes: hasta cuándo pronostican lluvias",
+   "titulo": "Alerta naranja por tormentas en Corrientes: hasta cuándo pronostican lluvias",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWktaSGR0REJrYjRVMU1OLVd4dWdJTzNuQlB3bzFtdXZscXM1QlcxN3RjcER2OWlYSk1hMFhiUFJBOWV4TmJvVUM2b1YwMjcxT055azRHWHFRWHNPTENaM0hSdlNVUl85V2VsVGhBcFRoVTFBU0U0WXRQTnNVdGJtWmFPZTBzVEYyTkZjTFVGQzMyVXBnYzluNlJBV0JJZXM5Y1BuY2Z2YUV1dF9pbnBIZVBQQ2NscVdGd2Rna0RQQkI0TlBZdWFfZw?oc=5",
    "fecha": "Sun, 13 Dec 2026 19:00:00 GMT",
    "fuente": "El Litoral | Novedades de Corrientes"
@@ -248,16 +248,16 @@
    "fuente": "Mercurio Noticias"
   },
   {
-   "titulo": "Se desarrollan las elecciones en la UCR",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHhpSWJ0OTNDeDZ1MWZIeGloaEY3T1l5emI3NVFqZDM4b2hPVWdzcG5URVhRZEU1LVR5Z1pqUFh3NGdmRmh6UWxhRFJ3YkJ5X2YycWNycTRfeUpkZGJuVEZQUV9uX2lvSzNIb01HaUw1SG40aURpN1dGRVBLSnUxM2ppc29taWRzVjhvVElmX3VPdldR?oc=5",
-   "fecha": "Sun, 13 Dec 2026 17:20:51 GMT",
-   "fuente": "Momarandu Corrientes"
-  },
-  {
    "titulo": "Rige alerta amarilla y naranja por tormentas en Corrientes",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQejJHM2RRTUthakdtczBtSUdCZ3lwTGlGZFhFekM1dUlwRXlyOWZJSlptRW04dE9yRGJ4eW1GVC0tY0R6eW1HTUpxVGREMUQ5TUh0ajdHMldzT0VqSzZZODR2Q1hQT2J1blRYOG5ZY1U1clk5MEcwbEdPN0FTS0Q3bHRXZHJJSE45eU9MTG50ZE1kVk56dHJoSFoxSjdZYlBZWFQ2Rw?oc=5",
    "fecha": "Sun, 13 Dec 2026 14:00:55 GMT",
    "fuente": "República de Corrientes"
+  },
+  {
+   "titulo": "Se desarrollan las elecciones en la UCR",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHhpSWJ0OTNDeDZ1MWZIeGloaEY3T1l5emI3NVFqZDM4b2hPVWdzcG5URVhRZEU1LVR5Z1pqUFh3NGdmRmh6UWxhRFJ3YkJ5X2YycWNycTRfeUpkZGJuVEZQUV9uX2lvSzNIb01HaUw1SG40aURpN1dGRVBLSnUxM2ppc29taWRzVjhvVElmX3VPdldR?oc=5",
+   "fecha": "Sun, 13 Dec 2026 17:20:51 GMT",
+   "fuente": "Momarandu Corrientes"
   },
   {
    "titulo": "El desborde del arroyo Chimiray cortó el tránsito entre Corrientes y Misiones",
@@ -302,9 +302,9 @@
    "fuente": "Momarandu Corrientes"
   },
   {
-   "titulo": "Temporal en Sauce: continúan las tareas para restablecer el servicio eléctrico",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVnB4N0l0VC14YndWclBCQVZuUUMxX3FkbTRtekNkUXRXckNnbG9ZYXd4cUtDdnFoX3ZRSnQ4S2dHYkk0ZkZBNEFmOW5leVEyLXc3T3NXVWRpNkhkZ1BWbUdVRnE1bDFvc2pqdnRsR3VoTTdjVDhlMml0M0FwVE83NUlVRHlnSWxpaTZxYjJEMnpBaEhEWDRYWDBQQ1FkRzF6ak1CQ0JKLWlrOUJnYmVyU0o0YU9ZMGJrQ0xZbkQ1WjVwaHVLR2EyeGdhbnFISmc?oc=5",
-   "fecha": "Sun, 13 Dec 2026 18:32:00 GMT",
+   "titulo": "Juan Pablo Valdés recorre Sauce y coordina la asistencia tras el fuerte temporal",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa3c2b1lSZ1dmT3pKQl9RQmVuQmRydHc0RjZpV3ZRRERadzRsNnNqM0x1ZFl1R1d3a1pOOGtTSTkxMl9MdW1NUjlhWmxTYlFHNHhVNWc4dXBZSDJqdGJ5R1FRNklLYzU0VGVpbUdXUkZ2ZlgyTV9LZnNHN3NCcXZncHhsSlNfb0RDenhjN2RqODlSdGpDcmJ4S0NFNTQ2YW03eWpLRFBlX0VwWFhwNFFzMTNNekEwRjFuWm8teGlKWlFCVmRISE54S2pDTHpVUHhDMGhWLWdB?oc=5",
+   "fecha": "Sun, 13 Dec 2026 15:35:00 GMT",
    "fuente": "El Litoral | Novedades de Corrientes"
   }
  ],
@@ -538,7 +538,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-13T21:44-03:00",
+ "actualizado": "2026-12-13T22:11-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -617,16 +617,16 @@
    "fuente": "Perfil"
   },
   {
-   "titulo": "A qué hora llegarían las tormentas a Salta este domingo 13 de diciembre",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMW9WX1JBWTExRlBJbFVGSWtYSVhpbFk3V1A2R0Y5QUw2Mnpab3M0N1JkNmFRejk1dXo0Nk54aE1pSlFESFFvUnpWUHQzYnVpelJpREI1NzljelZhZUNFR1Mwb3YyV21qUnZfTzhsakJtdjN5NlRvaXNwQ1dnTllRMXlfZWJmSm9hcl83M19FZlFXcmtmal9tQm5R0gGaAUFVX3lxTFAxb1ZfUkFZMTFGUElsVUZJa1hJWGlsWTdXUDZHRjlBTDYyelpvczQ3UmQ2YVF6OTV1ejQ2TnhoTWlKUURIUW9SelZQdDNidWl6UmlEQjU3OWN6VmFlQ0VHUzBvdjJXbWpSdl9POGxqQm12M3k2VG9pc3BDV2dOWVExeV9lYmZKb2FyXzczX0VmUVdya2ZqX21CblE?oc=5",
-   "fecha": "Sun, 13 Dec 2026 15:05:40 GMT",
-   "fuente": "Que Pasa Salta"
-  },
-  {
    "titulo": "Mataron a un carnicero mientras estacionaba su auto en González Catán: investigan si fue un ajuste de cuentas",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYmMwYVczV3FHR3NGcTcxTm85TmJLZzVmb0kzcDBKQzZLTEJ1akxyTE1WUXFNUmhOaFFjRFowT3I3U1J1OFFrUnhSb2hVMkdxTTFzdlNRWXRoMnNNQ2xQaWgyQlJPYnEyTlhGdF9fTnRxOFlfRlY3d0dXRHRKcThKbUIxTzVodF9rZ0VzQWZnVGNPSzl3RGkzbWw2MEh1dHpXc3FmN281cjY2VGF4T1FDM195QTFfSk51MGhwY3JrYmdEQTN6NzYtXzlPQmhzaFF1STgxUVc2RnV0c2VtYzdwMzlYc9IB9wFBVV95cUxOdlg4SnZCai1vRlM0UUk5bjA0aTRkRVRWYnJvc0EweGRJb3ZuMHVNMm96Y25IOFppekJralN1a1lpMXlaSmZGYkxvX1pYTEthUHZPaVVyeGstWHI1TUUtbU9lQ3RPVDBtOFRqZjlBY0kxTTI5MU5ueEtnYzFTVGhuUklVMkFVWlVlVXloMzhQaVpzbDBBQ012ZS1PZldEYmZaS2M2clZtSEZBWHZCLW13b0hSRUxqbHhlNTBHYmxUTVdzeS03ZFRWYVZldzgzYjQzREdlOUd1MngtYkxaeUp5aVdTNGE3TDE5MzU4R2MzU2RVRkNkYW5v?oc=5",
    "fecha": "Sun, 13 Dec 2026 23:40:24 GMT",
    "fuente": "TN"
+  },
+  {
+   "titulo": "A qué hora llegarían las tormentas a Salta este domingo 13 de diciembre",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMW9WX1JBWTExRlBJbFVGSWtYSVhpbFk3V1A2R0Y5QUw2Mnpab3M0N1JkNmFRejk1dXo0Nk54aE1pSlFESFFvUnpWUHQzYnVpelJpREI1NzljelZhZUNFR1Mwb3YyV21qUnZfTzhsakJtdjN5NlRvaXNwQ1dnTllRMXlfZWJmSm9hcl83M19FZlFXcmtmal9tQm5R0gGaAUFVX3lxTFAxb1ZfUkFZMTFGUElsVUZJa1hJWGlsWTdXUDZHRjlBTDYyelpvczQ3UmQ2YVF6OTV1ejQ2TnhoTWlKUURIUW9SelZQdDNidWl6UmlEQjU3OWN6VmFlQ0VHUzBvdjJXbWpSdl9POGxqQm12M3k2VG9pc3BDV2dOWVExeV9lYmZKb2FyXzczX0VmUVdya2ZqX21CblE?oc=5",
+   "fecha": "Sun, 13 Dec 2026 15:05:40 GMT",
+   "fuente": "Que Pasa Salta"
   },
   {
    "titulo": "Se estrelló una avioneta en un show aéreo en Santa Teresita: el piloto salió ileso y explicó por qué se distrajo",
@@ -659,6 +659,12 @@
    "fuente": "El Litoral"
   },
   {
+   "titulo": "La lluvia no da tregua en Santiago del Estero: hasta cuándo podrían continuar las precipitaciones",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHhWRTdxT0E4eXV5dnZzenM5U0JSWEVmTmZLS1pNd0pPWlEzWmFtWXRpMDl1TGFBTzQyck40eXMwbHVzTVZaTm1xajktWjRpaTQ3WGRaMUpJaVFzdjdBelJWYVhGWkRUMHU5UU51bWc5Ql9tc2VXWm5KUjV5UEVIeEY5TnBXcDRxaDdvYWEwdVA1TDhxRVY3ZWRhbkNXanBQbGNSSENHaFV3N2VXVG9RUTJLRGI3UWlIVUlvdnRoTkVnLUJWSkJn?oc=5",
+   "fecha": "Sun, 13 Dec 2026 22:58:15 GMT",
+   "fuente": "Diario Panorama"
+  },
+  {
    "titulo": "Abusó de una niña en un descampado de Misiones y los vecinos lo descubrieron y lo atacaron a rebencazos: quedó detenido",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTUR4TGRBSGotV2lBNlFJMVVkN1hIbWlkcmJwOUVvR0Rtcm9iSS1XQzhZc0dSSFdGTG90a3MyQUlaT2VmNVRIVFI5dkVyN2tGZmVWUHg5TC1xeUhjSE9FOG1hckRYTEhuVWhDWUtKYnVINGgxMUs3Tk9sVEJuNTEwbmVtelpqWXNReHoydTdrNm9EN0hmLW0tbGkxSUhPNzF2dThZSngxeDRiNFFoQ3BhcnNiaTRGdDFqd0w2OFJpSUtUN3YzczEzVmJlMW5NQWpFVUMtTkNqMFNPRkU?oc=5",
    "fecha": "Sun, 13 Dec 2026 21:08:00 GMT",
@@ -671,22 +677,16 @@
    "fuente": "ADNSUR"
   },
   {
-   "titulo": "La lluvia no da tregua en Santiago del Estero: hasta cuándo podrían continuar las precipitaciones",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHhWRTdxT0E4eXV5dnZzenM5U0JSWEVmTmZLS1pNd0pPWlEzWmFtWXRpMDl1TGFBTzQyck40eXMwbHVzTVZaTm1xajktWjRpaTQ3WGRaMUpJaVFzdjdBelJWYVhGWkRUMHU5UU51bWc5Ql9tc2VXWm5KUjV5UEVIeEY5TnBXcDRxaDdvYWEwdVA1TDhxRVY3ZWRhbkNXanBQbGNSSENHaFV3N2VXVG9RUTJLRGI3UWlIVUlvdnRoTkVnLUJWSkJn?oc=5",
-   "fecha": "Sun, 13 Dec 2026 22:58:15 GMT",
-   "fuente": "Diario Panorama"
-  },
-  {
-   "titulo": "Un traje a la medida",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MWXEyZXpsYV9wU1VGb3FJU1RoY1VVenA5NUNQRnFGVWxwS2xOaDNZYlpsR0pEeFhodlJSQndzbk9oOGgxMUVEUk9jZnJ5R19YazlBbEY2Q3NUS0pTQXpoNmwtbw?oc=5",
-   "fecha": "Sun, 13 Dec 2026 03:01:24 GMT",
-   "fuente": "El Cohete a la Luna"
-  },
-  {
    "titulo": "Clima en Buenos Aires: el pronóstico del tiempo para este domingo 13 de diciembre",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUNOV2U3NHlua1VvSmdpeGdnaEktOXJpOVBUSXZEenEteklYNlRUeDBFMFpVMG5JWUtramVUYzdpYzU0TGY1QndRSk9nVkdfTWlBWHRmckkyYnZtZDFkaWJjSUtQZWMteVprY2RvLWR0SjhTbm83aUhmMTcyTkhqNzVmR3NlYlJwaEZ4S0dtaEZ2YXhidlE2aVV3dWFWY0dHTnBPR1BOWDdlelVqV2NwcjRVc3ZSS0xnRGJVTA?oc=5",
    "fecha": "Sun, 13 Dec 2026 10:00:00 GMT",
    "fuente": "Página|12"
+  },
+  {
+   "titulo": "Santa Fe monitorea la crecida del río Paraná y sostiene la asistencia a 330 evacuados",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZU9RNEFTMHJ5cDNJaU1rdUw3cDM1cGluVWstVmJkQnBVWmxhVXVpby1uek9zdGRaWkE1Z0JiSHJEUzdXSy13bWZJQlBuZzNQTnlxRWgzQ0stOEk3M1dKV0ZnWnlhbUZTbjI1eEJucWgxNDFGOHluR0VlMHZIYWEtdWU0RS1sV0pEemVvTmd1dlhPbW0zQ3Q1cnZGcU12YW5Qajg3eGkyajlxeTdtT1IwWUkweURQZDFhdF9wUlN0UlZSenQxWjdpZS1POGVoS09WcGtiVGZNZjNWSEVCZHNiRWNoQXB1eC1nMFQwdDdHOENxUkRWRmJ4QzUyc0JDMzAwSFBlVWN0X1MzdkhkZlJMaVFMX3JSVE0xSjhINGNtSUFoSk41Z3Q3YTdnYTQ?oc=5",
+   "fecha": "Sat, 12 Dec 2026 22:01:14 GMT",
+   "fuente": "El Litoral"
   }
  ],
  "finanzas_argy": [
