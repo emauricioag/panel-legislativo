@@ -27,8 +27,8 @@
   }
  ],
  "riesgo_pais": {
-  "valor": 971,
-  "fecha": "2026-12-14"
+  "valor": 947,
+  "fecha": "2026-12-15"
  },
  "bo_corrientes": {
   "modo": "noticias",
@@ -178,6 +178,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Clausuran una ruta provincial por el desborde de un arroyo en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc2c2Qnd6c3ZiMDhSZkhMeEdMX01oekFocmRxSmx0R1ZXU2hhemF0U0owT1hkU3V0OG5YY0YtbUxJdF9pRFBlWFg5NjQ2ZEN1VHAwcmRCUlRjZ3FsRzZIN19CLU13MWFRS1BrZGFsdENsNVlIZGQyVEgtUlZuMHAzazY4MndwN3A5b2U5Z19UdHFtYmNiX2tPeVo3WV9QUTRLelR6SFFodUZkdHJqQkNCcTYxbVdKRkFMX2J3?oc=5",
+   "fecha": "Wed, 16 Dec 2026 10:08:39 GMT",
+   "fuente": "Corrientes Hoy"
+  },
+  {
    "titulo": "Prevén 7,55 metros en el puerto de Corrientes hacia el 23 de diciembre",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXdSNjRwSFJURUh5LUZjT1d5T2ZmdDdpZWJ0ZG4zTUNydlJaNVdKNXlkd0xDRlRMQXNZaHBWQ1hxQW9lbmZCX1JXMWZzZDlmNWVnSUlvdTFmNEVPeG03amhPOG1PX1hHMGlmVGNLN0NPbWdRakpUY01HdU5lVS1vTUp4VjMzdVZLUzQ3WDBQMWd4cHg0QmlLN2pwLU1ZcHhCQXd4ZTl4dUY?oc=5",
    "fecha": "Wed, 16 Dec 2026 03:03:00 GMT",
@@ -220,16 +226,16 @@
    "fuente": "Diario Norte"
   },
   {
-   "titulo": "Clima hoy en Corrientes, el pronóstico del tiempo para este 16 diciembre 2026",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYk0weHJTaFFTdnhBamthdUtfWFEySnpqZnZ5R3Z2bnFCR1BVVTZvbU5XMEFpS2tpMUlGamhwVzNRdklsTTVJTzl0bGJoMnNLODBBUWVRQmZ5Y0JkZEVEN1NoeGg4TzYyNW1RLXlrelJSOTJzMTRqZ2c2cFEwTVdiazJqTXhmd2dpVnBXS3Jjakg4RDQxSWl5X3NmMlo5alhIbVVRX3ZiMHE2Zw?oc=5",
-   "fecha": "Wed, 16 Dec 2026 05:00:29 GMT",
-   "fuente": "Infocampo"
-  },
-  {
    "titulo": "Fuerte repunte de los ríos en el Litoral: Misiones y Corrientes vuelven a entrar en alerta por las inundaciones",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZzl6NEJMRkF0MmVXTTRYdFp4V2trUkhCME1vc1REQVM3TWFJaHc2VWhhR0ZoWnhvVWIyZFEycUUyMnhvU0tPU0NjeXlIdGZDVWJyS1F5V18yRG03RXZ6TlZGUkplc2hEd0R1UVEtdW93dEhVNFdhcVNBRzZoRW5uMVB0dDJHQ3dlWnJWOE41eUFtXzUwSUxsQi01dmh4dzJWem9MaXpxaTlNV1RCQy1NUDVUS0padHpBRGJ3bzViNXR4ZWg2SUFYSk4waXg?oc=5",
    "fecha": "Tue, 15 Dec 2026 21:53:34 GMT",
    "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Clima hoy en Corrientes, el pronóstico del tiempo para este 16 diciembre 2026",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYk0weHJTaFFTdnhBamthdUtfWFEySnpqZnZ5R3Z2bnFCR1BVVTZvbU5XMEFpS2tpMUlGamhwVzNRdklsTTVJTzl0bGJoMnNLODBBUWVRQmZ5Y0JkZEVEN1NoeGg4TzYyNW1RLXlrelJSOTJzMTRqZ2c2cFEwTVdiazJqTXhmd2dpVnBXS3Jjakg4RDQxSWl5X3NmMlo5alhIbVVRX3ZiMHE2Zw?oc=5",
+   "fecha": "Wed, 16 Dec 2026 05:00:29 GMT",
+   "fuente": "Infocampo"
   },
   {
    "titulo": "Altura del Río Paraná en Corrientes: la mitad de la isla Apipé está inundada y ya hay cerca de 130 evacuados",
@@ -262,22 +268,16 @@
    "fuente": "HolaSalta Noticias"
   },
   {
-   "titulo": "EL DRAMÁTICO ACCIDENTE DE SERGIO JALFIN EN CORRIENTES: \"VOLVÍ A NACER\"",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXFNZDI2eGxkWjZkcnhLbjU2dkg0TkVRSTdFMzVKT2E4RWd0S003LW1wbld4bWhfYW4zVEY5WXQyUWt6MUdqTjhjYnYwbklMOUw3T2Q0UXNtVXFzeUJvRnE1OHI2amEyZE5tM3VYdkxWX0pBeW1jRHZ1UEFzNmwyNktQWjRfNzVGYlR0UmFubEVwSzR3V2xkd1V3TXI5Zw?oc=5",
-   "fecha": "Tue, 15 Dec 2026 21:30:15 GMT",
-   "fuente": "www.americatv.com.ar"
+   "titulo": "Corrientes: el gobernador Valdés recorrió Paraje Yahapé por el impacto de las lluvias",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcnRCTlhJYnlsWmYxVWhxQlJiR3lnMmtJbk9BVGliZXdpbGRRenJNc0V2ZU1QYUE1TFc5SmJja1F6NzhldC16UFN0RnVrQUhsS2EyZUhXd01JMG9OV242aWpDbWxLLWpRN2JsT0E0OF9OSXVUaml2a0hON1NuVFNyZjJNWDlQZ19hTUpzR1FMRDRnYzJGSUhVcEhEMzFPVDJnVXQ2aXhfYWhSVlg4b3pIZTJ1S2hUYk5oaW5rNkpCTkZmYUhCVzZKVGxJaGdjTkZPcV9SRHVib2RQZw?oc=5",
+   "fecha": "Wed, 16 Dec 2026 10:35:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
    "titulo": "Bono de $600.000 en Corrientes: Valdés confirmó que se pagará en tres cuotas desde el 18 de diciembre",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0d5dzhMNHVNZlJQWl9WRGFWVkV0WTZDcmdpNHNWU1BfNlJFUml6V21idEFPd3VpSWxlQUV2MkUxTmk5MlY3MkM0eWhfcHNIU2NDTTFjWllRa25HRENqRWZ1cEtOQ2dQVlMwQXprM2RrMmVlb195alMwR1hiMFdRQmNiV01tV0NYcVhCLV9fNjVZLThvMnItY2ptV05XOVhOdjJYUUdQQlF0MEI0UjRWRTNtSGFxLU5ueGdjeElFVWNpcVBNWUh1UXJ4UUE5UzJFNnVpQmFR?oc=5",
    "fecha": "Mon, 14 Dec 2026 14:32:37 GMT",
    "fuente": "Perfil"
-  },
-  {
-   "titulo": "Juan Pablo Valdés confirmó que el bono extraordinario de $600 mil se pagará en tres cuotas",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObm14MTBWSlZncVZCSlZpVy1tWkdiLVJRdHVtQkhsekhLVFM3Y0l2aWxrMmExNWxnek9hNkVWV3pNcXVILTNQTUI1UU9sWlZtZk5yUW5SU1dPRTU2MEtFaWgtY0RQbE5TWURwV1R0VmpwN0hycDE2OEpCcmxITmRzUk1haHZIeGQzWXlMaEFsTG9Ed2VycjV5VmI2Q19uQzRYM2FJQ2dGemNnNUZWOU85VzZZSk5VLWdYSHliYUdvcHZHQ0cyTlQ1MFhINExINEZRS1JXbjF6YTN0NC1oLWJGeFhR?oc=5",
-   "fecha": "Mon, 14 Dec 2026 13:27:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
    "titulo": "Diputados: Hubo dictamen sobre dos proyectos de aliados y se tratarán el 22 de diciembre",
@@ -526,9 +526,10 @@
   }
  },
  "errores": {
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-16T06:46-03:00",
+ "actualizado": "2026-12-16T07:43-03:00",
  "medios": {
   "derecha_diario": [
    {
