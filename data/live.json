@@ -526,9 +526,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-16T20:04-03:00",
+ "actualizado": "2026-12-16T20:31-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -591,20 +592,14 @@
   {
    "titulo": "Javier Milei en Estados Unidos, EN VIVO: el Presidente recibe un premio humanitario internacional en Florida",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZXJqdWRqVS1qZ3hia0dvUzUtYmpBR01ERE8yckFvT0JTVzEzQ1paZDNKWUdsc01LUTIwNGpjelBPZmlmeEcwd2QtYjBWc25vUWdTOXh6MFJzdWg0bTZpUUNhY2NxSWVmbUNPUmFuemR3N1VVdGZvUGZCb01FamJyald0VjVTU3d0MTVMc2llM243OHZncWhicmxqT05kSzlXbnc1UlJ1MFlQbnZWS0E2TTFXS0NoeEY2S192dTBpcnBxeW1rUktRTFZKdEdGb0lZUHZfajdoZTc?oc=5",
-   "fecha": "Wed, 16 Dec 2026 22:50:02 GMT",
+   "fecha": "Wed, 16 Dec 2026 23:05:23 GMT",
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Contra el reloj electoral: la materia pendiente del equipo económico de Milei",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTDRfR3Z6aHFQN2tTa0pVUHlLQzBXdmpXcmYzM3B3RGNGVENJblZHQVpIckl4WEhPTHZncVRJUlFhQVZtNmhCWXJySlpjSm8xX2dLZXREUzFQLXNOckI2UmZZSzRfekg1LVpWVjJPOTBTTllTbzd3c1R0SFQ4SU5LN3RvOTlZNXg1TGtuSUdZOXJRTzJQSm5lTURmSDVvMjFTaTN1Y3JQUGtWM3RnTFZnQlc1NGJCV2hlQ1E4MHpxMnR5VThl?oc=5",
-   "fecha": "Wed, 16 Dec 2026 18:15:00 GMT",
+   "titulo": "El riesgo país bajó y se acercó a los 900 puntos tras la renovación del swap con el Tesoro de Estados Unidos",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdGtBZTV6LWRjaExRWVhtMUFVVmhObGt1N01EaGt1VWhRdFR2SkFjTUJKWnpqWlltVDV2QmthQTRGNWpJOFB3MXV1R3RQOExLLURKNGJZRGU1d3lTdGdsRlY3UHNGUmYtRWRMdTMwV05ma2lxWTBPN1BibUJfeWZVWHR3UG0zNll1ZVJ1aVc2Q0NvUnJ6Zldpbm10ZGlQTE9ZWVhmMDBCc0tya0dUU2tnSll4QWdqeGt3LUlvblVUTkpraDFRLUdFem5UZ3FaRTV0OEl6R2xpYnY1SlNM?oc=5",
+   "fecha": "Wed, 16 Dec 2026 17:37:00 GMT",
    "fuente": "La Nación"
-  },
-  {
-   "titulo": "PAMI de Santa Cruz: La Justicia Federal allana el domicilio y la inmobiliaria de Rodrigo Kirchner",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbThDSlJPdTAtckdaNHo4RlZLY3RoSzltYmZqWVNCMjZfLVVaZ0NXWW80V1FQdTJ5Si0wLVpRWTg2Y2REbzVwTTBSZ3F3NEZPeWZhZzRpTWlHWjh3cElzZ0Z2VEk2TElET3o3bFBoOFFEZ1RUcms2TEVXeWRQQnR3Z2loVmlDLXBaOWg1SXJOY0lWZm9vc0ZSVUhfSWdvQWhBM3ltSUpObDF3NjV3TVF1TW9TdjgxbGpYNzFUejMwZWY1VFFRMS1TNEt1ZGhxOUxOWTJRbUhncUzSAfMBQVVfeXFMT2dsVUtXaFRMV1ZXbjdzZUpabVllQ0lkZnJCNHhiSDl4Ni10X3IwYjd4MFJ2WEFHMG5YQ19NTTlyWGs4a01rdnMzUlh1WGZETThXSFIyNjhiRXh0V3J3bDU1aWRtaDN0UnBMS2kxb0RVVllXUDFib0pscll5WXFDVHZTMGlwNWwtQkMtblE5OUxJZzVmcVZhbzUyRTg4MmV2a09fM2RQamdzWHRIR09kOFVYNU8xYnhTbHV5RXdNSnFVeGlxOEFoYkJYdXZUOVp4aGZSc0ZsZFJxeGtlNENPc1NlRm9VYlZIdEk1YTdraEJZN0Jj?oc=5",
-   "fecha": "Wed, 16 Dec 2026 19:51:00 GMT",
-   "fuente": "Infobae"
   },
   {
    "titulo": "Javier Milei busca invertir el origen de la violencia y publicó otro video contra el periodismo hecho con IA",
@@ -613,10 +608,10 @@
    "fuente": "MinutoUno"
   },
   {
-   "titulo": "Swap con EEUU: cómo funciona el acuerdo por u$s20.000 millones y qué rol tendrá en el año electoral",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM2h0TzdVbEpEMVJjc2tCSFl3di1pNDRCLXpOXzhvMENJdWpLZHdMZmd5Tm16NjJzQkdxQWZZSUI4RGZaTkFuRnQyV0ZWSkE2dDNMMEdtWHRPU1ZoTmk5NFBJb0xmRnJkODhHYjI3SUd6c1ZweUdEM2MteldMMGc1WTNtY1Mwb0RXbjNtaG5LdExwLWRRdDMwRXkwNjdWMXNQV1ZDQlZUbzlFNVpNV2xLSUxOMExaRlppZmhSQkx3UUoxOEti0gHKAUFVX3lxTFBIUTNoQTh4cmR6ZlQzekYzTjlaMm1STjlOYVdkU0Q3YS1ya3ljeFZMOEtUaUkwUk40M3h3MVBaU0RGeHZ2cHB0SVZjeGFtMjc0TExEM3JPMV81WHE3SkdCanU0UWhPOHpadU1nSUw1RFo2VTFDZ2RnNXJqamxGXzVWX0tMNVFranNpaDU0TlZtWldOd24zMm91NVJWV1ViM3pOdE1RamhVanYyR3dnaXFjMVVQdmx3YmFFU21SME5qNzJzUmxMdFZiTlE?oc=5",
-   "fecha": "Wed, 16 Dec 2026 14:38:00 GMT",
-   "fuente": "Ambito"
+   "titulo": "PAMI de Santa Cruz: La Justicia Federal allana el domicilio y la inmobiliaria de Rodrigo Kirchner",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbThDSlJPdTAtckdaNHo4RlZLY3RoSzltYmZqWVNCMjZfLVVaZ0NXWW80V1FQdTJ5Si0wLVpRWTg2Y2REbzVwTTBSZ3F3NEZPeWZhZzRpTWlHWjh3cElzZ0Z2VEk2TElET3o3bFBoOFFEZ1RUcms2TEVXeWRQQnR3Z2loVmlDLXBaOWg1SXJOY0lWZm9vc0ZSVUhfSWdvQWhBM3ltSUpObDF3NjV3TVF1TW9TdjgxbGpYNzFUejMwZWY1VFFRMS1TNEt1ZGhxOUxOWTJRbUhncUzSAfMBQVVfeXFMT2dsVUtXaFRMV1ZXbjdzZUpabVllQ0lkZnJCNHhiSDl4Ni10X3IwYjd4MFJ2WEFHMG5YQ19NTTlyWGs4a01rdnMzUlh1WGZETThXSFIyNjhiRXh0V3J3bDU1aWRtaDN0UnBMS2kxb0RVVllXUDFib0pscll5WXFDVHZTMGlwNWwtQkMtblE5OUxJZzVmcVZhbzUyRTg4MmV2a09fM2RQamdzWHRIR09kOFVYNU8xYnhTbHV5RXdNSnFVeGlxOEFoYkJYdXZUOVp4aGZSc0ZsZFJxeGtlNENPc1NlRm9VYlZIdEk1YTdraEJZN0Jj?oc=5",
+   "fecha": "Wed, 16 Dec 2026 22:29:25 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Visita a Córdoba. Mensajes de diálogo y gestos de cercanía entre Villarruel y Prunotto",
@@ -625,16 +620,16 @@
    "fuente": "La Voz del Interior"
   },
   {
-   "titulo": "La economía cayó 1,6% en el tercer trimestre y se confirmó la recesión técnica",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbUpaMjZ4Tm5JR1JyNE9XLWo0ZWNLRFY2Sm9kUldJSU9VYUdOZXhaR2lmdkJ3dTFYak4tOTM0bldOd19BRGdLMW9XUThUbzZFZGc3emJqZXdaWVNaaGhHZVFSMzFLYmM3eElGLVhLbXZ4V29aNWh6WENLQVNOblgwMDVYcGxpX2I3d3k2UllYYmJuV3B1WHZqYnBwTWFKUkdtVFd1OFhUM0VNM1o1a29JdENHd2dZZjdVYTlUcWxLQW9SZ0xZ?oc=5",
-   "fecha": "Wed, 16 Dec 2026 19:09:00 GMT",
+   "titulo": "Contra el reloj electoral: la materia pendiente del equipo económico de Milei",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTDRfR3Z6aHFQN2tTa0pVUHlLQzBXdmpXcmYzM3B3RGNGVENJblZHQVpIckl4WEhPTHZncVRJUlFhQVZtNmhCWXJySlpjSm8xX2dLZXREUzFQLXNOckI2UmZZSzRfekg1LVpWVjJPOTBTTllTbzd3c1R0SFQ4SU5LN3RvOTlZNXg1TGtuSUdZOXJRTzJQSm5lTURmSDVvMjFTaTN1Y3JQUGtWM3RnTFZnQlc1NGJCV2hlQ1E4MHpxMnR5VThl?oc=5",
+   "fecha": "Wed, 16 Dec 2026 18:15:00 GMT",
    "fuente": "La Nación"
   },
   {
-   "titulo": "La UBA expresó su respaldo institucional a Agustín Salvia tras las críticas de Javier Milei",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU2tsbHlpMlVRbTFIYkNTaTdVY3ZRR19ZbVFfZGl0eGZFSVlnaVJ1T1JmWFU0QWVUS2x4ZXItekZRQVZiQ1J0N0RBcjdMVUhxRWVONE90WlVZTndGcTY0ZGc2RjVfZ2xlaU0wNzF2VXlYUnhjdnRQcmo4SlItM0s5WmROa0ZiTkdZUW9LUWlEdnFfYnA3VkFUem56ODlRMVF5UHV0WGNzWHdmZlljZHhCQy1BWFlfa295SU1FY1JZR01XNVhGTHh2T1JQTzE2MjQ3SlHSAewBQVVfeXFMUEd6OHZ5ZWdFdUk2cHFkRDNhVzZMUlBsVHNmQkh1MnhCV182YVEwbktaMk5td25ua05EbHNxcXJrTXRtX0tRODF0MkF6RW1qbXNPNjFOLWNudGdnaGxtX2xqTnNGVVhjMEJvQmlnUE5XZGxRSmxGRFhUMThuWUdtRUo4NkNONWFGN01BUlhSZlJXRlQ3d3VKcUFwTHlCczlIak5xcElfaUwyNEpZSXRsdnlkY3AwM0JhZ1J3d3I1RFBMdXVoSng1TVRKQlJBZEpicHlHQjkyZlYycVlBZlVmVFR0UUpwQnRDa2c4SWE?oc=5",
-   "fecha": "Wed, 16 Dec 2026 17:33:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "Recesión confirmada: el PBI cayó 1,6% en el tercer trimestre, con un nuevo desplome en la inversión",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSnJ0dHoxTXhZamxjdGUxclRZOERaNG1nclhqbFd1ZkloUmFHaDRYT09uRXNGbGpwRy1mMmd2TGtCb0FQNUlFM1NxZHphajJzVm1uVWtocjFtMnZyQWN5QVZZNU1RYm5qeVRLdFZvSmluSkFRU2FRZHIyb21uM2h3ZDFYS3d0a25uaDhrV3NCOXIydl9rR3BTRzZHZmdteHRadjRQd2xJcjNDOVU5c2tXU3I1bnlpTTdfR0U4TGVjNkNLZE1E0gHKAUFVX3lxTFBRd1dJa0VFY2kzbGFhcWlXdnp6bVREaFl0Mmxsd3g1TWR4dG5ZbTQ3XzM0SGI5RkhnWm9OZGt1TXhFaS0yM2FhSUh6UE1XUW4zREtINkV6SkxIRXBfTV9SZlEwWVpwdV93eVlPYXZiXzN1ZDFRZV8zYVJCcjZ5cXlJSEwyOEoya0dIeWFmYVhleGZwb3Zac2JPa2l6MGN3eXp1OFN6cV9fZW1XWUZMREVIMTFnejFUb0piZUtGQ3N6RXdWU1RFaklrN3c?oc=5",
+   "fecha": "Wed, 16 Dec 2026 22:18:45 GMT",
+   "fuente": "Ambito"
   },
   {
    "titulo": "La crecida del Paraná podría ser récord y en Corrientes construyen defensas para frenar el agua y ruegan que no llueva",
@@ -649,6 +644,12 @@
    "fuente": "Servicoop"
   },
   {
+   "titulo": "La UBA expresó su respaldo institucional a Agustín Salvia tras las críticas de Javier Milei",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU2tsbHlpMlVRbTFIYkNTaTdVY3ZRR19ZbVFfZGl0eGZFSVlnaVJ1T1JmWFU0QWVUS2x4ZXItekZRQVZiQ1J0N0RBcjdMVUhxRWVONE90WlVZTndGcTY0ZGc2RjVfZ2xlaU0wNzF2VXlYUnhjdnRQcmo4SlItM0s5WmROa0ZiTkdZUW9LUWlEdnFfYnA3VkFUem56ODlRMVF5UHV0WGNzWHdmZlljZHhCQy1BWFlfa295SU1FY1JZR01XNVhGTHh2T1JQTzE2MjQ3SlHSAewBQVVfeXFMUEd6OHZ5ZWdFdUk2cHFkRDNhVzZMUlBsVHNmQkh1MnhCV182YVEwbktaMk5td25ua05EbHNxcXJrTXRtX0tRODF0MkF6RW1qbXNPNjFOLWNudGdnaGxtX2xqTnNGVVhjMEJvQmlnUE5XZGxRSmxGRFhUMThuWUdtRUo4NkNONWFGN01BUlhSZlJXRlQ3d3VKcUFwTHlCczlIak5xcElfaUwyNEpZSXRsdnlkY3AwM0JhZ1J3d3I1RFBMdXVoSng1TVRKQlJBZEpicHlHQjkyZlYycVlBZlVmVFR0UUpwQnRDa2c4SWE?oc=5",
+   "fecha": "Wed, 16 Dec 2026 17:33:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
    "titulo": "Establecieron los días de asueto y receso administrativo municipal en Paraná por las fiestas",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ1k4SnNGRzFwR25tM2IyNV9yN0ZMVndZTFk2Ukc5dmNySXFZYkRwUTlXOWVudGdZWnNaRlY5OTFNWVFHVlRkbXMwV25FVTVBRVkybHQ1TlZqVWNnTFlmTnZrTE14b1dTZld6c1pEaVpzZUJ5UGl4OThaMFd1em1tTTRwTEQ2cU9FbVlRbFY2ODlWSDhkX2c1RHpSQ1VBYm9nczVhd3loYXNIclhTYVI2OGVGZ2ZET3PSAbMBQVVfeXFMTVo3SWxneHkxTXZMYTFKdkI3azg1cFFVVVg3VmZoeWpmQ3hhbFltWXd5Mzd0ZkdYN2RWMDJTMzJQR3N3ZWxsdUE2UEtld1pPZlZPR1BaTmx6bEY1NzBnYXlMcXBEWTJYX0tFcFpoVFFMYUJYZUFaUnByUzg4QkJXMGlMeHo0bUdBMkZFUnZhbUFGZ1lObVpGTkJZTUZEa0R0cXZXN0RQSHBobjU2MTMxeGxrSTQ?oc=5",
    "fecha": "Wed, 16 Dec 2026 16:03:05 GMT",
@@ -661,25 +662,37 @@
    "fuente": "ReconquistaHOY"
   },
   {
-   "titulo": "El Gobierno celebró el dato de inflación de noviembre y puso el foco en los precios de los alimentos",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYmRuNFZHUDVoaThlYUNSaDd6bHVpdGxtLU5XYmFUVEwzUjRZZ3NLTE5yM3pjc3JDbTVZOGhFOVpjZVhTV19oT3J4Qk45TFczVjFJdWFpVUY3VXk2NExZX1BQMGpoQnA1TEdBTFdOREUzSURueTRBS0ZXbjNNc2lyS0JGUUpEZk9ZNENzQU5TZlBYLUpkUjEyVTNfLTAxM1pZTnJUclRjdXFIak10eF96My16cU9IXzdpZlFCdWU3V1BqZktrb2VsN2ZuT01RbkRmcl82X3JR0gHqAUFVX3lxTE9DcDlianZSaHZvX2VWdlpHdC1FQl95NW1UYVVRT3VNYXU0WDU5TWxGT19rWFV6blhBRWhjSHZySzlrRUJaUGg4X3F3LUIwY0Eyd0lSUFRDd0pPOHdrdkE4d2JLN09EdEo3eFZiY3l4N0tYVlVpXy1kUmtSWnkycWZxQWwtejJ3OWR0YXdFVEVmWmtzNFdLMUdDTUVFT1dLdWVrMkd4a3AyX25mOVJFOGNKX05hZmhuVmFkRk5jcFoya19iVTNidi1BZUxveVZ6RlBxeEZvamE4RlZlYzUxQ3FMS0FrTGc2aGo2dw?oc=5",
-   "fecha": "Tue, 15 Dec 2026 19:39:56 GMT",
-   "fuente": "TN"
-  },
-  {
    "titulo": "Paritaria con Estatales: sin oferta de aumento y a la espera del Presupuesto 2027",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd3d4THFYWFhFSFJjQzEtckxERHROaW1zVklId1dWdTQyNjEzREEyWWhQOGdXYkMwTFZmdkl1OV9TaldSMzN2ZDdzNmMtTHMyanVMaWpEbHFLTXV5NmotYkEya3B5aFNVUk9SRkZEdFAyYS13N1hrM0JJVDg2Rm1kbXhfeGhlVkdCUnBlbVd4bGxxX1RqM3N3UUhPTklydVFKTDVENlRiTlliLVZ1aXQzVnFhUGVRZkJaQmtTTFdvLXF3QVlyblFIZXEzQjctd3hUZXR4MWZwekktLW9fallzLVFn?oc=5",
    "fecha": "Wed, 16 Dec 2026 19:18:00 GMT",
    "fuente": "Diario El Día de La Plata"
   },
   {
-   "titulo": "Ante empresarios de EEUU, Milei vaticinó su reelección, minimizó sus \"puteadas\" y dijo que \"destruirá\" el riesgo país",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSF9wV3l2eWRvNnhXYVhTazhhMzBGamtZTGt2MWRKSkxvbVRzMlk4WVVVR1N2MnJCcUlFR3d0T01mRC0xaXZsUVlHN1NFbnM1RzRRdGJ5N1l2NUpkNm9UVlhEdFBBcFpBR1Q5VGN0OHhqZy1lRS1WRWdtREd0R1YwVHVXanlCT1dveEx2aFVZZnJ1YjlHcVR6YmNTa1A0NmtkYlFOQ3hZdVI3N05tYUpHSmZVejZUQXRWOEY0eVJzUkdiZUx2R0J1Y0J1NFBvTmJsQmt5NVQ2VlBwUXByTDNxckZiMUR5SUpvR01yX9IBhwJBVV95cUxQZ0pDc1Vna0ZLeGI5ZlRVQzF3R19ScU9lakdkYTNaU3V5UGdxblJTSTdiMTVlSFJzN05UcUtNbXhqbzAyX0sxRnFEdXZkMzBNVkxnZVdlTDJKWTIwVUNTX0RyMkg5UXNkMUhPZi1RbVR3NlkzOFBydmNjeGtsX0g4blhFdDZvQTlBeHVYUHgwNXhFSUl6aW9KMHZScFVOVWhhcjlBYzFBbDB2TWFtVWt5ZGhZUE96cTJ6TzZqZ0FkMThHeGRHc044Q3Ezckw4cHJydnFERTI0V1kwXzFpeWM1dWJ1RUlYU3VZeXBGZlpGd1k0OEJuekFlcEdmaTdtMThkakE3ZFVEOA?oc=5",
-   "fecha": "Wed, 16 Dec 2026 00:13:25 GMT",
-   "fuente": "Infobae"
+   "titulo": "De la contaminación histórica de Comodoro al impacto en Rada Tilly por la explosión de PECOM: el mapa del verano sin playas",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc1lyTkFld1BQdG5xa1hTeUxIM21yMGJFLWhlbk9VX1o4WTVBQlZGVlZIRE56NzJtUWtUdDV1T0VfeGJnQzB3VnBvQWo3WkctN283Vk41NGk0RGJyNHdrVjZBaVRVTVNRNzM0N0FYN2dBUnBuOFVkWERqT002b2h6S01mNTRRVHFKQ2dKTFpJdmZVcXFfa3FFMFdtZVRYa3dHdl90eUtROWpFQjl4czh1Z2E5bDFWOERmZ3JILTFrR0UtWUdOSTdEV2hNUkxTOUVUaWNuMFBxV3dLWnZMWlBMQUtPTTNYWUxlWDJXZjNVRE9qUnUzS2ZaNTJ0V3ZsdlJYV1FvUGhrb2E3Tm02YmNQVW93?oc=5",
+   "fecha": "Tue, 15 Dec 2026 19:23:29 GMT",
+   "fuente": "ADNSUR"
+  },
+  {
+   "titulo": "En 20 años de juicios, hay 1263 represores condenados",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmxUX0xZWXJ6UGdmVk9qR0pOWkVpcmFBajVzMmF3MExjYUxyUDVDWnBuamp4RmVEZlhvRWo4b3hyZlFTYnExRlM1RGhzUDJfeUNJdEtyMFc2QTdBRkdkT2lOZUkzWFpPaDVFNGR6b192blN0clFxQmdDLWF1el80TWhMR3VXSTZrUmFTTWxNOVR3UmxlS29F?oc=5",
+   "fecha": "Wed, 16 Dec 2026 12:40:19 GMT",
+   "fuente": "Página|12"
   }
  ],
  "finanzas_argy": [
+  {
+   "titulo": "Las ventas de autos 0km apuntan al mejor diciembre en 6 años: ya se patentaron 12.185 unidades en la primera mitad del mes, un 1,3% más que en noviembre y un 5,5% más interanual.",
+   "fecha": "2026-12-16T23:15:30+00:00",
+   "fuente": "Finanzas Argy",
+   "link": "https://t.me/FinanzasArgy/28144"
+  },
+  {
+   "titulo": "El Frente de Sindicatos Unidos, que agrupa a ATE, UOM, Aceiteros y las dos CTA, entre otros, estimó que el salario mínimo debería alcanzar los $3,3 millones para cubrir 9 necesidades básicas: la cifra es ocho veces mayor al actual.",
+   "fecha": "2026-12-16T23:15:14+00:00",
+   "fuente": "Finanzas Argy",
+   "link": "https://t.me/FinanzasArgy/28143"
+  },
   {
    "titulo": "Los centros de diálisis bonaerenses reclaman deudas por $9.000 millones y advierten por la continuidad de los tratamientos: unos $7.000 millones corresponden al Ministerio de Salud provincial y al programa Incluir Salud, y otros $2.000 millones a IOMA, con facturas impagas al…",
    "fecha": "2026-12-16T17:51:01+00:00",
@@ -739,18 +752,6 @@
    "fecha": "2026-12-07T15:11:38+00:00",
    "fuente": "Finanzas Argy",
    "link": "https://t.me/FinanzasArgy/28133"
-  },
-  {
-   "titulo": "Meta prepara \"IRL\", una aplicación para que la gente pase menos tiempo en internet y más tiempo en el mundo real: apunta principalmente a los más jóvenes y permitirá explorar actividades cercanas y compartirlas con amigos.",
-   "fecha": "2026-12-07T14:01:06+00:00",
-   "fuente": "Finanzas Argy",
-   "link": "https://t.me/FinanzasArgy/28132"
-  },
-  {
-   "titulo": "Mercedes-Benz evita el cierre de fábricas en Alemania a cambio de que los empleados trabajen 2,5 horas más por semana sin remuneración adicional, tras un acuerdo con los sindicatos: la compañía invertirá más de €7.000 millones y recortará complementos salariales hasta 2031",
-   "fecha": "2026-12-07T11:27:26+00:00",
-   "fuente": "Finanzas Argy",
-   "link": "https://t.me/FinanzasArgy/28131"
   }
  ],
  "mercado": {
