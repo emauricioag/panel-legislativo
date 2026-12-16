@@ -2,8 +2,8 @@
  "dolar": [
   {
    "casa": "Oficial",
-   "compra": 1600,
-   "venta": 1650
+   "compra": 1595,
+   "venta": 1645
   },
   {
    "casa": "Blue",
@@ -12,18 +12,18 @@
   },
   {
    "casa": "Bolsa",
-   "compra": 1656.8,
-   "venta": 1658.4
+   "compra": 1655.7,
+   "venta": 1657.8
   },
   {
    "casa": "Contado con liquidación",
-   "compra": 1753.4,
-   "venta": 1754.1
+   "compra": 1752,
+   "venta": 1752.6
   },
   {
    "casa": "Mayorista",
-   "compra": 1612,
-   "venta": 1621
+   "compra": 1611,
+   "venta": 1620
   }
  ],
  "riesgo_pais": {
@@ -220,6 +220,12 @@
    "fuente": "Diario Época Corrientes"
   },
   {
+   "titulo": "La crecida del Paraná podría ser récord y en Corrientes construyen defensas para frenar el agua y ruegan que no llueva",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbnhLMmhHaHcxbDZkSEFJaGRUakpXaVJ0TjA4MFM5aUtqT05xQUZicjFMWU1rZUZSLWZRZUY3RFBtbzVXcjBDUkF3dllYd19JUEs3U0Q4MU93MU9EUkhBNHpmVWhDelpfS0k0NjdXcDg4YXEzLVppMlQxVTJxVjdrczZVM2hUV28tdmpLSmlKNXhCcUcxSklyQ1ZmSG1sV3lkSVRjWnhnVmM2WXNHZEJCZnp3X0dROTR0MFVydGhodXdGT2dWTjZlQWw0Uk5LU25k?oc=5",
+   "fecha": "Wed, 16 Dec 2026 18:01:52 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
    "titulo": "Corrientes licita una obra de defensa costera y terraplén para prolongar la Costanera Sur",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDV1N1RONTNxQTQxUzRDVTk4cWZ1bFhaQzBjRGJsZFNqTG9EUy1wSmhXT2FiMEJPUmpkQjM5Y0JucUdPaWg4b2g5akNDS2k5WF9fQlFIVjR4bW4yM3llT1p0MGw5Z2JSVVdlaG1PUWxnUmhkU2VrVEJ4UUxaVGNpTzhvZEs2TjBOTEdoVVFiWlJTdTQ3LWd2M3QtcWNMUXktSUkwQ2NYUV9OUXpIMk44dmRkcVUweFZiZDZmTllILXAxUQ?oc=5",
    "fecha": "Wed, 16 Dec 2026 11:46:47 GMT",
@@ -254,12 +260,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVJKZWdlSXIzSWd2RTRqcXpKbldBZ1l0U2pTQWlyTmJCZTQ5OUx2U1cwY2wzcWExaHJGQVM5NjZHaDZQZXpxZ252d3RiamJtekxLbXBwWEE1LXE4LUdFQ0ZudnZsU3haakh3RW5MejJyYnV0bEhVVjQ1VFU4NVlRbm00djJzNDJuR1JndTJxTkk0WkVpZm10T2ZZN1pLSlk?oc=5",
    "fecha": "Wed, 16 Dec 2026 13:15:09 GMT",
    "fuente": "Diario El Libertador de Corrientes"
-  },
-  {
-   "titulo": "Feria administrativa en Corrientes: fechas del receso y organismos exceptuados",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0t6Ti1tYm9tWXJmc18wNXV0WE4yZDBVRmxjS3lBVVZFMkc3d0hFc1FUVC1LYkFhZDR6T1VtMG1ha3dlS2plV052aE11VGd1c1JTWWdDNGN0M1YyNDdDN0doQmJ6c0JTaFBUUkpBc3UyVlYycFB6aWlFNjJJQmppeTNCREh3ZHhFUzhtZFo3YmhlZDU4T1VleWFGRUN1Z0FxRVRSZ3NTZk05RHVyLVJDNk5RS0ZoejVZdUE?oc=5",
-   "fecha": "Wed, 16 Dec 2026 16:27:54 GMT",
-   "fuente": "Corrientes al Día"
   },
   {
    "titulo": "Purga en la Policía de Corrientes: desafectaron a más de 300 efectivos en el último año",
@@ -528,9 +528,15 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-16T14:52-03:00",
+ "actualizado": "2026-12-16T15:18-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Milei redujo la mortalidad y logró desacelerar la caída de la natalidad en Argentina durante 2025",
+    "link": "https://derechadiario.com.ar/politica/milei-redujo-mortalidad-logro-desacelerar-caida-natalidad-en-argentina-2025",
+    "fecha": "Wed, 16 Dec 2026 18:18:20 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "El kirchnerismo aseguró que a los argentinos no les importan las Malvinas y rechazó los proyectos de Milei",
     "link": "https://derechadiario.com.ar/politica/kirchnerismo-aseguro-que-argentinos-no-importan-malvinas-rechazo-proyectos-milei",
@@ -572,12 +578,6 @@
     "link": "https://derechadiario.com.ar/politica/gobierno-promulgo-ley-discapacidad-27-829-topes-ingresos-cobertura-medica-plazos-pago-prestadores",
     "fecha": "Wed, 16 Dec 2026 12:13:02 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El Gobierno cierra el año con inflación de 1,5% en noviembre, la núcleo más baja desde 2017 y acciones hasta 7,5% arriba",
-    "link": "https://derechadiario.com.ar/economia/gobierno-cierra-ano-inflacion-1-5-en-noviembre-nucleo-baja-2017-acciones-7-5-arriba",
-    "fecha": "Wed, 16 Dec 2026 12:01:26 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
@@ -585,62 +585,8 @@
   {
    "titulo": "Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas de Milei",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZjFFMGVmUXBSVWFIZEowMjQ1SnZtNm9wLTQ2ZTJaTThfZkxxcXlqRDlQR244YlFLcDVQVEZtTXUtRkdqTDExUnl6UkN2N010NWphSE1aSi03NGpGU21iTEFzQURVd25PVXcwYmMzX1NVMXluNnJ1VUdiSEUzWVk1cVJYSzZOc0NMMnlidGpZSVhBNksyMU4xYTl4dDBlLVEwTnRGRTBqcTRkRWNseTBHUWtqTDNLQWZCcDVJZ1lXdnpwVS0xWC1TVTExdmRtWGVGR280SUtvRmZDRGYyRTFqaGpR?oc=5",
-   "fecha": "Wed, 16 Dec 2026 17:30:00 GMT",
+   "fecha": "Wed, 16 Dec 2026 18:00:00 GMT",
    "fuente": "La Nación"
-  },
-  {
-   "titulo": "El Gobierno busca convertir en ley la suspensión de las PASO y pretende darle media sanción a la ley Malvinas",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVlRGOGlGSlhTVUFCT3BmTmZuR1ZZT1dBSDFNYnpkZG83cGMxVVRXUkRKODc3bVR1QU1nMDhWekR1Z0MtdVBLZWJHU0hmN2FfRE52OWdWYzJCNVVKbDhVWlVWVjh6Wk85ZERyNldVT0tFMnBEVXFhVGhSR2xIeFNUSjdXdlFtcnczb3dteGpQeDR3dEdkVkpPSTBBNElMSGhoTlVlUDhXM2xqcFUtX2hqb0RGQVNzM3RMaXJtdE5jZm9VRThjT0F2Yjc1VGtsYXRVZ1E?oc=5",
-   "fecha": "Wed, 16 Dec 2026 09:01:07 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Un diputado chileno pidió a la Cancillería retirar el respaldo al reclamo argentino por las Malvinas",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQclUtVExZd0M0Y3pKRnJYTkV5bjBVQUtKbFM3S3NKYVBQSEptQm82UFRwZWVoV1p3bTI5cGk3MDlEN3c2YXZwdFpTek1MOUlwMm02VkxyVzVvQ0tiSGo3VEozU1FrUWhVWUJQa2RRNnJyeGREVnNqZEpRdDdnT3JTU0NrZWpyOFJneEdhcm1Eb1NzT0doSUpEcGU1d2djUzVCSkR5eVY3WkdOdE5paVB5VjB6ZTlqQWN0aVdzUGg2eFFLZ2ZHcWxsQm1yMkZlVmdwSzNxMkxCMHJaWlhlellRNlhGMWg1d2RUZVlZQWFKZjnSAYsCQVVfeXFMT1hfR2djU3hzOXZ6TzBrWGdrV1hfd09IejNGaG42c0RIQ1I4MC1iazJ1MzJEYXlFNU13dGp4T2dybjZCS29vNEk2LVhhbkVlZ092Tm1EeVJHbk5HV21WWVVNeGNqV2ZfR2Zjbl8tOVBRQ2dmSEhBYUY1V2pXaHB4QnRJM2h6aG9YS3pyTGZ6azFCaHlQNG8wNVA0THZhWEpkbERSVmdMWTVkNnN2OFJldUNIb1hST2VmYXdmOTVlOG1fWW82X2pfYm5ySnNDWTIyU0RMNVB2aTlTM2d2YnJHVklpaXdVZVlLeW1yNGdXWVI3SlpYdHRzMlB6Qi0wUkxSekctYmZPdVJQMDNB?oc=5",
-   "fecha": "Wed, 16 Dec 2026 13:53:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "El apriete al CELS y Amnistía Internacional antes del debate de la Ley de Soberanía",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0JkOVVJTjE0YmtDbzk5T2kyeUpGWlV3N3pWbFFrdWxvTWZEcUU1QXdoMlN4OUEzU21UM0hRaVFFRTNSOEVuVlJOcEVpWDVWRWo0YmZ2dTJlMGgxa2RxQlZMOWp5am8tX1RFWmNfdF9GRWRkUW8wa2p2RzJYVmJpVExkQ0dSczlHQnBVUXFhNEJneDRHRGlwV0xkaFZNbHl3VUVTZ3I3M3FVcVhRYWw0TXJGTWY5RTdhTF9Td1J1aW0?oc=5",
-   "fecha": "Wed, 16 Dec 2026 14:26:29 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "Milei se limitó a mostrar su fervor por Trump",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGx2M3ZoOFItS2luVnY0UmU2WWhBR3pxZ3EyVWZSSmFzcVFhYzlGS1lTbGlhU0wxZ1ItX28zTVZoV2luSEdEN3p6dFZ0cDJpUDZ4QmNwZkRFa09NUWFQYUpfb0xFc1RNaFg0ckdHT29zcFQyem0wQktnSGpMblhDcUhIcUhESVNTYXRNcElB?oc=5",
-   "fecha": "Wed, 16 Dec 2026 03:33:26 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "Hace un año la Auditoría advirtió que la Ciudad no contaba con normativa específica para minibuses eléctricos",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSW1UMkhEME9EdDBZZEhnNERLWEk1NG5MSW1UbWpSUENwSXZtZkp1RVhBN3hQeFhiZ0RyV1B0VVV5R055QUVIZ0J3MklWRm9WRXBuYmZ6cm1HQU8yRXR0NThiMmFKU3RmX05jV0h3dzI0UVNWSnZTbTRUekxjSzVMQjlnMGZDelo4bzJGZmt3M2xhWUI1VFpLVW5ZVXNqTlJLTjAyUldjQ3lRazNwX2FaYjdIWXNfVGxEX3pwV1cxcjRuS0RZdWNqeHNEUS1mdFhQYlFCak5EVnRqN0lQb21ZY0lsNNIB6AFBVV95cUxNOVcxakdvQkR2MnJfckE3cmpwRFBFaVZyR3BQcTAzdzA1V1NrbnZYdUQzWkJaVk96UkRYYlhnMzBvOG85cklFdEN2SGFyZ0o2VGZFa0RGN3VCYTB6Nmdqcy1faE5VZVZvdF85ek81dXo0T2dWdy02Tm1xYTViS05RRXlCdTQzeWItY2piRzVaWF90NEJsTkQyeTFaU1FHd1liRnhLNU1YLWxZQ2VsdHEyQy1ubkoyOVVjdG9IQzJqT0VJMjJlQnFzZzBfTGNnVUxnZjBpMWpzSW5QNmxTLVFVWng2cGpuR08t?oc=5",
-   "fecha": "Tue, 15 Dec 2026 11:21:13 GMT",
-   "fuente": "Tiempo Argentino"
-  },
-  {
-   "titulo": "La decisión que tomará Chahla si Jaldo no puede ser candidato a gobernador",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNemJtRlk4U0IyNHNTSGJEZjJKREZCNlJNcGJDMVJCRGRYRWV2aGE0RndtanhSbVVPd2d3WkZhR0ZmUGZ4ZFJRcDMyRjdrbVJIN1RjRlkxYXhLdXJkMFM0T2x3Tl9xU2FscVdZaVNEeE8zVWF4Z2NiMktzeVBUaG5LVE5ZNTM4RW9PcmJObkRvTWRmTUpYYlM5b0hSZzRBRWJnXzVPSlNjbXZ2YVFNdnBJQ2lsend2WS1mdHRZQ9IBwgFBVV95cUxQSWNIRDFvSWtzYkFiOXVCUHd4dHYwX3BMTUtXTlpzRHlMU3hMVGZudlI0RERnNHpReXV2WGlEQlJiMS1JX1BKdlNCZnNBZ2Ixd0ZmN3VGaHBjaEszYTRBN3BFRlZxcWRiT0ZYcFpTSzN1dTdacVJfd1hGTThUd1pNZnRTdUZ4R0kzNEI3a0VlS0FwdXZtSnVBN1JId2lYeGNOZml1TjFIMzFxcWZPNFFfXzZfUGljTHpzcjZ1TWVsVy1NZw?oc=5",
-   "fecha": "Tue, 15 Dec 2026 11:28:05 GMT",
-   "fuente": "La Gaceta"
-  },
-  {
-   "titulo": "En fotos. Todos los invitados a la cena anual de ADEPA en el barrio de Monserrat",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcmVZX2RhNm1GTHUyTElPYjZPNkVPTjJ1bFVxdkpLUlNacXFNSVc5Q2ROYl95R1gzZHZVemVUS1NZNTZFRlYtMkEwMHBGV2ZzSU5pbzZhcWhieVFuMXgxcm9MSDBGVFU4SWJBNnlqWVB4MG8xY0RxT2pQcXhHVzdDcGJKRC1TSzcxUDJGc2lMVDZUblpMdlBZcThIYUpFWkdsb1FLTDdEU2tFd0NJQzNQWktfbW5Udm1hRnpKcTNqTXB0U25lWFJUUmVn?oc=5",
-   "fecha": "Wed, 16 Dec 2026 13:36:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "El riesgo país baja con fuerza y perfora los 900 puntos tras el anuncio de Bessent y el guiño del FMI",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0x2TkVFTWJNMXpoXy1kNERpTUxwakhJMXB1N0RFM3JhN0luOV83S2RhMVBrdzFrWmFZR3JMQkRIY1JkNndfS2sydTdjOXVrendyalFJam9FbzcyLWxUMnFxb2ZwV2ZVLTBlNFpuclpfWHVnZ0VRQjQ5cE9rdG1hMVN3YXM3RlhWck1HVlVVZ001MlluNnd1dWpNcUFkZ2paRU5QZUZfQzJkbHFMTmdPNzdTeU9YQUV6?oc=5",
-   "fecha": "Wed, 16 Dec 2026 13:20:04 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "En 20 años de juicios, hay 1263 represores condenados",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmxUX0xZWXJ6UGdmVk9qR0pOWkVpcmFBajVzMmF3MExjYUxyUDVDWnBuamp4RmVEZlhvRWo4b3hyZlFTYnExRlM1RGhzUDJfeUNJdEtyMFc2QTdBRkdkT2lOZUkzWFpPaDVFNGR6b192blN0clFxQmdDLWF1el80TWhMR3VXSTZrUmFTTWxNOVR3UmxlS29F?oc=5",
-   "fecha": "Wed, 16 Dec 2026 12:40:19 GMT",
-   "fuente": "Página|12"
   },
   {
    "titulo": "El Ejército recibirá los dos primeros helicópteros Black Hawk comprados a Estados Unidos",
@@ -649,10 +595,52 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "La inflación en noviembre fue del 1,5% y empató el menor registro durante la gestión de Milei",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVVTVzhuZkt1ZG5aRTRWY0RCZVJJa1Y5ZGI3YUN3UEZvUnFudExVdm9obWlSRXc0dDFfSUhJY0NueGpzbFYwMnJWN1FNZkZYYUJtZnFLbWctTWQtRWNMV3NDQ1ZhUHFMRm11ZFcwX3NyUV9CYUc3MnNwQmZfQnJLV3c5WVlNVEtJcEUxNXZJcWR1ZW52a1hHQTNmMnktZlNHSWh0QjYzQ0M3Q2JQYjNj?oc=5",
-   "fecha": "Tue, 15 Dec 2026 19:09:06 GMT",
-   "fuente": "El Litoral"
+   "titulo": "Milei se limitó a mostrar su fervor por Trump",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGx2M3ZoOFItS2luVnY0UmU2WWhBR3pxZ3EyVWZSSmFzcVFhYzlGS1lTbGlhU0wxZ1ItX28zTVZoV2luSEdEN3p6dFZ0cDJpUDZ4QmNwZkRFa09NUWFQYUpfb0xFc1RNaFg0ckdHT29zcFQyem0wQktnSGpMblhDcUhIcUhESVNTYXRNcElB?oc=5",
+   "fecha": "Wed, 16 Dec 2026 03:33:26 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "A cuánto habría llegado la inflación de noviembre con el nuevo índice de precios que el Gobierno postergó",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdUhHa1RHSmJjYXJxb1REbFJJN1dKdUJaTEkyWUF3SDVqbXJ3U3JlUGNxbXFaLUJIVG5xNHcwbUc3TTVRV2VVTWg2OEx2el9HY0hGTjNwNkZkVExtZmV4TFNxX1VNTm5UZGdpZ3ZpSTR5TUZtci1XNVpXeGpOTUE3bmFrNnFpak9hdHJVSTUyTW9JMnFQdnVuUVA3cU45c1JPaUdwX0FTVEJheVRBdjNlblZzUm45N3poYWhmeWFCOXlsOGh0R3pDbUZYZjZ6T3VWdXJYdjZxQ2wyVzhxeGpQQ1hTR1PSAf8BQVVfeXFMTWVTeEwtY1o4a01nbE5DQ3RYVWk1dlY5cmxyaGh0N2ctaVc0X01pQmRYXzZMSmtZQjBFTHRNTGR2ejNEYnZhRFJUVkVlRGZuZkcxZG5ycGhxMHpkaEU2R1p1NXJ0V3JGSWZmbEJPS2ZyU0xQLUVzM1I5QU00bkVWandRV296VGV6WVNSbEpwc2ZDM290bmxSa1U3NWx2N3JPdVRHRlRqUV9USU9CN2tOaTVQMmxPRFd1V0ZVTWdYNVhKdzNhWkF5a1g2RWxTalNyWGdGbEpqeklJZlMxcWRwejZ6S0FJamtLaDRRV3h1dTg0ZDdlWmFoNExEX2tjdE1V?oc=5",
+   "fecha": "Wed, 16 Dec 2026 11:17:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "Se entregaron los Premios ADEPA 2026: Clarín recibió 16 distinciones",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbEJnS21QMkZqNzc2SUpoc1Zpd0wyR2JrYWRSX2hLOEdvYlQtSlcyakJvRHRKWUhzNmNmeXNRTVJTQXdnOVpIWDJ1RnBkRVNCcThTTG4xR1FOQ1cxVUJuRkFiR1BTTlVzemZDNUZhYVhjRTQ2dm02NmpROEYyY2E5eFJDR0RVQTdURXhzbGNPbmV3WHNwVHNheUF1NWI3YlVnQjNGSTRGZU5lVWphc3V3?oc=5",
+   "fecha": "Tue, 15 Dec 2026 20:36:51 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "El apriete al CELS y Amnistía Internacional antes del debate de la Ley de Soberanía",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0JkOVVJTjE0YmtDbzk5T2kyeUpGWlV3N3pWbFFrdWxvTWZEcUU1QXdoMlN4OUEzU21UM0hRaVFFRTNSOEVuVlJOcEVpWDVWRWo0YmZ2dTJlMGgxa2RxQlZMOWp5am8tX1RFWmNfdF9GRWRkUW8wa2p2RzJYVmJpVExkQ0dSczlHQnBVUXFhNEJneDRHRGlwV0xkaFZNbHl3VUVTZ3I3M3FVcVhRYWw0TXJGTWY5RTdhTF9Td1J1aW0?oc=5",
+   "fecha": "Wed, 16 Dec 2026 14:26:29 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "La decisión que tomará Chahla si Jaldo no puede ser candidato a gobernador",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNemJtRlk4U0IyNHNTSGJEZjJKREZCNlJNcGJDMVJCRGRYRWV2aGE0RndtanhSbVVPd2d3WkZhR0ZmUGZ4ZFJRcDMyRjdrbVJIN1RjRlkxYXhLdXJkMFM0T2x3Tl9xU2FscVdZaVNEeE8zVWF4Z2NiMktzeVBUaG5LVE5ZNTM4RW9PcmJObkRvTWRmTUpYYlM5b0hSZzRBRWJnXzVPSlNjbXZ2YVFNdnBJQ2lsend2WS1mdHRZQ9IBwgFBVV95cUxQSWNIRDFvSWtzYkFiOXVCUHd4dHYwX3BMTUtXTlpzRHlMU3hMVGZudlI0RERnNHpReXV2WGlEQlJiMS1JX1BKdlNCZnNBZ2Ixd0ZmN3VGaHBjaEszYTRBN3BFRlZxcWRiT0ZYcFpTSzN1dTdacVJfd1hGTThUd1pNZnRTdUZ4R0kzNEI3a0VlS0FwdXZtSnVBN1JId2lYeGNOZml1TjFIMzFxcWZPNFFfXzZfUGljTHpzcjZ1TWVsVy1NZw?oc=5",
+   "fecha": "Tue, 15 Dec 2026 11:28:05 GMT",
+   "fuente": "La Gaceta"
+  },
+  {
+   "titulo": "En 20 años de juicios, hay 1263 represores condenados",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmxUX0xZWXJ6UGdmVk9qR0pOWkVpcmFBajVzMmF3MExjYUxyUDVDWnBuamp4RmVEZlhvRWo4b3hyZlFTYnExRlM1RGhzUDJfeUNJdEtyMFc2QTdBRkdkT2lOZUkzWFpPaDVFNGR6b192blN0clFxQmdDLWF1el80TWhMR3VXSTZrUmFTTWxNOVR3UmxlS29F?oc=5",
+   "fecha": "Wed, 16 Dec 2026 12:40:19 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "El riesgo país se acerca a los 900 puntos tras la renovación del swap con el Tesoro de Estados Unidos",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdGtBZTV6LWRjaExRWVhtMUFVVmhObGt1N01EaGt1VWhRdFR2SkFjTUJKWnpqWlltVDV2QmthQTRGNWpJOFB3MXV1R3RQOExLLURKNGJZRGU1d3lTdGdsRlY3UHNGUmYtRWRMdTMwV05ma2lxWTBPN1BibUJfeWZVWHR3UG0zNll1ZVJ1aVc2Q0NvUnJ6Zldpbm10ZGlQTE9ZWVhmMDBCc0tya0dUU2tnSll4QWdqeGt3LUlvblVUTkpraDFRLUdFem5UZ3FaRTV0OEl6R2xpYnY1SlNM?oc=5",
+   "fecha": "Wed, 16 Dec 2026 17:37:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Paritaria con Estatales: sin oferta de aumento y condicionada al Presupuesto",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd3d4THFYWFhFSFJjQzEtckxERHROaW1zVklId1dWdTQyNjEzREEyWWhQOGdXYkMwTFZmdkl1OV9TaldSMzN2ZDdzNmMtTHMyanVMaWpEbHFLTXV5NmotYkEya3B5aFNVUk9SRkZEdFAyYS13N1hrM0JJVDg2Rm1kbXhfeGhlVkdCUnBlbVd4bGxxX1RqM3N3UUhPTklydVFKTDVENlRiTlliLVZ1aXQzVnFhUGVRZkJaQmtTTFdvLXF3QVlyblFIZXEzQjctd3hUZXR4MWZwekktLW9fallzLVFn?oc=5",
+   "fecha": "Wed, 16 Dec 2026 16:12:51 GMT",
+   "fuente": "Diario El Día de La Plata"
   },
   {
    "titulo": "Continúa la solicitud de Transpa para reducir la demanda de potencia.",
@@ -667,16 +655,28 @@
    "fuente": "La Izquierda Diario"
   },
   {
-   "titulo": "De la contaminación histórica de Comodoro al impacto en Rada Tilly por la explosión de PECOM: el mapa del verano sin playas",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc1lyTkFld1BQdG5xa1hTeUxIM21yMGJFLWhlbk9VX1o4WTVBQlZGVlZIRE56NzJtUWtUdDV1T0VfeGJnQzB3VnBvQWo3WkctN283Vk41NGk0RGJyNHdrVjZBaVRVTVNRNzM0N0FYN2dBUnBuOFVkWERqT002b2h6S01mNTRRVHFKQ2dKTFpJdmZVcXFfa3FFMFdtZVRYa3dHdl90eUtROWpFQjl4czh1Z2E5bDFWOERmZ3JILTFrR0UtWUdOSTdEV2hNUkxTOUVUaWNuMFBxV3dLWnZMWlBMQUtPTTNYWUxlWDJXZjNVRE9qUnUzS2ZaNTJ0V3ZsdlJYV1FvUGhrb2E3Tm02YmNQVW93?oc=5",
-   "fecha": "Tue, 15 Dec 2026 19:23:29 GMT",
-   "fuente": "ADNSUR"
+   "titulo": "Qué dijo la mamá de Wanda Nara sobre su hermano, condenado a 19 años de prisión por abuso sexual",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOXBiZ2Y1M2xfQ2UxNEZNNWZ4WmZEWFFZZWhxbWUwSUdsZTA0OXBwWE5pTFVaTTFrLXliQ3lBTlAzVTZjT0NVSTFEeklOamM4YTRmRXJxZVNPY0FrZk9ZckhCbjlBQXRCYzliM05mVmwwR1c2ekpaZ2UtX3lpQlJIeVRBMXlOQ3k2bTJIdFJjMWxFOWVtcTVzYUphbHVXY0xiblFpeUFFWldsdjRDdVp1ODZfOGk4b2xDM1JSeElRQUZDdFo4cWxjcDJQaW9FcktmQmdmMtIB6AFBVV95cUxOemozQVFPSE9QbWYxUTV1SDQwNmVRRHFRd3A0cjA4S09LdGlDTm44R0VvRldmYWpVVTF1YUtBbUhQclZGMWhFTVJMTnFDeVlac1BpQjlaN0R0dnRNVnN5RW5kUDl2SmZwSmNwTEJMd2M1cmxCRWZNclRXaC1oeS1rU3NwbFNKLTI4RkdjMy02UTZiVFVwNkVkTy1ibU9PZnBYdGgyRjc2bXB2UWgyWnJfN082RE1IQjlCdGh6T0s5MFNDN2hrRkZsUjFNWW5XSVNlQ0dITmFUdEVVaTVrSGZTd2RzUWNjOXhJ?oc=5",
+   "fecha": "Wed, 16 Dec 2026 13:06:15 GMT",
+   "fuente": "TN"
+  },
+  {
+   "titulo": "Incendio en una planta de químicos en Chubut: confirmaron que hay playas contaminadas y mantienen las restricciones",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ1JyUDFRQW9CckZoc0dlazl0R21Hakd3Z205WGdIQUQxVTFTX3JxUHFkbnNORnNsVlIxSVliRm1VRnEza2VzWkNuRWpJT3hqMERlNVZVQlh4Ukh2b1BFUmVVY2piUkVoN19mUmZEWmY4RHBVWGVkMkxhTnhFYmxvUGFlY2tiZTZCZlR0bDRuMWswRlk3X0hqcVotdHFqQVA5RHQ5enRhZXJqYmlvZ1hleUNTQ2ZQQ0pPWWlLSEpLOFlkNklScEM2Nnd1cWhySVRTcFdDZHhxSmlGTkpWS19KQ1RwSGFoRHl6M2VaajExbHDSAYsCQVVfeXFMTnNtOEU0VC1HZzR5YmFKZXgzRlRZR0t6YlVrQnhxalNLTFB0U1hjUTRKSklIaXVMSW1XU1N6VFppVnpWcU12ZmdFMWtYVURQZkJ5aVpXU2xiNWJoeFZmTk8ybGpTTGpfbmJkN08tT2hGOFg3ZTVJdjhER29JYmN4QlZlUUJ3SnZaeDc2c0FXemwwS2t2UjRaa0V5VnNCUjdhbGtzXzdNRE1qQ05WbWVySWtZZjAyN2xYd3dYMUxhLUpQTVYyZFBLZzZUNWVMYllnT0VjYXdGTHZjeDJUY1NYbFVIQ29jcVMyUjZzdlpnY2p6RHpRV1phdzA1UVRGVk9pZURWT18xWDdTTFU4?oc=5",
+   "fecha": "Tue, 15 Dec 2026 22:26:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Puerto Vilelas ordenó evacuación urgente ante una crecida que podría alcanzar los 7,90 metros",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdld0OVhNTFMwOFNZZ3hwZXVWUXpIQjZpWHpIRG1hUkVUblJET1dyNE5RWHpCZ1pHR2RodFR0eG50dmNKRUtXLTYyNmZ5aGs3ZmtPZmwzT1NyMFZJdkZsN1d4Q2Y3bkxsTVEwUzBLNDdqc1JjVmx1VmdKUGhfVFVqbEVFRjNjQUY5SFhlUERacTJGdmI0ai1qcVJ5clptTU9idXF2TzdBaS00ZU54VFNPV1M5RnlXTThEQ3VPa0M3ZXdnelFIX0E?oc=5",
    "fecha": "Tue, 15 Dec 2026 10:57:44 GMT",
    "fuente": "Diario Norte"
+  },
+  {
+   "titulo": "La Procuración consideró inconstitucional una nueva reelección de Gildo Insfrán en Formosa",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV3Z1Nmk4NXpWNDZHVEdjaFBuNUozVDdGazVmNzYzQVJqZDBSS2hCbFRKVUZRRXh2WV9XNmJTUFBLZS1vMC1KSzhlZWt2dkI0RWJiZ19KVG1iVFp3U1VKdlN4NmJxYVR2YlE1VTVXdS16cG1CVUdXQ2pYU0RvbmdyRWE3bHRnVnNXSTlyc0VGWDhqVzlySXp2UDVTZVJHb2VyRzZsSlJJeVYyMVM1OWNPNHhQU050NkRGNXB2MEotdUEyM19NWTZFYzZMQkRCWU5x?oc=5",
+   "fecha": "Tue, 15 Dec 2026 18:15:29 GMT",
+   "fuente": "Perfil"
   }
  ],
  "finanzas_argy": [
