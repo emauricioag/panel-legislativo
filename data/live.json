@@ -7,23 +7,23 @@
   },
   {
    "casa": "Blue",
-   "compra": 1685,
-   "venta": 1705
+   "compra": 1675,
+   "venta": 1695
   },
   {
    "casa": "Bolsa",
-   "compra": 1649.2,
-   "venta": 1672.6
+   "compra": 1658.4,
+   "venta": 1658.4
   },
   {
    "casa": "Contado con liquidación",
-   "compra": 1756.3,
-   "venta": 1759.9
+   "compra": 1754.7,
+   "venta": 1754.7
   },
   {
    "casa": "Mayorista",
-   "compra": 1616,
-   "venta": 1625
+   "compra": 1614,
+   "venta": 1623
   }
  ],
  "riesgo_pais": {
@@ -178,15 +178,21 @@
  ],
  "noticias": [
   {
+   "titulo": "INTA Corrientes genera conocimientos para fortalecer la ganadería regional",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVRCQ0ZxVGlJYzE0V1BVMjllM1dfWTJwTUdXMi1MRDh2cnYyYnZlVzZFU3V2SkVGQWtEQUtKaEdFSFVuMFNBMU1EQk5EaVYxb1dacDA2czR1ZFNFVmtHTmVtM3JsYlNqR09OQ3ZSeTJpTWlWeDVJNFpHZXVpcUxrWEo4ZENEeVlmNTJFRWVyOG1DSVlhMU5QRmNudkJUVGp5dTdTcW5IekFuUUVrMS1iSzlR?oc=5",
+   "fecha": "Wed, 16 Dec 2026 11:18:43 GMT",
+   "fuente": "Argentina.gob.ar"
+  },
+  {
    "titulo": "Emergencia hídrica en Corrientes: hay 300 evacuados y preocupación por la crecida del Paraná",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNVFHYVRaMEdkVzJodi03ZUZvRHJMaXN0ZldnZ2dVT0VOaW5nRnMyRlozelFRQ2ktamltcGRpX0ljNkkxMDh6dTQ2T1ZieVJ3TGh6N1hTODNjUmNxOTZEZnYybklna3dLMENoUUpOLUNJc0E0SHBKR1NoSHdjZldmUDA2ZlBaMzd2MHJrd2lzS29Nc3YwZV8yUDFfWjlINW03QjN1R3RxWlJJQWI2RWVHZGlCYnp1N0kwRGowMnEtaUJvaDZmOXI2NXpTRl83UHg4?oc=5",
    "fecha": "Wed, 16 Dec 2026 13:40:20 GMT",
    "fuente": "La Red Corrientes"
   },
   {
-   "titulo": "Purga en la Policía de Corrientes: desafectaron a más de 300 efectivos en el último año",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNEdNYlpYNUVtY3JIYUZNMnM0bXlacnYzXzk1UGkyb21tQUFlRlhzMUkwTTE4QVo3MDJSSGRMZU9SeGRjODNTV3ZXb0xjU0wxVE8yajZ3REJuWFg4V3hrRGluX25uZ2ZHZVpVZjBCMGIyWHk5ZXZMTnFVWm1hU2lkbmttVEpSa1Q2eTRIR1BUSG5QcW14VGtlU1N2OU1Sb2ZNeVEzQjNvcGJwR0h4Q3oxWFhVYnROUkxIUFhLNG5STldDLWhl?oc=5",
-   "fecha": "Wed, 16 Dec 2026 12:09:50 GMT",
+   "titulo": "Crecida del río Paraná: Defensa Civil alertó que alcanzará los 8,13 metros en Corrientes el 29 de diciembre",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGZ3OC1veW5LdWlyYWo1UEM0UkZxZGJfeGQ1SDQ2U1ZfNEJZOGhMZk00dzNzUmlhaGVZdkZ4bjBMZjNmanI3Y0FHd3VPTml2N3Zqc0hQaS1xbmVReWYxR05ENm9wV0R4MkV5NkNQVmRNaUN4dDh3NTU4RkpCeUhIU3BfUzh3MTd1Sk9NR1FKTFpkMzBSMG5yQWlYOG93T0FjdVdVMHBnM1lia2w1Y1J0UHB5NG9KM3k5VTFNRTVXZ1ZQQnNuRmwxalZxc1FBbVhVMHhpT3BhcHlTWDVIWlE?oc=5",
+   "fecha": "Wed, 16 Dec 2026 13:56:56 GMT",
    "fuente": "Perfil"
   },
   {
@@ -196,28 +202,28 @@
    "fuente": "Radio Dos Corrientes"
   },
   {
-   "titulo": "Bruno Lovinson habló sobre el panorama de Corrientes tras las intensas lluvias registradas",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMnVEUmpKS0JuWVhnVEdJMXRubHBEZ1pyeGNwZTA0RDZwenNIa2drNXAwNFBmeDlrWXlZeU0wSjlEekU3ZEtTNWVNd1BhTHpsUW9mZ2NudjYwWl94WnBrUzJUbDBIVGV6aHh5QVZMaDV5YmRWb1NCSDEtdDlkdUt6MXctX0o3OTJvdVI5N1FOdERKUThQSHk5QUdLNkxRRVF2VjBMVHBDTEU2OS1URUlYZVl5MmNPNFdHNGt1bTRkS0o1SGxmY2VuQ2FYWUFQLWZKc3pEVUV0cG5rOTFJRE5LXzZR?oc=5",
-   "fecha": "Wed, 16 Dec 2026 12:59:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
-  },
-  {
    "titulo": "Tenía pedido de captura y fue detenido en Corrientes",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjVDcFlKNU5ERXpDV25aQUl3T2ZvUGh0MWhwenNBdFpWNmdrUEp4UER2Zk84RFcxX1RfQy02dnBFUVc4dl9qOVdZVEtCRTNXRS12MGYzM0llTnZiTmw2WF9fWXh2S1FmNWJyZG5lbk04aG5RSHp2eENDalB0SFFZeUY4S1dLa0xHVHFRaUx2WkRrbnE4NU13aXNHTVBJQQ?oc=5",
    "fecha": "Wed, 16 Dec 2026 11:10:11 GMT",
    "fuente": "Corrientes Hoy"
   },
   {
+   "titulo": "Corrientes: lanzan licitación por $20.000 millones para extender la Costanera Sur",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWZEbUZXVGN5b090LXAwNEl3YWtNSV9MOFpzdWJjdG9OdTAwN2RZVUFjQjEzRjhqUnVraGV5VndaUm9xbjFBUUsteElFVVZVbi1vMVBYOXR2WDNNampjbkRvOVBJdVpqZ3pJWjNYMUdhNEVaTVRZMGtKel9XQ1ZOUGJjRktEZlZoY1ZYYWpLeTR3QWVQMzgzc1o4RURYYllmekc4SFlQWUhGSXd5UGpxX0gtZHY?oc=5",
+   "fecha": "Wed, 16 Dec 2026 14:12:55 GMT",
+   "fuente": "Diario Primera Linea"
+  },
+  {
+   "titulo": "El COE alertó que el 29 de diciembre el río Paraná llegará a los 8,13 metros en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUI2dVpQSEJvY19ockh2anEyR09XbTByU0RkZFZfTDlLVE9oZTVacEdXUEVkLXFjT2p4TFduZy1fSktSc1JnaFJJaE5uc19zanctaHRJRkhjQzBjcjQxc1dQeTczMko5UUV4ck5NOHJrX0pqSkJOSTFITkRFNDRQOHNORFROeS1POWQwTFpSXy0yR2FreEwtT2JEblFZYjg5UEM2MnZ1eWZDVXIzSXVnYzFaekxCa2hYNzBUSkhxNmN6MG9zOUdPTFhzLVFLNlp6QmlqYmlwU1BHR2N4ZmdR?oc=5",
+   "fecha": "Wed, 16 Dec 2026 12:59:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
+  },
+  {
    "titulo": "Habilitaron las Tarjetas Sapucay",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yei1WeW9BZTB6eFJrNUlhVDBFbW10ak9iOG1Rb2gzTk56QXU3ZENnWkUtaVloX0ZYOTlYdXZIWXZ5NkZTTW1VYlN2ZTYxSUxoVDNHZ0c4cGZCekRpOWFfTndJZWktb3VmQy1hSWdFYzNjQzhQMGhN?oc=5",
    "fecha": "Wed, 16 Dec 2026 13:22:04 GMT",
    "fuente": "Diario Época Corrientes"
-  },
-  {
-   "titulo": "Corrientes: el Niño seguirá activo en verano y mantendrá la alerta por crecida de ríos",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVV2MWw5U0w3cUtmV0pTSFJ1cWtGTmtzOW9YWXJhMmxjbGNiRFFDUHVJcnVvR1RVRjd0dEZqWFk5THBxUzg4MkNHT1BBNkZQcXU1b08tQVNpVXhBa1FzMDJGY0s1VW9wYlZPNVM1ZWZnY3Y2ZUt2ajFzbEg4SmxXT2VMMzNZMVliQnctZ0NXMGRlbC0xVjZhOUt3SXJoN0xiVXBoUjNueVpBb1hJNkZEVGs3azFaSmhLNUhRbw?oc=5",
-   "fecha": "Wed, 16 Dec 2026 11:47:23 GMT",
-   "fuente": "Diario Primera Linea"
   },
   {
    "titulo": "Defensa Civil monitorea la situación hídrica en Corrientes y ratificó el funcionamiento de las obras",
@@ -232,28 +238,16 @@
    "fuente": "Corrientes al Día"
   },
   {
-   "titulo": "CORRIENTES: El Gobernador Valdés Recorrió Paraje Yahapé Por El Impacto De Las Lluvias",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVkRiMFoyZzhUR19NdS1kd0JaTnI3dzdET1JvNFEtZFlRQXhUckFjNnN2c0Jxd2hCY1pYa0lkY3cwOTllSTlFSFo2NHlNdE92ZTBqc3hVSWl0OU1CTUp4V3hHQTlnWGVwLTM2TTI1WG1HYnFEeEdWbHJQa2lNRWRTanIycFg3amUyNUhwS3hpbTl1VEwxaEpmSmVPZkhTczU2OEk4MjhMdndlbFBTVFNoZmxQQXJVZUFmdXlrWk1uQ2lNYmZxSDEwMzVTVnNDMjlyY0dIcUNyV2pqWU1UZEE?oc=5",
-   "fecha": "Wed, 16 Dec 2026 11:24:51 GMT",
-   "fuente": "Noticias del paraná"
+   "titulo": "Privatización de rutas: 150 trabajadores de peajes quedaron en la calle en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWV9DUmZDWXgzVWZ3MFgwRS1RbjdzQmF2bHd3VlNIVkZad1lDcmRVWjRTdEl1aTBVQVRkemdHeTRDY2JCTDNybnNRQ2VOMkhGTzZKN2t2eGRFQXJrYS1nM3pDNzdXMWxLaEY3NnhpcXozTHkwUUdkenNnMnViemhZYjNwRElieUhELTJlX01zZlFWT3BWYUkyZW5RUkJqQjZZSGhGOTQwRlJ0aE5STGYtbkNvcnh3bzVW?oc=5",
+   "fecha": "Wed, 16 Dec 2026 12:06:26 GMT",
+   "fuente": "DeGremiales.com"
   },
   {
-   "titulo": "Bella Vista reunió a más de 250 referentes del sector cooperativo de la provincia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2xGeW9DbHh4cENjOEU5aXVzZThXVFBYc2Z6c3NISmhOQTRmbHVuWHNLeXRkZlpSckIzcWtzWXdBYXRuaHFTRmhuV1F1SGs1MUhzaDgtcVFkNE5ncEhKclMyLVVtZXF3RnAzZzVzekNPNzNqdzJnNksyTUZSTE52RkFFLTZ5d21zQk45bFRSSG1sek1vUENMSmJNaklOTVhwaEpnNFpsZ1RMekJid3p3bmZrSzhERXRnNjJrbWNtWk11Ym8?oc=5",
-   "fecha": "Wed, 16 Dec 2026 03:04:14 GMT",
-   "fuente": "República de Corrientes"
-  },
-  {
-   "titulo": "Avanzan las obras de defensa para contener la crecida del río Paraná",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbi1vRXdhLVp3YzdHYzBUOF9kTEVGc1RlQ25iTklxeEZNQkZRTkpQc19yYVp3Y09Ma1pDT2xheV9ybE41X28tak1qeWlCbTBVaThmbHZkT1dnQnBhUVpFMkNLWm4yVjNvZzExTGlYNEVNZnpaSUFRdFAxVWhCTjZVaVpHNGxkbkNFUW00aEd1cHRIUE5sd2pRVzlSTnRXWGduSG9wbFZMT3dhd21pcnJ1enlDOHo0YUY4c2c?oc=5",
-   "fecha": "Wed, 16 Dec 2026 13:10:30 GMT",
-   "fuente": "Cadena de Radios"
-  },
-  {
-   "titulo": "Clausuran una ruta provincial por el desborde de un arroyo en Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc2c2Qnd6c3ZiMDhSZkhMeEdMX01oekFocmRxSmx0R1ZXU2hhemF0U0owT1hkU3V0OG5YY0YtbUxJdF9pRFBlWFg5NjQ2ZEN1VHAwcmRCUlRjZ3FsRzZIN19CLU13MWFRS1BrZGFsdENsNVlIZGQyVEgtUlZuMHAzazY4MndwN3A5b2U5Z19UdHFtYmNiX2tPeVo3WV9QUTRLelR6SFFodUZkdHJqQkNCcTYxbVdKRkFMX2J3?oc=5",
-   "fecha": "Wed, 16 Dec 2026 10:08:39 GMT",
-   "fuente": "Corrientes Hoy"
+   "titulo": "Purga en la Policía de Corrientes: desafectaron a más de 300 efectivos en el último año",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNEdNYlpYNUVtY3JIYUZNMnM0bXlacnYzXzk1UGkyb21tQUFlRlhzMUkwTTE4QVo3MDJSSGRMZU9SeGRjODNTV3ZXb0xjU0wxVE8yajZ3REJuWFg4V3hrRGluX25uZ2ZHZVpVZjBCMGIyWHk5ZXZMTnFVWm1hU2lkbmttVEpSa1Q2eTRIR1BUSG5QcW14VGtlU1N2OU1Sb2ZNeVEzQjNvcGJwR0h4Q3oxWFhVYnROUkxIUFhLNG5STldDLWhl?oc=5",
+   "fecha": "Wed, 16 Dec 2026 12:09:50 GMT",
+   "fuente": "Perfil"
   },
   {
    "titulo": "El Centro Aguará intervino en casi 900 casos de fauna silvestre durante 2026 en Corrientes",
@@ -262,16 +256,34 @@
    "fuente": "La Red Corrientes"
   },
   {
-   "titulo": "El Gobierno de Corrientes estableció la feria administrativa de fin de año",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGhZU3k4TWRmN3JtOERoRlRScWFVZWt6NzVrdFlza2o0SENBb2dFMWVYR2ZDVnZ5ZDJQXy1pd1FQS3I5S2Y2RlpPemtaQy0xYzBGQS1ycVdkeHZoNUxhZkxOT2s1RUw1b1ZWb09oWFFhMFNKRjZMaHlfYm5GV0VkLWxmaFpsMzRJaV80ejVBQkFCRDhFTzc0Y2JlMjhWdHJrZURvNVVubXJ0b214c25B?oc=5",
-   "fecha": "Wed, 16 Dec 2026 11:31:02 GMT",
-   "fuente": "Diario Época Corrientes"
+   "titulo": "Clausuran una ruta provincial por el desborde de un arroyo en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc2c2Qnd6c3ZiMDhSZkhMeEdMX01oekFocmRxSmx0R1ZXU2hhemF0U0owT1hkU3V0OG5YY0YtbUxJdF9pRFBlWFg5NjQ2ZEN1VHAwcmRCUlRjZ3FsRzZIN19CLU13MWFRS1BrZGFsdENsNVlIZGQyVEgtUlZuMHAzazY4MndwN3A5b2U5Z19UdHFtYmNiX2tPeVo3WV9QUTRLelR6SFFodUZkdHJqQkNCcTYxbVdKRkFMX2J3?oc=5",
+   "fecha": "Wed, 16 Dec 2026 10:08:39 GMT",
+   "fuente": "Corrientes Hoy"
+  },
+  {
+   "titulo": "Corrientes: el Niño seguirá activo en verano y mantendrá la alerta por crecida de ríos",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVV2MWw5U0w3cUtmV0pTSFJ1cWtGTmtzOW9YWXJhMmxjbGNiRFFDUHVJcnVvR1RVRjd0dEZqWFk5THBxUzg4MkNHT1BBNkZQcXU1b08tQVNpVXhBa1FzMDJGY0s1VW9wYlZPNVM1ZWZnY3Y2ZUt2ajFzbEg4SmxXT2VMMzNZMVliQnctZ0NXMGRlbC0xVjZhOUt3SXJoN0xiVXBoUjNueVpBb1hJNkZEVGs3azFaSmhLNUhRbw?oc=5",
+   "fecha": "Wed, 16 Dec 2026 11:47:23 GMT",
+   "fuente": "Diario Primera Linea"
+  },
+  {
+   "titulo": "Corrientes: el gobernador Valdés recorrió Paraje Yahapé por el impacto de las lluvias",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcnRCTlhJYnlsWmYxVWhxQlJiR3lnMmtJbk9BVGliZXdpbGRRenJNc0V2ZU1QYUE1TFc5SmJja1F6NzhldC16UFN0RnVrQUhsS2EyZUhXd01JMG9OV242aWpDbWxLLWpRN2JsT0E0OF9OSXVUaml2a0hON1NuVFNyZjJNWDlQZ19hTUpzR1FMRDRnYzJGSUhVcEhEMzFPVDJnVXQ2aXhfYWhSVlg4b3pIZTJ1S2hUYk5oaW5rNkpCTkZmYUhCVzZKVGxJaGdjTkZPcV9SRHVib2RQZw?oc=5",
+   "fecha": "Wed, 16 Dec 2026 10:35:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
    "titulo": "El Niño golpea a Corrientes: en un paraje cayeron 300 mm y el Paraná superó la evacuación en el Paso de la Patria",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUoxRFZZVHJlOVJ1VElVX0FwLVZQYndrMTB2cnY1RkxUZWdBWVFTYnFERXVrYTVjS0dzUFBSS2pBbFRtTEc2N2tLRUZtUDd1aGJad3czeWh0OEtHbkxKODlNTTBXOS1lM3J2UFhjZmtIOGNkOVJ6eFpEbkJadVRZWTZxRlMzbUQyQ2xaNU4zYWRLOEVRRGV5VU5wOFNqTnpROVFWaGVlQ0ZxSGNpc0FPNEg4dEZzYkEzcHQxbHJfNE1fNW1uNmxYdlppRlI2eTM4ZWJWNHRMeUZaY3QyT0piMlJqUVhnT0U?oc=5",
    "fecha": "Wed, 16 Dec 2026 11:30:54 GMT",
    "fuente": "Perfil"
+  },
+  {
+   "titulo": "Cámara de Diputados: el Gobierno busca sancionar la suspensión de las PASO y debatir la Ley Malvinas",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNW91aVVLVXJQcVFqWlQ4Sno0ODJIazFXc0o3ZGJyMDJ2aF92T1RkeVFubTNFbjE4WGxJOW9hemZSSHdrSHZWU2hsU2hNakczZy1PNWZmT09DMEExSUQtOE1hR2ZGYWJjLVRfUXZnbnFNU2NmNEtFVlFwVUdGamNpNmFmM2g3aUdlbEk2bzNYeGRaSmQxNHZUTFVnNVoyTF9HeHdMUldWUXYzOEE5UHE1My1nZWlPV3FkWG11LXVkYXNyZmhqMk9samdlV296MGxuUm13UmJCWTNNajNN?oc=5",
+   "fecha": "Wed, 16 Dec 2026 13:25:13 GMT",
+   "fuente": "Corrientes Hoy"
   },
   {
    "titulo": "Se entregaron las Distinciones Comunas 2026 en la Legislatura de Corrientes",
@@ -284,18 +296,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUhfX2pFNUg0MTNwbl8xR043NFF1SWdGQnJfYXhTa3g0WXNya2Jrd3paelFRN1MxeU9qVmQ0M3ZOX2VZV1pOcl9YcXZnM3JQUGVLZmNtUkFLLUNjV1lXamFzUEdfeW9ad0Zhb2lSR0ZhT2VpUDktWU5DdmpwXzlWT1hRc2xSTW1NZ3ZiSHR2c3FxamdLc19kUHJzeWNhR3JTeUwtY2h3?oc=5",
    "fecha": "Wed, 16 Dec 2026 03:02:57 GMT",
    "fuente": "Diario Época Corrientes"
-  },
-  {
-   "titulo": "Entre el 18 y 23, Provincia paga medio aguinaldo y Plus Extraordinario",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZS1xbEI3RGl0dm42NkpLc0hYOE9DcHZSc2JqNkE5emZ2b3JpR0x6bk9GTGw3VzVoX2xsUDlTNzNvWjVmMDFWNmJFT2lpdi1HVmFKYTI1VjNiSlRhVUsxUDVrbGpRbUY4VlM4VUZQV2ZybjJ5c0tqTnQ1X3RGVXlIRmNrenczMUpKb0VvSmhUbWF5cXR5dk1JVDVDM3VQQnVKaVBZTGF3?oc=5",
-   "fecha": "Wed, 16 Dec 2026 11:54:12 GMT",
-   "fuente": "LT7Noticias"
-  },
-  {
-   "titulo": "Nueve de los doce bloques de Diputados bonaerense rechazan las reelecciones indefinidas",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQzZsMVJVc3dyOXNkMGc5RHVwYURwNzFMVlV5RklJcGd3MGJIZlp2dVNkc2M3TWVod01JbzgwbURQa2ZQczVfZ3U5X2k0N1pxNjFHbnBwWmFFRk9XbE5nUGM2LVFKakJ1bXg4eVNHWnJxUk5GZkV6SEMxX0FNTnhHRlpDdkxJdFdqQ01EWDlORTAxOFBqUUFxVVZlZDN6ODhrdnZrMkZublhlNlV0TGFwWUo2QnZlUk1TMXVGYUs1SG15eXE5M2l0MlRrY0w?oc=5",
-   "fecha": "Tue, 15 Dec 2026 22:30:54 GMT",
-   "fuente": "Corrientes Hoy"
   }
  ],
  "expedientes": {
@@ -526,11 +526,18 @@
   }
  },
  "errores": {
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-16T10:51-03:00",
+ "actualizado": "2026-12-16T11:19-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "Las reservas internacionales del BCRA subieron USD 401 millones y alcanzaron los USD 50.133 millones",
+    "link": "https://derechadiario.com.ar/economia/reservas-internacionales-bcra-subieron-usd-401-millones-alcanzaron-usd-50-133-millones",
+    "fecha": "Wed, 16 Dec 2026 14:14:31 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "Cámara de Diputados: el Gobierno busca sancionar la suspensión de las PASO y debatir la Ley Malvinas",
     "link": "https://derechadiario.com.ar/politica/camara-diputados-gobierno-busca-sancionar-suspension-paso-debatir-ley-malvinas",
@@ -571,12 +578,6 @@
     "titulo": "El Gobierno de Milei destruyó drogas y precursores químicos valuados en más de USD 38 millones",
     "link": "https://derechadiario.com.ar/politica/gobierno-milei-destruyo-drogas-precursores-quimicos-valuados-en-usd-38-millones",
     "fecha": "Wed, 16 Dec 2026 00:23:48 GMT",
-    "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "El FMI respaldó el plan económico de Javier Milei y habilitó un desembolso de USD 900 millones",
-    "link": "https://derechadiario.com.ar/economia/fmi-respaldo-plan-economico-javier-milei-habilito-desembolso-usd-900-millones",
-    "fecha": "Wed, 16 Dec 2026 00:12:08 GMT",
     "fuente": "La Derecha Diario"
    }
   ]
