@@ -516,13 +516,15 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-17T19:37-03:00",
+ "actualizado": "2026-12-17T20:06-03:00",
  "medios": {
   "derecha_diario": [
    {
-    "titulo": "EN VIVO: Javier Milei brinda un discurso en el America Business Forum 2026",
+    "titulo": "Javier Milei habló ante empresarios en el America Business Forum: “Estamos aniquilando la inflación”",
     "link": "https://derechadiario.com.ar/politica/en-vivo-javier-milei-brinda-discurso-en-america-business-forum-2026",
     "fecha": "Thu, 17 Dec 2026 21:14:24 GMT",
     "fuente": "La Derecha Diario"
