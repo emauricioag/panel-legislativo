@@ -1,0 +1,116 @@
+# Archivos de datos
+
+[← Volver al README](../README.md)
+
+Todo lo que muestra el panel sale de los archivos de `data/`. Algunos los escribe el robot y otros se editan a mano.
+
+| Archivo | Quién lo escribe | Para qué |
+|---|---|---|
+| `base.json` | A mano | Proyectos de Leconte, diputados, bloques, comisiones y senadores |
+| `live.json` | Robot (`actualizar.py`) | Todo lo que cambia solo: dólar, orden del día, BO, noticias, fichas de expedientes |
+| `diputados.json` | Robot (`diputados.py`) | Asistencias y proyectos de cada diputado |
+| `cache-diputados.json` | Robot (`diputados.py`) | Lo ya leído; la página no lo usa |
+| `elecciones.json` | A mano | Calendario electoral 2027 y regla del simulador |
+| `resultados.json` | `resultados.py` (una vez) + a mano | Resultados de elecciones pasadas |
+| `encuestas.json` | A mano | Encuestas 2027 |
+| `intendencias.json` | A mano | Intendentes de los 74 municipios de Corrientes |
+| `mapa-argentina.json` | Una vez, del IGN | Contornos de provincias, departamentos y municipios; no hace falta tocarlo |
+
+Los archivos a mano tienen que seguir siendo JSON válido (comillas dobles, comas entre elementos y sin coma después del último). Si un archivo queda roto, esa parte del panel no carga. Varios traen un campo `_ayuda` o `nota` con instrucciones.
+
+## `base.json`
+
+### `proyectos`
+
+Uno por proyecto de Leconte, del más nuevo al más viejo.
+
+```json
+{"expte": "20619", "tipo": "Ley", "tema": "Silencio positivo en las autorizaciones administrativas", "comision": "Asuntos Constitucionales y Legislación General", "estado": "Media sanción (18/11)"}
+```
+
+- `expte`: número sin punto. Vacío (`""`) si todavía no tiene número; en ese caso agregar `"buscar"` con una palabra del asunto (expresión regular, sin distinguir mayúsculas). Cuando el robot trae la ficha nueva que coincide, la tarjeta se reemplaza sola.
+- `tipo`: `Ley`, `Resolución` o `Declaración` (con tilde; así funcionan los filtros).
+- `estado`: texto libre. Los filtros lo leen por palabras: "aprob" o "sanci" (aprobado), "media sanci", "comisi" o "ingres" (en comisión), "prefer" (con preferencia, por ejemplo "Con preferencia para la próxima sesión"). Si la ficha de la Cámara muestra algo más nuevo, el panel lo usa en lugar de este texto.
+
+### `diputados`
+
+Los 30 diputados de la Cámara.
+
+```json
+{"apellido": "Tassano", "nombre": "Eduardo Adolfo", "partido": "UCR", "foto": "assets/diputados/tassano.jpg", "cargo": "Presidente de la Cámara", "mandato": "2025-2029", "comisiones": []}
+```
+
+- `partido`: tiene que coincidir con un `nombre` de `partidos`.
+- `foto`: ruta a la foto cuadrada en `assets/diputados/`.
+- `cargo`: si empieza con "Presid", va en la banca de la presidencia.
+- `mandato`: `AAAA-AAAA`. Con él se calculan las **Bancas en juego 2027**.
+- `banca` (opcional): número de banca (ver [Mantenimiento](mantenimiento.md#cambiar-dónde-se-sienta-un-diputado)).
+
+### `partidos`
+
+Lista de bloques con su color (`{"nombre": "PJ", "color": "#1f5fbf"}`). **El orden de la lista es el orden en el hemiciclo, de izquierda a derecha.**
+
+### `comisiones`
+
+```json
+{"nombre": "Asuntos Constitucionales y Legislación General", "dia": "martes", "hora": "18:00", "preside": "Giotta", "leconte": false}
+```
+
+`dia` en minúscula y con tilde (`miércoles`, `sábado`); `hora` como `HH:MM`; `leconte: true` marca las que integra.
+
+### `senadores`
+
+Lista oficial del Senado de Corrientes (`lista` con nombre, apellido, mandato y partido), sus `colores` por partido y la `fuente`. Se usa en Bancas en juego.
+
+## `live.json`
+
+Lo escribe el robot en cada corrida; **no se edita a mano** (se pisaría en la próxima). Sus claves están en [Robot de datos](robot.md#scriptsactualizarpy).
+
+## `diputados.json`
+
+`actualizado`, `desde` (inicio del período), `sesiones` (cantidad con versión taquigráfica), `ultima_sesion`, `expedientes` (total del período) y `diputados`: un objeto por `"Apellido|Nombre"` con presentes, ausencias (y las últimas), proyectos presentados, aprobados, en comisión, de autoría única, por tipo y los últimos.
+
+## `elecciones.json`
+
+- `etapas`: `alianzas`, `listas`, `primarias`, `generales`, `ballotage`.
+- `jurisdicciones`: `nacional` y una por provincia con el código del IGN (`"18"` es Corrientes, `"02"` la Ciudad de Buenos Aires).
+
+```json
+"18": {
+  "nombre": "Corrientes", "estado": "nacional",
+  "cargos": "Gobernador, diputados y senadores provinciales…",
+  "resumen": "Una o dos frases.",
+  "hitos": [
+    {"etapa": "generales", "fecha": "2027-10-24", "texto": "24 de octubre de 2027",
+     "tipo": "oficial", "fuente": "Decreto …", "url": "https://…", "nota": "", "alta": "2026-12-17"}
+  ]
+}
+```
+
+- `estado` pinta el mapa: `oficial`, `anunciada`, `nacional` (vota con la nacional), `desdobla` (sin fecha), `sin` (sin definir) o `ninguna` (sin elección provincial).
+- En cada hito, `tipo` es `oficial` (ley, decreto o cronograma de un tribunal) o `medio` (nota periodística). `fecha` va solo si hay día cierto; `texto` es lo que se muestra. Una etapa sin hitos se muestra como "Sin definir".
+- `alta`: el día en que se cargó; durante 7 días se marca como **Nuevo** en la cuenta regresiva.
+- `fuenteGeneral` (opcional): fuente de la jurisdicción entera.
+- `reparto`: `piso` (porcentaje mínimo del simulador), `texto` y `fuente`.
+- Subir `actualizado` al editar.
+
+## `resultados.json`
+
+- `elecciones`: lista de elecciones. Las nacionales (`gen2023`, `bal2023`, `gen2025`) las arma `resultados.py` con `pais`, `provincias` y `corrientes` (por departamento).
+- `prov2025` (tipo `provincial`) se carga a mano: en `provincias`, por código del IGN, `fecha`, `cargo`, `participacion`, `partidos` (`[{"n": "Nombre", "p": 30.7, "c": ""}]`, con `c` para forzar un color), `fuente`, `oficial` (enlace al tribunal) y `url` (de dónde salen los números).
+- `dine` y `departamentos`: tablas de códigos para armar los enlaces al escrutinio oficial.
+
+## `encuestas.json`
+
+Una entrada por encuesta, con consultora identificada:
+
+```json
+{"consultora": "…", "fecha": "2026-11-05", "alcance": "nacional", "tipo": "primera vuelta",
+ "pregunta": "…", "resultados": [{"n": "Candidato", "p": 32}], "muestra": "online, 1.552 casos", "url": "https://…"}
+```
+
+`fecha` es el fin del campo (o la fecha de la nota); `alcance`: `nacional` o `corrientes`; `tipo`: `primera vuelta`, `balotaje` o `gestion`. Siempre se muestran con etiqueta Medio.
+
+## `intendencias.json`
+
+`municipios`: por nombre de municipio del IGN, `{"intendente": "…", "fuerza": "…", "partido": "…"}`. `fuerza` agrupa para colorear; `partido` va tal como lo da la fuente. Arriba, `mandato`, `fuente`, `url`, `tipo` y `resumen`.
