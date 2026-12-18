@@ -35,11 +35,6 @@
   "items": [
    {
     "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno de Javier Milei prepara un decreto de Defensa y condiciona su publicación a la Ley Malvinas",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ191dlFWbmFxTnNuLVhuQmlfX3ZpajM2b05IeXVPMWVNVUpMQ1BNMnVOYVZMaWk5alZfMUpNWjc2NE45clV4LWlTcTNSVGR0eDJ1bk14MVpPbjQ3Y1psUkdUQjFJZGhnUjBRSUhTWFh5WlFsMTR6bjVBTG95cGlOajBWSzNUT19TckRwQmt2Mkh1OUFMYU44T0JXdFBObWRHNGVyTkdyUTNOMnJDbllET0FYYm8zTTlWZElpb1dMSTFodWFpeWVFbE43aWZoQVc1Mi1SSHZxdVRKZEdhLWlLZGtn?oc=5"
-   },
-   {
-    "organismo": "Corrientes Hoy",
     "detalle": "El Gobierno promulgó la Ley 27831 de Inviolabilidad de la Propiedad Privada en el Boletín Oficial",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMGlMbWVPMjRoZTlaUkxnMjQyM1BaRE1JZ05fQWhpc1ZkelRLM3dWX2VseTF6dDZZRWc0bWZNbEgtVlBqTlBxQS15VVlQam13OW5yZE91M3VCNXB1YlhRUDRzcWhOWG9qMU9vUkpHMml1Q2t0NmQzakw5QmlHZW9US09jdGpTc1puM19WY0g3Tks1MWcyVjhXa0RfWnRQVkk1TEw1dFVYUGdXdU02SEdLUkdjb2tyNTFVYjNoLUhTT0tkcXV3dXZ5ZHFTT0dvNktsNzgwQXFCUUY4dw?oc=5"
    },
@@ -173,10 +168,10 @@
  ],
  "noticias": [
   {
-   "titulo": "Premios Corrientes, 32 años iluminando a los hacedores",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFAwOTVfTkxvbWVibWpmQkFOM3lXc0x5WVhBV1FRZ1p5ZHZJbTB0dG5TVkZLRTBEaWtxcmtQMHpzaVd3OHJNYUtfUGZ3dUlpMFE1Q2hNYmxPc1h0M1ExdnFyVElwU3dka1JLX0dyc3pDYWE4cmZSOFdCWHZLeG9OYmJycC0zM25heDhFRE1RZkpaYUk?oc=5",
-   "fecha": "Fri, 18 Dec 2026 04:27:54 GMT",
-   "fuente": "Diario Época Corrientes"
+   "titulo": "La crecida del río Paraná deja 975 evacuados de 12 localidades en Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1JGem92S0pHVkk1dnRDRWx1WXpkbTFvbTc0Mm9MakUycVh1ajh6YVpJcVdkMnd1OFVMNWVwMnBZb0V4clFlUi1MOE9lQjhoNHhJWWZFNC1aOVlacFUzRHVyZklnUWJxU3ZrRUlzeUhNN2JVT241VFQtUHd1cHQyVmRhMGxoVVYzZHZySHAtSzJVMks2bmFzNjFiRmI2bHZETThwcHNsbnlQTnZCU2gzelpFaDYyaVBJR1MxblpjRGhSaFloS1p3M1YwY1ZjZw?oc=5",
+   "fecha": "Fri, 18 Dec 2026 00:26:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
    "titulo": "Hay alerta naranja por tormentas para este viernes 18 de diciembre en Corrientes: las zonas afectadas",
@@ -185,10 +180,10 @@
    "fuente": "TN"
   },
   {
-   "titulo": "La crecida del río Paraná deja 975 evacuados de 12 localidades en Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1JGem92S0pHVkk1dnRDRWx1WXpkbTFvbTc0Mm9MakUycVh1ajh6YVpJcVdkMnd1OFVMNWVwMnBZb0V4clFlUi1MOE9lQjhoNHhJWWZFNC1aOVlacFUzRHVyZklnUWJxU3ZrRUlzeUhNN2JVT241VFQtUHd1cHQyVmRhMGxoVVYzZHZySHAtSzJVMks2bmFzNjFiRmI2bHZETThwcHNsbnlQTnZCU2gzelpFaDYyaVBJR1MxblpjRGhSaFloS1p3M1YwY1ZjZw?oc=5",
-   "fecha": "Fri, 18 Dec 2026 00:26:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
+   "titulo": "Premios Corrientes, 32 años iluminando a los hacedores",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFAwOTVfTkxvbWVibWpmQkFOM3lXc0x5WVhBV1FRZ1p5ZHZJbTB0dG5TVkZLRTBEaWtxcmtQMHpzaVd3OHJNYUtfUGZ3dUlpMFE1Q2hNYmxPc1h0M1ExdnFyVElwU3dka1JLX0dyc3pDYWE4cmZSOFdCWHZLeG9OYmJycC0zM25heDhFRE1RZkpaYUk?oc=5",
+   "fecha": "Fri, 18 Dec 2026 03:03:02 GMT",
+   "fuente": "Diario Época Corrientes"
   },
   {
    "titulo": "Un detenido esposado huyó de los policías en la provincia de Corrientes",
@@ -227,12 +222,6 @@
    "fuente": "NEA HOY"
   },
   {
-   "titulo": "Nueva alerta climática para Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYlBUaWtycU9tTjh3Q3A2bHRhR0xtUmNHbkFZTGwtcWdoS014SXpnNXhJaFhaU2dld29INWYxMVBEUFg0UEp1ZjB3NWhCRkJuTldrNWl5MzR3WVZNOHNiZHlGd3J1YzR0Y1d2aVlVOFJGRTR6OE9HM3NPUTlrQWo2S0o3NA?oc=5",
-   "fecha": "Thu, 17 Dec 2026 23:24:12 GMT",
-   "fuente": "Diario El Libertador de Corrientes"
-  },
-  {
    "titulo": "El gobernador J P Valdés inauguró una Planta Solar Fotovoltaica en Corrientes",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTBnV1hBT2szY21jZXRyaGJXNk9sbGlsV3MzLW5pOWoxM2Z4ZFBrWjgzckJiMnZsck5fZDlRelZUX0IyLUJDUGtUQ0pLdTB1eWl1T1VJV2M4aFh5T2cza3BBLWRuMEVMZFQxbDhlNGppVWViSjJxenozSXRSSU1yZGhQYndnNk9xWHpQSEJ1UFc3a3RhTWRhVGd6M3VyNzA0TzF5OHZWOUZlZm5wRlZXZWt3?oc=5",
    "fecha": "Thu, 17 Dec 2026 20:30:05 GMT",
@@ -261,6 +250,12 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOenBYOWxZamlkdzlsNmFzVEtLbG9GN0ZTaENST1JZLXZFelZNUlJSbmNNazRWejk3YXVuNlIxdUpPSVZJM2J5NlhQcjY3d1hxeVBYOHFnckd0VmM0cUgycnhJUFdfT1NCSWdrTzVJNFVzMWUyMm1GQVhZUXBPRWg0cWg0VThuelZsNk1BM3UwNW1ieHNDcVRnX0labV9odzIya3loRExnSzJaOFAwRG1HOFdXUVdublRJSWtucEdhVkRjaEVwcFE?oc=5",
    "fecha": "Thu, 17 Dec 2026 20:04:11 GMT",
    "fuente": "Corrientes Hoy"
+  },
+  {
+   "titulo": "Tras una jornada calurosa, Corrientes está bajo alerta naranja por tormentas fuertes",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU3pvOXBXa2dxa2RObnZtNVFrMlE4eThYMmdhYndhbkRSZFIxbEJfdUJhSXZEZWhHTlZhTWpPeGhOdHR4ZlI5bHpMTExCMG9WdlZMYmdlajl2U3hRam04Q2R3eWlmc2NRMUVTalVDV0NRb0UzOHZRaTIySUpsNENCZjFHUDduTkRQLW5rVDVSM2dJdllSdnNoWGlFd1R0MGlYRmQ4anVVOEZCT21JV0pOZXlzdW11V2NjaVJsNnNxaEZTanFkeVlYTHIyNXp6Vk9tT005clVkdw?oc=5",
+   "fecha": "Thu, 17 Dec 2026 22:43:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
    "titulo": "Reforma electoral y ley Malvinas: cómo votaron los siete diputados de Corrientes",
@@ -523,7 +518,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-18T02:57-03:00",
+ "actualizado": "2026-12-18T03:53-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -590,6 +585,12 @@
    "fuente": "Página|12"
   },
   {
+   "titulo": "Se cayó el debate del acuerdo comercial entre Argentina y EEUU en el Senado: se postergó hasta febrero",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdk1TRVF1ekRJNlRfSEsyVFpsSjRyZkxxVGtZb2hmVFp2Wk1HbmJQVjdmNjlENGtCR0N5bkNDNlJ5LW41X1NhT3JPanFjLUp5SEkyM2lNRmxnUGEyTkRES1hoRXdLOHdZSkVQYk90V1dsSnBXV3AwazYtTkxVdjNVamhCazEwRmFnRG9zU0JoWEZqSVpWcXc5aDQwd2xUOFYxdVFLQ3FfNXRPU3dadW1rc3ZyWWRuOUdpNFhPS3lNS2ZyQWJ4SHfSAcsBQVVfeXFMUHA5MktnaWZUVE9hN0hZcmVfeEx2dWZ3YzkyaWw3VmEyVnlqRmhBY1hEOGhGS0FnU0FWUzFJUnNLRXJkNFJRa2ZveHA4bjhCMlpydkhtLWFlaElTNGdiRy0wX2x6ZThOR3ZrV1hLSm9hNXFTUmpPanFQWWN1bHhMc1l4aEZVNzFEb2dyaFRvdnBnTHEtbV9qTUpRR1NrZ2VEdmhQSThLRG5OeVdfWkt1anRSMXlMdzV1LVFQaDQ4RGNDMzZjTFVKdzk2RlU?oc=5",
+   "fecha": "Thu, 17 Dec 2026 00:54:00 GMT",
+   "fuente": "Ambito"
+  },
+  {
    "titulo": "Reprogramaron \"Viví Paseo 25 de Mayo\" para este sábado por el pronóstico de lluvias y tormentas",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXdSdlB6X0J3VFU5aEdTM0JkOXdMMV82LXhQN0xmb2Z4aTlmZ19hLUxXRENRT0FadGVucUZiWTdNQm9yemVhV3UtNlVkVTJmM3laeWlrZG1sbUxHb2dvYkxkMUwxOUZILUVLcDZZSUdmTFRvME5wZjE2Y2dMZGV1QlRETFZoampZYmRSUmtjTmZycmI5SmdDLURWcW1oRzJMTjZFQTZOUDd4cnBEakJOa0hoTWMzQ2ZuM0I1d3ZrOWJMVE1OTHfSAcIBQVVfeXFMUGJIWlVGTEdLNlRmZXlTRExtdGNGZkduRDBWUHk3bER0NkUzZkg0UWJwdFh2elJSUnBYd1hNQThsQlJNN2xtUWlYbVBVd0RJT2dJZEpOSjVRVjhtdkx1cU9DZ0ZWUGtYSGJ0VERudTdXYVF3Sk9WaG0yUkU5TU5FQWZROW1wNG9lV2Z4LVV6V3Z0U0FfWnhlMThhaWtCamZqeG9EYUdlSzhUU3Y1OF91dUV3T2FIVlpJb041NThubm1zLVE?oc=5",
    "fecha": "Thu, 17 Dec 2026 21:58:15 GMT",
@@ -608,16 +609,16 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "La Legislatura de San Juan eliminó la Ley de Lemas e implementará la Boleta Única para las elecciones de 2027",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU3JQay01b3VFNDVRSXdlbGp6YnllUXV2bzlvbDdQWThkdlVPWnV1cmt3SkJ0Sm5RU1g4TkoyQWpxTnRETlNydXRRSU9kU3ppN205VDVHcDBIRVZ0bExVcmdieHJsSlN0d2ppME9uVXo4M2FRaGI0eTdLVjFqZ1FkTVpNdXJvTl9KbDl3ejhuZEpxaGRsbGJlSk1rNlByWWJJQWRHYjhvNjBKXzNJQ3VlUFZCTUFhcDFyY2dFajNVcTNpQ1BVeDhuQ25Ca09QTjVVRXV5VW5hWlV6YXI1Qi1nUWtpOXF1SkdiVGfSAYQCQVVfeXFMUHQ4eTZ5U3ZXai1FSFFIRmR3V2xJcnJGOXhnUjZfaVpVN2pfeTdEODU0aUY0ZWc4UDh3TFdxNDBaWnNvTDJKaEEzX2tncDFPV2tsUmtiTk5GcGNnU0ZQcVlpclV4aEN6N1gzOURzOExCNmNVbHQxMlllc2xDQkR2RlljTDdCYmkyRjlheE9oVGhQdkNTUWhVeWlTNXN0MzVfVEVUZEJ6TUdzLUJZSHhTaXN1U3VRSW9IM1FwTl9lcDhKZ3hlM1hiTDJ0bC1VMTI4Q0VfdEZ2bndabkFwS19aWno3M3VHNTBIa3Eza0ppbDZKT3hyOVRoRGdaMG1xaEVqY3p4VlA?oc=5",
-   "fecha": "Thu, 17 Dec 2026 20:16:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
    "titulo": "Pullaro celebró la nueva Ley de Biocombustibles: qué cambia y cómo impacta en Santa Fe",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdGZCdFZ0QXdDcVlJcXQ5X0ZQcTlpWTduaklWQUwwZG9HTEpuUUFQYVFwTHNyVy1Yb1JIY2Y2clBwa0xGQUhPckhiMXVfU1NybFZndmQyZlBnU1UxWWk1Yk9DVW1VdUs0S19mZW85OTNWSlJXaUZaLWNWMEhSU1V1LVAwOEMtU2VoR1F2NzltcnVETzJzZWc5LWR6S210WDVRVnFlMjEyYnhSZWZEVmtHSTBtZFRwSUxTTHVJT2pKYWo4RGFhUWlIRHpZSl91TlItZkxCdng2eUp1cG1MUlZJbE12UWU5UFoxTFNIRHMxMlk?oc=5",
    "fecha": "Thu, 17 Dec 2026 19:27:06 GMT",
    "fuente": "El Litoral"
+  },
+  {
+   "titulo": "La Legislatura de San Juan eliminó la Ley de Lemas e implementará la Boleta Única para las elecciones de 2027",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU3JQay01b3VFNDVRSXdlbGp6YnllUXV2bzlvbDdQWThkdlVPWnV1cmt3SkJ0Sm5RU1g4TkoyQWpxTnRETlNydXRRSU9kU3ppN205VDVHcDBIRVZ0bExVcmdieHJsSlN0d2ppME9uVXo4M2FRaGI0eTdLVjFqZ1FkTVpNdXJvTl9KbDl3ejhuZEpxaGRsbGJlSk1rNlByWWJJQWRHYjhvNjBKXzNJQ3VlUFZCTUFhcDFyY2dFajNVcTNpQ1BVeDhuQ25Ca09QTjVVRXV5VW5hWlV6YXI1Qi1nUWtpOXF1SkdiVGfSAYQCQVVfeXFMUHQ4eTZ5U3ZXai1FSFFIRmR3V2xJcnJGOXhnUjZfaVpVN2pfeTdEODU0aUY0ZWc4UDh3TFdxNDBaWnNvTDJKaEEzX2tncDFPV2tsUmtiTk5GcGNnU0ZQcVlpclV4aEN6N1gzOURzOExCNmNVbHQxMlllc2xDQkR2RlljTDdCYmkyRjlheE9oVGhQdkNTUWhVeWlTNXN0MzVfVEVUZEJ6TUdzLUJZSHhTaXN1U3VRSW9IM1FwTl9lcDhKZ3hlM1hiTDJ0bC1VMTI4Q0VfdEZ2bndabkFwS19aWno3M3VHNTBIa3Eza0ppbDZKT3hyOVRoRGdaMG1xaEVqY3p4VlA?oc=5",
+   "fecha": "Thu, 17 Dec 2026 20:16:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Explosión en una planta química de Comodoro Rivadavia: la Justicia ordenó a la empresa PECOM a remediar el daño ambiental",
@@ -634,7 +635,7 @@
   {
    "titulo": "Vacaciones en Miami de rodillas ante Trump",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY01POUw4REJkUDVDTnluY1ZDVmlHWXJpWGpBRXNYSWF0eUF6bDhKdEdYM3pBamFvQ25mVENOUk1ya2piZXZ5a3NxM2ZaU1l2Q1h1Vk9IcExQRFVVdXgydFlZcFh6YWMyYVdRZHduVjF5WW1ic0hUOUE0SFdkWENVZWl1Z1hGZkRld0E?oc=5",
-   "fecha": "Fri, 18 Dec 2026 04:30:02 GMT",
+   "fecha": "Fri, 18 Dec 2026 06:33:10 GMT",
    "fuente": "Página|12"
   },
   {
@@ -666,12 +667,6 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbXgxMWpabGgtVGl3aU83WFBDTVBWd052bW1MaDhEaG9QeFgtSE45X3pZM05WWU5mQ2NMb0ZmcUpZOWpaX1VBUUVDYmoxQjROVzJ5QXZiaUJZUXA0Ykk3U0YwcWVoUnZrN3NGeXJRTWE2OF9lTXRERVBIZ3ZXOElRcGo0SklGTlN1emdISlczQ0F0RU8wSGdIejh4dXNVRkQtTnFKOHhSZGp6em1Menk3Tk1oUVVFZlpfNml0cmM0OUxVTlFhUGVIb19uRHFWbDQyUXFtbA?oc=5",
    "fecha": "Thu, 17 Dec 2026 18:01:00 GMT",
    "fuente": "Diario El Día de La Plata"
-  },
-  {
-   "titulo": "Así fue el momento en el que asesinaron a puñaladas a un entrenador de fútbol infantil en San Martín",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2FvMVF3elVsUFZZQmlfWS1qNmZwRTdEQlRzNTlMdk5rQmRVSlJaaXhlUzJvTFliMFZNTXVFbE8xQzNpU3BkcEQwb3pPazBEcFdDWlQzaFBpc3BYSXU5ZTBUZ3dCQ3dpNzA3LUlOMTBYNUtwSk54ZlhVVDlnUmlhaDN0czM2V3N1NVZSaVowZ3FrSWZBZzJDRm5XeGhPRzlqZWhEeHpSa2h2VmNPQjhsSE9YTV9QV2s5eVZlNA?oc=5",
-   "fecha": "Thu, 17 Dec 2026 15:51:39 GMT",
-   "fuente": "Perfil"
   }
  ],
  "finanzas_argy": [
