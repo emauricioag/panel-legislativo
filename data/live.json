@@ -258,12 +258,6 @@
    "fuente": "Corrientes Hoy"
   },
   {
-   "titulo": "Polich acompañó a Valdés en la inauguración del parque solar de Santa Catalina",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGpKZ3oxMVFOWDBVQlA2UWlhVFZfQnFWeTNSc2lUQmthbVJJUkw0Z3dqWF9FSUZjNG8xQ3d4WGFhbE5iRWNWZHZtVVhnYW1fM1hiTVM4czdPSzdVLWhVZkVSb3ZXdjRmTHpFWldBbHBQTnFYd19RNjBEZ1hoeVllcE5QS3B5Y3JuRzVTOEdPdGNJN3hOS1UxVUNoRW85dEowTDl6SDVjcVMwV2VCekhUVmJtcWYwRTQ?oc=5",
-   "fecha": "Thu, 17 Dec 2026 18:03:21 GMT",
-   "fuente": "Municipalidad de Corrientes"
-  },
-  {
    "titulo": "Reforma electoral y ley Malvinas: cómo votaron los siete diputados de Corrientes",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9zNzVocl9iNk5GTnpHWUc3M2xfZGJ1Uk1mY2VVb01XcXpBY2dPSjBTSnh2eW5IRHM4bGtsUWhvcHEwdTRGVkpvd3RjT1p1NnNTNjJDdVFyczkzTmZWVGZxWm1ZRE43OW9TSlRXbDd3OHlsa0ZwVEdza0ZWYTNpOVdEOWZ6TFpQYUhRa1gyOGM3WHM0U3NkVC1IXzJWaThwMEN3ZGFoMTAtcGVsVTN4S2pneVVoV1EzczBr?oc=5",
    "fecha": "Thu, 17 Dec 2026 12:22:11 GMT",
@@ -274,6 +268,12 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2NHeHhZeVpudkdvdUxlM2tWMUhXbVBqX3gtSWItU3JNcUtDQlZJM05PU01QNHlWT18xNm1YdE5VNUw2YnROYlNXVWZ6dEUtZW5FVjRLSWZnbU1JckdfZ1NGU21GT3NSSW5PSTQ1MTMtcFI2ZlZYVXJIMUpCVDdudXAzVFlpamxaVDhRT0lHM3V4TzFEMUpyNnQ4ZVhRTERvMllJdw?oc=5",
    "fecha": "Thu, 17 Dec 2026 18:57:53 GMT",
    "fuente": "Diario El Libertador de Corrientes"
+  },
+  {
+   "titulo": "Valdés y Polich inauguraron el parque solar más grande de Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRzdjdGR3Qk9wYTFKaGZVS1E3RFVTNnJjSmFrMklkQnpGVmJDakpXamJJU3JKY0pnWndBNFNxSHpXWklkTE1ZTk1tLUhMb2J5ZWxONVgwNzU5ZkJ0N09jX0pYTGwySy1EYXg5VnV2Q3dRMDRsUHJtdVFzRmNWQWhxSVdjNnVOTng3eHVYN3laNFQ3ejR2Yk9JOEhRTnR2M0ZNaUxMZjJfQV85Xzg?oc=5",
+   "fecha": "Thu, 17 Dec 2026 23:46:06 GMT",
+   "fuente": "VirasoroVirtual"
   },
   {
    "titulo": "Juan Pablo Valdés aseguró que \"es inminente\" el traspaso del puerto de Corrientes a la Provincia",
@@ -516,9 +516,11 @@
   }
  },
  "errores": {
+  "bo_corrientes": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-18T04:50-03:00",
+ "actualizado": "2026-12-18T05:46-03:00",
  "medios": {
   "derecha_diario": [
    {
