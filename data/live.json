@@ -521,9 +521,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-18T07:39-03:00",
+ "actualizado": "2026-12-18T08:07-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -578,34 +579,22 @@
  },
  "nacionales": [
   {
-   "titulo": "Kicillof aprobó el Presupuesto y la Ley Fiscal, pero no consiguió los votos para el endeudamiento",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQW1Jb1pTXy1WZmh0R0pZaDdJNDQwQmQ2ekNtUzlWTlVqUURBa1FOUFVEV3ZwbS0xNWktTEtJaDlSUjNrNngxVDgtRjRGakVEbDNlc0hmMEhhOUhpazNrbmZqdDV6aDYwRjZwaS0tUFFfLUNEeGNJRUdxaU9vZTN2dTRKdm9hWkZEWjVTeXdhcGVNX0tTMHJ4cXppUU4xem9raGZYNDlVVDdhMHNOaXBlLTBiTm5VWlBWN2UtVGtIN1ppbmlKNm9sWjJnbHp5ckVUNEE?oc=5",
-   "fecha": "Fri, 18 Dec 2026 07:36:48 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "Tras la presión de la Casa Rosada, el oficialismo tratará la semana próxima el acuerdo con Estados Unidos en el Senado",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTG9JdmFDZi13aFB5RXNzN1VpY2E0SzktVjBIR0RWN08ta2Y0SjRPY3RDNE5IV3ZqQUt0eDM1TkNJdUMwUUJDQ2Jldlh2c1JTcTlYaFZYOExzVmx0ZTlqbWZ3NDBfSmJxODdRZTdqbXRmSmd3VmVvZEVTOGVDbUhWcGU3Z0h6aVF5czJseVpVOEJuSU1HTlRKWldPZW16ckFtVnl2eWNMajQ3NTF4eHkxeHdUa21KY3RibEwwV2w3dzZUMFdyMlRFOG9MZDZEaXNWR1lickVyRExTeW1vbnhGbw?oc=5",
-   "fecha": "Fri, 18 Dec 2026 07:06:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
    "titulo": "Todo roto en Unión por la Patria: insultos, amenazas y denuncias de lobby por la fractura en dos votaciones",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXBvNW5OV25FV0ZJYk5Pd0UtMVdGd0k2Qm5tNnpTNlhKUTMtdGMzaVpSTFRjMEtJbFQ3dVVIckxKMVgwV2t6UU5ZYWFEeFhZd1JscXVqc01fRXdtVW1sc3dyMzBZSGNMR3BxZWJzQlp0UVlLUHFja21FYlczM1FGajE2bnE4OHI0ZlNSN2R4T25VRmR0bHJUTklmMGxjN1pBNDRqdzJIUDl5b1laQTFMRWhkdVhDSUg4RDlDZTBmRmlsWVRQT05IeDQ5WlrSAdIBQVVfeXFMUDkwQXhoMzhmUHVFTDBWZlhRNXVTMDh0T3Z4MktyeVhMMUtFOW9EcU1QZlBaamZGWC16YS1nUHU0aDU1bExTbFVPRkhseGIzb0JyN3M1QWxhVGdyTmprZ1BfU1ZBT3djQWJON3Myams4N2xzeVp4S2t1dWZFYXNpMHF4RXdIMkdzaXFWYUl3Z1FWZ09VUTNFVzhLekNxTV93Z0M3SWJ5cFJ4STgyV3BrbElBVkFTeWxBTU94SmpPYzQ0M05UdnJFcVdRZWtNT1ZPLUh3?oc=5",
    "fecha": "Thu, 17 Dec 2026 20:12:00 GMT",
    "fuente": "Letra P"
   },
   {
-   "titulo": "Paro de la CGT: cómo funcionará el transporte",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0RpREFqUVIxZVRuaGFGeVJyX2FhWG95MnJjSXZGWUFMWndZRzhTYzdzcUdtT3ZEMF9GX1plcG1VSTFoRmhwZ1M1bnpVT1FVLVppSXVNZjVwamFucEo1OGpqZVNDYXA5QVJHQUo2cWRuN1ExR2Y4WVk5NnRsQnF5Ri0xdFQ0elVLaGRJSw?oc=5",
-   "fecha": "Thu, 17 Dec 2026 14:14:53 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "Senado: tras el aplazamiento del acuerdo con los EEUU, el Gobierno aprobó la ley Hojarasca y le dio media sanción al Súper RIGI",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdWlvNm5iSGE3dUhQVnNXMHFmWW5oMWFMWjVtekJRR0FoQjRMOWhyTnBWYzd3RG5yWExIZEdtZkxtYm5WRTF5SUFmMy1rQnFxS0RxTmR5eVljeWV6dFFCM0dJQVdiWUxJbWV3cG9NUnZZUDdLT3UtX1ZReUZVSk9BTmJWbG02VlYxMDJ0SVplYVlNeW5DY050bWRLOTFPVW9MNFFKam9PbWlwWGFpNVE3LXROdw?oc=5",
+   "titulo": "Senado: tras el aplazamiento del acuerdo con EEUU, el Gobierno aprobó la ley Hojarasca y modificó el Súper RIGI",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdWlvNm5iSGE3dUhQVnNXMHFmWW5oMWFMWjVtekJRR0FoQjRMOWhyTnBWYzd3RG5yWExIZEdtZkxtYm5WRTF5SUFmMy1rQnFxS0RxTmR5eVljeWV6dFFCM0dJQVdiWUxJbWV3cG9NUnZZUDdLT3UtX1ZReUZVSk9BTmJWbG02VlYxMDJ0SVplYVlNeW5DY050bWRLOTFPVW9MNFFKam9PbWlwWGFpNVE3LXROd9IBuAFBVV95cUxOeWtFZ1VDSXNKZW53NTFTWWZ3c0hXTmI3dXlJQmEzS0dETlA2SzVIR09UYnBUWlpKVEg3RktWM2prbU1NZWpfeVV0dWVCbmtic0RxQnNGZHJlMEhqQXRkclVpQUhTQUtSbVVfclp5Ym9FMXdxSmtqNFp0RmlVZkVwUHJnVXkzU1Rkc3ZGaVdoT3BHVGRtbXNyR2lXSFRwLXg4clcwLVVJS09EcEREd0ptRm5DN1hVbi1K?oc=5",
    "fecha": "Fri, 18 Dec 2026 10:12:40 GMT",
    "fuente": "Ambito"
+  },
+  {
+   "titulo": "Tras la presión de la Casa Rosada, el oficialismo tratará la semana próxima el acuerdo con Estados Unidos en el Senado",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTG9JdmFDZi13aFB5RXNzN1VpY2E0SzktVjBIR0RWN08ta2Y0SjRPY3RDNE5IV3ZqQUt0eDM1TkNJdUMwUUJDQ2Jldlh2c1JTcTlYaFZYOExzVmx0ZTlqbWZ3NDBfSmJxODdRZTdqbXRmSmd3VmVvZEVTOGVDbUhWcGU3Z0h6aVF5czJseVpVOEJuSU1HTlRKWldPZW16ckFtVnl2eWNMajQ3NTF4eHkxeHdUa21KY3RibEwwV2w3dzZUMFdyMlRFOG9MZDZEaXNWR1lickVyRExTeW1vbnhGbw?oc=5",
+   "fecha": "Fri, 18 Dec 2026 07:06:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "EE.UU. y la inflación le dieron un respiro a Milei, pero se confirma la recesión de la economía en Argentina",
@@ -632,16 +621,34 @@
    "fuente": "Infobae"
   },
   {
+   "titulo": "La Legislatura busca aprobar el Presupuesto 2027 y la ley Impositiva",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUzdGZVNqcEJZM1gtd1lYd3M0OHp4YTdodnpObEFBZW1Gdllsb3VRTXVqZ2RBUjBXMnNWbFR4MENYSFBuWXMzYk1BVnRTajZLTDY0dldySUJVdGxMcFFXUVJmcXdFQmo2LWtCYzRlN0J3NWVqWWJ4T1doTkk3VlJEWjJ1VXY5X3puaWFCVXFIb215QUg4MmpzMnVxS3pmWFZ1VEZ5OE10OXRZd1NtV25hWlhBcWpmRzl0X09rZVRiQlBldzM1ZzNhQkd2R2plZ1lYZEZSLVpRSEQ?oc=5",
+   "fecha": "Thu, 17 Dec 2026 06:16:00 GMT",
+   "fuente": "Diario El Día de La Plata"
+  },
+  {
    "titulo": "Pullaro celebró la nueva Ley de Biocombustibles: qué cambia y cómo impacta en Santa Fe",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdGZCdFZ0QXdDcVlJcXQ5X0ZQcTlpWTduaklWQUwwZG9HTEpuUUFQYVFwTHNyVy1Yb1JIY2Y2clBwa0xGQUhPckhiMXVfU1NybFZndmQyZlBnU1UxWWk1Yk9DVW1VdUs0S19mZW85OTNWSlJXaUZaLWNWMEhSU1V1LVAwOEMtU2VoR1F2NzltcnVETzJzZWc5LWR6S210WDVRVnFlMjEyYnhSZWZEVmtHSTBtZFRwSUxTTHVJT2pKYWo4RGFhUWlIRHpZSl91TlItZkxCdng2eUp1cG1MUlZJbE12UWU5UFoxTFNIRHMxMlk?oc=5",
    "fecha": "Thu, 17 Dec 2026 19:27:06 GMT",
    "fuente": "El Litoral"
   },
   {
-   "titulo": "El Gobierno consiguió la aprobación en el Senado del Presupuesto 2027, el Súper RIGI y la Ley Hojarasca de Milei",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTS13c1I5OWVQOVRoeUFTYUlzaUdnLUpTU1FPdHZISndaRFZBWFlfZDhVam9VSGZ2Q1NUeXI0Ml9BMFZ0N2NIZjV3aHYxa2dWT3RKaElSbzZMY0JLYTBBVFl6T2Q5YXpoMHJ6SXp6eXNqQ1ZXcTkwb1dSR1FfZFRSOHpVWXZfeVVseEUwNWY5eWppci12Uld0cEZBLWxtRmFZZ095MjRyeWZwZVpMV1Z5U1Y3NFZQMGtvb0xCa0IyOUdjZHN0OEZFb2N4aHNvRnZqWmtCYWJhTnVWR19CWDRzblVRTQ?oc=5",
-   "fecha": "Fri, 18 Dec 2026 05:23:00 GMT",
+   "titulo": "El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con las universidades",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZERLcUxnSGJhR1g0aDBqS3pLdVdFTTJjOVFxQ3RscjA1VjFxb3FGOEZtZGNZZXE1djNlQWJ2UFVOTkIyM0hJSWFOUi0wSmxhb2JESWp3bDZfc0otckRndDMwOTJNaVhlZ28tckdqRWVpam1VNUdzUWNrdHBXMTk0eWhOaDRGcjVndWhLUG00bENnV1dWZWMxbE1YdUxDVnpqeEFVSmUxcHFXczZSNnZrcER1R2dzLWVPUkhtbTF1cUZRYzMxSlVLV2dINHQzN0FoSjRjOWhHTllucHlNNUE?oc=5",
+   "fecha": "Fri, 18 Dec 2026 03:03:00 GMT",
    "fuente": "La Nación"
+  },
+  {
+   "titulo": "Vacaciones en Miami de rodillas ante Trump",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY01POUw4REJkUDVDTnluY1ZDVmlHWXJpWGpBRXNYSWF0eUF6bDhKdEdYM3pBamFvQ25mVENOUk1ya2piZXZ5a3NxM2ZaU1l2Q1h1Vk9IcExQRFVVdXgydFlZcFh6YWMyYVdRZHduVjF5WW1ic0hUOUE0SFdkWENVZWl1Z1hGZkRld0E?oc=5",
+   "fecha": "Fri, 18 Dec 2026 10:30:02 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "El paro de la CGT afectará a los bancos: cómo atenderán el lunes en Rosario",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN0twenpVd05Ha3lpWGNzOF9fREpNZmw3NVpmOFk0azM2S2xPSWRQT0t6NkJySnB3Q0JPSFk5d1hzcTV1dFVTbmtBVlJ3WmszdjJCYndLVjlPWTFDYW9SNXRhaGs4ckVQQ1UyTzdxWVlpNC1ZQVdVRklTUkRjU1ZvNVdIa0lZTTlYOU9MektIMDBqanBpQnQtREpMMDBLU2pYdGZjaFdPdkxpN0ExdmZ6Q2JxWDk5azlNVzFvcjluOHdvbnNzMHFkaWRPb3c0UlpPWGRB0gHTAUFVX3lxTE83S3B6elV3TkdreWlYY3M4X19ESk1mbDc1WmY4WTRrMzZLbE9JZFBPS3o2QnJKcHdDQk9IWTl3WHNxNXV0VVNua0FWUndaazN2MkJid0tWOU9ZMUNhb1I1dGFoazhyRVBDVTJPN3FZWWk0LVlBV1VGSVNSRGNTVm81V0hrSVlNOVg5T0x6S0gwMGpqcGlCdC1ESkwwMEtTalh0ZmNoV092TGk3QTF2ZnpDYnFYOTlrOU1XMW9yOW44d29uc3MwcWRpZE9vdzRSWk9YZEE?oc=5",
+   "fecha": "Thu, 17 Dec 2026 16:30:00 GMT",
+   "fuente": "Rosario3"
   },
   {
    "titulo": "Los gremios en Salta consiguieron un bono de 400 mil pesos en un solo pago",
@@ -666,12 +673,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOXZhY1k1MXF3VGs0bjFKTFZlXzZiRkFsSFRuR0dqY29WRTh5RXExSnc2dmoyR25hMUVacW5GdHhBVHFwQmxnM2JEak5mdDdGVGtHa2doVzlLT1B6T0hQWC1VTW5WUVd0Y2Zwb0dJdGZmaTk5Zmw2QzU2OGxLVzNJMXFYcWdaVFFoUmxjWDI0cWcyNlU5eTJlYlowV0JRc25pLURXS052Z0w0QzhhbEREazJtZUdpR0hqek02Z3d4MHhyelJiRGdnUWhsbWNTeXNGVHVMclN4Y21EQnNrSEREY20yb1hINTB5dWkw?oc=5",
    "fecha": "Thu, 17 Dec 2026 19:08:57 GMT",
    "fuente": "ReconquistaHOY"
-  },
-  {
-   "titulo": "Alerta por el río Paraná: prevén un nuevo repunte hacia los 6 metros en enero y siguen los operativos en Santa Fe",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOTJNbldYcDdrWS1Yc2NFSE1MdTExT0xLU3prcUtGenRWZEU5eEYtS045RC1CNU54eHBLWnRjeFBMb1JpTHYyNnU5VFIwMUNCRThoUURkMVRaVm84Z0FMaDFfX1MzTl9nQXpyNWp5ZDIwVEY3VlhCckZkeTAwbDBNUzJkNmJHTnFFcUJLVnRHSDg0cHBxRFBYQzgzWU03UEdEbnNwUDFBUWx2UWxCQlFYTkpoTzlFNFZvd0VkSUQydUJqS012MmFpaEFSSDBtN2ZZd2VSZmpiYlB4c0VqOGVnNV9nMDQzYWxG?oc=5",
-   "fecha": "Wed, 16 Dec 2026 22:32:54 GMT",
-   "fuente": "El Litoral"
   }
  ],
  "finanzas_argy": [
