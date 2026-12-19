@@ -40,11 +40,6 @@
    },
    {
     "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno promulgó la Ley 27831 de Inviolabilidad de la Propiedad Privada en el Boletín Oficial",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMGlMbWVPMjRoZTlaUkxnMjQyM1BaRE1JZ05fQWhpc1ZkelRLM3dWX2VseTF6dDZZRWc0bWZNbEgtVlBqTlBxQS15VVlQam13OW5yZE91M3VCNXB1YlhRUDRzcWhOWG9qMU9vUkpHMml1Q2t0NmQzakw5QmlHZW9US09jdGpTc1puM19WY0g3Tks1MWcyVjhXa0RfWnRQVkk1TEw1dFVYUGdXdU02SEdLUkdjb2tyNTFVYjNoLUhTT0tkcXV3dXZ5ZHFTT0dvNktsNzgwQXFCUUY4dw?oc=5"
-   },
-   {
-    "organismo": "Corrientes Hoy",
     "detalle": "El régimen de Lula oficializó el impuesto del 5% a las plataformas digitales que afectará a empresas como Mercado Libre",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUHhGWTdPMUgzODZ4MXVLU3pRbFZpQ3pDLTc1VTlLMFhnTmZDRzYwRmtBdkFEdVZMY2xBMG9FMk8zUlFmSUIzdENpQXFtbHE0dkxNeVNzRGdDejkwcGVKWnM1clZTWFZIWEpjRlFIcDdhd2NTTjdFYXZhYVRtWVBCZ2R3cFE0T3dKTzdhWGpsUTdNTFdlTWxsUzFZOHc5eUtUZ0ptSXZUaTVPNkNwV296VVlOaE14ZWV1b3pNRzFQT3ZOQWUxdEc1Zjl2QXN3YkVmaGxwR3JmQ2tyY1BJeS01dHpmY2NRTW9lYjhwUGZkT29ZRFRWNFE?oc=5"
    },
@@ -521,9 +516,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-19T08:40-03:00",
+ "actualizado": "2026-12-19T09:06-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -578,22 +574,16 @@
  },
  "nacionales": [
   {
-   "titulo": "A 25 años de la crisis del 2001: los hechos económicos clave que terminaron en el estallido político y social",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYTFHQlc5YWhaY0VHZ0x3VHlCdERnQVpua083ZDFMT0lweFg2LW1BTXVZU21DME1LUVZmX2hCTDQtenlzY0dxOHV0M0lqdFh3Y2ZuSV9IOTNkbEhoVktnaUVoS0RsQU92bGNydVBudzdsWnFVczZPT2RiSUdfWWVQdjItSDg1OG5pV3ZPRDQ5MlhrT2hLZ1VRSVExM0FYelY4RldNVEs3bWNVa0kxVklEVWVUTzNPLWs5UXpFQmx0cHVxOTBKV3FWNWdJZlJpOEtRclhsRV9HdU16a1diZkZnSFlZWHNtZi110gGDAkFVX3lxTE80S1NsNlhOT29QeWRQMXQzYnlpWW9JbzBwZWNERHE4V1JLZWhvNHNxWHptWGtaYVIxTnc0aXpfdE54bW90WTg4NHdmVW4zdUU5cWItYmJCRXlMX3NkYjRid0pFa1ZMbVBtcTFZMlZ6cXFFSmJ5a3pBSUJtOWxXcWhKbGl2X1gyck81a2FDaXo1bHI1Y0FBaGtpeU9NNFFkOUVXN1ZuMzBNMkdnZmRWNEowRVZhZExSUmpxTlFBdnJyNUJQX0hTMy1sU3ZDY2l3MGNhSGFBVGV2N0ZxUUkyb1FWXzZsaFVudVhtOHNtRmNXV3JxN3hrUkI0ckJSZHIxd0l6dFE?oc=5",
-   "fecha": "Sat, 19 Dec 2026 04:41:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "Roberto Fernández arrasó en las urnas y seguirá al frente de la UTA, el sindicato de colectiveros",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDB1dHFReWg0LUltRXNLTW9ORmlpWUZmQzJOeTVnTWplbGsyZ0YtdVdWNWZydm91T2pyRldUN1RwNVpaNHNjNjZ2T0RpSW1TQV9kTXR3NlB6RFIwWFJtVTNGa0kzbjZTVVpxbGdXOVc0WHdzSVFIWGR0UURpWE9iTDlTR2hzQmhTTjdWeUYyeWRsOU1OcXNDZ3FQcmUwdURwNXA4enROcGxRUnhvaTgxbHd6WlJhaXFNSlI4bzJWaFZHZTZwZnU00gHMAUFVX3lxTFBvZDVRLVYwVE5tc0JhRjA2QW5pMHdSYnd1YXFHdFFrYlI4Nk1TaTh1dWVJc1ZjRmVmdElsU3BJRXhPNUo1dDFjQnE2WTloejdWcnNxUkpWVENyZVhPc3M3UWVxSElldU9pcXRCeFdaRkE2Z1FiOFZFaTJxcGhObFNaQnUxV2s5X2piamM1eWk4M1g1dzk2UDk3S3k2c0NVb0RjUS15cmhDY1dDOHR2MHJxOW9vQTFzX2VXclRMblJLblA4OVJyT2F5T0t2dw?oc=5",
-   "fecha": "Sat, 19 Dec 2026 01:40:00 GMT",
-   "fuente": "Ambito"
-  },
-  {
-   "titulo": "Horacio Marín habló sobre el paquete bomba que recibió en la sede de YPF y fue desactivado por la Policía : “No tengo miedo”",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTmgxaG0yY2MxVXZ2WmtMeHlXWm5fbUxPRzR2VmNkS014Y1BaaUtlQXctRVd5Z3VJV2ZEdTlVanNEUzczQUk1YmZSMTBXdnhZNGNzNm4tVFlhM2FwQkpmUG5FOUtNWlhobnpKUUwwSWJNWHZKZTRRNDhqQThzdmUzMVBiSU82dU50MlU4TEZpS0t1Ty1wekdCb2FxWUU4WTV0RFgyXy1wbk0zTDhydHNlVi1DTHpNMFdwYmp1TmFiS2hPemotU1doRWpVVlZOTUtmeUhLTUlZbGR1WlE?oc=5",
-   "fecha": "Fri, 18 Dec 2026 23:43:00 GMT",
+   "titulo": "A 25 años de la crisis de 2001. Marcos Novaro: “La salida del pozo desembocó en una restauración populista”",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNakFIYzFLdEFKeFp2ZlBYeWpIMjIyVnB5SjVfcVBOajFOREJmUzFOakU2c1EyM2FQWncyU2JfZktQZl9ES1laTEZ4bDJfT3AyVU5WbjFlNV9ZX1h6bEFCSHVCTkc2RVZOSTNRVW9yR3ZObVNJVnV0N0ZxckFNVW9fZDYxbnl6TXdDX0ZEZ09zdVRndmZRWGF0U25MMGE1dTlyb1lPU29SWXhpV3h0UFJCSzNEOGtkQzdGRzJ1dTZqaTJ3cldpcUo5U0JDV1YzLUZ5ODFxbjhNWQ?oc=5",
+   "fecha": "Sat, 19 Dec 2026 03:07:00 GMT",
    "fuente": "La Nación"
+  },
+  {
+   "titulo": "Fenómeno El Niño | Itaipú registró el cuarto mayor caudal de su historia y advierten que la crecida impactará directo en Yacyretá",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MbjltX0hETmJ6d2NlbWhhTmd2V2ZVZlRZWVdqUmRRTGFLY3lwdmFRdWNLc3d6bnpHbzNQWUVnRGVQaVVIT3F6OEZqSGFjRHJGYW1EeEY4R2JZeE5YX3N6My1ITzJMcGJ2WnFtM25lOE1VUVJLcHJhM1hR?oc=5",
+   "fecha": "Fri, 18 Dec 2026 13:04:15 GMT",
+   "fuente": "MisionesOnline"
   },
   {
    "titulo": "Comenzó el armado del escenario para el festival Viví Paseo 25 de Mayo",
@@ -604,14 +594,20 @@
   {
    "titulo": "El Paraná volvió a subir en Rosario y anticipan lluvias que podrían sostener la crecida en los próximos día...",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOU1Jxb0xXNzBickdzeVdfbHhYM0Fzc2tNOWlmcERZRG9XdTBQWkxadVhmNlFfREo2VkVuTUlRQl9QTUN1dTYyckFJZGFYX1pDbERTN19wUF9LUWFhdTZ4TzcyeG02dWJzNXc1OFo2SHRvV3hvTWtmb05VUVFwYkJiTTVCazlsUGFsaVZIX3Z3MWpvMF9ycWJ2WC1QRHBZSVktY3JNVlQzbzd3OGZoMERNczZsc09Pc2lqVDRfVE9iWVE4WVQ2bHoyVzludnhPRkRyVFYxemVFZ0lXZlFySWo5NGNJYVJEUTlweUh0ajdVSEtqUUQycEk5QlpmeW9mbUJQ0gGAAkFVX3lxTE5TUnFvTFc3MGJyR3N5V19seFgzQXNza005aWZwRFlEb1d1MFBaTFp1WGY2UV9ESjZWRW5NSVFCX1BNQ3V1NjJyQUlkYVhfWkNsRFM3X3BQX0tRYWF1NnhPNzJ4bTZ1YnM1dzU4WjZIdG9XeG9Na2ZvTlVRUXBiQmJNNUJrOWxQYWxpVkhfdncxam8wX3JxYnZYLVBEcFlJWS1jck1WVDNvN3c4ZmgwRE1zNmxzT09zaWpUNF9UT2JZUThZVDZsejJXOW52eE9GRHJUVjF6ZUVnSVdmUXJJajk0Y0lhUkRROXB5SHRqN1VIS2pRRDJwSTlCWmZ5b2ZtQlA?oc=5",
-   "fecha": "Sat, 19 Dec 2026 01:33:00 GMT",
+   "fecha": "Sat, 19 Dec 2026 11:55:39 GMT",
    "fuente": "Rosario3"
   },
   {
-   "titulo": "El precio que paga Milei por su fin de año feliz",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVl0MS0yV3h1WF9GUkpkN3FGMGhKbEdQc2tjS2pSelJPY00wTmEteDQ2Y0NyYnk2MXZfaG5zZVZXWXRhSnprZmRFYm9ENDc5M2p0Qk9lSGJ3MXRaNXMta3VXbElGdFFUVEJFUThpbWNHeFhOTG5mbUFBNVphMXE1ZEg4NTU1YlBRbnNNUVI2R2p3c25TYVB0Uk5BNA?oc=5",
-   "fecha": "Sat, 19 Dec 2026 01:55:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Roberto Fernández arrasó en las urnas y seguirá al frente de la UTA, el sindicato de colectiveros",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDB1dHFReWg0LUltRXNLTW9ORmlpWUZmQzJOeTVnTWplbGsyZ0YtdVdWNWZydm91T2pyRldUN1RwNVpaNHNjNjZ2T0RpSW1TQV9kTXR3NlB6RFIwWFJtVTNGa0kzbjZTVVpxbGdXOVc0WHdzSVFIWGR0UURpWE9iTDlTR2hzQmhTTjdWeUYyeWRsOU1OcXNDZ3FQcmUwdURwNXA4enROcGxRUnhvaTgxbHd6WlJhaXFNSlI4bzJWaFZHZTZwZnU00gHMAUFVX3lxTFBvZDVRLVYwVE5tc0JhRjA2QW5pMHdSYnd1YXFHdFFrYlI4Nk1TaTh1dWVJc1ZjRmVmdElsU3BJRXhPNUo1dDFjQnE2WTloejdWcnNxUkpWVENyZVhPc3M3UWVxSElldU9pcXRCeFdaRkE2Z1FiOFZFaTJxcGhObFNaQnUxV2s5X2piamM1eWk4M1g1dzk2UDk3S3k2c0NVb0RjUS15cmhDY1dDOHR2MHJxOW9vQTFzX2VXclRMblJLblA4OVJyT2F5T0t2dw?oc=5",
+   "fecha": "Sat, 19 Dec 2026 01:40:00 GMT",
+   "fuente": "Ambito"
+  },
+  {
+   "titulo": "Milei cierra el año con un escenario favorable y quiere sumar electorado, pero aún debe resolver un factor clave",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRUQzblpNSXkzSlBydUdvSDlSVWxnbHVvV3V5U05hOGxpaG1PcmhPNU9QM3VIWU5kaG1TOGwwWGNqNTMzWXI5Rjk4cURYSm96X1JhSDdvbzhIOUk5ZWJldi1YV183XzF5QmZVZXdFVWNYUDRfemViX09COUFsTXVMNkduWmFaMlFWVmd5NEt5dkFmNVNPRGJrTHFaRi1Hc05ZWDJ1alJ0d25NVlNCbE9DMlN3T1lOTThhSGpBR18wWkVTMkJIMGgxdVhUc3Rmdy1ndWVpcG1vVzJUUUEtMmszbVV4c3RCMElEREs3QdIBhwJBVV95cUxOT0xDZGw2VEhPTWN6THF3bVpHejJCZTlZa2ZPSktqN1haNC1TNmcxRWs3VU0yd2cxMkhOOXZtVlItc005cW1jRnFJbVRpODNVSDdLQXFpYXZVMGxLS2E5LWhFbXdvMFIzSGlHSWlQOF9UMUY5bkQwcDZWd25LY1VUMVlmb3dXY1ZUdnFTODdGdElMTGVnLV9YZENLWk96SFFVdFZwX1prdElaOUJaMnh6cnkxYzJQWlpubXZBUzhqOFAyanRhcU5JT1RkNU1zRTdGTnZQNWJva3lVQXozN09CWi1nVzlxaHRucmVjNDRpcHRoRmZsODlrNnczWHBxZ1d4cHFYV19Saw?oc=5",
+   "fecha": "Sat, 19 Dec 2026 04:14:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Polémica en Provincia: Diputados aprobó una pensión vitalicia para travestis y trans víctimas de violencia que es más alta que la que cobran Veteranos de Malvinas",
@@ -626,10 +622,16 @@
    "fuente": "En Boca de Todos HD"
   },
   {
-   "titulo": "Paro de ATE en aeropuertos: lista completa de los vuelos que estarán afectados",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV1hGMDFXSWhTOVZPd3RCOW5Od3lNOGxZYzNGVjN0MEhuQlAzZVFYcHoyMG1ITUlZWmtXbVUyZ2JvZ0tXOWhsbkZLZlZrUE9fd081dHkzbjNQakQ5MWpqREdVQWkzdFV6YUoyZUlzRmRYU3pZZEJXS3JKNWpETjFIQldOVzZ4dUY1aHZ2bHQ0eTdVaWpoSEVxRnk5NG1mY0o1cnhqbHN1QUYwaEdCcnfSAbMBQVVfeXFMUG1WMEFVTGZKeXFnUGhNNEpPdzdPX0xZSTVRTl9ZS3BNYzY5RzZ2VVpSa1hyRzNfWW1CMmRIMVpsdW10YlgwUjlVYVZRdmxWa3hnUnJ3SVljMUttd0dTTmNJSFhjUmplRUxfZ2VQa1R5TjdoV01vYUxqbExtcGliTkxid0ozbGJ1bXhrOGdpcTFDazJBd0hCMFJUcE5DNWszRWJhYzVwVUtuVmhwcS1SZGMzRWs?oc=5",
-   "fecha": "Fri, 18 Dec 2026 16:03:00 GMT",
-   "fuente": "Ambito"
+   "titulo": "El Gobierno convocó a ATE a una audiencia el lunes para garantizar servicios mínimos en los aeropuertos",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUHZ1aEp2OWdabF82d3ZweGI3ZUtybFA2MGRNNmdHUFZSWGdBbW0tSloweVM1WU42ZTdsbnB2UEcybFNZY2NSSFUtS2pNVXJ0UENScFRiWnVBZXJHTjBZaFRzNEh2UDdoQ2dYcUV6eHFIM1RaeE05UHJXRXo1QkU2Y1laU3FwYzUyU0RacW9TdUdINXk3bVVBY1N0eUdER1VzMEFoaVhNYi1FeXZiRGNoTXFxY0dOTlkzdHMtX1E2dmJ5X0t2a2tMZ2JwbnZaRnlZQUJyUERObGg?oc=5",
+   "fecha": "Fri, 18 Dec 2026 18:53:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Presupuesto bonaerense 2027: claves, pactos políticos e impacto fiscal de la ley aprobada",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNd2FwaEloTkZPRk12UXlqVFJEZmlUa1A3b3FmOFk0VTBWeS1wYmRtMWs3Z0VLdjNxWmVCTnZuSmRZNmI3Q3dXX0ljSGV6bWRtQ3phQzVhVWJYQnB4cVB0WmJxS1NJWXhYdXREd3NnNHhZYV84Q1B0OC1uWFRjNmxaWGhSUzI0Q21Yd3hoQkwtUWZqQmZEeGg5Q3AyV2xXLWRBRHVPLUtTcFZMOHNhMTZabFNJem1IR2lhajE5M19UV1Q2LTZnMDlOU1Q0TDN5RklwRzNwQjhjeXB0U3p0MDRCdndwbHNPUWpfNVFxVmE3TVhxUQ?oc=5",
+   "fecha": "Fri, 18 Dec 2026 11:13:57 GMT",
+   "fuente": "Diario El Día de La Plata"
   },
   {
    "titulo": "Votan 131 designaciones en la Justicia pero postergan las de La Plata",
@@ -638,10 +640,10 @@
    "fuente": "Diario El Día de La Plata"
   },
   {
-   "titulo": "Axel Kicillof consiguió la sanción del Presupuesto 2027 y la Ley Impositiva tras una extensa negociación con la oposición",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeExrZEViSDdRUDlibUhHeFJTcnhMclpPZHBBY3R5TFF1Nk9IeHBib1RGYVRrcUVYeHJzeXpsMms5a2lzRDZrWmpfdWRzSERxRmttVC1iREZJTWpvWW5hRk8wZ3VKeF9VcFZyTWpuUGZFLWZNdjhVYmJDYnVmOGhhOFhleGlPcFpUTkY2WHR6VFUyME56TGVabjhLNUVSYk1Md09GSEtnNFA2Wm0zaWhxN3c0bERZSXNUYTFJSHR0b3RpckVNVG9kSDhIQnVNTWxzbDEzZWpoZk03MnBJZ0V3eWlqNjbSAfgBQVVfeXFMTXZ4cTh4NE5wMHhRaEVMTmZoZ2c0VXRzdWVjV01Dc2RHb0NVNVV1cEZwbTBmb3FTT0FtSTZmaVhnMHlQNl9uNW9vUTBZRE9kdkgwang3eDlyV05MWThsT3ZsQk42Q1ZzUlFQXzllQzZEX3kyNmlWQ2RHVHp1RndwYW0xQm1NaDhBSkh3cW1hRnc0VllRYTg2RXdNWXgxeVlEb25TVW1xVElQNkF2V2FPQzNpckRENk81MmplNUxBaEV2d3R4dERKNTFFWmk4d2ZRNkpfWXEtMkprRXJpMXZwQ29VMHZWcGY2YlpTNW9zZTQ4aGJ2ZENpbkQ?oc=5",
-   "fecha": "Fri, 18 Dec 2026 07:31:35 GMT",
-   "fuente": "TN"
+   "titulo": "El desempleo aumentó en el tercer trimestre y trepó al 8,3%: hay 1,9 millones de desocupados",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS2dZcVZvSnZZZWhTT1UtUkl0WkJYRFpRS3lJQzdtUFZsYVMyQ3ZKSW91ZktLMVU4LUZkMnN2LTNVX3BqUVlza3Q5TWZneEZCZ1dQbDVMaGViT2VCSHIwMU1HUlJSdDMwVVZhYV9ER1dnNjRmcl9URjFSbnV3OUZaT2dNUDhveVY1WW9MaE9HQW1MQkd0d1czMFEwaUNUVU5JU0d1N1g3azdpRHlWVWtHU2VCWlVYMnBFRzNWMWxzR0RTVmZqY0M0?oc=5",
+   "fecha": "Fri, 18 Dec 2026 20:43:47 GMT",
+   "fuente": "Página|12"
   },
   {
    "titulo": "El oficialismo busca sancionar el Presupuesto 2027 y el Super RIGI en Diputados el martes",
@@ -650,28 +652,22 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "El desempleo aumentó en el tercer trimestre y trepó al 8,3%: hay 1,9 millones de desocupados",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS2dZcVZvSnZZZWhTT1UtUkl0WkJYRFpRS3lJQzdtUFZsYVMyQ3ZKSW91ZktLMVU4LUZkMnN2LTNVX3BqUVlza3Q5TWZneEZCZ1dQbDVMaGViT2VCSHIwMU1HUlJSdDMwVVZhYV9ER1dnNjRmcl9URjFSbnV3OUZaT2dNUDhveVY1WW9MaE9HQW1MQkd0d1czMFEwaUNUVU5JU0d1N1g3azdpRHlWVWtHU2VCWlVYMnBFRzNWMWxzR0RTVmZqY0M0?oc=5",
-   "fecha": "Fri, 18 Dec 2026 20:43:47 GMT",
-   "fuente": "Página|12"
+   "titulo": "La Casa Rosada en alerta por el intento de atentado contra YPF: el temor del Gobierno por Vaca Muerta",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVW5Sc0Z3MXFhWHBsZkNnWHQ0cnFyWkZtaFVSMUE1VWYwQTkxMVdtUXBSa2dtUElaVl9lMzNlVnJzRmZvS0JtS2hxNkdnV1otMkViRjRmUUFUU09yX0RmTVNibkw4TEItbUpsRFpLbE5OV1dBa2pMcFZyRVV1VmVQV1hVbnFzWjFYY3ZNT0REZDYzdkpYbWZ6d0Y5bVVWVEhHajdXWHVhTElJak12WDRuX3ZfTjNuejlIcUhkaVpjOElUb191TjFEUjJmQ1Z0dWo4N2hrWlBkVkN2NmVMMkHSAeYBQVVfeXFMT3RmM3NyeFZOZHlYdndhVUszX1RLdEdadjAtMldaOGdqT3dvM0RUTmNUeDl2bGJpTll1YWUxWFBsTkM4emNLRzZKMUg0eURfajk5NTJaN0lMX29uS2dNV2xuY2tlQTFSTkVONk95YlowYlBKUVMyTURXcjBVVTRLMU12VFNYaXN5S25BcjQ3b3pVRGhMa3hpelhPQjlQNFZ4a1A3QkYxcm55bzlMeGVSaUlaanVzb0lBcXFwR0wxTkJVQk1BVmM1R0FwX19EaWEwazdtQlZjMWxWbjZLeDVyMFlHWU1rTVE?oc=5",
+   "fecha": "Fri, 18 Dec 2026 14:34:14 GMT",
+   "fuente": "Diario Río Negro"
+  },
+  {
+   "titulo": "Cómo es la central de baterías para evitar cortes de luz en el AMBA",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlZEbEVwNkRvTkJmSk1OTkVVSW9vYW5sNUlpbEJzUktaaHdISkE3X1JMTXhNREpHQ1JSb1R3cFRyVU9maWg0QU5HUlk2aUI4d2NvM0lfWXloZW96c0NIQ0ZUMjVWV1B3aEtGWUlKX0xNOE9SZ3FSUGVqaWVFNGdjcDdvSTcyang2UW9UNTBrYW1ydVEwU1pBaVd4OGdEWEVudFdMQVludjhIdS1BODl3dtIBtgFBVV95cUxPU1F0NHBRamVWM2Q1WnJPNllFekxLVTYyTU5DU3k2YkFZQXpfNUxOR3R4bGV4S3ZnTlFyaU1jbl8wU2pGRk5ZODNBVzNPYkRnMnpMMUJDOEhINnVLUGJzUHB2Mnp4ZXRfYmNUeldxbnJTRVliUDdtSlRmdFRpT3ZoQjZXNC1SUkViR280MEJ4V3VHSHVtUi1qMU9mZGF4bXZKNl9WNmgxNVRxUDZIZ2hGUDRGdzdtZw?oc=5",
+   "fecha": "Fri, 18 Dec 2026 19:00:00 GMT",
+   "fuente": "iProfesional"
   },
   {
    "titulo": "“No duermo hace varios días”: el desgarrador llanto de un hombre afectado por las tormentas en Chaco",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTkdoYURfVU1wcW9kN1VGdFhKYnJFTVhGMjBZNUdsVkdXT0ltM3hUT0Z3VjNhcl9uTmx3bzZBX1g2dE9iUC1OZlI0RW1rbzU2WW9JeTlpc19OVUt3RmlSdlR6Z2doUFV0MzY0a3Z6b0NNMHFoUTZqVEM4WFBmQ2xVYUZBQVJ4ZkZKaTZ6T2k0bERJeHZyQk5DVEtfMTRITGpOV1JtZWVsc1pkcDk4c3dZc0tmTnd6T2FyVWVyY19YWkNuazRta3dQUXFCVzNsUkwxNlHSAeYBQVVfeXFMUDl6NWtNZHY0YkVndmhyM2dXbFVKcmxsUTQ1Rk1WUXB5SnRwVVZlWjBrVkNId3BONmt6WFNFNnNZWFRMWC0ySTVsN1pxMDhrOFJHVWVYX1ZwbTk0UklJWmtrV3R3a1V4cUtlRmR2dGg3NERVOUtDTDVGb0p2SlRfMTJZcnFFQWxoMWZxV1JReHhIMDdyNWFvRmloV2dMM0c3a09LSTM2cVZiS3JsVDF1dHc5MDBpci1WSTZlWXkzSDVZQUh0SGs2dV9pWWc5R0xET1B6NmxndG52X0FjM0tNV2ZLUGhxV1E?oc=5",
    "fecha": "Sat, 19 Dec 2026 02:15:00 GMT",
    "fuente": "TN"
-  },
-  {
-   "titulo": "Los empleados estatales tendrán un bono de $400 mil",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUm9HdVcyUGxFQVYySEZkeFJtb1RHSkt0WkJoQjhrT0NiUU1GZ1pqUE5EVjZMclFYbjJlRzZkZ05HMndyaDNRNGtDLUdYd25RUkpWWlFOU0ZTTmp0OGF0ckRfRnBjTDVWMVdiVU9sREdwU3lMNXgtTm5nZldTYUlpOV9RN2pMVnNtb1FWSTlWanlKZkw2ai1VSTNZMVVmT0RG0gGmAUFVX3lxTE5vS2FRSlZkQVpGbWFlaXJkc3NNcEN0bk1WYVB5LXN1b0FKY3MzNzNlRUoxT2hOZ2hpNm5KRFRIamtjMEF3NWpic2xRUzVqYWx2SjNSQ1BDRU9Uemo2Y29WT1MyMDVfWm9lSWtRUW5UcGQzVFNiYjVlM2xQVkNCYUloZVFYVk1oRXczaVE0OU5UY2JfazZsV1l2Q1JkbG9xOXFOUWViR1E?oc=5",
-   "fecha": "Fri, 18 Dec 2026 04:24:00 GMT",
-   "fuente": "El Tribuno"
-  },
-  {
-   "titulo": "Cómo funcionará el plan de almacenamiento de energía con baterías que busca evitar cortes de luz en el AMBA",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUjVIZFBpbGpaWTJNT21qZlcwMmItT2g4M0tJSTVKY3NKX2s4aTZWTHhQejdTa1QwVVVWcXRFeGJ2bnZXWVJjSXVBdjhzOG1Qb1R3WlBSMVlfeElWNXZsS3ZSbjRCcjAtWjQ1YmtrTjdxVFRVXzRGRWhNLUcwOWtvRE5rMjVucWpKajlLRElBVGF5S0dFUHNWOXU5VVhXalJXaTU5V3dtdTA3aDhiekx2SkRSTng4UURjZ2NDN0EyaVE1WFRNOE5BSlBtcUIzUkFUUE1GS01FVThaUVhzOWU5VmY4cU4wTWfSAYICQVVfeXFMTlNPYm1nYXR0VDNUYmpuUE8yYXdIaXQ4WEVQZXE0RzhlcGNNdzk2T2tLVjhhaVpBTFVvNE54NllTV3lZNWNJc3N0eVBMc3NGX29yMFdxMzA0Rmg4OUF3dS0zeURyWDFtYXhlTTBNQWE1Q3dBc2kzZm9vMlpGVV9ROGZXRjd6aGxMVmJCeFdjRy04N3U2X1FfdHVRQUhObENuVk5oUWs4d2RaazBvZTJrVmNaa0RDM3BSRXp5djlLSV90YWhTcTNfb0VxTWQ0WTh4Q2dxaUZCZlpJLUNZRWI0aEdxb0ZMY0hWLWhEMlhSX2JMVTFTcU02MWVHUTdqVC12dG93?oc=5",
-   "fecha": "Fri, 18 Dec 2026 15:00:00 GMT",
-   "fuente": "Infobae"
   }
  ],
  "finanzas_argy": [
