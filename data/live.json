@@ -275,22 +275,22 @@
    "fuente": "Corrientes Hoy"
   },
   {
-   "titulo": "Juan Pablo Valdés entregó maquinaria para las comunas del interior",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnY4WjB0dFk0SDJIc1lEeVExUDV3S0dVZXNsb0ktcXFFUmdIZHdKaXc4TXhTVXc0cEp2cHNzZXpHX241NGNXcnBpMVhLeDc4WjQ3ZGlFS0dWb1FBajdYYWhCZktyYTV0THlIWlBIRUNadzAySGMyaEx2MWg4NVd4NG11SkhRWTIyZW1PZ3JZSlI1TFpqT0wtcWtJMkZ3YjRKbTZ1Qi1xWUE3ZGwyWGt3?oc=5",
-   "fecha": "Sat, 19 Dec 2026 01:06:58 GMT",
-   "fuente": "República de Corrientes"
-  },
-  {
    "titulo": "Reforma electoral y ley Malvinas: cómo votaron los siete diputados de Corrientes",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9zNzVocl9iNk5GTnpHWUc3M2xfZGJ1Uk1mY2VVb01XcXpBY2dPSjBTSnh2eW5IRHM4bGtsUWhvcHEwdTRGVkpvd3RjT1p1NnNTNjJDdVFyczkzTmZWVGZxWm1ZRE43OW9TSlRXbDd3OHlsa0ZwVEdza0ZWYTNpOVdEOWZ6TFpQYUhRa1gyOGM3WHM0U3NkVC1IXzJWaThwMEN3ZGFoMTAtcGVsVTN4S2pneVVoV1EzczBr?oc=5",
    "fecha": "Thu, 17 Dec 2026 12:22:11 GMT",
    "fuente": "Perfil"
   },
   {
-   "titulo": "Corrientes pagará un plus extraordinario a beneficiarios de becas y líderes comunitarios",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObFZMUmpESUlEcmptbjNvNzh4NlMxXzM3MS10cU9hcUMtdElicHNoLUc4Yi1fb0hWeGxPN1VEdXRrUk50Qm9CanRraldnTzdyRWpyUjU4c01yWDdZekhUWS1Ba1JJS0RWMjVBWjQ1Z2xuQ1V4WGZPN1VTVzRjUDFDOWRFX0FjOXpZLXRDemRMNVBGMldyQzZtV21tYXRTQndsVDZwVlp5bWl5RHY1S0M2b1psdngyZTg5LXlOOTkxUE9uWUZnaHJrYlJvN3UzX3haT2p4RDNYX0JLQ1FMbnFN?oc=5",
-   "fecha": "Fri, 18 Dec 2026 20:07:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
+   "titulo": "Juan Pablo Valdés entregó maquinaria para las comunas del interior",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnY4WjB0dFk0SDJIc1lEeVExUDV3S0dVZXNsb0ktcXFFUmdIZHdKaXc4TXhTVXc0cEp2cHNzZXpHX241NGNXcnBpMVhLeDc4WjQ3ZGlFS0dWb1FBajdYYWhCZktyYTV0THlIWlBIRUNadzAySGMyaEx2MWg4NVd4NG11SkhRWTIyZW1PZ3JZSlI1TFpqT0wtcWtJMkZ3YjRKbTZ1Qi1xWUE3ZGwyWGt3?oc=5",
+   "fecha": "Sat, 19 Dec 2026 01:06:58 GMT",
+   "fuente": "República de Corrientes"
+  },
+  {
+   "titulo": "Juan Pablo Valdés confirmó obras para nuevas defensas en las costaneras Norte y Sur",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN0l0ODB0U01jSGV0RnhDaXotRGJZcEZGLXVDQl9LSXR6MDJINVJFcnlaQmZoaUg0X1B2T0c5SnJZaFVFV1dDbGZsSFJWVFdOel9mRWFDeklEOWxoUE9xMkdRREY5OUREM2lmWmlEZmE3RXZUTmRDeHp3VktBeXFjMlhCT3FyRHVMeFo5b0Y1elo3N2RScTNUWjRpZkVadUZhdEFlM2p5Zl81UlcycEdJRmFYR253bHFhTWhpa2V5SGlKVjhEa2h0dkhPVQ?oc=5",
+   "fecha": "Fri, 18 Dec 2026 16:01:11 GMT",
+   "fuente": "Momarandu Corrientes"
   }
  ],
  "expedientes": {
@@ -521,9 +521,10 @@
   }
  },
  "errores": {
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-19T04:54-03:00",
+ "actualizado": "2026-12-19T05:50-03:00",
  "medios": {
   "derecha_diario": [
    {
