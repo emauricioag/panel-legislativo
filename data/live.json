@@ -516,9 +516,12 @@
   }
  },
  "errores": {
+  "bo_corrientes": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+  "noticias": "HTTP Error 503: Service Unavailable",
+  "nacionales": "HTTP Error 503: Service Unavailable",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-20T12:38-03:00",
+ "actualizado": "2026-12-20T13:04-03:00",
  "medios": {
   "derecha_diario": [
    {
