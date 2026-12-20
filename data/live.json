@@ -163,16 +163,16 @@
  ],
  "noticias": [
   {
-   "titulo": "Semana calurosa en Corrientes: qué temperatura se espera para Navidad",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2dJcFJXODVoNWVEMk5UUk9fN1k2WTZ1THYzOFRpWjg0ekpaaXlZWUNzdTlhQ0lKWk5YUGNSUFBZdUxtSmZ2ZHF5NVJFNGlLdFFPaVVFMmlvNzVabzhnaDV0dVZMNWhoRXZmZ0dsdXhoT0NTN2R4S0lsSzVHSWNyajg3cnEtSE92aEkyX3U1ZVc4VmpaWmdmalRyREJKSGttaDZQclh3aTIwRGg0SFh4VURzbENzYmdTU3RtOVpGN2tUU2s?oc=5",
-   "fecha": "Sun, 20 Dec 2026 19:49:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
-  },
-  {
    "titulo": "Corrientes: la Ruta Provincial 11 también cortada por una alcantarilla destruida por el agua",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWUFFU1NnT01LdnNKY0lGeWhtWVVXR2FVaVV6VEY5aDNNMHZUUE5ZRnVHTnU1M0lSamVJVHN6NDZNLUpQZGNvX3VhZ0J3NFE1Wnh0Mkh6ZnNhSWxDdWlRbldyeUllUzdZVzY3a0drZU5jaTA3QkVsdTJWZjV2dG9UMU54cGZnTlJxZjI1WmQ3Y3VWdFYwdWZ2Y1pXdnlwMUJpZHVnWWZrUFpxVnpNUTBDM0ZOUzlhS0k5WjkzMXB0VlBteTAybDJ1WkxTLWdTNmpSUi0wZw?oc=5",
    "fecha": "Sun, 20 Dec 2026 22:40:21 GMT",
    "fuente": "Corrientes Hoy"
+  },
+  {
+   "titulo": "Semana calurosa en Corrientes: qué temperatura se espera para Navidad",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2dJcFJXODVoNWVEMk5UUk9fN1k2WTZ1THYzOFRpWjg0ekpaaXlZWUNzdTlhQ0lKWk5YUGNSUFBZdUxtSmZ2ZHF5NVJFNGlLdFFPaVVFMmlvNzVabzhnaDV0dVZMNWhoRXZmZ0dsdXhoT0NTN2R4S0lsSzVHSWNyajg3cnEtSE92aEkyX3U1ZVc4VmpaWmdmalRyREJKSGttaDZQclh3aTIwRGg0SFh4VURzbENzYmdTU3RtOVpGN2tUU2s?oc=5",
+   "fecha": "Sun, 20 Dec 2026 19:49:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
    "titulo": "Valdés confirmó el traspaso del Puerto de Corrientes a la Provincia",
@@ -187,16 +187,22 @@
    "fuente": "Diario Época Corrientes"
   },
   {
+   "titulo": "El río Paraná desbordó en sectores de la Costanera de Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVExWYnlzN1dKMHF0WlE5ejZQU0xqQXVyNUdNM3c1dFE5akVVY2RqenI5bExqMGFXNktWMFJGdzVNVm1uUWtXUTduV0g2ek04OFN4N0RkSHctSmhEbTdHVlI2dm43ZGxnVnphMnlPUEJ1QTAxNWlkaTA4ekJjaFdpNWRnZU1zTFg5UEtpWVdZZ2lqcTZKRGJhRmRYdUp5b2pkaFE?oc=5",
+   "fecha": "Sun, 20 Dec 2026 11:17:40 GMT",
+   "fuente": "https://www.noticiero9.com.ar/"
+  },
+  {
    "titulo": "Prefectura asistió a familias afectadas por la creciente del río Paraná en Corrientes",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3FLWHM2MWZ6MElweUE5MmRzV1V1dEplaEFrX2tjWEZzVk1NMkdRU19NVU9DaE1OTl9WMS1Pc3VaSjl2VUNWNE5iZnlXc1FySDFtSlNKNnBxLWZHQkhfS0xlRTZwZ1dkcDVyV2dIREg3LXhTMTBUbktGcUpZZWdsWGJOQ2xQcVd3blVaZGpxMFh1QV9QS1RNbWF1WW9NQTc2eVlMdkJiLVp6aGM2Qzd0R3VhYWRDR2dib2pWZzhB?oc=5",
    "fecha": "Sun, 20 Dec 2026 00:30:35 GMT",
    "fuente": "Argentina.gob.ar"
   },
   {
-   "titulo": "El río Paraná desbordó en sectores de la Costanera de Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVExWYnlzN1dKMHF0WlE5ejZQU0xqQXVyNUdNM3c1dFE5akVVY2RqenI5bExqMGFXNktWMFJGdzVNVm1uUWtXUTduV0g2ek04OFN4N0RkSHctSmhEbTdHVlI2dm43ZGxnVnphMnlPUEJ1QTAxNWlkaTA4ekJjaFdpNWRnZU1zTFg5UEtpWVdZZ2lqcTZKRGJhRmRYdUp5b2pkaFE?oc=5",
-   "fecha": "Sun, 20 Dec 2026 11:17:40 GMT",
-   "fuente": "https://www.noticiero9.com.ar/"
+   "titulo": "El 2° Festival Independiente de Clown del NEA \"La Gota Gorda\" se realizará en el Chaco",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWDJSZU9uS3ltc2Nmb2szVU8wUDh4clplUVhkWl93UmdDTjhkRml5Y0wxODlwa0lrVF9GclF3WHYzdXFTZWJCWEJzOFlZN091Ry15eEQ5blFoMTI5SDRDQ1UzTVUwcTlCXzhrTkVzVFkxcnJNb3lyNWloak5ZNlVLTUxQVFhrSlpzdEoxZFk1S0lrU1o0S3J5bVpwenNOSlFlcE93WFpGemE2MDZjLU1zV1dZQjJhUmFBRnVpcWdwaTBJd2ViamN0VURR?oc=5",
+   "fecha": "Sun, 20 Dec 2026 21:08:18 GMT",
+   "fuente": "www.libertaddigital.com.ar"
   },
   {
    "titulo": "Crece el río Paraná y preocupan los niveles en Itatí, Paso de la Patria y Corrientes",
@@ -235,21 +241,15 @@
    "fuente": "Momarandu Corrientes"
   },
   {
-   "titulo": "Cuatro misioneros detenidos en Corrientes por contrabando y camionetas robadas en Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQanZfMlhjTzg5NjZCUjVkVXUyX0NPQXhLTzE2LVJ1dlotaWoydFZfSlU3YktuMHdlcnVvMHVoSUVaTHhDazNfNjlNMlFMSDg2WHNRR3B4OGxoY2dURnE1UWViRkFlWHdES2oybTEtWEJ0SnptT2NiUTdZSC0wNG9uZng2SjBKajIzRk1sZmM2NXVTUTdKcXJoMkkyMXBNMGJ5ek9mMkM4cWxJMzZLc0I5R2xJQ0hCZFJZVFdLeFp1RjZKOE5Pejl3ZDhJSm0zSzE3azVueA?oc=5",
-   "fecha": "Sun, 20 Dec 2026 17:17:10 GMT",
-   "fuente": "Primera Edición"
-  },
-  {
    "titulo": "Corrientes: reforzaron trabajos de prevención en la Costanera por la crecida del Paraná",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRVRnRWwzTldmbG1ZNjl3X2JBcUpiVVlmUE42bWhDM0ZkSmdlYTlPR3VhaWhtQV9RbndOUTV5ZkVRcVVJMmhjcFpRYnluMS1QN3l5RnNxbG1pelFGc21IaUJKYkVJaFJnTWFuclRjSzdjZnRaUGxVaWFLY1ppSU5rMkVRbXdiZm41UTlQRUtvemVzNXJSTU1WaXlTQjlJaXo0bTBuQUFCTWpDZ1hDYnIwaTVoWDdXWEdhb1JvN2Q5VGFGTkdVZzcxSHl5VHpzQ1phZ294Rg?oc=5",
    "fecha": "Sun, 20 Dec 2026 15:10:00 GMT",
    "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
-   "titulo": "Neuquén superó a CABA y se convirtió en la provincia más rica de Argentina por primera vez en la historia",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZGJCbkYyQm1hNlJDWkRKVUs4S25VWmU4Qmc0NElyZ05IbzRWakJRcUJfUnc5SlBXcEFXdFBoZExZaXYwYk9aMGhIeW0yX04wbFk2YkFIOU15WGdRN1RwbEJZUkRTUDZqa0FybHV0SFhtWFRjU252bm12b2wzaTJiYTI4d1laanUwZ2R1ZTlNRUFDdXNfSzU4ZWFXcmR5QktsS3RWZzJZQldBNWM4ZkxuLWVpb0xUdzNUZHpsTlAtNkVRcXdFLWJWeHNQLTRHMWVMWW8tdGcycUxmV3BZRmhjSnZjUko?oc=5",
-   "fecha": "Sun, 20 Dec 2026 17:07:15 GMT",
+   "titulo": "Más imágenes del secuestro de vehículos y detención de personas en Mercedes Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUldFUTdFTWpRUlNQSVk5UTBZaUhoWFBRQzZocVo1b1FsN3ktcnBNck10T3ZWbUt0d0xreDd0OHZmZkdTbmh1dTZ6Y19MVTVzbDQ2UndyZTVyUUFMaWFENUxsSnlOX3pvQUpoQUVtMVFKZHdScFpmRTMwWHFlODIyNlNhZ3JjRkU1QWpvVUxUX0VsMXYxOU5XWFpUSnU3YXhLMmpqME85OWVKTXR5QV9OeVJBZmg3SE85YTUtTW5nLTh1VlAwLXZJbF9FWG50Zw?oc=5",
+   "fecha": "Sun, 20 Dec 2026 19:41:25 GMT",
    "fuente": "Corrientes Hoy"
   },
   {
@@ -513,7 +513,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-20T20:07-03:00",
+ "actualizado": "2026-12-20T20:36-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -574,10 +574,16 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Cerraron el paso fronterizo Clorinda-Puerto José Falcón por la crecida del río Paraguay",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMldWQUJmRjE1NVNnRU1mNlRPMnUzRUtxUFlOX2FqVldyY2pSQzhiYTR0NE05YU9lQ2Q1YnJqUThXemZFQUR2SE5FUWJCMmxoVG5jWjZ0SXUxQUszVFl6czZRZTZ6XzBnRGNvVUJ1UWZEaUw3MldadU5vY19KMTNZUmNBdmxKRjV1Q0JHcTdaZ0ZucVNpV1RjQXVDbXdiQnRoYzVSM3NuN1E4VUFrWTZXTzYwMHFueDJIVkR5RnFtYw?oc=5",
-   "fecha": "Sun, 20 Dec 2026 11:56:20 GMT",
-   "fuente": "Diario Norte"
+   "titulo": "Milei, EN VIVO: \"Aunque no lo veamos...\", el Presidente replicó videos de compras navideñas para hablar de alza del consumo",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZnZfT0VWQkZrRUtDODkxUmg2RTRrRFM4ME5rb1Z4blQ1Z3d4QW9jRGtiZFhnUEhBcmttUG12NWRXbGdmd0NYa3g5d0J3MmFNWTRNVnROREhMNG9tYk93dDUwU1VxWnROeVFFMHZwUmo3ZjBwVmx5NVpQa0RhT0FRbE1jTVZaQW5wcVcxWWVMX2UyWloxMUpQZWJ0WGdjYjFITUY4blpjMmZ1X3V4WXAwdTBPZVFOYTlUdEtINHY2bHdSbDA4YTA4SFpaWHRiUGhaVm5XYXBfRzdON2owQ21z?oc=5",
+   "fecha": "Sun, 20 Dec 2026 20:39:25 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Cierra un paso fronterizo clave entre la Argentina y Paraguay por la crecida de los ríos",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ2tBNDJfcFNVUWliYk5EYkczd3F6TTNSNi1Fa1RLdHJOZGdXaEpwMGZnNUNiU2RSUjFreTBOeWlYNFNKQWpSa1puVnFlR2E4WU5GSURtWEFqcUtJODFIbVdQaUdidGt6ZGV6WWRGam50SGJZYzFwMVp6SUhxaWdHa1kyamo5WUhsdHAtd0NqQ1BWTkN6NWg2M0hlelRtWXA4S0hJM2pZTnBKTTFzU0VBQk1wcXBMUUxfdGRGT0xpVWF3TE5ha3dNdTlZUnBjOTA3ZGVEdVFEc1NVOU0?oc=5",
+   "fecha": "Sun, 20 Dec 2026 22:25:00 GMT",
+   "fuente": "La Nación"
   },
   {
    "titulo": "Ya sin tobillera, Cristina Kirchner mantiene las trabas a la candidatura de Kicillof y negocia las reelecciones indefinidas de los intendentes",
@@ -586,22 +592,10 @@
    "fuente": "TN"
   },
   {
-   "titulo": "Cómo es la estrategia de la Casa Rosada en las provincias donde resignará candidaturas",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVh3OWtwMmtwTk9pTmE4WXBvSEE3MWlZOFBoSW9qX2tVM0JKWWt5NEM0ak5Yb3ozQTNuTk40ZVExRkt4OXNFbDVvNE9uenpQaXlTbDRXVmdabm94Ym11OUUzMUk5ZWdxalJIaEVBSFFmQlY2RkxNMUpvUHFlYURkTFRPWmZyQzJfWDdISHdxV1RoTTNlN3N1ZnVPUS0ydDdxVlE0b1VFVmVLQlc4N2xN?oc=5",
-   "fecha": "Sat, 19 Dec 2026 22:01:00 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "El Niño y las vacaciones de verano, dónde se esperan más lluvias y calor",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1MzeFVlOUhWQUE4ZzBsai1wTHRma3loYkRMbnloUFNhLTJyUk5sTldhWjZNak9VZGREOFF3eWpFNzQ4Y0I4MTFYNGlyamQ5Yk40NmdRc3FMOENrZzJzRnlOWWtwaDhQQVlQMHJJWjFGWUNUVXdoMUxrWU81VkF6QWpBQWFFUHE3Z3FaOHNld3NCRlF5VnBaWXVRNVZGdmxmLTZjVk1zb1g1SUlBUkhnZVFKN3RDdElQU05JTlRNMUJwdw?oc=5",
-   "fecha": "Sat, 19 Dec 2026 20:09:04 GMT",
-   "fuente": "Diario Huarpe"
-  },
-  {
-   "titulo": "Giro en el peronismo: Cristina Kirchner gana centralidad en el armado electoral y dudas por la PASO bonaerense",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcjZfVXREZUFFaWRXS1N5MENTbnFVRnhRZUZUaEZiNWVWZEUxRGtLNzdzNTZ1ZUpUdVpqcVB0NFFwTGtJanllOWZuUC1kVEtNN3pwYWEwOUU5cjJhZjFPbHprSkVYY3ZrS0RyQjRqS3YyM3hCUUNUQXpIQmNUT25KWHJWUC1aaDNwdmpfV3V4cTlvV3lFSXVBdGhLRGprTTVuazREblpJWldSTW9uN2FucVE0ZEdTdi1yNmliR0VVbHBjV2xNQ1NxUG16QjVwWDFZMDBiTFNQTdIB3AFBVV95cUxOR3FzaDgySHhQbk5KSWNINHhBbVFOcGhMY1gwUjBvRkM4Y0p5b3drZzZHZEhEZXotODJtclJJNE91MUlzc1QwMXhmeHRGYlk5NmFuV0lTblh1NFMxVWswQnBtYnozWlpnMmhQTk15U01OWFl5bDY1T1pnWjZqLW5yNWtJenZOUnFoZ3NuN2FJUXVVaVhwRXpFZHAwb2p0RjR6eE5XeUl4VGw5aVJVM1BEMlNXMWI3UTRQcWg0cnVGdXhRVW10Ui1td3NBYjg2ZXFhS1V1dW1SZE1QRl9G?oc=5",
-   "fecha": "Sun, 20 Dec 2026 13:58:00 GMT",
-   "fuente": "Ambito"
+   "titulo": "Elevaron a naranja la alerta por tormentas en Entre Ríos: cuándo llegarían las lluvias",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1NxdXVYaTZVTU1Xem83UmpjMUxxc3B6bWdLQlcyNWxqU3JfZXJFTXkwZDdsNlJlZFFodWxveTd2Y1YtMHAwS3VDMjMtTUVhWnYzQkNnYkJQMHZGZmptc1ZDQ3NVMnNKX2sxNy02bkdQZnp6MHpyYnNBWmptenBVQ2VyZy1mMUNRS0FGcUJXQjZ5T0dsR2M2VXFtSFJ1a0VrOG9OcUpMNWdZdmJhdDU5Q1U3U1lPR0VNaV9OVEpB0gG3AUFVX3lxTE05NE5qQVFvOEJ3VXhhVFBsM0phaFc0QUlseXRVMHpJb01sbjFoMFJ5SV81SmkzWDNRMmlOVW0wSTUzQi14eThiYlBUbFE4RFRUYTk2Y0NvUHBsUGYwZ0hsTzE1RXVtbmY5elozY1ZEaXZPeU1hUDF4eHdzUGtteWlwVXNBdnpuQjBLZTI2MlVEQkl4TGpsdWU0ZFZTN2JXdkxhV0VSS2p0ZU5jRGpFcGpIR2dMVmNYVQ?oc=5",
+   "fecha": "Sun, 20 Dec 2026 21:27:52 GMT",
+   "fuente": "Elonce.com"
   },
   {
    "titulo": "Rosario Romero destacó Viví Paseo 25 de Mayo: “Fue gestada por los propios comerciantes”",
@@ -610,22 +604,28 @@
    "fuente": "Elonce.com"
   },
   {
-   "titulo": "Elevaron a naranja la alerta por tormentas en Entre Ríos: cuándo llegarían las lluvias",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1NxdXVYaTZVTU1Xem83UmpjMUxxc3B6bWdLQlcyNWxqU3JfZXJFTXkwZDdsNlJlZFFodWxveTd2Y1YtMHAwS3VDMjMtTUVhWnYzQkNnYkJQMHZGZmptc1ZDQ3NVMnNKX2sxNy02bkdQZnp6MHpyYnNBWmptenBVQ2VyZy1mMUNRS0FGcUJXQjZ5T0dsR2M2VXFtSFJ1a0VrOG9OcUpMNWdZdmJhdDU5Q1U3U1lPR0VNaV9OVEpB0gG3AUFVX3lxTE05NE5qQVFvOEJ3VXhhVFBsM0phaFc0QUlseXRVMHpJb01sbjFoMFJ5SV81SmkzWDNRMmlOVW0wSTUzQi14eThiYlBUbFE4RFRUYTk2Y0NvUHBsUGYwZ0hsTzE1RXVtbmY5elozY1ZEaXZPeU1hUDF4eHdzUGtteWlwVXNBdnpuQjBLZTI2MlVEQkl4TGpsdWU0ZFZTN2JXdkxhV0VSS2p0ZU5jRGpFcGpIR2dMVmNYVQ?oc=5",
-   "fecha": "Sun, 20 Dec 2026 21:27:52 GMT",
-   "fuente": "Elonce.com"
-  },
-  {
-   "titulo": "Gazzani, jefe de Los Menores, quedó alojado en un pabellón de alto riesgo en la cárcel de Ezeiza",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNclBoWUNURU1RRjlqb0MxUHVhY045clNkZXNmWGZMbUtscXJsMkx5NzdZZUQ2UF8yUUZLbXBDc1lsN1kxX096WC00SUdwa01oVVNGWnh3cUVPbld3Tk9TRTVUdEpWbHA3blpucFpRQTIzeENwTkgzX254eUlhNGhWaGxZODYxb3VEeTFpUGtCS1ZnQmNKNFJ3LU92d2REYmZLZ0hjVlRmX1FuYVUxSGJRdHI2UG5zX0hERnZtal9VS3dUNVJMMXNJQXlxSjJrdW5sYWROdGJadGxLME8yS0sySTZjUdIB4wFBVV95cUxNclBoWUNURU1RRjlqb0MxUHVhY045clNkZXNmWGZMbUtscXJsMkx5NzdZZUQ2UF8yUUZLbXBDc1lsN1kxX096WC00SUdwa01oVVNGWnh3cUVPbld3Tk9TRTVUdEpWbHA3blpucFpRQTIzeENwTkgzX254eUlhNGhWaGxZODYxb3VEeTFpUGtCS1ZnQmNKNFJ3LU92d2REYmZLZ0hjVlRmX1FuYVUxSGJRdHI2UG5zX0hERnZtal9VS3dUNVJMMXNJQXlxSjJrdW5sYWROdGJadGxLME8yS0sySTZjUQ?oc=5",
-   "fecha": "Sun, 20 Dec 2026 13:50:00 GMT",
-   "fuente": "Rosario3"
+   "titulo": "Cómo es la estrategia de la Casa Rosada en las provincias donde resignará candidaturas",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVh3OWtwMmtwTk9pTmE4WXBvSEE3MWlZOFBoSW9qX2tVM0JKWWt5NEM0ak5Yb3ozQTNuTk40ZVExRkt4OXNFbDVvNE9uenpQaXlTbDRXVmdabm94Ym11OUUzMUk5ZWdxalJIaEVBSFFmQlY2RkxNMUpvUHFlYURkTFRPWmZyQzJfWDdISHdxV1RoTTNlN3N1ZnVPUS0ydDdxVlE0b1VFVmVLQlc4N2xN?oc=5",
+   "fecha": "Sat, 19 Dec 2026 22:01:00 GMT",
+   "fuente": "Página|12"
   },
   {
    "titulo": "Ante las críticas internas y de otros sindicatos, un líder de la CGT bancó el cese de tareas: \"Fue debatido y aprobado por amplia mayoría”",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm5VTTlVc0JmbUxOOEhnd0hIQjdERUoxUWlray1yMThuMU03RlpZZk1hRnp4bWNxQVNVTmdXVGxoV05aNnpMdmdrMkJlbzdEY2xUZzhRLVFvOUN3SEZHU0lRazQ0TWI3Rk50RmlmbThoV3ZDYV9kSDQtaDV4aHZBbW1ZY0ZPMGJCVkFHYnRjZ2ROV2p5R2swRUNTZER6bGQxMC1FOEl0b2RwbUtIdm1GNWFWTm1XNU94WjhhQmZQTEN4OV9kSHU1VHBweVVwZFluMGo3UA?oc=5",
    "fecha": "Sun, 20 Dec 2026 18:16:07 GMT",
    "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Giro en el peronismo: Cristina Kirchner gana centralidad en el armado electoral y dudas por la PASO bonaerense",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcjZfVXREZUFFaWRXS1N5MENTbnFVRnhRZUZUaEZiNWVWZEUxRGtLNzdzNTZ1ZUpUdVpqcVB0NFFwTGtJanllOWZuUC1kVEtNN3pwYWEwOUU5cjJhZjFPbHprSkVYY3ZrS0RyQjRqS3YyM3hCUUNUQXpIQmNUT25KWHJWUC1aaDNwdmpfV3V4cTlvV3lFSXVBdGhLRGprTTVuazREblpJWldSTW9uN2FucVE0ZEdTdi1yNmliR0VVbHBjV2xNQ1NxUG16QjVwWDFZMDBiTFNQTdIB3AFBVV95cUxOR3FzaDgySHhQbk5KSWNINHhBbVFOcGhMY1gwUjBvRkM4Y0p5b3drZzZHZEhEZXotODJtclJJNE91MUlzc1QwMXhmeHRGYlk5NmFuV0lTblh1NFMxVWswQnBtYnozWlpnMmhQTk15U01OWFl5bDY1T1pnWjZqLW5yNWtJenZOUnFoZ3NuN2FJUXVVaVhwRXpFZHAwb2p0RjR6eE5XeUl4VGw5aVJVM1BEMlNXMWI3UTRQcWg0cnVGdXhRVW10Ui1td3NBYjg2ZXFhS1V1dW1SZE1QRl9G?oc=5",
+   "fecha": "Sun, 20 Dec 2026 13:58:00 GMT",
+   "fuente": "Ambito"
+  },
+  {
+   "titulo": "Gazzani, jefe de Los Menores, quedó alojado en un pabellón de alto riesgo en la cárcel de Ezeiza",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNclBoWUNURU1RRjlqb0MxUHVhY045clNkZXNmWGZMbUtscXJsMkx5NzdZZUQ2UF8yUUZLbXBDc1lsN1kxX096WC00SUdwa01oVVNGWnh3cUVPbld3Tk9TRTVUdEpWbHA3blpucFpRQTIzeENwTkgzX254eUlhNGhWaGxZODYxb3VEeTFpUGtCS1ZnQmNKNFJ3LU92d2REYmZLZ0hjVlRmX1FuYVUxSGJRdHI2UG5zX0hERnZtal9VS3dUNVJMMXNJQXlxSjJrdW5sYWROdGJadGxLME8yS0sySTZjUdIB4wFBVV95cUxNclBoWUNURU1RRjlqb0MxUHVhY045clNkZXNmWGZMbUtscXJsMkx5NzdZZUQ2UF8yUUZLbXBDc1lsN1kxX096WC00SUdwa01oVVNGWnh3cUVPbld3Tk9TRTVUdEpWbHA3blpucFpRQTIzeENwTkgzX254eUlhNGhWaGxZODYxb3VEeTFpUGtCS1ZnQmNKNFJ3LU92d2REYmZLZ0hjVlRmX1FuYVUxSGJRdHI2UG5zX0hERnZtal9VS3dUNVJMMXNJQXlxSjJrdW5sYWROdGJadGxLME8yS0sySTZjUQ?oc=5",
+   "fecha": "Sun, 20 Dec 2026 13:50:00 GMT",
+   "fuente": "Rosario3"
   },
   {
    "titulo": "Puerto Reconquista reingresó este domingo a la \"etapa de evacuación\" y pronostican que a fin de año estará arriba de los 6 metros",
@@ -646,22 +646,22 @@
    "fuente": "La Nación"
   },
   {
+   "titulo": "Impactantes imágenes de la crecida del río Paraná en Paso de la Patria",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGpRNWctMXo1b19Ba2VxUXpTRmpNaWJiclI1S0ZEaG1VU3ZQRVRYdDlEQmZYSV9aV2xZdFVDYlgtdFhucVk3aEpoSV9iUDJadkczODYybXJ3dFZxbVBCMkRZc1lwZE1CTmVLNm11S2hCZGxPcnFqSk1ONHRiajB4LUVBTGJaWjFpc1ZOUWhJeS1YTWdpQnJPX2drVWFGRkhJUGdDSlRnb1BRVmdPUGd6WmpUVmdJSGxFNUczcnpHTFdua29k?oc=5",
+   "fecha": "Sun, 20 Dec 2026 12:21:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
+  },
+  {
    "titulo": "Viajó de Córdoba a Chaco para pasar las fiestas en familia y su expareja la asesinó a puñaladas delante de sus hijos",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcFdMVVM3aEJZME9TRF9obDc4M212SG5hd2d2Mm9LSWZPNmp6MksyU2tqMGwyeFRlNy1McXVFQ0NlRFotRW9NeW9DNjhpaUk5MXI2NS1oRmRDMGwxX25qQm83T2ZkLTFwdWwzaXd1VkVIQjU0SklHWE84UmpSakg1dlRWQXZoTEFnYUxua1JpMngxYWFNcEcweDNoejRMY3ZfX191UzNTYmpEM2lhcEY1bmx0U05Kd1FUeVJMZkwwaEpaX3lzNWpILUhpQWl6cW9QOFliVDBwZlBhMnBSZFZRTE9tbW9jb3NKTjZNNXM5SVA3Wnp5SkQ3OUN4ZVM3My13YkHSAZwCQVVfeXFMTlhQQmpVamRjNWxsZ3JfQndWVnczVEJTejkyVFUzbGJVb2c3S1kzSUsyS1BLbGRxYzVqYWhURWN4N0I5TTk2RVhqRWx0RnZJSDgwV2pPTGVxd0lGc0VPUHRVTVFGMzN2Z2d4NkJVUEEzZ2syZ1R1SGJiakZqbERHV2Q5T2NqR05SQXhOQkM2TWtHTUM4VnVaRVhaZWZNcVBLeWsweU1nS2Fia3RDakoxU0ZWNWcwUjdqTkxmU1kzT0ZvRzBkSW1WalZjTTZQU2EzQzZ3QUZxM05XSm9QWjZ4aGxaVnIwY0J5cVJfbWhRcHJXNXVnSngxUGdzUWhZYjdEUFVBa2xpWW9WWndQODhOUlR3X1F2SHNuVG5UV1M?oc=5",
    "fecha": "Sun, 20 Dec 2026 20:01:00 GMT",
    "fuente": "Infobae"
   },
   {
-   "titulo": "“Los peloteros estaban a metros de los cables”: el fuerte reclamo por el caso del nene que murió electrocutado en José C. Paz",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTWVSLVVEdzJRbnpYcVloWFJxbV9JNWdnNFByTmk5NEw5NmFhaDI0RGlRdUo3eUEtSm50ZVpMa0RlY3NCYmpXdmNVb1FDbk53b2VBcVoxYXZoMkxKMUVIQjAtOVcwU1g1LXo3d1lQNFgzRVJ3YmhLcWZvMk8tLXROcEpUTVJ4MGdJcXNjYTZoWFVTUXl0WFJMOXYyRFk0Wl95d0dfQTZnWDBTYXhucmc5X1pqRF9MYWJzQ0h4SWUzVVRKRERhTnYzazBKNHktYTB5UExlX0UzM1RYTWw4Sm5vMnZXOWhER3Zhd2tVZzlFOVotZ9IBhgJBVV95cUxPSm5hVjM4enlBQ1J6QVhMaVVoODNaT2pRcF9OQjViZnpYT0xOZFJISHBiRWs2Z3Vuek1LN29nR3ZzOFVXdjRtOVYzOU95S2tUbnlRZ2ltQkFrV21sekJRbUNsX1ppSEMwQmhOMTJYQk9nSTdVc1ZxVW1VdDlWZzExRlhVX0tTQ05uSFg5dFZjSXFadWh3YWhwS2l5cmRZVEVheXE4VXN4akVQMlUzWmdkTS1Ya1FDMW92VjZMaE5sZms4aVBEcTVPSGY5d0wta2k4eXJGdkNDOTBNUzFWa09CUzlLZzZlX2phelV6eTdhS05iYjItOGpkOUpjTE5ud0lVYkVHZnVB?oc=5",
-   "fecha": "Sun, 20 Dec 2026 21:16:21 GMT",
-   "fuente": "TN"
-  },
-  {
-   "titulo": "Impactantes imágenes de la crecida del río Paraná en Paso de la Patria",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGpRNWctMXo1b19Ba2VxUXpTRmpNaWJiclI1S0ZEaG1VU3ZQRVRYdDlEQmZYSV9aV2xZdFVDYlgtdFhucVk3aEpoSV9iUDJadkczODYybXJ3dFZxbVBCMkRZc1lwZE1CTmVLNm11S2hCZGxPcnFqSk1ONHRiajB4LUVBTGJaWjFpc1ZOUWhJeS1YTWdpQnJPX2drVWFGRkhJUGdDSlRnb1BRVmdPUGd6WmpUVmdJSGxFNUczcnpHTFdua29k?oc=5",
-   "fecha": "Sun, 20 Dec 2026 12:21:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
+   "titulo": "Un nene de 9 años murió tras ser electrocutado en una feria navideña en José C. Paz",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDlocFlTWFY3a2xFdmdpVzBybHJUU2hPSkRKSHdWLXlSSjNOZl9ySmlFRGFDQW5Ldi1TcWRqN2pTZHE2YVpET0RwZ3R4aEM2dGc0N21FNzlzVzg2R3U1Tk05QXZHcGhyVkY4bTVCajRZcWFVam9faEpHRy12bW1feWFlUElLLVVyLU5KTm5leWhyb3FHS0xPRHUyV3Zmbk9PX0xXemZxWi1wYk0?oc=5",
+   "fecha": "Sun, 20 Dec 2026 18:25:59 GMT",
+   "fuente": "Clarin.com"
   }
  ],
  "finanzas_argy": [
