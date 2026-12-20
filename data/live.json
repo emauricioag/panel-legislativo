@@ -516,9 +516,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-20T10:52-03:00",
+ "actualizado": "2026-12-20T11:18-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -573,15 +574,15 @@
  },
  "nacionales": [
   {
-   "titulo": "Tras la crecida del río Paraguay, cerraron el paso fronterizo entre Clorinda y Puerto José Falcón",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMHE3d2xDd29VUzMxay1fQ1dQamZ3VDRRUUlPY0ZjcG1SMVNHSUJiVTVVWldSOVpoUV9kY2tuNUVKQ3pmaFZoRWRnbVk0OS1zMm5jOFlUY3psbVFpR19VX2lQZW56RnFGMTVSSEVOY0hYX2xRT1pZSkFoVGVfTUZmRGlVcHRDcHlxSVhGQzBkazlWY19kbEJKQWxGUlJ6RWdHY3ZkRFZmRGl6VzA5RWlpXzVERDQyNTYxdGgxeUJzb0V0ZUFBdl9yTWhzZlVZNC1femxEZEFjcC3SAfMBQVVfeXFMUG9iSnRkTlEzcFlDY1RDSzh1NGVZN2E2dFI2M1dwbTJXTHhqYmtwd3hwaE1keVZmc2Y4UWtWUk9kNHhnTHlibHBNMmtlNjVUUkE3ajVIa04tTVhYR3NTdGladVlnc01YckxjRUhEVXV0T1dtZWQ0X3hvUFU3R3NVeVRabEhKdkxQMlU2M0VWSWpvYXhQcE5vdVV4cmNmRWNqWjhCSzJoUkpRc04yM2NpV2RFYTJOMktOOXdSRUNOTWlqR24tY0xMd1lLVXY2S0VBdk4zTmNWV0pxSURfcDluRy1zc2FPS2FhT0xRSXpVMU1rR1p3?oc=5",
-   "fecha": "Sun, 20 Dec 2026 04:02:00 GMT",
+   "titulo": "A 25 años del derrumbe económico de 2001: Cavallo, el “no” del FMI, el corralito y otras postales de un diciembre trágico",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbzVyMVF4WUlYMzRTVWt6VWRnSzlhaEhqbDQ0UEtkaWMtSnMycGphb3Buc3kxdVhneXRjRWUzdW1jRjQ3RDVsODV4SmJYNnRPR0o2elN4UkRZYXBBV2VlaURDVVlzREY3TTNEOWZkZXBDUWx1MTdsYUIweUdrYnJSRU1NYmVvaUJqbTZjczFDRkdtZEU1NTdjSVh4NHlsVGcwbFJjZlJMMzlDVFRvbnJzSjBPa3NiUDVqUzJGZWZGVWJhZmxqTnd5UHFRYW00TlZiQ2lDR1hZMDZhUVlJUnVDVUFTZFVYeHVycTE1VG5maFVRX2_SAY4CQVVfeXFMT0R2LXRDdDVFRmo2a2t6TTcyRm1rOWk3VVREUk9iYVVqdjY4M1dUZmFRTzZyV25oMEhoTVF0YXZjOFZMUkdXcXdCMFFFVml2dGx3Mzg5ZmxkY0lBdUladjR5NkN3U2QyN21UVzV1M3NXeVpzbVFQZlAybWFUUnF2MGlQUVhNeFlOUUxZTHVGelB2aGdpTVZ6TFRsQW5MUEg0aUd1b3Y0S0puenFCODdrU0JmdWlZQzAzTjI0Y2hRXzhmVVlnWUc4Z2ZUMjVHekxLY1hWc3R1dXJnYUhlUEJrQk9vQlJBSm1yQmZCN0Y4SHBsLXEtdlRWV0J4SFppVXNPdGpMRThDZE56ckVsaDVB?oc=5",
+   "fecha": "Sun, 20 Dec 2026 12:05:00 GMT",
    "fuente": "Infobae"
   },
   {
-   "titulo": "El recuerdo del 2001 en la voz de Liliana López Foresi: “Fue un orgullo”",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbC0teHhzSVhCQjZzMUZOWVBiQ2hMR25KU2pDT1lZc0xQMzFvYThQakZ0X2tIZUNBZk16S1BUcmxuVmlQd1AxUDNmQmdKTXhUQ3U1VnhKNWZuVl9XUUpqeDE5VW5ybzU3UFhlVWZnMURyMmhOel9pcmNhVEZTRzZrRkFFN1l5UE5hNzJKVVFKWXBjMmN1ZG9hNmIzRXVkaVcyUGlPR3o1cmMwTG1QTGc?oc=5",
-   "fecha": "Sat, 19 Dec 2026 14:07:49 GMT",
+   "titulo": "Evacuaron a más de 2.000 familias en Formosa por las inundaciones: rige el alerta por tormentas",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcTJSOTBEX1E0UWY2V3QwdUhqaGhtZzhYbDVfNi1sTTUxY3ptdjFnTUhxOXhzUWVFakpyTEhrMjliZjBmZ0p0WjdZY0RuVWh5Q1NvZ2hxdzloNzJBQkxnN1FVajJYaEFCR2RvNmpqQlNkV3d0S3hmbzFmX0NkWGZrNy1nNW5WcFVlb2hSeGR2bkZraWY4U2dmbm5QVUpVb0VPZHRNOFplTTVaRkwtczRGY3ktV2FIWEl5MEIxSGNsZmJ0djlBSG1iSmliaG5tZw?oc=5",
+   "fecha": "Sat, 19 Dec 2026 22:01:00 GMT",
    "fuente": "Página|12"
   },
   {
@@ -597,16 +598,16 @@
    "fuente": "Diario Norte"
   },
   {
-   "titulo": "En el primer año de Tapia al frente de Ceamse, el gasto en sueldos de altos cargos creció 44% por arriba de la inflación",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRE1qRWRza2VCTkVmOUZWVFdVTHctZ09RcXNtbmVUTy1mRnoyMGM1aHlDVEZYZEw4SjNTMUFKN3VNNElxZjFBSW45Vl82ZDhWeFpaZVQ5VHJ1eWp5al9KYm9QbmJFa05sQnV2dXRaNmlYWnlOOGlYc3h6cWJ0STBldTFWMzVPZnE2enBVeXhEaFYzVGszc1BsWmRBcEtqUzA1dDF0S3ByajFJcjdhaTNWTmRMcGRGcWwwQjhXTGFwQnEySzJKaThqRGVyV2NST2hNOE55b1VESDM0ZkVCT2c?oc=5",
-   "fecha": "Sun, 20 Dec 2026 10:16:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
    "titulo": "La soberanía argentina, en riesgo: el Senado volverá a sesionar por presión de Trump",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGFWeTFqWHItd1lsUUhfVXRJNkRZcF9qZnV2REpfRGgzZkJzMGdyOFJKanhmYmd6cVRIQzVlRHE0aXVUMWt6dHVrMmRYdjNvSHJlelJPLW1zMjMyb1hIM0JYS1Q1VTVhWTJXY1Y1VjRYVzlmR2puT005S1dJaW5NaHY3RTlKU2lKbWZ5eVF5elAwbXp5Nlh4WENNMjBuMElDTWM4ZVVJQ1VfOU9IRzB6RVJMbFVEZHFXX1NwbllUYw?oc=5",
    "fecha": "Sat, 19 Dec 2026 23:59:10 GMT",
    "fuente": "Página|12"
+  },
+  {
+   "titulo": "La nueva normalidad de CFK, los dos candidatos para reemplazar a Kicillof y las definiciones en el interior",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObXRzcHE3aEhJMjFhdmRmU1dmcTBPMk9NemFoZF9RSWlueVA0NFlTRjNfRFROQ2FtVTZtaWt0dFZ1OGVwbFdURzRtVlJva3RKVmNTZGJpVVhUdW1BVWNDbXk4LVlhV1d2OGd3enVOWjRyamRDYi1qTUtINy1HWFlnS1VUNk9sMElRWDZSdWxVQUE2dVN6WHUydFczUzBNelR4SllDdThMa0hSVUVMOUM4c3FWM2NmSlFQNEVveGdOV3hxbldIYlphT0NqRm1pUXgxZmZBSHAzaE5hS3NBR0lfbUF3T1NTZ9IBgAJBVV95cUxQdjJiVFd1Zm5Gb3RVdjRRS0I4dGlVdHNZRTNPNTBkaEhFczF2dHpralhMNVlYV2dURHRPWXVTUmV3ZHFibkIwR3dlb2cxRVNnZDJMTVh1ZWRyYlhjc3lpd01saFEzT1FqT3RqMFAwLTdQbkFLZk1GdXhuUUc1WTBhLVEwQWNRbDN5a2RjSGJLLXg4d3ZROFhWWnhNUW11S2RGNFZQLUFNemJFbFdoZFJocmFrS3hrQjVhYklCNzZQQW5ZMS1rdHN2aEpVM1Y3TzBILVNKeGQxdFhxanlzQjBocl83NFU3RWNnNTZpcm5qb1JTMm0wMXQ0N1k0eTVPdzlV?oc=5",
+   "fecha": "Sat, 19 Dec 2026 20:38:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Rosario Romero destacó Viví Paseo 25 de Mayo: “Fue gestada por los propios comerciantes”",
@@ -651,22 +652,22 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Los festejos de la Casa Rosada, la mano del tío Bessent y una alarma que ya suena",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ09ialJYd3BzNW9mS3BNdmRSYUdpaEFhcWhvLTZJLXZMdHRMZDNnbjlKOGUyWjJ6RHRrNGhlZjYtZ3VmMjdrUWpzVG5ITnJHeVAxV00zVHNzZTFXZi1ULWI4d2k3WnliVzJ5SVpiN01CRllnUmxkQWJKVU1ZaV92X1h4VnB0VmNCZTVwandWQTN5bk5pOEszNnk5VjhpejVJcXc?oc=5",
-   "fecha": "Sun, 20 Dec 2026 03:10:46 GMT",
-   "fuente": "Clarin.com"
+   "titulo": "Manejaba borracho, se durmió al volante e hizo “bowling”: chocó contra ocho motocicletas y un contenedor de basura",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ1V1cktfdWR0RVp1dEdOUVh1b1ZXRXRFVmVxV19WdUtWUDRLMEw2d012RFdKQVJjZGVKTmstb0cwWExOcG5ZUlJQXzRaV21oRzhtdkhieTJmRkg2R0NhZkN5dDdwVmhJNFc0ZnFpYkdXWWJ4UHhQVVc2N0ZLaVNxbkhMd2Rxb0FKLUF6eGhfT2U4LUhVR0V2WERhQ1ZZS29sSVp5Y0R4ZDJuX2g0THVSTlJYcS16ekR1ckRVVGNBR3I5QjA0cGstc3FrZDRaSGFmVWFVUGV3Y0lCT0lTUy1oNl9iTFBaOHlQWGZN0gGGAkFVX3lxTE5xa014YjlIcUs1M3h1ZEJueFI3cHRlTFBiMThWUlljb2MwcDUwWmwtSG5PLUhhOHVjdTVmdjl2MjRaaFB2WUtCc1RLbkdjcHo3MzZ4MEtsMnN6UEtMWHozeGllRExTRHU2N3FJSHMycE8tMWlLc183OEVrb1BhZnNwblcwQlZoOGFnMjlKc0pudmlNUUdTZXdTTk5SR3VXWVdKSklJeVM5V1N1Y0NFZXpONWxCX0lYa1RBZ085ZmowRmtNMy1oVXRsZXE2anBtNjZ1TGY5RTNrdGV2elU1Wkl0MFR2MU1FcjhoTl91aWdFT0w1VkpDNTNrLVpzd0RjUjlWZnNxN1E?oc=5",
+   "fecha": "Sun, 20 Dec 2026 12:51:00 GMT",
+   "fuente": "Infobae"
   },
   {
-   "titulo": "Alerta amarilla por tormentas este domingo: cuáles son las seis provincias afectadas",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbE5kZW5aVjNTMy1fTnRJS3E3X1BoeVMxQVVFNTRhNnh4MUVLVWlabkdDczk4MEtYeW5xNDloU2VSNVFOOXlxekpNRjVoR0h5YWRoNkZpNm9NdnNtT0RuSkxULTVqNDJXcDZiRzNmdkNIeXI3X0JhZFZ2QnlCNllUVHlnanlBWEtDX2dLUWgxckZzcVZFVVRqN3dmbEw3dWF1d2tEelNLVkZ3bDJLVzZBNkM1alY0bnRFSkVDQnNEWTFFYzZUdmlNSVVjV3hCTERxT1U4cmNabEtRTU56TGp6YjlTaUZvZ21kaTkw?oc=5",
-   "fecha": "Sun, 20 Dec 2026 11:30:30 GMT",
+   "titulo": "Quién fue \"el Ángel de la bicicleta\", el referente social asesinado por pedir que dejen de disparar en la crisis de 2001",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZHd3eTZ5VlRWRXZnNnVxRzZjVzV3WUUtbHpaUm9uZ3FId3RkX2NpSi13RFRsWE91VXc3eHUzZWtoemU1V2NzOVQ1N21Wb2VSRzc4MndMZzlCemJKb1lXblprX1VWN0gxaTQ1VXUwM3ptMnBOaXY1WDVGRXROQzdCalQ2RDFMYk9RMU9DLWxQS1hRbTNrNnRlR3c2S01KQy00TTVNdVFnYnV6anNVdTZaOHU2TlFidjVfZ3VXQ013X1B0aHFra3c?oc=5",
+   "fecha": "Sat, 19 Dec 2026 14:01:56 GMT",
+   "fuente": "La Voz del Interior"
+  },
+  {
+   "titulo": "Volcó un camión con carne en La Pampa y vecinos se llevaron toda la carga en 20 minutos",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRFNGQlFCLVVocWNaOTVsMHlPU01YdkhxcmZGMjN2TmJMSHA5bWxUdldRSkc2bWlDbWNFcWY5aXB2ZTdueDg2ZU1oSFJLWEh0REdkam9acEp1TVc4Y0Y3VHlENm5MdTJiaWxNaU9nT1o1eDNrVlE4c0IxUFpTbC1lZU9MakJjVnVwVktMVGRYVDdRQVRlSTVvR2FvM2U3cGR2a2EyazZlSFRGQjBqLUdXNjFCai03RHF3Z2NQUjhROVBEb3lMcnduNG1vUXlUenU0Tk1rRVVoc1BodDYwR0NoQkFfNEJlTUZGM1hsdjJaODFIVnV3Z29nOWw5TQ?oc=5",
+   "fecha": "Sun, 20 Dec 2026 11:20:04 GMT",
    "fuente": "El Litoral"
-  },
-  {
-   "titulo": "Agostina Catania es la nueva reina de la Vendimia de Las Heras",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb3E4TDFnRU9OOGhzRDNsYkpmZTZ4M0Y2dFBWY3BDUktwNFNieGwwVGo1RnBGVmZkTU4yUHdDZHBRNXl1VmdLMlZ3bjc4YklLYW02VnBpX3c3SW5uamlsLVk5WVJrVGtFTDdWOW9hWmtHdDh3eDlLVGdQOG1ySGdLaDBYczFHaDFtU3hKYmhPMUFvYV85VFRBN2ZaTXY?oc=5",
-   "fecha": "Sat, 19 Dec 2026 16:25:52 GMT",
-   "fuente": "Diario El Sol Mendoza"
   }
  ],
  "finanzas_argy": [
