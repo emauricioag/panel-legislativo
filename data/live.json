@@ -173,6 +173,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Crece el Paraná y complica a tres localidades correntinas",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOVJJUW5ielNkN0IydTMxYUNZS2xNZ2xnaWxRcUNBVFhpQm40QW1TRUFWalhyR190Y1FHMEhuWkVmSndLcGJZcFB5WFpHeXJRbFlKNW1vNHJGdHdLQVRsX2RyWkVoR05NT0M1VVk0UDVpeHdnaTJCZ25LdnJDaUNKZEdEWGRsMktlTVdmbGZJdFp6V3VtSXdOeURtcWItRmJaaTRHMlVEUzJCcHdrYnhjekJxYTlMeXc1YVhEZHJlN0EtVWJRdjVoUWUzZE9oZXNZYVgxREwwMEpqS2xVTGZyWGwxYURXOWc?oc=5",
+   "fecha": "Mon, 21 Dec 2026 21:46:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
+  },
+  {
    "titulo": "Coral Energía inauguró Santa Catalina en Corrientes: es el mayor parque solar de la provincia",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRktLMS1KMFdlSXdzQTdScGdycm4tVGpjUkNkdmJnZFBNNmpRakpyOG8ybXliSnVFN1ZrUlMxRmtES0EwNXJTSG1iWnVTQjBXVXFSMUNWQVZpRDhnVGtfeGV5MnpYZ2xiZ3A0Q3dSR0k2M2w1dG1PYTNzRXBSeTkwUUtVY2dabkk5UzBaZDl6WTRMLXVMYTNoWkJ0U0xjb0RFaEhWaG9wVVM4Q2tGUUI2X044TFhRc1pqbl91MFcyQjI4Q0lFcGdmUdIB0AFBVV95cUxNOXpLZXFXcHh5b3UzYTlLcUZWLU1WYkxsN3lEVjFhZzlXZGlmV0VsNEJIQzgtdXZLZ1Vtc0xyZFBrcHhoOUs5SldCVWpiUUpQYTBBM2Q0aHF0YkhPYjdsSFdkRXVrX2Y5SHYwNGhzeDZwY0xPbkQ3YW95MVJiM3pTbHBOXzlKWlFuN2ZKRXppWUtVX0ltYU1wTnczeG5IMkFZOWFNRkM5dnhKc2JURE5oS1RYTXVmU2ppaGNBU21DYWo0WEo5MWtZNHl5WnpvYVpP?oc=5",
    "fecha": "Mon, 21 Dec 2026 11:15:00 GMT",
@@ -185,22 +191,28 @@
    "fuente": "Perfil"
   },
   {
-   "titulo": "Corrientes: el río Paraná superó los 8 metros y asisten a más de 1.000 vecinos afectados",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdGx1STdUOE0wYTBiaGlaT0VGNzVzWWhfaHFGNVRlUjdmSl9sVGtZaV9Ib2N5czlFOE4wRVZJajRVSU0zbGRIV0x6cTN3N2xfSGhOLXBwNWJpWXRYRzVXTzIzbTlUd1lKWnhMY3paRW5XOE1zQ2RiaEdCbkhTc0tmaThlQVpsWWxPSXZhc3NZMTJjNFB5YmhxdHhmNG1wbGNqM0dZSUQtVEJkY19OUzFCWVVkcG1BV09EcHQ1NlYyblI1aDd6bmxHQm9EMTF6aW1aSFNObVBB?oc=5",
-   "fecha": "Mon, 21 Dec 2026 15:44:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
-  },
-  {
    "titulo": "Corrientes se mantiene entre provincia con menor tasa de nupcialidad del país",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVlRMmt2c0g0azZMcmhuMXZraTJ2Und1Q3hUM3VrVlVoZkQ0Z0FSWmVzYXZuOWdnNXI0OUprYnJobXl4MDRKb2RTV0N6ZENLZmlfQlRJZkxwQU95QVZUM0o2ZDhqSU1oalY2N3lqZzh1M1Btc1RmS2FJWFlWRktPZDhwV3RKWDRvdFhkdHBweDNRa3Vzdmo2Zmp5Z3pESkROMFFVN3Zva3EzZGQ2TU02cFZlSzdVSnU0S1FtWmV1eXJPb2No?oc=5",
    "fecha": "Mon, 21 Dec 2026 14:24:33 GMT",
    "fuente": "Momarandu Corrientes"
   },
   {
+   "titulo": "Casi 2 mil policías en la capital de Corrientes para la seguridad en Navidad y Año Nuevo",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTGdtb2Nob0dieGxYNl9fRkpuR0R4bUk2NjRxeEFmRnBqTEd6QmNFdjdHQ0tQZXlPbVNtcW5zelF1X1FOQmJQQUZoMFFDR2NBNWREYmFsc3laUTRiWUhxblFTSmNXUE13S2NrLWJ6Q2F2TFZtc2ZNTngtaHctVTY5RkRBck5VMXlFV0hvZWw4MmxUQkw1SHQxdjV1bGRkbGVZTFNSWEhleXdGUFJIMExneXJJZWNMUGZJdkxYcW8wdDZXUWNHYlBYZHBscEVkekpWZHc?oc=5",
+   "fecha": "Mon, 21 Dec 2026 21:40:42 GMT",
+   "fuente": "Corrientes Hoy"
+  },
+  {
    "titulo": "Ortega prestó juramento como ministro del Superior Tribunal de Justicia de Corrientes",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHlHN3RzbUxPUFN2bGpIRlQxWlg0V1I0OGp0UkFPT19IUEI0MXJqS3hpeGl4dHFtbWQ1TDgzM3YzVHZFS24weGFiZkxrb2gzYktxM2ZEQ1hsVXd4dmFzZ21zNHZoVHQtVFl4Tm1sZkxETGxfaDhRakVEaVZOdTRsTmhTc1pNcV9XMHZXcHVHbVBpTFl1aWx1SFFKLVZTb1FRSDZlT1ZnemtvQW9YckNlOEJ3cWhuTko5MEc5NGpR?oc=5",
    "fecha": "Mon, 21 Dec 2026 14:32:35 GMT",
    "fuente": "Diario Época Corrientes"
+  },
+  {
+   "titulo": "Corrientes: la sensación térmica superó los 42 grados en la capital",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb25JakFZY2x0SEFuWVpOODYwNTFDbTNwR3pUTmlDNFhJeW15UVpzYVl5cmVlUFdfbF9pQ3I4VFBQbmVKaThUdU02bmFaYmVNTzkxSEdnQkgxRk5fcFdLVU5meHdQcVFPdXNBd01PTE9HWnh6N3RzZHJmUC1JUlI5X2JaYWlXNkxNSTJGMXVKQVYzbXk0X200a09UVGp5VVJfSFlyUnd1cl9TX1Zjeko1dGJwZXF4S2E1Q1gxbnBVajdTbW_SAcMBQVVfeXFMUG9uSWpBWWNsdEhBbllaTjg2MDUxQ20zcEd6VE5pQzRYSXlteVFac2FZeXJlZVBXX2xfaUNyOFRQUG5lSmk4VHVNNm5hWmJlTU85MUhHZ0JIMUZOX3BXS1VOZnh3UHFRT3VzQXdNT0xPR1p4ejd0c2RyZlAtSVJSOV9iWmFpVzZMTUkyRjF1SkFWM215NF9tNGtPVFRqeVVSX0hZclJ3dXJfU19WY3pKNXRicGVxeEthNUNYMW5wVWo3U21v?oc=5",
+   "fecha": "Mon, 21 Dec 2026 20:52:06 GMT",
+   "fuente": "Radio Sudamericana"
   },
   {
    "titulo": "Crecida del Paraná en Corrientes: Paso de la Patria, Itatí y San Luis del Palmar, entre las localidades más afectadas",
@@ -213,12 +225,6 @@
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR3o4QlByTUJNUjlmNm1nRDZRZGRzVlhIRWZRUXhFcVg0MGpGaWEtdlJXQkI5aTdkdlpxcVcwcGFGTGFSbkJBaWdCeVFySWhOSXQ2cmY2S0xESjdVcGVEUFlkamxIdFh2WEtNaFB2SXFHbFFiMTJVTi1RbkxQRXcxei1hVGlZUTh0U0xjWlRFZklsdk0xRlV0SVRfTHdPeFlBTUVHN2E5R3hDSGd6SXFPWVVieHUwOXJYSlhnOTFnQ0NNek9vZV9vTmpON185TC1sNER3TEd6ZUlvZG1lSjZHTldNTjRLTXptSGJJV21ielNrdw?oc=5",
    "fecha": "Mon, 21 Dec 2026 16:06:36 GMT",
    "fuente": "Carburando"
-  },
-  {
-   "titulo": "Juraron los representantes del Senado ante el Jurado de Enjuiciamiento de Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjhvSlQtVVNMUnNFZzROZkZjRzNPWm1BdFBOazNuenJiRHNmampRQUhMdU1tc0EwY1NoR2l4RV9lRHlReUEtckVXaURyTkpKNl80Tm9raWpnSGhhaU1DVXp5ZGZncHQ1bEZhLU5YMEo0WEpQRkNOc1dObWtDMmdKaER1azd6X0QtOXpzRW1GMU5jTkdyWkpRT3Z6NXJwNXZCR01qaW5ZZ3RzS0tsWWUyRkFFN3ROdFVZT2taMi1KZjZvcFZidkpvNQ?oc=5",
-   "fecha": "Mon, 21 Dec 2026 11:44:13 GMT",
-   "fuente": "Corrientes Hoy"
   },
   {
    "titulo": "Horacio Ortega juró como ministro del Superior Tribunal de Justicia de Corrientes",
@@ -245,16 +251,10 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Asumieron las nuevas autoridades del PRO Corrientes",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMi1za3U3cXVuSWJMZ19xRVEzWVBJNUtiQmQ2NkJ3U283R29vcDN5VS1kRkY0cC1NbkNrTTNzYlVPOGpQRUN2T3ZfSzg3aG1zOUNEb3l2UnRkT2JIU0o0b0ZqTjF3aTkzNEkzMjF3b2ZXTGJFWFpjb0YxMVFlYzE1QV94RWEtWFh6UmxvYnJObUN0TDdrcEpvdHVlQ21JX2d6WElMbk5n?oc=5",
-   "fecha": "Mon, 21 Dec 2026 14:37:07 GMT",
-   "fuente": "Cadena de Radios"
-  },
-  {
-   "titulo": "Interventor advirtió que el único ingreso de la DPEC es la tarifa y ratificó el reclamo por Yacyretá",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDZxWmg0N3JocGhxdXZ5c29yeGl1dlZRMGdzMWp2RWpsQ09BdG5zQXB0dk9QWjdRVXRGd1NKY2RzZHRJWEt5a3lzWWNpWTY3YU5vXzVEdWdmZjhJQk5ybjlYbjJwcEVNaTdEX0dranFoSWtWX3VmMHRFTTZGNnhKWGk5ZF85US1tZkRxYlEyZEZ0UGZqNEp1V2hWTzREWjdYVzhQRkpLeXJjZnZUcm9tRGFBRHdZS2txb1F3eVZ1M2dOQkprUjBSZ09tc2d6dHhD?oc=5",
-   "fecha": "Mon, 21 Dec 2026 21:19:55 GMT",
-   "fuente": "Radio Dos Corrientes"
+   "titulo": "Corrientes: el Concejo Deliberante prorrogó la emergencia del transporte urbano",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSDRUSWxMQU1TZkMtV3VFMGl5dHBlNWRBZVJURGVUeWo4VUhTRDNOZlEtRDZCSVdsaF9qdXd3Ym41Y3Bfc1lsNldTQ01yY2tWR1VNMjBPMFl5cmRqc1hpa01tZ0ZEQVI2U0NlUE5qTVg2WHhONFJVLXpkdFhCak51ODIza1FKckd5RGVkSjNyRGNxTVoyYlJtT2RfTmw0QWtjc29xSHpsY1lzQjZGSFZ2RVdn?oc=5",
+   "fecha": "Mon, 21 Dec 2026 22:02:43 GMT",
+   "fuente": "LT7Noticias"
   },
   {
    "titulo": "El gobernador de Corrientes pidió una \"gran discusión\" en la UCR: \"Nos falta trabajar en la construcción de un proyecto propio\"",
@@ -263,10 +263,22 @@
    "fuente": "Perfil"
   },
   {
+   "titulo": "La Legislatura declaró de interés cultural a la librería Zival's",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZRMkV2ZEJsUXRfNXEzTTU3eGVkWUJzOTBXS0ZFN29WS3FEWHNneVlDQXBHdnBJMjFGUWRBVHA0OWxSZUpIYjNFdFpiMHdVTVRlMmVNdWlMcnpTOFpLX2ZzMmJKUUFWbXY2V0hFWnJoM3QycGhxQm5Da0JwM0laU0lqbFJCVHRWTlJ2aTViQ2dyekdjanFsUm4zUHo?oc=5",
+   "fecha": "Mon, 21 Dec 2026 09:37:19 GMT",
+   "fuente": "Radio Buenos Aires AM 1350"
+  },
+  {
    "titulo": "Juan Pablo Valdés: \"esperamos que en una semana o diez días mejore la situación\"",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEowdHFya0I2clVrdTF2QUI2enFuR0NiZEg1S2c4SUFKV0pZRWd4U2FsSWtIVDRTRS1lRkVveWIzQXVrYjFGZFN5MWlRTjh3QmxiMHp3Y1FadlFZcV9wRkREWU9rSlFuY0std0dFS2FOaTByUkRadnk1VFBqc09zWjB1dmhfS1NmZTF6UGx4Z1phZlpVNTFZbnkwMTk0dlVKV09qRnlfUk1qcjNTS2FPQ1Z2cjY0U0tsam0ySnpn?oc=5",
    "fecha": "Mon, 21 Dec 2026 18:39:41 GMT",
    "fuente": "República de Corrientes"
+  },
+  {
+   "titulo": "Crecida del Paraná: Valdés espera que la situación mejore en diez días",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSzdrUXNWX0tYT3FPb1hDbUJkY2lTVlFHZG96OGJJRnZvekRxLWpFNWtOaE9sNko5MVlfbjFrUUlWOEg4LUR0ZTdoZEVCQVhIRE5NRmFmWXZrYUVCcVlDQ1gxb1d2WE1wTnV3UTBjdXpSSEdRZ0lDTWJmZzZPeUM0TFpLUTZjb3dCQzZvTzRaVHV0ZmF4TFBUMS13X3BQVjZjcjNUY1VMTWo1UElIVTNj?oc=5",
+   "fecha": "Mon, 21 Dec 2026 16:03:14 GMT",
+   "fuente": "Corrientes al Día"
   },
   {
    "titulo": "El Gobierno encara una semana de definiciones en el Congreso, mientras crece la expectativa por la cadena nacional",
@@ -279,18 +291,6 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeWxudE9HdlZLX04yTzdLU3ozQzk1OXJOMHR0QTFTbmotcWtWNjZxOXdDaWU2YTR0eDFPQUNrNVAza0lJTVRGcVZwN2RNOU5oNnlLRlRYQldVbFlWalJFdlV6RWcyNzM2bmJUcjFwQ1l5VzkwZlNpa2pHdHc1OWsweURValRQdkFrMG5BMUt2Q2wwd2VzR19BazJTenRrYjllanFIVjNBQ3JPUzhHbmp4c044bmN1dDJpQWpjZ3E5RmhhZ3NfZXpkTk5zNFJsVDlSVEVfONIB1wFBVV95cUxPWVVSbWxTbWlIOV9EbW9Ib0ZyRS1zRGt2NEtkTW9vb1NtbERiekV4RnFCZnE3alM0RDRFbC1IOGs0VmUxc2NOeDMwcTMtYlhXODJsWmprVDNLTUxkaHh6YlZONWluaVZ6TW81WENQaWlzaFJ1UnFvcXBRVXduMkRCczVaVFNlQjdsUlJ2elFLZ3h6LTUwQTVPS1EzV2FHQnhXemRPakVZQmZDMjd4Yl95bDZELV9TTHJUV0dyZmpTTVkzc0w4aGgxWjNjLU9Hb1BLTmwyTkVTSQ?oc=5",
    "fecha": "Mon, 21 Dec 2026 13:52:53 GMT",
    "fuente": "Radio Sudamericana"
-  },
-  {
-   "titulo": "Valdés comparó la industria de celulosa con Vaca Muerta",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTY2QWhyY216eU1CRkl6djNZODhpYmJBRDdDMFAwUThiclAwdFRpRU9xeUNiZmM0WEllclZwYnZ3a1Z2cVdUYXZDYXNFUVBzc2hOaXFoRzhmSzJFRm1STTFTWVVZdm1meGFoU2xWT3hvZnBVZ2xjd0lKZjdHT0dJdTRDYWhlV1Q1WDd0ZDNDSmpLNUgtUHphSklR?oc=5",
-   "fecha": "Mon, 21 Dec 2026 13:30:15 GMT",
-   "fuente": "VirasoroVirtual"
-  },
-  {
-   "titulo": "Corrientes: asueto administrativo para el 24 y 31 de diciembre",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFZxLUx4cDBaQnAxaXNJbTZ0TFJodWZRNEtfZWc2Y1pyR0FGUUVDRHNWVzdkU3RGR3VuRTBhRko4MHRoUVFtdzZLV3kwdl83NElQajdKVG9sXzZwSU1xY05lVjNiOGZ1cVdmei04XzZWVnp3ZzlTSHlJU3hwWjVNcnJmWFZBNWNkOFg1YTVLNDByY0g3dUNsb2pha2IyUQ?oc=5",
-   "fecha": "Mon, 21 Dec 2026 14:25:54 GMT",
-   "fuente": "Diario Época Corrientes"
   }
  ],
  "expedientes": {
@@ -523,7 +523,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-21T18:47-03:00",
+ "actualizado": "2026-12-21T19:13-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -578,16 +578,16 @@
  },
  "nacionales": [
   {
-   "titulo": "Paro aeronáutico: el Gobierno dictó la conciliación obligatoria para garantizar vuelos en las Fiestas",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZDlPTFBCLXJaMU04cmo0eFRfOHF5QmFiSEtHMTZUWWpSdEs3N3ZoSHVLclRiTl9STDd4OVdRbzh6bjZ1NS1rcDBnR19XLWh3aFVHa0M0UHRod05VdHBTV0h3dGJjN0V3M2tFeTd5TWFhNGtWOFBrTFJLLU5oby1SaTh3TGgwMU9PbDlkSWJDLWVuR0hKS2RhYUJuZXlYV1pPUVJTNTluTlJGMnRnZEpjY0ttTUtuQU5TbnVGV1pjdDRzTjhPbEd6Xy1tOEp6MUROeDRkdThMa3lNM1RZZkHSAfgBQVVfeXFMTnZidjEyTGpKWTM3Tlhob3RGT2R6X2J6OGkxRlVtang4QVpPb09KWWtyVVdWOUlQZS1scXpuSjB5aG9hUHozQ2JuU0tkNTI1YjFKX2swdnMyY2d3dXVzaHFsYUczUXVVZzJQTW5BSjJVc19NWnc3LUNONHhlN2F3N3JFdWwxX1J1UmY2T2I4VEYwSEU2ek1QT3lQeTBPUXdBTEJ4T3dCTnh6cTdRZG9GcHVENDJSMnRIaVU2NVJyXzRwZkJjamV5dWJCaHhIaFVrTWlwVzlkSGR2dVJxT0huS1pDRm5PU3MyTUdITTFTOWsyZWgzZF9ZMEg?oc=5",
-   "fecha": "Mon, 21 Dec 2026 20:23:00 GMT",
-   "fuente": "Infobae"
+   "titulo": "El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las Fiestas",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSExIRldId0JKVG50MGlKVVRnMjBwVHc2eU5rVS1XZnZTRzA2YkJ5RnlKZFRrX3Bybkh6MGlITFpucnBSdUkyc3FxRnp6dkw5SDk2RFdCNC1rOWZNV3lnb3c1N3R3UzNyX2ppc1loemtTWlJrZmpHRFNJQlByMFMzT0RRUjNHOEVZclhRTjBOU3RkV0FFMW1PSW1UOFMwdk9uWnFiN3dsWUtNS2VoQldwcTJpeXpRNjVBRUNlT0hpUElmeWJnUnFOYXVKZFhoWXozU1JSMmZsTFJYMlJrcnRPbHdhQQ?oc=5",
+   "fecha": "Mon, 21 Dec 2026 21:36:00 GMT",
+   "fuente": "La Nación"
   },
   {
-   "titulo": "Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos hubiéramos pegado era bíblica”, dijo el Presidente",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ1VGZTNnRTg5RHRtTkR0ZTNSWF9wN3h3UzZIVzVlSnl3SGVlcE9ObXFwdjNNNzJoS0pFRGRXMDNxbVppd0hNZ2diZ2xvb2s1SWdKamUxMVFZWnNaNVpvbk5LWkZMR2JyenlFSFhkWUFUOGZZVWNrYkQzVmkwbDVEZ2l1cTFaUVdvSDhuT191SkhQY0dSUlcwM0Exb0xZTS11QjBDc1lJajZFZ012eHNDVjlSMEJKWU4wQUtKZTlBSW9ma3lMUlRxTEJlN1BCeVo4WFhoMUpWUUI1dVA2VU5sdw?oc=5",
-   "fecha": "Mon, 21 Dec 2026 21:30:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Diputados: el oficialismo dictaminó el Presupuesto 2027 y el Súper RIGI y se aprobarán mañana",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOE5jcVd4aTF3TUlfUDNZWHM0MXM4SkJGUm9xVjBqX1JCam13RkkxZnJzcHpOcTFLNDFLRi1mM1h0Y1I3WUtucGI1U3RZX1lRWFJGM1VLMkZtT3VtTzNwVEEtOWFpNmYtcXM5Nk1HeG5DSy16dzdwZV9kNDFqdV9YajBuc255ZmNLQlktdEpERThhV2lzbFZLeEE2Q09OWDd2a0NzOUNHVXlZdldtZ2pYSERDQk5fbDFKZndsNFVvbEFxTXY0ZVNhLVhYdnR5QWdYWnk40gHuAUFVX3lxTE8ySF9oNEF6b2ptRTVCakF4aDZpVXpLNFRfRi1uUnVKZlRGMXpDc2Z2M2U2R0N0QlVXTktkeDhHMmItanlrd0FUZ2hjVjNka3lwRnlac0RBWFlQd0ZYd2ZHRHh1OGJGYURDbHROclU4ZEdaYW9nQ2lRVFZreWhIMTJBLXVNRllpZzFONkVDbGpyZlJWVzJwT05TTFRvaEZpS1ltV2QtVXd6b3VfcHE3S3FaUTN3a2lTbU9qYTBYSFFLWE9SbEtXMGI4a3ZfZC1Gek0xZWVpVWZvMVBHaE1ld2JVSmxNLWNEVmc5d09hdlE?oc=5",
+   "fecha": "Mon, 21 Dec 2026 19:23:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "El paro de la CGT: hay protestas en todo el país contra la política económica de Milei",
@@ -596,16 +596,10 @@
    "fuente": "Página|12"
   },
   {
-   "titulo": "Corrientes: reforzaron trabajos de prevención en la Costanera por la crecida del Paraná",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRVRnRWwzTldmbG1ZNjl3X2JBcUpiVVlmUE42bWhDM0ZkSmdlYTlPR3VhaWhtQV9RbndOUTV5ZkVRcVVJMmhjcFpRYnluMS1QN3l5RnNxbG1pelFGc21IaUJKYkVJaFJnTWFuclRjSzdjZnRaUGxVaWFLY1ppSU5rMkVRbXdiZm41UTlQRUtvemVzNXJSTU1WaXlTQjlJaXo0bTBuQUFCTWpDZ1hDYnIwaTVoWDdXWEdhb1JvN2Q5VGFGTkdVZzcxSHl5VHpzQ1phZ294Rg?oc=5",
-   "fecha": "Sun, 20 Dec 2026 15:10:00 GMT",
-   "fuente": "El Litoral | Novedades de Corrientes"
-  },
-  {
-   "titulo": "Alerta naranja por tormentas en Tandil: el SMN anticipa lluvias intensas, granizo y ráfagas de viento",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRy13cS1aTEQ3eFdXQS1qSHRNMnJVU2ZJVTVaYWlaMGQ4dnA1UVZ6Xy1OMUl1MUNNSEhZbzFUZFFtQXRnV044dnpDS3JYQjJsWHlhLWRXak81YUhqeUtfS2RrdFdSczNTQkxSa2J0V2dJS1BHTzNHUThFNkhhQkdKTWRUV0o3d0lQVXlZRzNUWjBMdHd5cllkM0V0Qy1XemZncjMta0s4eWVjUmVyR3hIc1RBcUFmSzJ2UWRtTTN2TUFzblByV09JN1d0RFhmOTg?oc=5",
-   "fecha": "Mon, 21 Dec 2026 13:23:07 GMT",
-   "fuente": "El Eco"
+   "titulo": "Rosario bajo alerta naranja por tormentas: se esperan lluvias intensas y granizo",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNUNPcE82MGJiUVZRd1RlbGJnV3NyYUxMZlQ1bmlJQWtjaEFqSW4xeDg5NVp1UnVDcWFpaUllLWZWVHJCOGk0dGw2VmtBZGtrNFJLbERfY2ltVVBpSmNlYThnai1qR05NeHlUNFNUNWZPTWdnRm1Pa2RxSXpmYldzblZBTWZsYVNiakhmMUxRTXZ5QV9vZnNSQzl4TUoxZE8tdHNpUXZJUVlQcjVzdWhEMUp1NkVCclZEVkM0eUpKSEw2Zw?oc=5",
+   "fecha": "Mon, 21 Dec 2026 20:22:00 GMT",
+   "fuente": "La Capital"
   },
   {
    "titulo": "Seis puntanos se llevaron 63 mil dólares en el sorteo navideño del Quini 6",
@@ -614,10 +608,10 @@
    "fuente": "El Diario de la República"
   },
   {
-   "titulo": "El río Paraná alcanzó los 5,40 metros en Puerto Reconquista y Provincia informó 111 evacuados y autoevacuados en General Obligado",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ2lJQVVOeHllai1pRUpfSkc5YS1aeHQxbEEyWkc4RU45R2x6VDc2dFJKVzY3Mko4ZnRSSHl0SVNNQVN0N1J1eTNWbmVCSG5wdEhwMEpza1Q3R3FWemtNUk9kcTl3MTdLMG4wRXd0ZGRLSjhPYjJnU285UDVHRVdvRllaSjc3aWZmUS1GcU5aeHdRZWlCcnNkWmRib0FVZFc0X1ZHT1pTUkJJemtBWncyejhXLXJwSkpzX2F2aEdodU5PVGc2VjdPUUlyYkJiSXZYOXBXMHZnUGRxYlFmU0ZnencyQ3dRcG9VUGUzRDlodkYtZTA2czhkVg?oc=5",
-   "fecha": "Mon, 21 Dec 2026 15:25:55 GMT",
-   "fuente": "ReconquistaHOY"
+   "titulo": "Corrientes: reforzaron trabajos de prevención en la Costanera por la crecida del Paraná",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRVRnRWwzTldmbG1ZNjl3X2JBcUpiVVlmUE42bWhDM0ZkSmdlYTlPR3VhaWhtQV9RbndOUTV5ZkVRcVVJMmhjcFpRYnluMS1QN3l5RnNxbG1pelFGc21IaUJKYkVJaFJnTWFuclRjSzdjZnRaUGxVaWFLY1ppSU5rMkVRbXdiZm41UTlQRUtvemVzNXJSTU1WaXlTQjlJaXo0bTBuQUFCTWpDZ1hDYnIwaTVoWDdXWEdhb1JvN2Q5VGFGTkdVZzcxSHl5VHpzQ1phZ294Rg?oc=5",
+   "fecha": "Sun, 20 Dec 2026 15:10:00 GMT",
+   "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
    "titulo": "El Gobierno acelera en el Senado el acuerdo con Estados Unidos, pero posterga la ley de Malvinas",
@@ -626,28 +620,16 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Lomas de Zamora: imputan y dictan prisión preventiva a cuatro extranjeros y una argentina acusados de reclutar jóvenes en situación de calle de CABA para combatir en Rusia",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQa2VEaTRjck9aTWJsdGZDdHV4LU03bmRXV1F5U2FSU1RCa090dzdmdzlHaGtSY2dxTWVyUDhGd3ZVNmsybHpLYUJZTHh6Zzd2RjBqbWxfYXRfdE94Sy1kc3BZblJTQ1pWYlF6NndWdU5OR3lxMkZsNlg4TWk4SDVpX3Ewa1c2TWN3TGdCTnFkOUpuY0l5YnRNQkRSZWJuTGJ6QU1wLXdjMVpHVE5DNGVRQ1NydE1VOFBfaXhueVZHb1RIalBJejl4Z0l3WUp5YXRzZ2RlQmZqWWZaeGE3UkRlUlVNVUNtYU9CZlhmYUY1cktFX2JVMkp3OENDR0lGVUtNdEU0SUk2ZE10TnpFWXE2c19HMV8tWWV5?oc=5",
-   "fecha": "Mon, 21 Dec 2026 15:03:46 GMT",
-   "fuente": "Fiscales.gob.ar"
+   "titulo": "El río Paraná alcanzó los 5,40 metros en Puerto Reconquista y Provincia informó 111 evacuados y autoevacuados en General Obligado",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ2lJQVVOeHllai1pRUpfSkc5YS1aeHQxbEEyWkc4RU45R2x6VDc2dFJKVzY3Mko4ZnRSSHl0SVNNQVN0N1J1eTNWbmVCSG5wdEhwMEpza1Q3R3FWemtNUk9kcTl3MTdLMG4wRXd0ZGRLSjhPYjJnU285UDVHRVdvRllaSjc3aWZmUS1GcU5aeHdRZWlCcnNkWmRib0FVZFc0X1ZHT1pTUkJJemtBWncyejhXLXJwSkpzX2F2aEdodU5PVGc2VjdPUUlyYkJiSXZYOXBXMHZnUGRxYlFmU0ZnencyQ3dRcG9VUGUzRDlodkYtZTA2czhkVg?oc=5",
+   "fecha": "Mon, 21 Dec 2026 15:25:55 GMT",
+   "fuente": "ReconquistaHOY"
   },
   {
-   "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora en la Provincia de Buenos Aires",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUJaX0tkUHZuczF3cUNmMlU2T296SDRlMHFtdy1RSGU1YVFnS2J3T1JkUE5TVC1CTHRmUnVLcy13S3V5eXJ6eFZOUnBTXy1RTllUVXJ4TWJ4elhZY2VHalltNTN5aVdwMjF1cjAyOXIwU0JrNlNlRGVPTkVLb05YY19id3dLX29rRE0wUGx4OUtEMy1fUVdYY2xOWllpSHJtYkc3RUdRWW1xOE1HNlQ4em80X2VsdFN0bWo1SWd0Ul8?oc=5",
-   "fecha": "Mon, 21 Dec 2026 12:57:36 GMT",
-   "fuente": "Clarin.com"
-  },
-  {
-   "titulo": "Belgrano Cargas: el Gobierno recibió cinco ofertas y avanza con la privatización",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTBtZThwLVBuRC13Tlo4MXBXSGQ5S0xsX1U0ZFRWODFrQnBWdlg2SG0zMjNSMmJ1VUYwTnpWLWlzeDFXbEo0UXUzdmZOd0JJQU5XVTBJaDVyT01ISTl5by1oTU10cGVuTXNNRlJiVk1wRExUUk5GZDFWSnBiUml5SF80Y0dfWnpQOU02SDRPTndJOTVWamtDQmxLbDVTY0oxcV8tU1J6QXdNRjl4Ym1LYUgxdTJCaUHSAbwBQVVfeXFMTnNJMkktR2RYRks1akRuTUxITXdkOFhwVEk3MlFKSVdNTDJlbEZrcVlkcXpieWdMU0h2SWxpbHhERFBBWDNxTFo1ZkVxVmJoRk1YN1o4VVVqRldHdXhYWVo5WWpXM1EtN054M181Mmk3azhzTUtDaDZQLVBUV2VGbmFRUUFMRy1rdlZuNkZzMDdSX0xTMnB2ejZEbmdTNUowV01OZG4zbTI0dzRiYklDOU1XcnVYRktMLUREZXY?oc=5",
-   "fecha": "Mon, 21 Dec 2026 14:17:00 GMT",
+   "titulo": "La fórmula de Javier Milei sigue abierta: alianzas, desconfianzas y cálculos electorales",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUGM5eTVEUnFwS25yYnZwQ3pUVFR0YVRrMG5rTnZYZ0lsdU41WGI5NlZ2UmdKSXVtWnhiclI1UEo3MlNSU1d2WXRQLWFwWGtnSkY2bW0wSFJFUEY2MXQycjFVNlN3TU0taDJRSVJxXzRPYU5GTmFlQTZ5NHNNTlFaYWs4RVZnS0w2WThmS3hIQ0tURWg4OEo1OGpXMGUtR2EwOC1RRm5DVmh4VTY3b0txcG5GN19Lc1Eya2Jod21jbG43Z9IBxwFBVV95cUxNdV9KNXVTdlo4MjVZSXNjVTd6U1Q5UnhJN25YaUZNOEF4djFVY3RFSENxQ0xqVmhSNGNyZDZ1RXNYZkxINkZ6R2VzdVhBVm1lTm1PbnNzdU1zTC1MSGpZdVRVMm04QU9BQXI5emZkUi03ODVkQTNpMHNya085ZEJudzdHWnZLNmdfZkhibXdEYWVSLUNjT3pKWVdCckQ2aDBLRHlXUUF5cExMeVhRUVpWVU1ZTnN3enVOV1JZYlE1YUs2WXlzR1dB?oc=5",
+   "fecha": "Mon, 21 Dec 2026 10:26:00 GMT",
    "fuente": "Ambito"
-  },
-  {
-   "titulo": "Por la crecida del río Pilcomayo, cerraron uno de los principales pasos fronterizos entre la Argentina y Paraguay",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2tVY2VJYTNBNFI0M25ySHBCNkpnU2dqeHZzS3M3TU00SHdFRUQ1a0RaR2c1eDJnSmtnQXc2bFAxMW1vd0l0RC05VDVQRUpROUR3TjZvZFJHZjd3Vi0wQ3FtSS1veXJXdkxRcmRoS19aNkJfcjRjUkR3RFQ4ZUJ1Z1dUY0tTeUJKSVVsV1JqcjFfdGhSWWVBNDlibDFBLUlPSm1zTGRWZ3ltbHRWOFBmYkhuaTgxYXhpYTc1NWdMZXFRTWZQTzNVSmFpTWFuWG9yZFdIckl6MHY1ampJMW4yaFpBUEYyUGZXSDB3RtIBgAJBVV95cUxPVDF0d0FGS0k0ajcwR1BlRWdINDEzUFlTUlZRdlZWUGVNZmM0NlZyWEZVQVlUX3pYLU9kU002MEJ6enFNcExrdWlZTHNkUHMwNnlvYjF5QlNZaUJzM05uaXFXR1BzSlJ5MmNKakF6M0JvVnJGN3Mzb3ZZbE0xRGJ6MnZlak1PTDBxYno4MkIzNjZBZUFvaUdKbkJpWWVBUVVuN0JEZnpWQ3RmNHlvU0tsV0h0TDlFMjNFWTVoNzhqSXJaZ0VSWXRiX0FjOWhCMEJWdXNzczlhSHhockZDbTU0RlVURmk4NmJHLTdfS0lFXzNPczZvOWR3MEV5ZkdUVkRV?oc=5",
-   "fecha": "Mon, 21 Dec 2026 03:05:47 GMT",
-   "fuente": "TN"
   },
   {
    "titulo": "Registraron una impactante tormenta y granizo en PBA: siguen las alertas en el AMBA y otras nueve provincias",
@@ -656,10 +638,28 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Tormentas severas en Entre Ríos: rigen alertas durante tres días consecutivos",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVEMyVlBRcnhCS2ZxTnBTdW1pS0dkdkV1TV9YV3dMMTBTR3ZnYWRyRGpzRS1GeGpjRDRRRjVkazQ0VlVuTENGQ3FyYjVDeENQaWhKMC02cEJUYjY5aUYtSzRWa2VYY2VBUDRNSERFSzRlU3d6UF9HQlZlWDJMRnl3VlV6dmNWejV6TXV5alg2NzNRQzA2WlZZdjhGZ9IBlAFBVV95cUxQSVA5aFBFSmNKQWdZVVFVZVFaNXd0LTdUcDhnajFIUUpsZEJONkZzX3JzZUxFLWRYQUpmYmxBeEVyVi1kM3J5Mk1tUXA0MGRKTkJQZmZXYWFiLXZJUzNyWFZaN0JmYTNKRmlwUm12WnVYLXBrRXV5X1BRcVBKdFdJR2JWeHQ2Y0xuLUdmeERsZl90TXRP?oc=5",
-   "fecha": "Mon, 21 Dec 2026 07:29:45 GMT",
-   "fuente": "Elonce.com"
+   "titulo": "Cerraron el paso fronterizo Clorinda-Puerto Falcón entre Argentina y Paraguay por las inundaciones",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX1dhYm9fRlgxZVkwamNXSGRmVEwxTkxnbU1MZ3lfNmkzRXEzeWxaY0QzdzN4V1lNWjZWUTZkNTBhdXUwOGtVVHpFanJzbXg3X0JUdHl1SnptcXFhc1VXUXFsZ292M2JmcmN3QUUzU1hrWjJvRzRYUGEtN1VkOW02bExiYi1odnhkVTZKWU5VWjJkcHhNWUN3RU1qZmlMUWJPU2hwbU1iSTFQX00yUG5WZEFXb2VyNzN5c1ZsblU3N1hmUkpCZnNpQkowbVZsb3QtYThJQ1R3?oc=5",
+   "fecha": "Sun, 20 Dec 2026 22:01:46 GMT",
+   "fuente": "Clarin.com"
+  },
+  {
+   "titulo": "Alerta naranja por tormentas para este lunes en Tres Arroyos, Orense, Cascallares, Gonzales Chaves y San Cayetano",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZU1kQVdmV0VTRWFNaXJuNGN2a240QWtxUERDMDFWQkJEM2lyLWNWRjVRUG1HY3kyZEdKWGVxcFA0MXNDX3RQVTJiTWJsXzhpMk1scUo4SFJFS0hHR05uQllBVEpqeVg2dnZpMUF3blEwd0VUdk5jRXp5RnlnNzFFSXNpRGZjcTFKQ1pVQ0pveUZfSEZWbGNhTUVNdnJkakx1NEg1Z0lEVzV6MDNMT2NpVXhB?oc=5",
+   "fecha": "Mon, 21 Dec 2026 10:13:59 GMT",
+   "fuente": "LU24 – Radio Tres Arroyos"
+  },
+  {
+   "titulo": "Belgrano Cargas: cuatro ofertas, sin jugadores grandes y con la ausencia de las cerealeras y las mineras",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ2VrMHRvZl9vU3F5T29WdUw0UzA5VEt6Ql8xb1ZURk5Xb1Y5TzVhLWVxeHFDS1pkZVlmaFpXZC03MnR0TWpZV291eFNIQTRvZk9BRklVZ3VEdFpqSkZ5eGlxMXd5UzNEM3Y0aU94OVpMTVVNcDNmTFgyRlZJS2lUY000clhjeFpiMWpOVmFQZktYOEIwYklKamlXZEhoVi1XczFCaU11YnhOYkdwd3UtN3VuR09USTloSjlyR3Z5Zkd0S3RFMDlpV2ppRkZaR2VwdklNbWREZ0pla0Ew?oc=5",
+   "fecha": "Mon, 21 Dec 2026 18:23:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Cómo se gestó la caída de Matías Gazzani, el líder de Los Menores que fue encontrado en Buenos Aires",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcl9sZUxhRnBVN0FJZzRuVGZwXzk4TElJWksyckt1alBaZFpNTFhFUFNrTFRJYVNZOUljbm5aSGtPWTNJWHM1eWZMbHhuemt5eXowZjlnNVdfV253Wlo5LUlfbVRsSHFMYzB1OHRtSllEcXRJQXV0SFI5MjJyaVUyNGsxb2UxM3BRTEktR0E5cGpVLVVodDllWk1EY2ktZ1ZWMG04Tm10OXhHQl8tVVZ6eTRUcFdTSG1GR2lHRUFSZ1hmZE13R3EtT1pxQ3VpbHFoemFCb0tVOF9BQ3VpZ3NCbDN1QzlzWExuNXfSAeoBQVVfeXFMTXJfbGVMYUZwVTdBSWc0blRmcF85OExJSVpLMnJLdWpQWmRaTUxYRVBTa0xUSWFTWTlJY25uWkhrT1kzSVhzNXlmTGx4bnpreXl6MGY5ZzVXX1dud1paOS1JX21UbEhxTGMwdTh0bUpZRHF0SUF1dEhSOTIycmlVMjRrMW9lMTNwUUxJLUdBOXBqVS1VaHQ5ZVpNRGNpLWdWVjBtOE5tdDl4R0JfLVVWenk0VHBXU0htRkdpR0VBUmdYZmRNd0dxLU9acUN1aWxxaHphQm9LVThfQUN1aWdzQmwzdUM5c1hMbjV3?oc=5",
+   "fecha": "Mon, 21 Dec 2026 15:01:00 GMT",
+   "fuente": "Rosario3"
   },
   {
    "titulo": "Cinco presidentes en 11 días: a 25 años de 2001, qué piensan y dónde están Puerta, Duhalde, Rodríguez Saá y Camaño",
@@ -668,10 +668,10 @@
    "fuente": "Perfil"
   },
   {
-   "titulo": "Cómo se gestó la caída de Matías Gazzani, el líder de Los Menores que fue encontrado en Buenos Aires",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcl9sZUxhRnBVN0FJZzRuVGZwXzk4TElJWksyckt1alBaZFpNTFhFUFNrTFRJYVNZOUljbm5aSGtPWTNJWHM1eWZMbHhuemt5eXowZjlnNVdfV253Wlo5LUlfbVRsSHFMYzB1OHRtSllEcXRJQXV0SFI5MjJyaVUyNGsxb2UxM3BRTEktR0E5cGpVLVVodDllWk1EY2ktZ1ZWMG04Tm10OXhHQl8tVVZ6eTRUcFdTSG1GR2lHRUFSZ1hmZE13R3EtT1pxQ3VpbHFoemFCb0tVOF9BQ3VpZ3NCbDN1QzlzWExuNXfSAeoBQVVfeXFMTXJfbGVMYUZwVTdBSWc0blRmcF85OExJSVpLMnJLdWpQWmRaTUxYRVBTa0xUSWFTWTlJY25uWkhrT1kzSVhzNXlmTGx4bnpreXl6MGY5ZzVXX1dud1paOS1JX21UbEhxTGMwdTh0bUpZRHF0SUF1dEhSOTIycmlVMjRrMW9lMTNwUUxJLUdBOXBqVS1VaHQ5ZVpNRGNpLWdWVjBtOE5tdDl4R0JfLVVWenk0VHBXU0htRkdpR0VBUmdYZmRNd0dxLU9acUN1aWxxaHphQm9LVThfQUN1aWdzQmwzdUM5c1hMbjV3?oc=5",
-   "fecha": "Mon, 21 Dec 2026 15:01:00 GMT",
-   "fuente": "Rosario3"
+   "titulo": "Más de 5500 comercios de San Luis iniciaron el trámite para adherirse a Sanluiseña",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcTJwckxFSUs2U1B1QzFsbktza2k2a0trMEQ2RlR3TUV3OWRuVWNHYjZTcTBMdGJSU1NuN0I4dl8zWmtRMnB6MENXbFZPaWdwRUpiSkFTLXhqeVZYa0RhSjFXaHdwQWhBVHB4eW11bWwtWlBLZHRSZ2pQenRJRmFkRV9manNTT1BQRTlCVHhSZXp0V1dBTmZLZWpaRDMtMnV1dmpFblh3ZEhheEdmalhBdDFwRDdnNGdRc2Z3ZE1FX1JaOUxHcm8wRmFaU3JrMUFkNGfSAdIBQVVfeXFMTnEycHJMRUlLNlNQdUMxbG5Lc2tpNmtLazBENkZUd01FdzlkblVjR2I2U3EwTHRiUlNTbjdCOHZfM1prUTJwejBDV2xWT2lncEVKYkpBUy14anlWWGtEYUoxV2h3cEFoQVRweHltdW1sLVpQS2R0UmdqUHp0SUZhZEVfZmpzU09QUEU5QlR4UmV6dFdXQU5mS2VqWkQzLTJ1dXZqRW5Yd2RIYXhHZmpYQXQxcEQ3ZzRnUXNmd2RNRV9SWjlMR3JvMEZhWlNyazFBZDRn?oc=5",
+   "fecha": "Mon, 21 Dec 2026 03:04:19 GMT",
+   "fuente": "El Chorrillero"
   }
  ],
  "finanzas_argy": [
