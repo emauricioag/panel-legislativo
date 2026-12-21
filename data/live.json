@@ -512,9 +512,10 @@
  },
  "errores": {
   "senado_corrientes": "<urlopen error [Errno 111] Connection refused>",
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-21T08:11-03:00",
+ "actualizado": "2026-12-21T08:39-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -569,9 +570,9 @@
  },
  "nacionales": [
   {
-   "titulo": "Paro de la CGT y ATE: qué servicios se verán afectados este lunes y en qué horarios",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmVBMDBtMG5lVW12Nk9lZDM0TDJWY1hBbVI0QXZhU2lGMHE5a1VzaEQ4NmRGUC1Mam55YTZMMGdCNGREck50elVnaDlsWGdmQV80NjY5bDhfLVdhc0hEanVDWnJvT2hDNkh4RmtCT3pyVjBLTHlaNmhfZkl2Vk9DelBHTUZtWjJPdmJENXhuNDU2TnpDSXpFZjdGWVFsYmdGbXJyT01XWE9uUzZTNjk0b25pMU1oa3k3bnlIelFfdkNWeWVGRTBTR05pRVk?oc=5",
-   "fecha": "Mon, 21 Dec 2026 09:54:00 GMT",
+   "titulo": "El Gobierno oficializó los asuetos de Navidad y Año Nuevo: quiénes tendrán dos fines de semana largos",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOamlGSXFuMlpULUpJMGN6aV9JcTFPR0ozeFBnNXR2dzdlV1JQRWUzQ0FweGlhSnhLWHM3aDFZNmhobmk5XzVBVkN3eWxYOUlyd1hXd0FSNWlSMzV0WmJ5YjVsY0JXQzlCQ2tTbGhBWFRsc3V0aXh5cnR4a3NOLW5TTURBU0NLc2FvaGVnOGVqaW1ubTlPZkhoSlNhOTZWX1FKcUdhVUF1LU4tUmRqTWQyeWExMmVtRjdhTjJjVndkYWxobmhsVlo5TVg0bnk1YWZOVlhwWTM1VjJZd1JtUVlDQ0N3dWU?oc=5",
+   "fecha": "Mon, 21 Dec 2026 09:26:00 GMT",
    "fuente": "La Nación"
   },
   {
@@ -579,6 +580,18 @@
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNckVhRVpJWDdEQ0ZNRlEwLTN6THZDZVlYX0JqLUFMakNvM3FEdW10alFxcFA5WExBazdBcGtMSC01RXRucTZEQnloQ3lfNXQtRk9EWmZSTk9vOUJMRlRtMlNwaW1xRkpDOFVqZ2h6X0RCWHljRXM5ZmZsRC0wWmZwdm9aS0l0X014cklLd1p4TkdlM2piY0xiQjlENTZHZTFCRWMxTWxHYy1VLVBhaEN0NVYyY3lyQ2h0LWxoRVlqMThzYTRSOXlkX3pZbWdXeWc0Rl9XazhLbUtkU2lFbk55TzBuWGY?oc=5",
    "fecha": "Mon, 21 Dec 2026 09:38:00 GMT",
    "fuente": "La Nación"
+  },
+  {
+   "titulo": "Desplazaron al jefe de la Fuerza Aérea y designaron a su reemplazante",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVEZoN1A0dmwtTERLMTdvN25tYXJQU0N6WTRISmFQX0VqSElXT1lwRDhtUF9pOGw2eHctTC10T0p3dzE5SjRSczl1XzFGVHQ0TnVwbEV3ZFBjQWhBQS1rOXE3eG9LYXU5TzJvcjlxc2w3VHVOTURzM21OYkRaendNWDlqUFZja1RJa0NtTktXYWVqdGxPeXlGbGhyV1NjM1ZLdWxZM0ItamPSAaIBQVVfeXFMUHdqZEVEeDQwdTd5TFdJcUxuYmU0MmRtSWFwU2dXRWkzOUU5YUJlYmhYUWNQSU1TNDltandvRU9oS0lycWZvc0RQQ3dfQjFjTUxiQnlRN1VSUHYzYUZBSGdEX01TZWU2SWVPbkFET3B0VUtWaDFjeFE1THJIdFJEdUQ3S3JIejhzN1Y5b213UE1mbmF1bXliV0JXajNRM2NibnhB?oc=5",
+   "fecha": "Mon, 21 Dec 2026 09:14:45 GMT",
+   "fuente": "Elonce.com"
+  },
+  {
+   "titulo": "Los Milei, entre el triunfalismo y el humo",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTcyRjJ1RjVmcExjOTlIX1RCSURraEt0MjRwZDlMYW1tX0pucl9TejdKLWxnd0hRdFVjdFA2UXhsWkdJMHRLYzZIWXFiVDVfZmtBVE5WTDJmUjR0dV93MzEwNzNNMHE1OEFoMzUzTkU2blJnYlVDNE1OX18zTi02OEdkcHMtT2Y0?oc=5",
+   "fecha": "Sun, 20 Dec 2026 18:24:45 GMT",
+   "fuente": "Página|12"
   },
   {
    "titulo": "Charlas de quincho: el delivery de Axel Kicillof, los objetos perdidos de Perón y el encuentro diplomático de Moria Casán",
@@ -593,16 +606,28 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Los Milei, entre el triunfalismo y el humo",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTcyRjJ1RjVmcExjOTlIX1RCSURraEt0MjRwZDlMYW1tX0pucl9TejdKLWxnd0hRdFVjdFA2UXhsWkdJMHRLYzZIWXFiVDVfZmtBVE5WTDJmUjR0dV93MzEwNzNNMHE1OEFoMzUzTkU2blJnYlVDNE1OX18zTi02OEdkcHMtT2Y0?oc=5",
-   "fecha": "Sun, 20 Dec 2026 18:24:45 GMT",
-   "fuente": "Página|12"
+   "titulo": "Paro de la CGT y ATE: qué servicios se verán afectados este lunes y en qué horarios",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmVBMDBtMG5lVW12Nk9lZDM0TDJWY1hBbVI0QXZhU2lGMHE5a1VzaEQ4NmRGUC1Mam55YTZMMGdCNGREck50elVnaDlsWGdmQV80NjY5bDhfLVdhc0hEanVDWnJvT2hDNkh4RmtCT3pyVjBLTHlaNmhfZkl2Vk9DelBHTUZtWjJPdmJENXhuNDU2TnpDSXpFZjdGWVFsYmdGbXJyT01XWE9uUzZTNjk0b25pMU1oa3k3bnlIelFfdkNWeWVGRTBTR05pRVk?oc=5",
+   "fecha": "Mon, 21 Dec 2026 11:00:00 GMT",
+   "fuente": "La Nación"
   },
   {
-   "titulo": "Navidad inolvidable: 47 apostadores se repartieron 3 millones de dólares en el Quini 6",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmNoSE9RV3g1Z3h0enh0ZUVCQjY5dWxrLTF4SHUweXR2bjM3QkExd1VLUVhmZEFCOTFndFZ3RVJYN0NpemtHRm1raU1iRzJBazZHbEQ2MXRvVFV4SUoyNzZMSnRLRi04bmhpWUNKYzRZQmphSkUtQUZIMFZKT3FZUXlydlFEM3FFTzltMl81NFF1VmgwbnVwS292b2NrcE1xSk5sQjRfeDczWlNSSG9ZZ0xZNVk2T2JPQWZTZEZHanp2VmVUVmRjNjdpaGpEemd1MFpnZGpMWmJTcGJvNHVfUHNCRGpaS0o4d1dtSk9TNXNWQQ?oc=5",
-   "fecha": "Mon, 21 Dec 2026 02:25:04 GMT",
+   "titulo": "Promulgaron la ley contra la ludopatía: prohíben publicitar apuestas online y exigen controles biométricos",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSGF6bDc5TXpNSVZLNDY5SmRZT09hNFVqektocXNFZlZJbmo5OUQ0czdrX2t0NU03eDhsNUNfVzNJdXdLSDBvMHNORU5tYXVYRTFDMVFCTWp5SHZySzRNODBDb3ZhVmk2bk15SGtSR1NIUFU3N0Z0SV9DSm5EX0czUEduTFdVWmFGbFV4Z2lmSkl6XzdpRHY2UjJmN29ZZGRFX2RCemluRXllZHBaREp0VDlqQ0VNNXJiRGI0bWRSRDJKUjdzWk5LbmJRc2ZiSjNZWE40VUhYdTVwM1d3SFJIeDFhNVjSAf8BQVVfeXFMT0xENFpqQnBHQnhSeTR2d0I4enhhRVlrX1NxejdJaVRBM1hPU1VhOWxmR3Q0TVkwVVVtdkxnYXFOM2g2b194aDczeE9ySXBvU2tFWnVwVVF0Z1NkWUd5LXdDR2V5U0VfNFpJc05vTHNiYTJqM0t1TjJZVG5yWTl4ZTRnMWhIUngyQ3h2NTVDOWZEb3BQVk9HOGZ2bGljQ0pZY19CUnE4cERLTm5HX29LSUg4NV9KeFFBcE9zX1VSd0pwOUVvekpvdzJ3bXJJdk10dHM2c2pkaUdqMWh4NHFJSzAtUjRkRWUzUHl6OU8tZEZzdEpjcGVVc2lnR2JDMFhZ?oc=5",
+   "fecha": "Mon, 21 Dec 2026 07:29:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "A cuánto asciende el fabuloso pozo para el próximo sorteo del Quini 6",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd2Q3cFdmclFxLV9LTVBUSDZYWHBEbmpaSDJiQkYtZzhteFkzb3AzZnBsTXlVd2Zla1lwaGZXanZ0eEVRVmFGbjIxcXlIY2dZTk9YX3d1aVJDZHhPbzU0d0RGY3FtTkVZRlBzdTV4UDJCUmlJUTVfa1lwQ0VPMmNSY2hJQl9HLXZ0QV95WjZBNGhHcjVyYXZMak9oWG8xc2U5cFhHZldTSW1mdER2Vl96MEdFazQ0THRfaDRZc18xN1pSVldOdU8zaHFRcWt6dDd6NndEUTJkeUtmQQ?oc=5",
+   "fecha": "Mon, 21 Dec 2026 02:49:43 GMT",
    "fuente": "El Litoral"
+  },
+  {
+   "titulo": "Tormentas severas en Entre Ríos: rigen alertas durante tres días consecutivos",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVEMyVlBRcnhCS2ZxTnBTdW1pS0dkdkV1TV9YV3dMMTBTR3ZnYWRyRGpzRS1GeGpjRDRRRjVkazQ0VlVuTENGQ3FyYjVDeENQaWhKMC02cEJUYjY5aUYtSzRWa2VYY2VBUDRNSERFSzRlU3d6UF9HQlZlWDJMRnl3VlV6dmNWejV6TXV5alg2NzNRQzA2WlZZdjhGZw?oc=5",
+   "fecha": "Mon, 21 Dec 2026 07:29:45 GMT",
+   "fuente": "Elonce.com"
   },
   {
    "titulo": "\"¡Me sacó de la cama!\": ahora, a las 4.23, fuerte temblor en Tucumán",
@@ -611,10 +636,10 @@
    "fuente": "el tucumano"
   },
   {
-   "titulo": "Del corralito a Lavagna: cómo Argentina salió de la crisis de 2001",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMlJ5cUIwdFFCbmpTXzJneFVjeWY3TjNfQmEwMVpSNG51OGZGNVYyRmlWTTN3M1hicHViUnpRZTBOZERaYWRIUFZxbHpQV3U5WFUzeUYySFZaSjlfRzIxb19WNjFBUWEtUXpjVFUzWGExQnI0NHlyR3FSQ0tUTGJ5VzNYWFMzNnZwcjdOOHZIMXRZQXNGc0p4bk5oT0I1TVBFQjVXOFJxbGJ6VkwxU19N?oc=5",
-   "fecha": "Sun, 20 Dec 2026 09:03:22 GMT",
-   "fuente": "Perfil"
+   "titulo": "Crisis de 2001: las 25 claves para entender el estallido que cambió la Argentina",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT083WDdvNEp3cnRfbjhaaEdyc2F1bEpiclBlQTU3YnVtdHpReEl5SHMzVHc4VWRGQUZpTjZjbUtaWmY5MlVZcDJEb0o0OWpId25FU3FaejVLNmg0NnBqTXo5ZDJYV2IxS21INHlibDhYNmRCMElHQ0w1V0F5OTNsMmtxT1ZSTHc0SmRBeW1xWnpVUnJZVm1iMFZuaXJwWThpNHZMY3FENS1aU3pWWnNYT3VR0gG3AUFVX3lxTE9CQm90QzBkSEdwYndQRk1EbFVSLVVXUmN6VmhJSHEtUWpNamN1MWFKdWE2bVZ4M0ltODRmYmZfeUd2cmkwTE5XV0ptZEhUY3ltTEdfY3RTQVVRUnYyOEx6OE5rRE5GTjkyd2JWTWtRNnppRnItVTdQbDFfNHhZRmxURnZVN0VGTmFMWEZKMDlfVUxDZXdCaFlaMUFkUlp6UWFUT1NGalFfS0lTenE0QUVlcjhBWlo1VQ?oc=5",
+   "fecha": "Sun, 20 Dec 2026 15:09:00 GMT",
+   "fuente": "Ambito"
   },
   {
    "titulo": "Rosario Romero destacó Viví Paseo 25 de Mayo: “Fue gestada por los propios comerciantes”",
@@ -623,16 +648,10 @@
    "fuente": "Elonce.com"
   },
   {
-   "titulo": "El Gobierno oficializó los asuetos de Navidad y Año Nuevo: quiénes tendrán dos fines de semana largos",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOamlGSXFuMlpULUpJMGN6aV9JcTFPR0ozeFBnNXR2dzdlV1JQRWUzQ0FweGlhSnhLWHM3aDFZNmhobmk5XzVBVkN3eWxYOUlyd1hXd0FSNWlSMzV0WmJ5YjVsY0JXQzlCQ2tTbGhBWFRsc3V0aXh5cnR4a3NOLW5TTURBU0NLc2FvaGVnOGVqaW1ubTlPZkhoSlNhOTZWX1FKcUdhVUF1LU4tUmRqTWQyeWExMmVtRjdhTjJjVndkYWxobmhsVlo5TVg0bnk1YWZOVlhwWTM1VjJZd1JtUVlDQ0N3dWU?oc=5",
-   "fecha": "Mon, 21 Dec 2026 09:26:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "Gualeguaychú entra en alerta naranja: anuncian tormentas fuertes y hasta 100 milímetros de lluvia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlA1eHpkUlVucUE3SVNzaVlQRjdWNUluSl9LTFd4aGgyZm5UYUZXMUswWkIyTVNENnplTkN2dVdXeVRzdUxTZjRrUUV6Y2FmLVVBTkF5RTJ3MHFHSHVmSVZlOG5MZE9MYTBoWUhzSEFlN04yQW1ZUDFuVjBFbGp5MEVIMVRqcjJrdzdkMmtrYjNheEx6VlVabGNQR21YRVkxRk9CS2p5Q05adVpvRHFtT2pXUkd4ZUVSM1RTQnZSX0NTZw?oc=5",
-   "fecha": "Mon, 21 Dec 2026 00:11:17 GMT",
-   "fuente": "El Día de Gualeguaychú"
+   "titulo": "Di Nápoli en la apertura de la temporada de verano en la Laguna Don Tomás",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVVBcGJaZzVaSWYtYkp1WXcxam1ScFNlY1lQT0xWcGRWcmFoX2tTaVJXalpuMWoxeF9GZFFkRHV5dmh4YmxBeWhnRWVzTWdjXzU3NUxtMDlrRjlnTnkweGkyXzlqRmtqOFVaYldVdjVnMHpmcHpKYUNGZ002b3l5V1NMVHBPOWNqZlRLcWVPT1V1QWxwMDdOTUZJQndpaUg2WTRQYVRGa1BUZWtxSXRxbUw4ajNVU1VWLUx5Q2lVZS1yTkE?oc=5",
+   "fecha": "Sun, 20 Dec 2026 21:53:00 GMT",
+   "fuente": "El Diario de la Pampa"
   },
   {
    "titulo": "“Ya está, perdí”: la fuga que delató a Matías Gazzani, el jefe de la banda narco rosarina “Los Menores”",
@@ -641,28 +660,10 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Di Nápoli en la apertura de la temporada de verano en la Laguna Don Tomás",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVVBcGJaZzVaSWYtYkp1WXcxam1ScFNlY1lQT0xWcGRWcmFoX2tTaVJXalpuMWoxeF9GZFFkRHV5dmh4YmxBeWhnRWVzTWdjXzU3NUxtMDlrRjlnTnkweGkyXzlqRmtqOFVaYldVdjVnMHpmcHpKYUNGZ002b3l5V1NMVHBPOWNqZlRLcWVPT1V1QWxwMDdOTUZJQndpaUg2WTRQYVRGa1BUZWtxSXRxbUw4ajNVU1VWLUx5Q2lVZS1yTkE?oc=5",
-   "fecha": "Sun, 20 Dec 2026 21:53:00 GMT",
-   "fuente": "El Diario de la Pampa"
-  },
-  {
-   "titulo": "Llueve en el AMBA: hasta cuándo durarán las tormentas, según el Servicio Meteorológico Nacional",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYUt1TUlIR0FFVmJJXzdLS0hrX3RNWlUwU0JUc29USHZZeG9EREtGZXo1d3NmSTdlLXl5ZE00WC1kSmY2ajRsaFhzQUlXTGJFV2I5dFpFZEhjUk1NQmJQTndxdFVucW14UDJJZ3lzRVJNNzNiX210SG5pYmliUzFseW5RcUdzRHJOTFlGbGZpNFVpWTdJMGRQQ1RrU29vbEI4Y3ZJRXNpTlRTVGxDeWdaaUI0YXVLc2FpdEIxUFR5d2ZnZHdGNnhULWRUdklONWVRdGc00gHnAUFVX3lxTE1URzdHZ0I4dldJUmtLLTgxbGpnUHpBLXVvNjNaRTUyOTgtUzlmaFhkZUh2SXRiTFd5UUJ1dUU5WWw0NkV2amtucEpuXzhWT2hzVmdhemVReTc5V0tLMkdsR1hLUEUxeW5ZdGlqaDhvVEFaMC1iMW1lM1daUzhSXzlhXzEyVFRVVm5EdFdGYldoQm9NbzgyS2FRRmZudTJjdEpLZ1I1ajVSc0lmMWZ6RlFZVzlzbm1zV0lpX3BidVhTUkpoblBjSkYydGRScDdMakpOVmpkUHF1RmZQSURXZV9sd21wenh5Zw?oc=5",
-   "fecha": "Mon, 21 Dec 2026 10:01:04 GMT",
+   "titulo": "La dolorosa despedida al adolescente asesinado de un botellazo luego de una discusión por un pantalón en Berisso",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMTJUd0Q3S2Myd1BDSndZNW1BeS1IQjgyMnJ6UUpVdzBEMDRWTmloSTBQeTlrMnF2ZGtSQ2NySmM4M1NpUUtCVFdpZGhZeFlpcS14U0FGbXNtcUQ4S1g5NlhSd2x5RVdYNmczLVlnMVhsU3lacXluOC1lUU1QM2NSS2xBUkJ4SjRITHZTS29mNDczOWFHa01CeVkzY0F0d29VQlNodFdVcGIwNU5NaGgzczNvTG9qMHprQVVNdnkzZlJMd3Q1SGJVVVV2LS1kSEFHb3NWelpEOE5TNjNSSXNCbUttTnNZWnRs0gH8AUFVX3lxTE9Nb0JTeHVVazh0THFYcVlGNnVSeXVSYUZFWG5IU0RkblpwZ19vVGZBemtHUGlwNmtPdlZXSG5rVHNpbFprU3lCM3dwajk4M3JyQXV6Z05jdGV0X2Z4M2xBY09fNm1raGx3YVE4dUJXTS05bVlZT3daam9HZ1pmU2JaUjgtRmNzXzIyRVhhbXBuWk9idUVCRkxhc0xMajFTWnNPdUR0NGVHemxRQmJySVNMLXh6eFZ2bEpha1JBWEw2cWV2cmxMZ0xXSTE4cm8xeGpJa1h5WnRUZlBIOTRYNFExX2FySVM5R1hXS3VOX3dDZk54MnJjWWs3Ui1KbA?oc=5",
+   "fecha": "Mon, 21 Dec 2026 02:26:00 GMT",
    "fuente": "TN"
-  },
-  {
-   "titulo": "Alertas naranja y amarilla por tormentas, vientos y calor extremo en 20 provincias: qué dice el SMN",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYzRVZFVsTHNiVkdlYnkzZ3RtS0hoaTRlU0JwX3ZZd05MME54MEplRkI4SnBvT0FGWVpDcF9VeXdYb3ZMR05uazBFdksxQTYzUXpzeXd3a205bVZWdzFZMHI2YVdFbG9nSm0zSTk3NmlDZ1M3ZHVyV0VvUXlBT0ZNTi1oSzgtZU5iSDRzU3lCNWZnTElDLWdGTTRvbU1Wc2dvN2VMY21odGVZQmV2WXBNZWNYV1FBVGVlMGdXbnYtaFY3Z0dla1JDdkRZakt1OWI5VXJJTVVsMkdSLS1maUE?oc=5",
-   "fecha": "Mon, 21 Dec 2026 09:40:33 GMT",
-   "fuente": "Cadena 3 Argentina"
-  },
-  {
-   "titulo": "Intentaron escapar de los controles: hubo 18 persecuciones en Bariloche durante el fin de semana",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONnJsYzdZa1dCNE9DaUZDUl9MZjZ2N1JBeV9hRDF4eXZEbnlMdEpjZDV6SkwxNXdiNi1MM2N1NGNCdk5rY1ZxRlJ5THM3eG1WNTBjWUNoQkszVEc1YVgtMk52cURrZ3haY0g5emV3OUVsdWRYRlNkMFlqNVNVeWN0dVpuUE5wR0FxWXpaUDVFcmpFYU5oRUdMeENFdlF2VS1qZGNFZHdLLTFLV1h5ejJRZmFzODBXQTFZQmN3dUVsY0cyYUw0V3lRUDN6clVmbzY1UkwwWHdneVo0SXNObVN1eURjcGVzckJxdktVR9IB8gFBVV95cUxNRUluLXNVcWpVZUlVZktZcUlEUjk2aTZ1WmNVSEhGV0tsVE9oTmVfeTJoVzhsN2hJODlwT0c4RkJERGEyU3MxbFExODhheWc3cjhUUndLOExoQWF0SkRDZXh4RWUySFVDWkIzOXF3QktETnZ0TXNiZDZMYzFUNEY2N2lUMW1wVmJkS1FqSjFHeURmZmhIMXpRb2p2ek1lSG1tSlg5eGtSU1A5VmpfVEp4RUJ0dmNVdFFRTEFDeUplNlNkRkZZTUF1Qm00Ql9yM0VnbkhvbEphQ3FHb3NfZlpvajVTMXEwcVpsRFU4TVE2UXhiQQ?oc=5",
-   "fecha": "Sun, 20 Dec 2026 22:35:12 GMT",
-   "fuente": "Diario El Cordillerano"
   }
  ],
  "finanzas_argy": [
