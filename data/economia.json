@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-22T09:05-03:00",
+ "actualizado": "2026-12-22T18:02-03:00",
  "informe": "261222 Informe Datos económicos B1.md",
- "firma": "[[\"ipc_nea\", \"2026-10-01\", \"1,5%\"], [\"ipc\", \"2026-10-01\", \"2,2%\"], [\"salarios\", \"2026-08-01\", \"+1,1%\"], [\"emae\", \"2026-08-01\", \"−1,7%\"], [\"reservas\", \"2026-12-17\", \"US$ 51.577 M\"], [\"dolar\", \"2026-12-21\", \"$ 1.627,89\"]]",
+ "firma": "[[\"ipc_nea\", \"2026-10-01\", \"1,5%\"], [\"ipc\", \"2026-10-01\", \"2,2%\"], [\"salarios\", \"2026-08-01\", \"+1,1%\"], [\"emae\", \"2026-08-01\", \"−1,7%\"], [\"reservas\", \"2026-12-18\", \"US$ 51.833 M\"], [\"dolar\", \"2026-12-22\", \"$ 1.627,71\"]]",
  "periodos": {
   "ipc_nea": "2026-10-01",
   "ipc": "2026-10-01",
   "salarios": "2026-08-01",
   "emae": "2026-08-01",
-  "reservas": "2026-12-17",
-  "dolar": "2026-12-21"
+  "reservas": "2026-12-18",
+  "dolar": "2026-12-22"
  },
  "base_del_dia": {
   "periodos": {}
@@ -151,36 +151,36 @@
   {
    "clave": "reservas",
    "nombre": "Reservas del BCRA",
-   "periodo": "2026-12-17",
-   "periodo_txt": "17/12/2026",
-   "cifra": "US$ 51.577 M",
+   "periodo": "2026-12-18",
+   "periodo_txt": "18/12/2026",
+   "cifra": "US$ 51.833 M",
    "clase": "buena",
-   "titular": "Las reservas subieron US$ 1.836 M en los últimos 30 días.",
+   "titular": "Las reservas subieron US$ 2.280 M en los últimos 30 días.",
    "filas": [
     [
-     "Reservas brutas al 17/12/2026",
-     "US$ 51.577 M"
+     "Reservas brutas al 18/12/2026",
+     "US$ 51.833 M"
     ],
     [
      "Variación 30 días",
-     "+US$ 1.836 M"
+     "+US$ 2.280 M"
     ],
     [
      "Variación en 2026",
-     "+US$ 10.482 M"
+     "+US$ 10.738 M"
     ],
     [
      "Variación desde el 07/12/2023",
-     "+US$ 30.368 M"
+     "+US$ 30.624 M"
     ]
    ],
    "angulos": [
-    "Las reservas subieron US$ 1.836 M en los últimos 30 días.",
-    "En 2026 las reservas aumentaron US$ 10.482 M.",
-    "Desde diciembre de 2023 las reservas crecieron US$ 30.368 M."
+    "Las reservas subieron US$ 2.280 M en los últimos 30 días.",
+    "En 2026 las reservas aumentaron US$ 10.738 M.",
+    "Desde diciembre de 2023 las reservas crecieron US$ 30.624 M."
    ],
-   "ig": "Crecen las reservas del país 📈\n\nSegún el BCRA, las reservas internacionales llegaron a US$ 51.577 M al 17/12/2026. En lo que va de 2026 sumaron US$ 10.482 M, y desde diciembre de 2023, US$ 30.368 M.\n\nMás reservas son más respaldo para la moneda.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #Reservas",
-   "x": "📈 Las reservas del BCRA llegaron a US$ 51.577 M (17/12/2026): +US$ 30.368 M desde diciembre de 2023. #LaLibertadAvanza",
+   "ig": "Crecen las reservas del país 📈\n\nSegún el BCRA, las reservas internacionales llegaron a US$ 51.833 M al 18/12/2026. En lo que va de 2026 sumaron US$ 10.738 M, y desde diciembre de 2023, US$ 30.624 M.\n\nMás reservas son más respaldo para la moneda.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #Reservas",
+   "x": "📈 Las reservas del BCRA llegaron a US$ 51.833 M (18/12/2026): +US$ 30.624 M desde diciembre de 2023. #LaLibertadAvanza",
    "diario": true,
    "nota": "Fuente: BCRA, API de estadísticas, variable 1 (reservas internacionales).",
    "nuevo": true
@@ -188,15 +188,15 @@
   {
    "clave": "dolar",
    "nombre": "Dólar mayorista",
-   "periodo": "2026-12-21",
-   "periodo_txt": "21/12/2026",
-   "cifra": "$ 1.627,89",
+   "periodo": "2026-12-22",
+   "periodo_txt": "22/12/2026",
+   "cifra": "$ 1.627,71",
    "clase": "mixta",
    "titular": "El dólar mayorista varió +3,3% en 30 días.",
    "filas": [
     [
-     "Dólar mayorista (21/12/2026)",
-     "$ 1.627,89"
+     "Dólar mayorista (22/12/2026)",
+     "$ 1.627,71"
     ],
     [
      "Variación 30 días",
@@ -204,8 +204,8 @@
     ]
    ],
    "angulos": [],
-   "ig": "Dólar estable 💵\n\nSegún el BCRA, el dólar mayorista cerró en $ 1.627,89 el 21/12/2026, con una variación de +3,3% en los últimos 30 días.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía",
-   "x": "💵 Dólar mayorista: $ 1.627,89 (21/12/2026), +3,3% en 30 días (BCRA). #LaLibertadAvanza",
+   "ig": "Dólar estable 💵\n\nSegún el BCRA, el dólar mayorista cerró en $ 1.627,71 el 22/12/2026, con una variación de +3,3% en los últimos 30 días.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía",
+   "x": "💵 Dólar mayorista: $ 1.627,71 (22/12/2026), +3,3% en 30 días (BCRA). #LaLibertadAvanza",
    "diario": true,
    "nota": "Fuente: BCRA, API de estadísticas, variable 5 (tipo de cambio mayorista, Com. A 3500).",
    "nuevo": true
