@@ -1,8 +1,8 @@
 """Boletín Oficial de Corrientes: las últimas ediciones, sus PDF y qué normas trae cada una.
 
-Lo usa actualizar.py. El detalle de cada norma es el comienzo de su artículo 1º, tal como
-sale publicado: no se resume ni se interpreta. Si un PDF viene escaneado o cambia de formato,
-la edición se muestra igual, sin el detalle.
+Lo usa actualizar.py. El detalle de cada norma es el comienzo de su artículo 1º: no se resume
+ni se interpreta, solo se acomodan el verbo ("DESÍGNASE" pasa a "Designa"), las mayúsculas y
+las fechas. Si un PDF viene escaneado o cambia de formato, la edición sale igual, sin el detalle.
 """
 import html
 import io
@@ -20,15 +20,16 @@ CABEZA = re.compile(r"^(Ley|Decreto(?: Ley|-Ley)?|Resolución(?: General| Conjun
                     r"\s*(?:N\s*[°ºo.]+\s*[°º]?)?\s*(\d[\d.]*(?:\s*/\s*\d{2,4})?)\s*[.\-]*$", re.I)
 OPERATIVA = re.compile(r"\b(?:decretan?|resuelven?|disponen?|acuerdan?)\s*:?\s*(?=.{0,80}?\bart[íi]culo)", re.I)
 PRIMERO = re.compile(r"\bart[íi]culo\s*(?:1|primero|único)\s*[°ºo]?[\s°º.:)\-–—]*", re.I)
-SEGUNDO = re.compile(r"(?:(?<=[.;:\"”)])|(?<=\s))\s*\bART[ÍI]CULO\s*(?:2\b|SEGUNDO)|[.;]\s*Art[íi]culo\s*(?:2\b|segundo)")
+SEGUNDO = re.compile(r"\bART[ÍI]CULO\s*(?:2(?!\d)|SEGUNDO)|[.;]\s*Art[íi]culo\s*(?:2(?!\d)|segundo)")  # "del artículo 2°" es una cita
 FECHA = re.compile(r"(\d{1,2})\s*[°ºo]?\s*de\s+(" + "|".join(MESES) + r")\s+(?:del?\s+)?(2\.?0\d\d)", re.I)
 # Documentos y claves de personas: están en el Boletín, pero acá no hacen falta.
 DOCUMENTO = re.compile(r"[\s,]*[-–(]?\s*\b(?:D\.?\s?N\.?\s?I|C\.?U\.?I\.?[TL]|L\.?\s?E|M\.?\s?P)\b\.?\s*"
                        r"(?:N\s*[°ºro.]*)?\s*\d[\d.\-]*\)?", re.I)
-# Lo que sigue al objeto de la norma: anexos, fundamentos, fojas.
-COLA = re.compile(r"\s*(?:,?\s*\b(?:la|el|los|las) (?:que|cual|cuales),?(?: como anexo| forman?\b| se\b|\s*$)"
+# Lo que sigue al objeto de la norma: anexos, fundamentos, fojas, detalles de pago.
+COLA = re.compile(r"\s*(?:,?\s*\b(?:la|el|los|las) (?:que|cual|cuales),?"
+                  r"(?: como anexo| forman?\b| se\b| será|\s*$| quedan? redactad)"
                   r"|,\s*(?:conforme|de conformidad|de acuerdo|por los argumentos|por las razones|en virtud"
-                  r"|cuyos?|cuyas?|que como anexo)\b|\s+obrantes?\b|;).*$", re.I)
+                  r"|cuyos?|cuyas?|que como anexo)\b|\s+obrantes?\b|;|:\s*\*).*$", re.I)
 ABREVIATURAS = "dr dra sr sra srta ing lic arq prof esc cr cdor cdora cpn art arts inc incs fs nro no núm tel pcia ctes av bs as".split()
 CHICAS = set("de del la las el los y e o u para por en a al con sin".split())
 
@@ -59,12 +60,25 @@ def _titulo(m):
                     for i, p in enumerate(palabras))
 
 
+def _verbo(m):
+    """'DESÍGNANSE' a 'Designa'. 'AMPLÍASE' conserva la tilde del hiato: 'Amplía'."""
+    v = m.group(1).lower()
+    for con, sin in zip("áéíóú", "aeiou"):
+        v = re.sub(con + ("(?![ae]$)" if con in "íú" else ""), sin, v)
+    return v.capitalize() + " "
+
+
 def prolijo(t):
-    """Deja legible el objeto de una norma sin cambiar sus palabras."""
+    """Deja legible el objeto de una norma sin cambiar lo que dice."""
     t = DOCUMENTO.sub("", t)
     t = re.sub(r"PESOS [A-ZÁÉÍÓÚÑ ]+\(\s*\$\s*([\d.]+)(?:,00)?((?:,\d+)?)\s*\)", r"$ \1\2", t)
     t = re.sub(r"\b[A-ZÁÉÍÓÚÑ]+(?: [A-ZÁÉÍÓÚÑ]+)* POR CIENTO \(\s*(\d+(?:,\d+)?)\s*%\s*\)", r"\1 %", t)
     t = re.sub(r"^[\s,.:;)\-–—°º]+", "", t)
+    t = re.sub(r"^(?!t[ée]nga|clase|frase)([a-záéíóúñ]{3,}[aeé])n?se\b,?\s*", _verbo, t, flags=re.I)
+    t = re.sub(r"\bde fecha 0?(\d{1,2}) de (" + "|".join(MESES) + r") (?:de|del) (\d{4})",
+               lambda m: f"del {m.group(1)}/{MESES[m.group(2).lower()]}/{m.group(3)}", t, flags=re.I)
+    t = re.sub(r"\bdel? 0(\d) de (?=[a-z]+ )", lambda m: m.group(0).replace("0", "", 1), t)
+    t = re.sub(r"\bde 2\.0(\d\d)\b", r"de 20\1", t)
     t = re.sub(r"(?<![.\w])[A-ZÁÉÍÓÚÑ]{2,}(?:,? (?:[A-ZÁÉÍÓÚÑ]{1,}\b(?!\.)))*(?![.\w])", _titulo, t)
     t = re.sub(r"\s+([,.;:)])", r"\1", re.sub(r"\s+", " ", t)).strip()
     t = COLA.sub("", t)
