@@ -231,7 +231,7 @@ body.ancha .elec{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}
 .leyenda{display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem .9rem;font-size:.86rem;line-height:1.35;color:var(--suave)}
 .leyenda span{display:flex;align-items:center;gap:.4rem}
 .leyenda.par{display:grid;grid-template-columns:auto auto}
-.leyenda i{flex:none;width:.8rem;height:.8rem;border-radius:.2rem}
+.leyenda i{flex:none;width:.8rem;height:.8rem;border-radius:.2rem;box-shadow:inset 0 0 0 1px #ffffff24}
 .leyenda .escala{width:12rem;height:.7rem;border-radius:99px}
 .det h2{display:block;font-size:1.45rem;font-weight:800;margin-bottom:.1rem}
 .det h3,.sub{font-size:.86rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--acento)}
@@ -259,7 +259,7 @@ td .enlace{text-decoration:underline;text-decoration-color:var(--borde);text-und
 .puntos{display:flex;flex-wrap:wrap;gap:.25rem;margin:.2rem 0}
 .puntos i{width:1.05rem;height:1.05rem;border-radius:50%;border:.2rem solid var(--c);background:var(--c)}
 .puntos i.libre{background:none}
-.sim{display:grid;gap:.4rem}
+.sim{display:grid;gap:.4rem;align-content:start}
 .sim label{display:grid;grid-template-columns:minmax(0,1fr) 5.5rem 1rem;align-items:center;gap:.5rem}
 .sim input{width:100%;padding:.32rem .6rem;border:1px solid var(--borde);border-radius:.45rem;background:var(--panel)}
 .sim input[type=number]{text-align:right}
@@ -356,8 +356,9 @@ dialog .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr)
   .menu>div button{padding:.75rem .9rem}
   summary{padding:.6rem 1rem}
   .pagina{position:static;overflow:visible;padding:0;opacity:1}
-  .renglon{padding:.2rem 0}
+  .renglon{padding:.3rem 0;align-items:baseline}
   .enlace{padding:.2rem 0}
+  .renglon .t a,.ruta{display:inline-block;padding:.35rem 0}
   .item{padding:.7rem .85rem}
   .hemi{height:auto}
   .lado-mapa,.con-filas .lado-mapa{position:static;height:auto}
@@ -1010,13 +1011,15 @@ function vistaIntendencias() {
   const L = INT.municipios || {}, zonas = GEO.corrientes.municipios.paths, total = Object.keys(zonas).length, x = L[EL.muni], cuenta = {};
   Object.entries(L).forEach(([n, v]) => (cuenta[v.fuerza] ||= []).push(n));
   const fuerzas = Object.entries(cuenta).sort((a, b) => b[1].length - a[1].length), sin = total - Object.keys(L).filter(k => zonas[k]).length;
+  const colores = {};   // en la leyenda, las que comparten color (las del PJ) van en un solo renglón
+  fuerzas.forEach(([f, ns]) => { const c = colores[colorDe(f)] ||= {fs: [], n: 0}; c.fs.push(f); c.n += ns.length; });
   const det = EL.muni ? `<h2>${esc(EL.muni)}</h2>${x ? `<p class="res"><b>${esc(x.intendente)}</b></p><p><b>Espacio:</b> ${esc(x.fuerza)}</p>${x.partido ? `<p><b>Partido o alianza:</b> ${esc(x.partido)}</p>` : ''}<p><b>Mandato:</b> ${esc(x.mandato || INT.mandato)}</p>
       <div class="fte">${fuente(x.fuente || INT.fuente, x.url || INT.url)}${insignia(x.tipo || INT.tipo)}${x.duda ? ' · ' + esc(x.duda) : ''}</div>` : '<p class="res">Sin dato cargado.</p>'}<div class="docs">${boton('muni', '', '‹ Ver el resumen')}</div>`
     : `<h2>Intendencias de Corrientes</h2><p class="res">Intendentes elegidos el 31/8/2025. Tocá un municipio para ver quién lo gobierna.</p>
       ${fuerzas.map(([f, ns]) => `<div class="bloque" style="margin-top:.5rem"><i style="background:${colorDe(f)}"></i><div><b>${esc(f)}</b> ${ns.length}${ns.length <= 6 ? ` <span class="quienes">${ns.map(esc).join(', ')}</span>` : ''}</div></div>`).join('')}
       ${INT.resumen ? `<p class="fte">${esc(INT.resumen)}</p>` : ''}<div class="fte">Mandato ${esc(INT.mandato)}. Fuente: ${fuente(INT.fuente, INT.url)}${insignia(INT.tipo)}</div>`;
   return hojaMapa(mapaCtes('muni', EL.muni, zonas, n => L[n] ? [colorDe(L[n].fuerza), `${L[n].intendente} (${L[n].fuerza})`] : [SIN_DATO, 'sin dato'])
-    + leyenda([...fuerzas.map(([f, ns]) => [colorDe(f), `${f} (${ns.length})`]), ...(sin ? [[SIN_DATO, `Sin dato (${sin})`]] : [])]), det);
+    + leyenda([...Object.entries(colores).map(([c, x]) => [c, `${x.fs.join(' y ')} (${x.n})`]), ...(sin ? [[SIN_DATO, `Sin dato (${sin})`]] : []), ['#1d2942', 'Fuera de los municipios']]), det);   // ese es el color de .base
 }
 
 // Simulador: porcentajes a mano y reparto D'Hondt con la provincia como distrito único.
