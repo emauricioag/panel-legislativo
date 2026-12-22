@@ -18,8 +18,8 @@ El cron (`7,37 * * * *`) queda solo para **rearrancar la cadena** si se corta. S
 **Pasos de cada corrida:**
 
 1. Se fija si ya hay una cadena andando.
-2. Baja el repositorio e instala `pdftotext` (poppler-utils) para leer los PDF.
-3. Corre `scripts/actualizar.py` y después `scripts/diputados.py` (si este falla, la corrida sigue igual).
+2. Baja el repositorio e instala `pdftotext` (poppler-utils) y `pypdf`, para leer los PDF.
+3. Corre `scripts/actualizar.py` y después `scripts/diputados.py` y `scripts/economia.py` (si alguno de estos dos falla, la corrida sigue igual).
 4. Si algo cambió, hace un commit con el mensaje "Datos dd/mm hh:mm" a nombre de `panel-bot` y lo sube a `main`.
 5. Espera y lanza la próxima corrida.
 
@@ -34,17 +34,16 @@ Una corrida a mano con una cadena andando no la duplica: hace su trabajo y no la
 
 ## `scripts/actualizar.py`
 
-Escribe `data/live.json`. Solo usa la biblioteca estándar de Python y `pdftotext`.
+Escribe `data/live.json`. Usa la biblioteca estándar de Python, `pdftotext` y `pypdf`.
 
-Cada fuente va por separado: **si una falla, se conserva el último dato bueno** y el resto sigue. El motivo del error queda en `live.json` → `errores` (la página no lo muestra; sirve para revisar). Si nada cambió, no reescribe el archivo y no hay commit.
+Cada fuente va por separado: **si una falla, se conserva el último dato bueno** y el resto sigue. En `live.json` → `errores` queda desde cuándo falla y por qué. Si pasa más de un día, la página lo avisa: el pie se pone en ámbar ("1 fuente caída"), la sección muestra la fecha del último dato y la ayuda (tecla `?`) dice cuál es. Si nada cambió, no reescribe el archivo y no hay commit.
 
 | Clave en `live.json` | Fuente | Qué guarda |
 |---|---|---|
-| `dolar` | dolarapi.com | Compra y venta de oficial, blue, MEP, CCL y mayorista |
-| `riesgo_pais` | api.argentinadatos.com | Último valor y fecha |
-| `mercado` | Resumen "Jornada financiera" del canal de Telegram de Finanzas Argy | Riesgo país y, cuando figura, el Merval con su variación |
-| `bo_corrientes` | corrientes.gob.ar/boletinoficial (respaldo: Google Noticias) | Últimas 6 ediciones; de las dos últimas, la lista de PDF |
-| `hcd_od` | hcdcorrientes.gov.ar → Orden del día (PDF) | Último orden del día con todos sus asuntos, marcando los de Leconte, y los anteriores |
+| `dolar` | dolarapi.com | Compra y venta de oficial, blue, MEP, CCL y mayorista, con el valor del día hábil anterior (`antes`) |
+| `riesgo_pais` | api.argentinadatos.com | Último valor y fecha, con el anterior |
+| `bo_corrientes` | boletin.corrientes.gob.ar | Últimas 6 ediciones, con sus PDF y las normas que trae cada una |
+| `hcd_od` | hcdcorrientes.gov.ar → Orden del día (PDF) | Último orden del día con todos sus asuntos y el informe; enlaces a las sesiones anteriores |
 | `hcd_noticias` | Feed de hcdcorrientes.gov.ar | Novedades de la Cámara |
 | `senado_corrientes` | senadoctes.gov.ar/ordenes.php | Últimos 3 órdenes del día del Senado |
 | `noticias` | Google Noticias (búsquedas sobre Corrientes, último día o dos) | Titulares |
@@ -56,19 +55,32 @@ Cada fuente va por separado: **si una falla, se conserva el último dato bueno**
 
 Detalles:
 
-- Algunos sitios oficiales no mandan el certificado intermedio. El script lo baja solo y reintenta.
+- Algunos sitios oficiales no mandan el certificado intermedio. El script lo baja de la dirección que indica el propio certificado y reintenta; la verificación sigue siendo completa.
+- Si un sitio responde que está saturado (429, 502, 503 o 504), espera 6 segundos y prueba una vez más.
+- La variación diaria del dólar y del riesgo país sale de comparar con el valor guardado del día anterior: después de un corte largo, tarda un día hábil en volver a aparecer.
 - Usa un "User-Agent" corto a propósito: uno de navegador completo dispara el desafío anti-bots del Senado.
 - Un asunto que antes salía cortado y ahora sale completo no cuenta como cambio.
-- Hay funciones de secciones que se quitaron (BO nacional, agendas del Congreso) que ya no se llaman; el script además borra esas claves viejas de `live.json`.
+
+### El Boletín Oficial: `scripts/boletin.py`
+
+Lee la lista de ediciones y baja el PDF de cada una (una sola vez: lo ya leído se conserva). De cada norma guarda el nombre, la fecha y **el comienzo de su artículo 1º**, tal como está: solo acomoda el verbo ("DESÍGNASE" pasa a "Designa"), las mayúsculas y las fechas, y saca documentos y claves de personas. No resume ni interpreta. Si un PDF viene escaneado, la edición sale igual, sin el detalle.
+
+### El orden del día: `scripts/ordenes.py`
+
+Recibe el texto del PDF y lo separa en asuntos: expediente o nota, tipo, tema, autores, sección, si se vota, despacho, comisión y dictamen. Está probado con los órdenes del día de 2026, ordinarias y extraordinarias.
 
 ## `scripts/diputados.py`
 
-Escribe `data/diputados.json` (lo que muestra la ficha de cada diputado en el Mapa) y `data/cache-diputados.json` (lo ya leído; la página no lo usa).
+Escribe `data/diputados.json` (lo que muestra la ficha de cada diputado en la sección Cámara) y `data/cache-diputados.json` (lo ya leído; la página no lo usa).
 
 - Corre en cada vuelta del robot pero **trabaja como mucho una vez cada 12 horas**.
 - **Asistencias:** lee la portada de cada versión taquigráfica de la Cámara (presentes y ausentes) desde el 10/12/2025, inicio de la composición actual.
 - **Proyectos:** recorre las fichas de los expedientes del período y los atribuye a cada autor (resuelve los apellidos repetidos por la inicial o el nombre). Lee hasta 200 fichas nuevas o por revisar por corrida; primero las nuevas, después las no aprobadas que hace más tiempo no mira.
 - Mandato y comisiones de cada diputado no salen de acá sino de `base.json`.
+
+## `scripts/economia.py`
+
+Arma el informe diario de datos económicos para redes (`data/economia.json` e `informes/economia/`). El panel no lo usa.
 
 ## `scripts/resultados.py`
 
@@ -76,7 +88,7 @@ Escribe `data/diputados.json` (lo que muestra la ficha de cada diputado en el Ma
 
 ## Fuentes con mañas
 
-- **BO de Corrientes** a veces falla por certificado o no responde: entra el respaldo de noticias y la sección lo avisa.
+- **Boletín Oficial de Corrientes**: el sitio se mudó a `boletin.corrientes.gob.ar` en diciembre de 2026 y no manda el certificado intermedio. Si vuelve a mudarse, cambiar `SITIO` en `boletin.py`.
 - **finanzasargy.com** le da 403 a GitHub; por eso se lee el canal de Telegram.
 - **X (Twitter)** no tiene API gratis: no se usa.
-- **hcdcorrientes.gov.ar** no se alcanza desde algunos entornos de prueba; para probar `hcd_ordenes()` sin red, usar un PDF de orden del día guardado.
+- **hcdcorrientes.gov.ar** no se alcanza desde algunos entornos de prueba; para probar `ordenes.leer()` sin red, pasarle el texto de un PDF guardado (`pdftotext -layout archivo.pdf -`).

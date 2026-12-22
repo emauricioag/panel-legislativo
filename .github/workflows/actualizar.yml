@@ -31,9 +31,9 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$otras" != "0" ]; then echo "seguir=no" >> "$GITHUB_OUTPUT"; else echo "seguir=si" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
         if: steps.cadena.outputs.seguir == 'si'
-      - name: Instalar pdftotext
+      - name: Instalar los lectores de PDF
         if: steps.cadena.outputs.seguir == 'si'
-        run: sudo apt-get install -y -qq poppler-utils >/dev/null
+        run: sudo apt-get install -y -qq poppler-utils python3-pypdf >/dev/null
       - name: Leer las fuentes
         if: steps.cadena.outputs.seguir == 'si'
         run: |

@@ -1,5 +1,13 @@
 {
  "nota": "Datos que se editan a mano. Fuente: índice de proyectos y orden del día de la 19ª sesión (actualizados el 9/12/2026).",
+ "periodos": [
+  {
+   "nombre": "Extraordinarias",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "fuente": "Decreto 2608/26"
+  }
+ ],
  "proyectos": [
   {
    "expte": "",

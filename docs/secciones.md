@@ -2,54 +2,64 @@
 
 [← Volver al README](../README.md)
 
-El panel tiene siete secciones, en este orden. Cada una tiene una **columna lateral** a la derecha (en el teléfono va arriba de la sección) con un resumen propio; Noticias no lleva y usa todo el ancho.
+El panel tiene siete secciones, en este orden. Casi todas tienen una **columna lateral** a la derecha con un resumen propio; Noticias y algunas vistas del Mapa electoral usan todo el ancho. En la TV, los renglones de la columna que no entran se ocultan enteros. En el teléfono, el resumen va arriba de la lista y el resto, abajo.
 
-Mientras llegan los datos, cada sección muestra un esqueleto gris con su forma, para que la pantalla no salte.
+Mientras llegan los datos se ve un esqueleto gris con la forma de las tarjetas, para que la pantalla no salte.
 
 ## Proyectos (`?s=proyectos`)
 
-Los proyectos del Dip. Leconte, en tarjetas de diez por pantalla. Cada tarjeta lleva el número de expediente, el tema, el tipo, la comisión y un chip con el estado. Tocarla abre el PDF del expediente en el sitio de la Cámara.
+Los proyectos del Dip. Leconte. Cada tarjeta lleva el número de expediente, el tipo, el tema, la comisión y el estado, y al tocarla abre el PDF del expediente en el sitio de la Cámara.
 
-- **Primero van los que se movieron**: un proyecto cuya ficha cambió en los últimos 7 días (asunto o comisión) lleva el chip "Cambió el dd/mm" y sube al principio.
+- **Filtros:** los botones de arriba son también los números: presentados, aprobados, con media sanción, con preferencia, en comisión, leyes, resoluciones y declaraciones. Tocar uno filtra la lista; tocarlo otra vez lo quita.
+- **Primero van los que se movieron**: un proyecto cuya ficha cambió en los últimos 7 días lleva el chip "Cambió el dd/mm" y sube al principio, junto con los que todavía no tienen número.
 - **Proyectos nuevos solos**: si en la Cámara aparece un expediente nuevo de Leconte que no está en `base.json`, el panel lo suma con estado "Ingresado".
 - **Proyectos sin número**: se cargan en `base.json` con `"expte": ""` y un `"buscar"`. Cuando el robot trae la ficha nueva cuyo asunto coincide, la tarjeta sin número se reemplaza sola por la del expediente.
 - **El estado** sale de `base.json`, salvo que la ficha de la Cámara muestre algo más nuevo: aprobación (con número de ley, resolución o declaración), media sanción o giro a comisión.
 
-**Columna lateral:** números de presentados, aprobados, con media sanción, en comisión y con preferencia, y por tipo (ley, resolución, declaración). **Cada número es un botón que filtra la sección** (y queda en la dirección con `?f=`). Debajo, los que tienen preferencia y los movimientos de la semana (o los últimos presentados).
+**Columna lateral:** los últimos movimientos (lo último que pasó con cada proyecto y cuándo, según las fichas de la Cámara) y en qué comisión está cada uno. Tocar una comisión muestra solo los suyos; arriba queda un botón con una cruz para volver a verlos todos.
 
 ## Orden del día (`?s=od`)
 
-El último orden del día de la Cámara de Diputados de Corrientes, leído del PDF oficial: título, cantidad de asuntos y enlaces al PDF completo y al informe. Primero, destacados, los asuntos del Dip. Leconte; después el resto en grilla. Cada asunto abre el PDF de su expediente o nota. Lee tanto las sesiones ordinarias como las extraordinarias.
+El último orden del día de la Cámara de Diputados de Corrientes, leído del PDF oficial. El título dice qué sesión es, el día, la hora y si es la próxima o la última. Lee tanto las sesiones ordinarias como las extraordinarias.
 
-**Columna lateral:** fecha de la sesión (hoy, próxima o última), los asuntos de Leconte, qué trae el orden del día por tipo de asunto y los últimos órdenes del día del Senado de Corrientes.
+Los asuntos van agrupados por importancia:
+
+1. **A votación:** preferencias, expedientes para tratar y todo lo que el orden del día manda a votar.
+2. **Del Dip. Leconte:** el resto de sus asuntos, resaltados.
+3. **Con despacho de comisión:** con el número de despacho, la comisión y el dictamen (favorable, favorable con cambios, rechazo).
+4. Lo que viene del Ejecutivo o del Senado y los proyectos nuevos, por tipo. Las declaraciones y las comunicaciones quedan plegadas; se abren al tocar el título.
+
+Cada asunto abre el PDF de su expediente o nota. Arriba están los enlaces al orden del día completo y al informe de la Cámara.
+
+**Columna lateral:** qué trae el orden del día (tocar un renglón lleva a ese grupo), las sesiones anteriores con su orden del día y su informe, y los últimos órdenes del día del Senado de Corrientes.
 
 ## Comisiones (`?s=comisiones`)
 
-Las comisiones permanentes por día de la semana, empezando por hoy. Las de hoy que ya pasaron se ven atenuadas; las que integra Leconte van marcadas. Debajo, las últimas sesiones con orden del día (Diputados y Senado) y las novedades de la Cámara.
+Las comisiones permanentes por día de la semana, empezando por hoy. Las de hoy que ya pasaron se ven atenuadas y las que integra Leconte van resaltadas. Fuera del período ordinario (del 1/3 al 30/11) un aviso recuerda confirmar el horario.
 
-**Columna lateral:** próximas reuniones, las comisiones que integra Leconte y números (cuántas hay, cuántas se reúnen hoy).
+**Columna lateral:** novedades de la Cámara. En el teléfono, además, las comisiones que integra Leconte.
 
 Los días y horarios se cargan a mano en `base.json`.
 
-## BO Ctes. (`?s=boctes`)
+## Boletín Oficial (`?s=boctes`)
 
-Las últimas ediciones del Boletín Oficial de Corrientes, con sus anexos y enlace al PDF. Si el sitio del Boletín no responde, se muestran noticias sobre normas publicadas y la sección lo avisa.
+Las últimas seis ediciones del Boletín Oficial de Corrientes. De cada una, las leyes, los decretos y las resoluciones que trae, con el comienzo de su artículo 1º tal como está en el Boletín. Los decretos de trámite (modificaciones presupuestarias y aprobación de resoluciones) se juntan en un renglón. Abajo, los PDF de la edición completa, los anexos y los sucesorios.
 
-**Columna lateral:** última edición, novedades de la Cámara y órdenes del día del Senado.
+**Columna lateral:** las leyes publicadas en esas ediciones.
 
 ## Noticias (`?s=noticias`)
 
-Una sola lista, de la más nueva a la más vieja, con el medio en la esquina de cada tarjeta. Junta Google Noticias (portada nacional y búsquedas sobre Corrientes), el canal de Telegram de Finanzas Argy y La Derecha Diario (solo política y economía). Los titulares repetidos se muestran una sola vez. Sin columna lateral.
+Una sola lista, de la más nueva a la más vieja, con el medio en la esquina de cada tarjeta. Junta Google Noticias (portada nacional y búsquedas sobre Corrientes), el canal de Telegram de Finanzas Argy y La Derecha Diario (solo política y economía). Los titulares repetidos se muestran una sola vez y los que nombran a Leconte van resaltados. Arriba se puede filtrar por origen. Sin columna lateral.
 
-## Mapa (`?s=mapa`)
+## Cámara (`?s=mapa`)
 
-El hemiciclo de la Cámara de Diputados de Corrientes con la foto de cada diputado, coloreado por bloque. Tres filas de 6, 10 y 13 bancas y la presidencia abajo al medio. Leconte va con un borde blanco.
+El hemiciclo de la Cámara de Diputados de Corrientes con la foto de cada diputado y un aro con el color de su bloque. Tres filas de 6, 10 y 13 bancas y la presidencia abajo al medio. En el teléfono son cuatro filas, con fotos más grandes y sin nombres.
 
-**Tocar una banca** muestra la ficha del diputado en la columna lateral: partido, mandato, asistencias y proyectos en el período (desde el 10/12/2025), comisiones y últimos proyectos. Tocarla otra vez vuelve al resumen por bloques. La ficha de Leconte toma sus números de `base.json`, igual que la sección Proyectos; la del resto, de `diputados.json`.
+**Tocar una banca** (o un nombre en la columna) muestra la ficha del diputado: partido, mandato, proyectos y asistencias en el período (desde el 10/12/2025), comisiones y últimos proyectos. Tocarla otra vez vuelve al resumen por bloques. La ficha de Leconte toma sus números de `base.json`, igual que la sección Proyectos; la del resto, de `diputados.json`.
 
 Cada diputado se sienta donde dice su campo `banca` en `base.json`; los que no lo tienen ocupan las bancas libres agrupados por bloque. `?bancas` muestra la numeración (ver [Mantenimiento](mantenimiento.md#cambiar-dónde-se-sienta-un-diputado)).
 
-**Columna lateral sin banca elegida:** los bloques con su cantidad de bancas.
+**Columna lateral sin banca elegida:** los bloques con sus integrantes.
 
 ## Mapa electoral (`?s=electoral`)
 
@@ -57,14 +67,13 @@ Herramientas para las elecciones 2027. Arriba hay tres vistas a la vista y un bo
 
 | Vista | Qué muestra | Datos |
 |---|---|---|
-| **Calendario 2027** | Mapa de la Argentina por provincia, pintado según cómo está su calendario (fecha oficial, anunciada por medios, vota con la nacional, desdobla sin fecha, sin definir, sin elección provincial). Tocar una provincia muestra sus fechas por etapa (alianzas, listas, primarias, generales, ballotage), qué se elige y la fuente, con etiqueta **Oficial** o **Medio**. "Nación" vuelve a la elección nacional. | `elecciones.json`, `mapa-argentina.json` |
-| **Comparar elecciones** | Ganador por provincia en cada elección cargada (generales y balotaje 2023, legislativas 2025, provinciales 2025). Con el zoom a Corrientes, por departamento. Tocar un lugar muestra todos sus resultados, con enlace al escrutinio oficial. | `resultados.json` |
-| **Bancas en juego** | Las bancas de Diputados y del Senado de Corrientes que vencen en 2027, por bloque, y un escenario ilustrativo de reparto por D'Hondt con el voto de 2025. | `base.json` (mandatos) |
-| Más → **Cuenta regresiva** | Próximas fechas con día cierto. Las cargadas en los últimos 7 días llevan "Nuevo". | `elecciones.json` |
-| Más → **Evolución de LLA** | El voto de La Libertad Avanza por departamento de Corrientes en cada elección. | `resultados.json` |
+| **Calendario 2027** | Mapa de la Argentina por provincia, pintado según cómo está su calendario (fecha oficial, anunciada por medios, vota con la nacional, desdobla sin fecha, sin definir, sin elección provincial). Tocar una provincia muestra sus fechas por etapa (alianzas, listas, primarias, generales, ballotage), qué se elige y la fuente, con etiqueta **Oficial** o **Medio**. Tocarla otra vez vuelve a la elección nacional. Al costado, **Lo que viene**: las próximas fechas con día cierto y cuántos días faltan. Las cargadas en los últimos 7 días llevan "Nuevo". | `elecciones.json`, `mapa-argentina.json` |
+| **Comparar elecciones** | Quién ganó en cada provincia en las generales y el balotaje 2023, las legislativas 2025 y las provinciales 2025. Con "Corrientes por departamento", lo mismo adentro de la provincia. Tocar un lugar muestra todos sus resultados, con enlace al escrutinio oficial. | `resultados.json` |
+| **Bancas en juego** | Las bancas de Diputados y del Senado de Corrientes que vencen en 2027, por bloque y con nombre. | `base.json` (mandatos) |
+| Más → **Evolución de LLA** | Cuánto cambió el voto de La Libertad Avanza en cada departamento de Corrientes entre las generales de 2023 y las legislativas de 2025, en mapa y en tabla. | `resultados.json` |
 | Más → **Encuestas** | Encuestas 2027 con consultora identificada, siempre con etiqueta Medio, y el promedio simple de las de primera vuelta con la misma pregunta. | `encuestas.json` |
 | Más → **Padrón y participación** | Electores y participación por departamento de Corrientes (elecciones nacionales). | `resultados.json` |
 | Más → **Intendencias** | Los 74 municipios de Corrientes coloreados por la fuerza del intendente elegido en 2025. | `intendencias.json` |
-| Más → **Simulador de bancas** | Se cargan porcentajes a mano y reparte las bancas de la Legislatura por D'Hondt. El piso de 3% es de referencia y se puede cambiar. | `elecciones.json` (`reparto`) |
+| Más → **Simulador de bancas** | Se cargan porcentajes a mano y reparte las bancas de la Legislatura por D'Hondt. El piso de 3 % es de referencia y se puede cambiar. | `elecciones.json` (`reparto`) |
 
-**Columna lateral:** próximas fechas con día cierto y el conteo de las 24 jurisdicciones por estado.
+Un mismo espacio lleva siempre el mismo color, en todas las elecciones.
