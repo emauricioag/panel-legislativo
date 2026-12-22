@@ -44,14 +44,14 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRURfRUZQOFFMNktlcnRIOVRHRzJ3NmdHWkIzd1Jfc2t4TFVjWGlpNW5OTkNhMWhFLWIzcktpLU05aXMxWVlpekhZNklXRENELTVmc0VhMl93S09sSzJMaFVCT3FiV1NQOXMxTkxxNkZUdFlnc0FIVFNMM1dMY1FrVTdjZ3VndDc2Q2loZ3BRMktTS1pSTmRCaDlFcmxvY3o5cE16aU1QR01haExhUDYyREwxeFRHTDdhZ0FSOEJ5ZnhzUFZsZ1pLXw?oc=5"
    },
    {
-    "organismo": "El Litoral | Novedades de Corrientes",
-    "detalle": "El Gobierno oficializó la ley de prevención de la ludopatía y regulación de las apuestas",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaU1PeFE2X3pHQ1doVU9qeWtCRGtRT3RCMnV0X1RLNlRHV08ycnZDcGk0UkJncHFxSEo1M095aVM5cDRMSERKdzNFQXNGRmhKU25keXZGbDFaa3E5dTVlQjd4Tm9JUk9KSkl2RDhTMTBRbENwemJjeHVLak16UVYta0IyS2pIczRqb2ROUTR3WldqZnBIUWZRMXdMSjZUaHRvTGUwWUdRajJsLWowTi1SSDRsUlpPMmRjSl9TMWxuVUJYUTZTbDYyTTgwOXpiWVQ5SkR6Z2pqLXpPTlZm?oc=5"
-   },
-   {
     "organismo": "Corrientes Hoy",
     "detalle": "El Gobierno de Milei oficializó penas de hasta 10 años de prisión por vandalismo rural",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjlxZzJZWlNCWENXQjVYZlNjVVVRREY5ZjRqaFNQQURVamVXM3AtLWpuTU1vZkF6Tm5oWXR4eDBGMjVwR0VoemRzWHU5RlpuY0dVYXVwd2taMGJFNV9mS0FJeFJ6ZFJTU051U2lpMXF1eHVPR3dCbGZNLWZfMVo4all5Yk02aE1qT3d4UE9sVnZCMVVnUFFlOHBtNU0yUFZnQWd1WHZ5bldTeEllWk9pUmhLUkpfZ0U0NVVvTTRob1dxLV9fWnAxR2dNNTQ?oc=5"
+   },
+   {
+    "organismo": "El Litoral | Novedades de Corrientes",
+    "detalle": "El Gobierno oficializó la ley de prevención de la ludopatía y regulación de las apuestas",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaU1PeFE2X3pHQ1doVU9qeWtCRGtRT3RCMnV0X1RLNlRHV08ycnZDcGk0UkJncHFxSEo1M095aVM5cDRMSERKdzNFQXNGRmhKU25keXZGbDFaa3E5dTVlQjd4Tm9JUk9KSkl2RDhTMTBRbENwemJjeHVLak16UVYta0IyS2pIczRqb2ROUTR3WldqZnBIUWZRMXdMSjZUaHRvTGUwWUdRajJsLWowTi1SSDRsUlpPMmRjSl9TMWxuVUJYUTZTbDYyTTgwOXpiWVQ5SkR6Z2pqLXpPTlZm?oc=5"
    },
    {
     "organismo": "Corrientes Hoy",
@@ -527,9 +527,10 @@
  },
  "errores": {
   "noticias": "HTTP Error 429: Too Many Requests",
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-21T21:54-03:00",
+ "actualizado": "2026-12-21T22:21-03:00",
  "medios": {
   "derecha_diario": [
    {
