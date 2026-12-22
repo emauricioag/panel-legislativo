@@ -116,6 +116,12 @@
  },
  "hcd_noticias": [
   {
+   "titulo": "En la Legislatura: Celebramos la Navidad, desde su real sentido solidario",
+   "link": "https://hcdcorrientes.gov.ar/en-la-legislatura-celebramos-la-navidad-desde-su-real-sentido/",
+   "fecha": "Tue, 22 Dec 2026 14:25:52 +0000",
+   "fuente": ""
+  },
+  {
    "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
    "link": "https://hcdcorrientes.gov.ar/presupuesto-2027-aprobado-el-proyecto-se-convirtio-en-ley-6771/",
    "fecha": "Wed, 09 Dec 2026 20:02:34 +0000",
@@ -156,12 +162,6 @@
    "link": "https://hcdcorrientes.gov.ar/presentaron-el-libro-sobre-amleto-viola-un-legado-para-la-cultura-de-corrientes/",
    "fecha": "Tue, 17 Nov 2026 14:03:01 +0000",
    "fuente": ""
-  },
-  {
-   "titulo": "Sesión 18: Media Sanción para el Plan de Prevención de la Ludopatía Online",
-   "link": "https://hcdcorrientes.gov.ar/sesion-18-media-sancion-para-el-plan-de-prevencion-de-la-ludopatia-online/",
-   "fecha": "Wed, 28 Oct 2026 17:10:37 +0000",
-   "fuente": ""
   }
  ],
  "senado_corrientes": [
@@ -189,6 +189,12 @@
    "fuente": "Corrientes Hoy"
   },
   {
+   "titulo": "El estado provincial tomó posesión del Puerto de la ciudad de Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTlyOG56LTRxN1pYeUU0Q0lsT29oaVcwMU5TODRjTExfWEcwQVBJU3V1N1h5dUtjaTBzV0VfUDRhYWFPY1BYNUJ4X19xbkp5S1NsY1ljZXVoLUFVbzhHN0VxZHlBWGFrWHJIa3VWVGdIdXNaeHlUOHlHeGVzbFh2OGxXUllJN2hkc3pUM0dFbXo1dEhXZmpsaEQwYnA5WWxqVmpucVJ0WjVWVTA?oc=5",
+   "fecha": "Tue, 22 Dec 2026 14:24:48 GMT",
+   "fuente": "Radio Dos Corrientes"
+  },
+  {
    "titulo": "Horacio Ortega juró como ministro del STJ de Corrientes: \"Este lugar requiere una responsabilidad enorme”",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaDZNY2RVdVVBSjJVRF9JNWhQdDJMc0tGbEl6MzhUQkVfTmZGcEpFb1NvUFRVbTkzbThOSUl0WklrMmVuZmFKUk5aNjU0MzRHSU1TM0tvOTZjQ1BsTnFjS2tiTFZETFBrTnBEalZOMnF3U0wxSDl6QmtrbVY2bThxeE40em4xX3NPSEo1T0hIb2loOTN0RDVTSVhrdDdPQ20yNUt4XzBfbm10WmxsWGF2TkVTYmx0NGJ1b1R3V21DZ01OakZjMVpsTkVUemg1azBoNDNJTEl4WXE5UQ?oc=5",
    "fecha": "Tue, 22 Dec 2026 12:28:12 GMT",
@@ -207,10 +213,10 @@
    "fuente": "TN"
   },
   {
-   "titulo": "Inundaciones en Corrientes: en zonas suburbanas de Itatí más de 60 familias están aisladas",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk9wcXZ3YzQ1T29UZDZ5R2VRZk1xVEdNRnlKckh3OXhiSEl5VUQ2OUpmVFI3Nl9ObXA1QVlaTGNwdE5LcUQ3alRnT3pXMmpkNHo5T3VYajF4VS1qN19ZUnY5Y0wyOUJncS0yT0tqQjh2UmJXNHQ0N3FiYjltMERjbDBmb1ZoN0xRMG1veEljTlNXUDBObmUxbnFCRDgwaVQ5Wjc4bDhFbGJfZWNXRHJZdkg0OVdvQzE2OGl1R3QxTHhzdw?oc=5",
-   "fecha": "Tue, 22 Dec 2026 11:17:32 GMT",
-   "fuente": "Radio Dos Corrientes"
+   "titulo": "Adrián Eduardo Luna Vásquez asumió como nuevo fiscal de Estado de Corrientes",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3lDSTNZNXBQbzBOWTFJR3RmSklJQmdGWmk2RXZ1U0FtSjF0ZTZINEdHSG1jYnRoeGE5OE50Z0JfdTRwSXRaNHdWNDRTUEpVXzV0OGgyZ3Z4dEZIWGNMZWw5aS16VGtCcEhMeE1iNlBmSW96RHhzV193Q2FyUzloMkFGT3hzeDU0Tkk0Si05UFFqc3NjU1ZITmR0Q2cwR3hhYkVJLXU3VWREZW96NDU2all1OFVkNDRQQkp4YW5wemNRa28?oc=5",
+   "fecha": "Tue, 22 Dec 2026 14:33:09 GMT",
+   "fuente": "Cadena de Radios"
   },
   {
    "titulo": "Reabren la causa al empresario condenado en EEUU que cayó con drogas en Corrientes",
@@ -231,34 +237,28 @@
    "fuente": "Cadena 3 Argentina"
   },
   {
+   "titulo": "Clave para Corrientes: Diputados pone a votación la ley de cabotaje",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMzhmOGdOMVJLalNhWko5em1vTEFYOUdPV2dSejRlOUFRR3FCMlZkdmUtaGhuUkMyWnFsYndvOGw1cGJqNFk5YmxFUUlaaUdLNDBVYXZpZl9QbmgwUWdidDhxZ2ZtZTBNb2dEQ0szRjBzNmpsSlljdi15MWh2T3ptM0Z2Y1dmVWR5RXc2ZjV1RS1LajEyN25YcGl6eHl1a2IwbzhsMExwSEd4YVZKbjJz?oc=5",
+   "fecha": "Tue, 22 Dec 2026 13:29:46 GMT",
+   "fuente": "República de Corrientes"
+  },
+  {
+   "titulo": "Crece el Paraná en todo Corrientes y Yacyretá anticipa un leve alivio",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGxpYWkxV2VJaEZYT21mUkdkSFJWSUxuYldnSmVpNnViTFJSYVQ3UXhHaXE0MUthNzlQdUlrRG1McEJRNG1lbm5tQzkzRkRxX3dEazlmNEJVbE8wbWpNbFNiSk1zRVZUVU1NRkNBcWw4NW0wWWpyS0pRa0laMTd1SjZzdnBSV0xiYS03QjRB?oc=5",
+   "fecha": "Tue, 22 Dec 2026 14:18:14 GMT",
+   "fuente": "Diario El Libertador de Corrientes"
+  },
+  {
    "titulo": "Corrientes supera los 1.200 aplicadores de fitosanitarios profesionalizados",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXZYdk13d3lfMV9nRUdBUnNwZzM3dTd5SnZpMzZiaEVWZEE1M0h1XzdjS01QRENxYzZGU1dnZVBsdG05cWhZbmdwWnhDaWhydnBialdwLWdTNmpDbFhheVZFY1pwMlRad3hFX09kWkVSRHNTYkNTNWwySjc2SWZkcVJvVmo2d180ZG9LR1RnMC0tbzhMMXFtMUdHa0hOeHY5LUljcFhnWjc3eU54LVV6SFZxajJmc1U?oc=5",
    "fecha": "Tue, 22 Dec 2026 13:49:17 GMT",
    "fuente": "Corrientes al Día"
   },
   {
-   "titulo": "CORRIENTES: Inundaciones: Por El Cierre Del Paso Clorinda–Puerto Falcón Recomiendan El Cruce Ayolas–Ituzaingó",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSEpGMjBnV3RRUG9YSUU2VnY2b2E0N2tleHhXdmlBNjdDREthNzhRR3h0ZDNXdkQ3dUdEWF9OLWZYNDdKTmZNVkVFTTVIUEhUeWxuSFhOQ3ROS2J4UUl2dm9zNEItVXRzQmFpa1QteGhvMWVGcjFJT2R0bWJaY24tQ19zOXBKMFdwUEhsYjhnS2JwTFZIT29uWG1SSG5VdXVaVnJiMnVBQ2dUc3NtLVU3Q3kxQjlBa0x6dHg0RW5PMFJfY3NCY3VmZ1JLVkRnLU5qa3JfV2ppckhDMkRLRFRPY3NyVGp3MlFzZThiU1F5Q1JsdjlabGo0bW5EUEc?oc=5",
-   "fecha": "Tue, 22 Dec 2026 12:04:11 GMT",
-   "fuente": "Noticias del paraná"
-  },
-  {
-   "titulo": "Clave para Corrientes: Diputados pone a votación la ley de cabotaje",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMzhmOGdOMVJLalNhWko5em1vTEFYOUdPV2dSejRlOUFRR3FCMlZkdmUtaGhuUkMyWnFsYndvOGw1cGJqNFk5YmxFUUlaaUdLNDBVYXZpZl9QbmgwUWdidDhxZ2ZtZTBNb2dEQ0szRjBzNmpsSlljdi15MWh2T3ptM0Z2Y1dmVWR5RXc2ZjV1RS1LajEyN25YcGl6eHl1a2IwbzhsMExwSEd4YVZKbjJz?oc=5",
-   "fecha": "Tue, 22 Dec 2026 13:25:18 GMT",
-   "fuente": "República de Corrientes"
-  },
-  {
-   "titulo": "El Niño provocó una crecida histórica del río Paraná: hay cientos de evacuados y localidades inundadas",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlVUaUpFUGVYWmI0LVM2M2xjZmRodjVhMXp6X3ZFcThWY0hkWm9qWG8tbXo5SlNtXzJNZThlX2pjRFltUDhXcFRqMzA0elFqQ0xWc1BZa1VTY3kwVTdzZ3h3czlqTEpxMmNVQy1NQ0dUYmU5Q3dRZUZ6TFdxWm04S0M2aVZWZkxFOWJDSGFoYTBtLXZWSlluTE9ETDlKdzZRNHZUYjU0U3dWT1pZRlRtR182dW1xei1pYlZYNmxFbExWVmtlN0tUMEFDdi1vTmZvT3FTT19QONIB3AFBVV95cUxQRndVd2hSNndzRlh3SkpaWTdpTE5JdzVYcll0bzNaYW1WTURFdWw1RUNQZ0JvUW9SQzJ0WHdsSm5ybTlMWC0wMHhlSzk0RjQyVDVISUZKeVl4eFRfMWNEdlJvMmtFbS0tTE1wc1RzaUV3Yng2dHpPSFJkLWUtVGU3cWYwV0NhaFNRanFqUTNMQWZKdU84SzNkVTN5N1EtQm02UGx6blZqT1Rnam1wSEQ3VUppd2dlTDUxQjkxelZtZVdVektzWWkxOUlobFR5RVM3QzBzcllRaHhJNG90?oc=5",
-   "fecha": "Tue, 22 Dec 2026 12:40:18 GMT",
-   "fuente": "La Gaceta"
-  },
-  {
-   "titulo": "Corrientes: Educación y la UNNE acuerdan un plan de formación para fortalecer el sector foresto-industrial",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXR1dFZHeWswZnp3cFpZdDRrQkJpdkVYTm84bEpUYVpVcFVtZzRJTjNXYmxJLWZqVnRvbzBCRGNzVV9SLUtSUFVLdzJzN2g0bk9TYkZ1RG0xYUVoZy1oeEJXemZPeGlkT1lNUXF3R1RzSWsyb3pzR3FaU0RzMGVSMHhGZVZReGtYV3drcmwwbW1iOEJTN0Q5VmQtdjZSbDhNbVExam1lSDI1Z0pXR0NDUUpxcWZaZkh4ZFk2VXhPblBqRHNwdmZDZjBXT2pCZ2MyLTJnejVn?oc=5",
-   "fecha": "Tue, 22 Dec 2026 10:58:30 GMT",
-   "fuente": "LT7Noticias"
+   "titulo": "Inundaciones en Corrientes: en zonas suburbanas de Itatí más de 60 familias están aisladas",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk9wcXZ3YzQ1T29UZDZ5R2VRZk1xVEdNRnlKckh3OXhiSEl5VUQ2OUpmVFI3Nl9ObXA1QVlaTGNwdE5LcUQ3alRnT3pXMmpkNHo5T3VYajF4VS1qN19ZUnY5Y0wyOUJncS0yT0tqQjh2UmJXNHQ0N3FiYjltMERjbDBmb1ZoN0xRMG1veEljTlNXUDBObmUxbnFCRDgwaVQ5Wjc4bDhFbGJfZWNXRHJZdkg0OVdvQzE2OGl1R3QxTHhzdw?oc=5",
+   "fecha": "Tue, 22 Dec 2026 11:17:32 GMT",
+   "fuente": "Radio Dos Corrientes"
   },
   {
    "titulo": "Un sistema de tormentas se mantiene activo sobre Corrientes el centro del Litoral",
@@ -533,7 +533,7 @@
  "errores": {
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-22T11:17-03:00",
+ "actualizado": "2026-12-22T11:44-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -588,7 +588,7 @@
  },
  "nacionales": [
   {
-   "titulo": "El acuerdo comercial con Estados Unidos: expertos advierten que es “asimétrico”, que dañará el Mercosur y el vínculo con China",
+   "titulo": "El acuerdo comercial con Estados Unidos: expertos advierten que es “asimétrico”, que dañará el Mercosur y condicionará el vínculo con China",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRkZHLTdZTnJ6dzJUeDFDbE9vWktqN2pJSHFVYVZqTjNCRE9IazJFV0pDZEYwaDBoRFB5M2tfSnB6STgtRHMzcmJBZDI2RzZJdjZ3MFhJQWlSaDl0bXp1QTBYNU1xbmNVdzBLRzNJbGUzU1hRaDRaZHp3QzVWTlZBVGdMdkVaSFR1WWdZSGJsLTBhLS1kYTlzQTNEaENEcy14WVJFYzJJN3NGS25LRnlYTTdrc1N3Uk5qZF94WktVYVAtY2Exb3YtSTNwSVJkenJwb0VTaTJ5QzBCeWRiME5TaXBoMA?oc=5",
    "fecha": "Tue, 22 Dec 2026 12:20:00 GMT",
    "fuente": "La Nación"
@@ -618,16 +618,10 @@
    "fuente": "Ambito"
   },
   {
-   "titulo": "Inundaciones, evacuados y cierre de pasos fronterizos en el Noreste argentino",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXltVkhmSWJqRnlfNVhzblRnNGRJYXNrVG5ORG5BZk41OFVqeUtmOXRNWkxuSHhKbExWS2xPaGpJbEV5RkN3RzVjaVl4YkJzbENtYXdiYlVBNVlDLUpJOExVVFFTU29kTmZIOENDVmZpX1ZsRmR4ZmRfQ2JILTNsdjZ3eVpNcl9NZWV4ZlYxcHBuSVlOYVU5N0EzWWdPVmtESEhVaC01N2xvU0NwdVNDWkRuSHRWaXM?oc=5",
-   "fecha": "Mon, 21 Dec 2026 22:01:00 GMT",
-   "fuente": "Página|12"
-  },
-  {
-   "titulo": "Rigen alertas por tormentas en todo Entre Ríos hasta el jueves: prevén granizo y lluvias de hasta 100 mm",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVUwdWwtNXR3NTRKdGxSMXd4T0dSQi1OMEZISmJNd0xKVFRKUnpaY0NWRE0zNTE3NlVuNkRJYnlHbFVIVUY0a1NXVDhtQlZMUVdvckZwT09kSWh1QUdkX2VhVThETnJBRm05Y1dvR1FDcERBWDdhYzN1cEVCZV8xaUVmdVpCQU45OXFoNUg1alZ1cmR4VUdGUmpiVdIBlAFBVV95cUxPeGIwOTVvYW9BSVhXbU9qcmJ1Q1dUbVJVVENjZUFmc1AzdXp5dTNIcVJ2T3RPX2x1S1dPSFJSdXhmZzhIRXA0UGc3MWtFRXBDWWJVOTFpNEFid1hXVC13R2IwWTZCSUgxQ0RKUjRCVThublMzQUdJUXpjY20wZlhRbm5KV3E5R0NqRFFpTy1vbGhrcV8y?oc=5",
-   "fecha": "Tue, 22 Dec 2026 08:08:48 GMT",
-   "fuente": "Elonce.com"
+   "titulo": "Una nueva encuesta marca empate entre La Libertad Avanza y el peronismo, pero 30% ve \"un futuro negro\"",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR3JRN2Y4OF80UV9oYkFfaDJmeEFQNmpObzA2LXdBM2E5UDBpQW5tcG9nVVR5Rm9waGhyVVFxUV9pMTBVSmNFT1JMWnkwRnNNYUNvX3d0NklXYXpwTnFTcFJmeVU2bmx3MTdpRmpBU295WGE5VC16WE01cUJZV05nRkVhZElGSzlYaXItRlJIYWlvR3NyZHNFcEE2MDd2Z2xOSUc1TXYzWTFfa0JKaE81akRqOWtWQndvQ2xUbnd2RXNjUTVteW41V0Z4czMtQdIB0wFBVV95cUxQZjNLSGNVWDR3UVNCR1hDUzZfdGtxa1JjelZ5YmtNbmhUTjBfV0VvaUpFenlNTkxNNmM4dlJFZWpLbElDbDRhbVpRV29jSnVjdUNzR3BqV1lUVUxlRmZiYXpZb2stRWRmcTJ5UXVJbGhwQUpPQVlTUFFxelBzcTd1eWNfb08zcU13akJyRzM3SGZHUF9TU2pGRU1vU2ZfejdCSklDNUVQdmV3dVB0VmhSelNxMHd6V2NsUlo5ZGlOOHVEQUFOX2tUZlIwQUVxUW1EM2U0?oc=5",
+   "fecha": "Mon, 21 Dec 2026 18:09:05 GMT",
+   "fuente": "Ambito"
   },
   {
    "titulo": "Decretan el asueto administrativo para el 24 y el 31 de diciembre en La Plata | El Dia",
@@ -636,10 +630,28 @@
    "fuente": "Diario El Día de La Plata"
   },
   {
+   "titulo": "Rigen alertas por tormentas en todo Entre Ríos hasta el jueves: prevén granizo y lluvias de hasta 100 mm",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVUwdWwtNXR3NTRKdGxSMXd4T0dSQi1OMEZISmJNd0xKVFRKUnpaY0NWRE0zNTE3NlVuNkRJYnlHbFVIVUY0a1NXVDhtQlZMUVdvckZwT09kSWh1QUdkX2VhVThETnJBRm05Y1dvR1FDcERBWDdhYzN1cEVCZV8xaUVmdVpCQU45OXFoNUg1alZ1cmR4VUdGUmpiVdIBlAFBVV95cUxPeGIwOTVvYW9BSVhXbU9qcmJ1Q1dUbVJVVENjZUFmc1AzdXp5dTNIcVJ2T3RPX2x1S1dPSFJSdXhmZzhIRXA0UGc3MWtFRXBDWWJVOTFpNEFid1hXVC13R2IwWTZCSUgxQ0RKUjRCVThublMzQUdJUXpjY20wZlhRbm5KV3E5R0NqRFFpTy1vbGhrcV8y?oc=5",
+   "fecha": "Tue, 22 Dec 2026 08:08:48 GMT",
+   "fuente": "Elonce.com"
+  },
+  {
+   "titulo": "Inundaciones, evacuados y cierre de pasos fronterizos en el Noreste argentino",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXltVkhmSWJqRnlfNVhzblRnNGRJYXNrVG5ORG5BZk41OFVqeUtmOXRNWkxuSHhKbExWS2xPaGpJbEV5RkN3RzVjaVl4YkJzbENtYXdiYlVBNVlDLUpJOExVVFFTU29kTmZIOENDVmZpX1ZsRmR4ZmRfQ2JILTNsdjZ3eVpNcl9NZWV4ZlYxcHBuSVlOYVU5N0EzWWdPVmtESEhVaC01N2xvU0NwdVNDWkRuSHRWaXM?oc=5",
+   "fecha": "Mon, 21 Dec 2026 22:01:00 GMT",
+   "fuente": "Página|12"
+  },
+  {
    "titulo": "El impacto del miniparo fue casi nulo, pero la CGT promete más conflictividad",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3Y0Q1llbHpERUlFVzhXOEZ0UXpacG9sYVZiMTZxNThRUjNHQThpSVhiUUJzMWZjUng4Yk9CbW8zS1FXdDJUZUNIRzB6X0p4LUFVcWNxcGdiNHpOUTRTSUFtdURZRm93YTI5YWx2QzBtak5xSTNSOENJN0ZLNE5Dczc0Ukx6SWJZRVpycmViUUM3RVRzcHNpbVhVRjZEREE2ZnlCRFpPNHp4UXFrWWlFUk5pRGdNTWJrT09FN044M2Jteld4?oc=5",
    "fecha": "Mon, 21 Dec 2026 19:02:00 GMT",
    "fuente": "La Nación"
+  },
+  {
+   "titulo": "Por qué la Suprema Corte busca frenar la reforma judicial y propone 119 dependencias",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUlNKZ2FSVTdWdEJQY1R0ajNXNF84cU55WHpJS2NLenVrd1o0UjlJTG9DS19HVVpET1ItSHpPcEVDYVZkc2xmVUt3c1FHZlhVbUhMeWVEbDQxYlpQLWNTWG54eFZYcTVnWDNzdk9wYVhfNWRvZDdkcXgxMF9fcUc0TkE5LWxZWFdEN2MyVTkwWjRwX1lReGk0Q3lFNFZmaGJ2Q3p3UEc4aHZYa0tLTGlJWHMwVTRuNXQyX2lpMk1CQXNqYjVINW93dXZDYlR5UXJxalJNekhn?oc=5",
+   "fecha": "Tue, 22 Dec 2026 05:54:00 GMT",
+   "fuente": "Diario El Día de La Plata"
   },
   {
    "titulo": "Con el Paraná de vuelta en nivel de alerta, ¿cómo se encuentran los centros de evacuados de Santa Fe?",
@@ -648,10 +660,10 @@
    "fuente": "El Litoral"
   },
   {
-   "titulo": "La Corte Suprema bonaerense rechazó la reforma del mapa judicial",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFlZSnlVZ3RRMXJCVHN5TGlNOUoyMXhhNTRuMmhETTJYV2Vfa1ZiNVFBM2lKNl9mNDRuWl8xQWFKWHlFZnpvUHhtZjJiYXVlU0VYSnVYU0RCclA4S2dVRWRjUXZRa1BEM1U5RzZKZzNsU1Fza29TME9jcm1zem5LTUo0NnlzTXkwa2ljUGJhS2dFVDdUcW1aWDh3bFR4RUM2N0JUTG5Banc1by1Ea1E3blBR0gG3AUFVX3lxTE1ZVXRxZFVZa0xFejVZREdJY2FKSHM2emhZcnozdmRBY2ZxNVJXMXZQekV1Vmg1TnhBbTRZRklXeGtTRFp6S3lNWEdoZE1pekR6V3A0RVNZcU56NTItYzN3dk9wR0xvU3NPcXIybHktU3p6TGpSbXc4MkVjV0tzWDd4aUVHNjhlak5VbVpsMVFReWM0WThUUmVjVmxQdFhJRU92a0NEVmRjNERpS0oxRGVhaWo3a2NvYw?oc=5",
-   "fecha": "Mon, 21 Dec 2026 20:20:00 GMT",
-   "fuente": "Ambito"
+   "titulo": "Enersa trabaja para restablecer el servicio eléctrico tras el temporal en Paraná y zona",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcjFtVFhJMy12OGtGbk1RNlJyQTd4MkNXbi14LVVwa0Jab2p4UkFCZi1BdWc5R0RXckZRSHo0cFNXR1psRjNJdzBXUWJUNkk1RVRMWGtUOEhUMmloX2JGcHZuMjlEYlV2emhjX1pBRUNNbFhDTnZJTkRVZ3pMMW5QdmVsUFc2WV9Db2xTRjBkSExGeXg4cnRGSllHYURRdWo4eVpKdGhVajh2M3UxSVp3QWNNUXJmUzNrX1FxMjhHUm7SAboBQVVfeXFMTVowRnA0ZEh6UEh6UEQ4YWlGRDh2QnRsSXZybDVDLXlfanVrbkZWRGoydm00cnhidmxFU3RTVGVYODZLdngwVDNsSHVjVkhQMTBTREpBeF9BMnBQNFA2YV9uaFpBZ09vY0FjQXVoWGxiYkxNeDA0azNmSkZZRWc2aUtqZDB0UDdlbjN4bW9XZGh4QkxudlBMUFVYVzdSUktxNE15ME5NcDRsUFJSVnlJbk9PV2NpTngwRGNR?oc=5",
+   "fecha": "Tue, 22 Dec 2026 01:42:00 GMT",
+   "fuente": "Elonce.com"
   },
   {
    "titulo": "Cómo funcionará el servicio de recolección por las celebraciones de navidad",
@@ -666,22 +678,10 @@
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Enersa trabaja para restablecer el servicio eléctrico tras el temporal en Paraná y zona",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcjFtVFhJMy12OGtGbk1RNlJyQTd4MkNXbi14LVVwa0Jab2p4UkFCZi1BdWc5R0RXckZRSHo0cFNXR1psRjNJdzBXUWJUNkk1RVRMWGtUOEhUMmloX2JGcHZuMjlEYlV2emhjX1pBRUNNbFhDTnZJTkRVZ3pMMW5QdmVsUFc2WV9Db2xTRjBkSExGeXg4cnRGSllHYURRdWo4eVpKdGhVajh2M3UxSVp3QWNNUXJmUzNrX1FxMjhHUm7SAboBQVVfeXFMTVowRnA0ZEh6UEh6UEQ4YWlGRDh2QnRsSXZybDVDLXlfanVrbkZWRGoydm00cnhidmxFU3RTVGVYODZLdngwVDNsSHVjVkhQMTBTREpBeF9BMnBQNFA2YV9uaFpBZ09vY0FjQXVoWGxiYkxNeDA0azNmSkZZRWc2aUtqZDB0UDdlbjN4bW9XZGh4QkxudlBMUFVYVzdSUktxNE15ME5NcDRsUFJSVnlJbk9PV2NpTngwRGNR?oc=5",
-   "fecha": "Tue, 22 Dec 2026 01:42:00 GMT",
-   "fuente": "Elonce.com"
-  },
-  {
    "titulo": "Las crisis que benefician a Milei",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGxQNVNVdWRKQlAtR0FfZG4xbEJVY3V2RmRqSnRsTm8wQXVwM0F5S2ZtZDZxVFpQeVlBaHFwZGdiSWdnSDRHOWlqLUtab1cwT3A4Y1FpZ1JXbnFtWmR2QjBVSXF6VGZsUy01UGpnNElXNDdJWUY1NGd5b1FLMkUwbzNZZGdMVURXUGdN?oc=5",
    "fecha": "Tue, 22 Dec 2026 03:01:00 GMT",
    "fuente": "La Nación"
-  },
-  {
-   "titulo": "Quini 6 de Navidad: de qué provincias son los 47 ganadores que se llevaron más de U$S 63.000 cada uno",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0VsclpZbVQydE5ySllPWHlyd09sbkxFa3ZCSHF5X0hmV3lacmplZzhqd3NNQTdBWmVEQ1BrSGFLRk0tclpSczM1QjI3dkU5NWxMQVNvUGlMRktCZ2lrSHNRT0JwNDF0NU0tMG9pUE9wYWhmalFOYnMyMWU3WG9UN01FaUpYcE9EWDhSaV9MNS1HVUVXdVV1TUVVT0Z0VUxRZkRRdjBucmtoZUpYcHZr?oc=5",
-   "fecha": "Tue, 22 Dec 2026 10:17:00 GMT",
-   "fuente": "La Voz del Interior"
   }
  ],
  "finanzas_argy": [
