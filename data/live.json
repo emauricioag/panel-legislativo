@@ -3,27 +3,32 @@
   {
    "casa": "Oficial",
    "compra": 1605,
-   "venta": 1655
+   "venta": 1655,
+   "fecha": "2026-12-22"
   },
   {
    "casa": "Blue",
    "compra": 1685,
-   "venta": 1705
+   "venta": 1705,
+   "fecha": "2026-12-22"
   },
   {
    "casa": "Bolsa",
    "compra": 1662.2,
-   "venta": 1665.8
+   "venta": 1665.8,
+   "fecha": "2026-12-22"
   },
   {
    "casa": "Contado con liquidación",
    "compra": 1756.7,
-   "venta": 1757.4
+   "venta": 1757.4,
+   "fecha": "2026-12-22"
   },
   {
    "casa": "Mayorista",
    "compra": 1618,
-   "venta": 1627
+   "venta": 1627,
+   "fecha": "2026-12-22"
   }
  ],
  "riesgo_pais": {
@@ -31,91 +36,375 @@
   "fecha": "2026-12-21"
  },
  "bo_corrientes": {
-  "modo": "noticias",
+  "modo": "directo",
   "items": [
    {
-    "organismo": "Diario El Libertador de Corrientes",
-    "detalle": "El Gobierno oficializó el asueto de fin de año para la administración pública",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFhCdzN0anMzck1uTm95QVdpdWZ5SUhORy1kZVRjdEstdV94Q01McnB2OXhzbmVnWjhVWUdFUlF1NDduVHpTUGFFNV91aEdidUU0MEpLSC1OQkVKYXdUVWM1OHNJWXh3OHlsM3dPeWVRUDM4dVNuak1ldnpWT0ZWYkFhcGpaYkdwUG1zeXFFdUtpSFIw?oc=5"
+    "fecha": "2026-12-21",
+    "link": "https://boletin.corrientes.gob.ar/29277/boletin-oficial-21-12-2026",
+    "archivos": [
+     {
+      "nombre": "Edición completa",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113978/CfDJ8G7K3VpSyDlPq8neuQH3xDo4xcUfos1DuyuyF961JnWwna0hiNDwre-HX0QcjMPoTuv6QjQxmXHDQLOwHspO_NaUCRLd2RO5IHrg5eO_du9yOu-mArPWojqMn8mZfYoZCfaQZI9Ntdzwa63pocmwrR0/21-12-2026pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: ACOBE",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113979/CfDJ8G7K3VpSyDlPq8neuQH3xDqR2xmqYup4dK4AI1SM3XsaErN316_CfBLPx0UUcBzH_h262bsqihqqrz12DElcsCFhf-7DOgfgaAoyhVs5MeiCPTyz1PYUjVAejs5vBLb_trN2wYCDugboC-ZJ4fAsENoZJ7_MoapTsmNqE6Ck-DAm/Anexo-BO-21-12-2026---ACOBEpdf.pdf"
+     },
+     {
+      "nombre": "Sucesorios",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113980/CfDJ8G7K3VpSyDlPq8neuQH3xDqjKmsknU1YDRWBxAbE-PsEIEr_EktnWJ353cHBfW4OBsK5MK02VHJu9zJxXdOIe1KCBB4an5DMHA1I9qqCaagYwOOzuOf5Wdz4D9H8Cx7Wd79CFGMPppDHepzzka0BNYg/Sucesorios-21-12-2026pdf.pdf"
+     }
+    ],
+    "numero": "29.611",
+    "actos": [
+     {
+      "norma": "Decreto 1795",
+      "fecha": "2026-08-03",
+      "que": "Designa como integrantes del Directorio y del Órgano de Fiscalización de la \"Sociedad del Estado para la Producción, Fomento e Investigación de Cannabis Medicinal de Corrientes (SE.PRO.FI.)\""
+     },
+     {
+      "norma": "Decreto 1796",
+      "fecha": "2026-08-04",
+      "que": "Aprueba la modificación presupuestaria de gastos N° 126/2026 de la Jurisdicción 02 – Ministerio de Hacienda y Finanzas"
+     }
+    ]
    },
    {
-    "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno de Milei oficializó penas de hasta 10 años de prisión por vandalismo rural",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjlxZzJZWlNCWENXQjVYZlNjVVVRREY5ZjRqaFNQQURVamVXM3AtLWpuTU1vZkF6Tm5oWXR4eDBGMjVwR0VoemRzWHU5RlpuY0dVYXVwd2taMGJFNV9mS0FJeFJ6ZFJTU051U2lpMXF1eHVPR3dCbGZNLWZfMVo4all5Yk02aE1qT3d4UE9sVnZCMVVnUFFlOHBtNU0yUFZnQWd1WHZ5bldTeEllWk9pUmhLUkpfZ0U0NVVvTTRob1dxLV9fWnAxR2dNNTQ?oc=5"
+    "fecha": "2026-12-18",
+    "link": "https://boletin.corrientes.gob.ar/29276/boletin-oficial-18-12-2026",
+    "archivos": [
+     {
+      "nombre": "Edición completa",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113973/CfDJ8G7K3VpSyDlPq8neuQH3xDolMDIDK2mVOHOYOJS6OaoS-kDJHnuW-4wWlkVe4msFT5FxJrBuhmgj6fod62jIZaGRneUaN4JmqySpukxXaCybY0RYdnAA2bX94xb_TdoVwku9802nw5d5wYFzbSi5N18/18-12-2026pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Agencia Bs del Estado",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113974/CfDJ8G7K3VpSyDlPq8neuQH3xDqmTYF6TFWhcZiEP4V64WQli1-RjzBPlW6ktEbZQY6EdRrl86YSO1tUD6Aq7mjG0YdvR7EFNNNcXTgJV9zcth9AAFE_kiihb6kda9qm4cWO4GaeIsjZBrVyNhYIxm37SXgx8wrPVozAIYtWKhfQLGmu6QwTBhEK068bYS1HS7F_jA/Anexo-BO-18-12-2026---Agencia-Bs-del-Estadopdf.pdf"
+     },
+     {
+      "nombre": "Anexo: CPCE",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113976/CfDJ8G7K3VpSyDlPq8neuQH3xDqAoA3K45KAiteF71py_ZoZWxHaW_z8c8PrdCr-mhIKUrFsnKDUchAJsRKtDRwuVacuLBClAQ9FYd_sRI7tOE_CX5tTFNv681qq_fxfKrZlkf_d-oveXm1JELpcuFWg_fjDAzxeQs7k_l0NC9njdYuy/Anexo-BO-18-12-2026---CPCEpdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Inst LOTERIA Y CASINOS",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113977/CfDJ8G7K3VpSyDlPq8neuQH3xDoOFeIwhBvuPiagjBC-SvGNYpsXCocX7BYUDDD2Em8XqCY3nvylKZnHyZLENjgcEkLx_8E5NCVg3gAG77B8wd7RuDx_ohwD8okuWACrKhKGjtWlaS7HzRA515HCA3qYMaFTKCGSoxsdYyIEAQEFklAaWMeE5Ehd2zZoUc9GBepX1A/Anexo-BO-18-12-2026---Inst-LOTERIA-Y-CASINOSpdf.pdf"
+     },
+     {
+      "nombre": "Sucesorios",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113975/CfDJ8G7K3VpSyDlPq8neuQH3xDrYL42M5F3sigOD3HgWcKSIGtdoov2PYbKCEJ-d2BtrboXw87-ofHBnJHuXZ-2-Hfl9b2YhOTp-8X8IV8uBaLUYWs2CWUkQsf72RW9jx4WZqaH7MTf7tcy3iwEddf3zztM/Sucesorios-18-12-2026pdf.pdf"
+     }
+    ],
+    "numero": "29.610",
+    "actos": [
+     {
+      "norma": "Decreto 1984",
+      "fecha": "2026-09-02",
+      "que": "Aprueba la modificación presupuestaria de gastos N° 15/2026 de la Jurisdicción 1–Ministerio de Turismo y de recursos N° 83/206"
+     },
+     {
+      "norma": "Decreto 1985",
+      "fecha": "2026-09-02",
+      "que": "Aprueba las modificaciones presupuestarias de gastos N° 165/2026 de la jurisdicción 02–Ministerio de Hacienda y Finanzas"
+     },
+     {
+      "norma": "Decreto 1986",
+      "fecha": "2026-09-02",
+      "que": "Aprueba la Resolución Nº 6641 del 14/8/2026 dictada por el Ministro de Salud Pública"
+     },
+     {
+      "norma": "Decreto 1989",
+      "fecha": "2026-09-03",
+      "que": "Aprueba la modificación presupuestaria de gastos N° 172/2026 de la Jurisdicción 02–Ministerio de Hacienda y Finanzas"
+     },
+     {
+      "norma": "Decreto 2792",
+      "fecha": "2026-12-11",
+      "que": "Acepta la renuncia presentada por el Dr. Ortega, Horacio David, al cargo de Fiscal de Estado de la Provincia de Corrientes, a partir del 31 de diciembre de 2026"
+     },
+     {
+      "norma": "Decreto 2793",
+      "fecha": "2026-12-11",
+      "que": "Designa en el cargo de miembro del Superior Tribunal de Justicia de la Provincia de Corrientes, a partir del 1 de enero de 2027, al Dr. Horacio David Ortega"
+     },
+     {
+      "norma": "Decreto 2794",
+      "fecha": "2026-12-11",
+      "que": "Designa en el cargo de Fiscal de Estado de la Provincia de Corrientes, al Dr. Adrían Eduardo Luna Vázquez, a partir del 1 de enero de 2027"
+     }
+    ]
    },
    {
-    "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno oficializó cambios en la Fuerza Aérea, la Procuración del Tesoro y la DGI",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRURfRUZQOFFMNktlcnRIOVRHRzJ3NmdHWkIzd1Jfc2t4TFVjWGlpNW5OTkNhMWhFLWIzcktpLU05aXMxWVlpekhZNklXRENELTVmc0VhMl93S09sSzJMaFVCT3FiV1NQOXMxTkxxNkZUdFlnc0FIVFNMM1dMY1FrVTdjZ3VndDc2Q2loZ3BRMktTS1pSTmRCaDlFcmxvY3o5cE16aU1QR01haExhUDYyREwxeFRHTDdhZ0FSOEJ5ZnhzUFZsZ1pLXw?oc=5"
+    "fecha": "2026-12-17",
+    "link": "https://boletin.corrientes.gob.ar/29275/boletin-oficial-17-12-2026",
+    "archivos": [
+     {
+      "nombre": "Edición completa",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113972/CfDJ8G7K3VpSyDlPq8neuQH3xDrFOgYOMjQRJTlqkY1GwLOdelbQgF_-xX7lJJxVeMPwWKY7dpzWuBNtlXTxBnq70_LILVGd_pLiN_FrJgkzHjoOb1Xds6Ie1bk5EBmtRhIJJrmJnuzavx6N6HY9lhDJ1Bs/17-12-2026pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Ley 6772 y Ley 6773",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113970/CfDJ8G7K3VpSyDlPq8neuQH3xDoiBxKlsJsR0ReDMnnni07TfWLQ6Al8njm2dWLMpblX9JL9xqMP4c81rAX2OkTerd5BpiOQRFas_qtx9ulhKejLr5wiSC_HbiQ2HG9ySSp6PH8qvlznSqmQfAbqpD3UY5k3Eh9DnbIb_lvPXiebY-gsKt-llWP6OtSgMbvpBFbHRw/Anexo-BO-17-12-2026--Ley-6772--Ley-6773pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Agencia Bs del Estado",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113968/CfDJ8G7K3VpSyDlPq8neuQH3xDpLQNc7QRAtFOimnUifWBN-2i1Ygf7NDWOIMVA9cQWgBrXHNBHk1SlUlaE1gi3BK4Goabkf39LazjqQkJqMzQCeJ7cRQJgUuQHeYHLMc0vzw7i77ZzmI4NxA2rNSWgFVvR3LN3pJ6UHo0QyL5Px_wHC9tCXR-0Rl5NQOLreYPrikg/Anexo-BO-17-12-2026--Agencia-Bs-del-Estadopdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Cons prf de Cs Economicas",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113969/CfDJ8G7K3VpSyDlPq8neuQH3xDoF6mMJNC3PoipTQmhXVnD-83U9Vo2lX8O_G-eYKv2ixtpbKa72m_V_6zAvQRY4vKrCaK1Vy_ScbtwitQuEpJ1ne6vp-eC5XUbAxihPQcOedaYyRgP9Ji8UW_JNInZRrDYSpBMM7G00ZTcVVz2G4h_N3pc_ihn_S8hsQZmUi4hGIA/Anexo-BO-17-12-2026--Cons-prf-de-Cs-Economicaspdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Municipalidad de Yapeyu",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113971/CfDJ8G7K3VpSyDlPq8neuQH3xDqevc1nBoXhEBdjLS0GGIGdhX8Mn9tGA9LjtBj-VYghmgb-caLkAPSiHqsbDRyqiTN5aAcaU2oroXDfZ8yeon91zzsKhTi7YAQL-3g_44B19Yf78wRatoy20ijxh5gHzo-xw0IvaCC7epQJkUsWaBJSTPmqUc8JxbFP9uDVhDVo8w/Anexo-BO-17-12-2026--Municipalidad-de-Yapeyupdf.pdf"
+     }
+    ],
+    "numero": "29.609",
+    "actos": [
+     {
+      "norma": "Ley 6772",
+      "fecha": "",
+      "que": "Tiene por objeto la creación de la reserva natural con la denominación \"Mocoreta\", de acuerdo con la Ley N° 4.736, al inmueble ubicado en el departamento Monte Caseros, provincia de Corrientes, Matrícula N° 929, según plano de Mensura 740-R, aprobado por la Dirección de Catastro el día 15 de abril de 1975 y que consta de una superficie total de 93 hectáreas, 95 áreas, 17 centiáreas; otorgado en comodato ala…"
+     },
+     {
+      "norma": "Ley 6773",
+      "fecha": "",
+      "que": "Tiene por objeto declarar de interés público provincial, ambiental, social y de la seguridad vial; a la preservación, ordenamiento e infraestructura del \"Corredor Belgrano\", integrado por la avenida 3 de Abril, avenida Pedro Ferré y avenida Independencia, de la ciudad de Corrientes, en todo su trazado urbano desde la cabecera del puente interprovincial \"General Manuel Belgrano\" hasta su intersección con la Ruta…"
+     },
+     {
+      "norma": "Decreto 1979",
+      "fecha": "2026-09-01",
+      "que": "Aprueba la Resolución N° 2.215 del 21/8/2026, dictada por el Ministro Secretario General"
+     },
+     {
+      "norma": "Decreto 1980",
+      "fecha": "2026-09-01",
+      "que": "Aprueba la Resolución N°2205 del 19/8/2026, dictada por el Ministro Secretario General"
+     },
+     {
+      "norma": "Decreto 1982",
+      "fecha": "2026-09-01",
+      "que": "Aprueba la modificación presupuestaria de gastos N° 161/2026 de la Jurisdicción 02–Ministerio de Hacienda y Finanzas"
+     },
+     {
+      "norma": "Decreto 1983",
+      "fecha": "2026-09-02",
+      "que": "Aprueba las modificaciones presupuestarias de gastos N° 96/2026 de la jurisdicción 02–Ministerio de Hacienda y Finanzas"
+     }
+    ]
    },
    {
-    "organismo": "El Litoral | Novedades de Corrientes",
-    "detalle": "El Gobierno oficializó la ley de prevención de la ludopatía y regulación de las apuestas",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaU1PeFE2X3pHQ1doVU9qeWtCRGtRT3RCMnV0X1RLNlRHV08ycnZDcGk0UkJncHFxSEo1M095aVM5cDRMSERKdzNFQXNGRmhKU25keXZGbDFaa3E5dTVlQjd4Tm9JUk9KSkl2RDhTMTBRbENwemJjeHVLak16UVYta0IyS2pIczRqb2ROUTR3WldqZnBIUWZRMXdMSjZUaHRvTGUwWUdRajJsLWowTi1SSDRsUlpPMmRjSl9TMWxuVUJYUTZTbDYyTTgwOXpiWVQ5SkR6Z2pqLXpPTlZm?oc=5"
+    "fecha": "2026-12-16",
+    "link": "https://boletin.corrientes.gob.ar/29274/boletin-oficial-16-12-2026",
+    "archivos": [
+     {
+      "nombre": "Edición completa",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113965/CfDJ8G7K3VpSyDlPq8neuQH3xDpf5OZdEyWxeWS3-Bi0nvtbkV4tvK3MAMChDdLc9UDlcIPQeDcXXDUbkEK7pv_vzyusRVi5BZbhu1Swa4mXCS4ttn8l6lZzyxSTOPitrV68Vqi6hjxMURTUXf-ruGPlijw/16-12-2026pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Agencia Ctina Bs de Estado",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113966/CfDJ8G7K3VpSyDlPq8neuQH3xDrmND4TxD-vHFBRdDYEhSnaHfpIx43w6X-xkCrsQIm37-Pe4FT0xfqSoCTUxzupoxnW64urSiS5UDnqUd6n1-yngZtVeZfnU93Ny8w362u8c4l6zSp4P-HYr3p9lSCVOka665qD3FOiQ0OQ5qG70aJygN6XFgfhY0PkIKL0BFchcg/Anexo-BO-16-12-2026---Agencia-Ctina-Bs-de-Estadopdf.pdf"
+     },
+     {
+      "nombre": "Sucesorios",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113967/CfDJ8G7K3VpSyDlPq8neuQH3xDqmjvVoKyuvOMxVlRGgAVmDS4lmgqfU0_mD_9nxiSoXCRClbOyAJSd4lHt1aPEAsNNzssFMq3S5MJ7hiFqtxIYZfKvQ7mljjxlA2qx_A4ETHww31I9CHLqzUrRjX06t9p4/Sucesorios-16-12-2026pdf.pdf"
+     }
+    ],
+    "numero": "29.608",
+    "actos": [
+     {
+      "norma": "Decreto 1975",
+      "fecha": "2026-09-01",
+      "que": "Aprueba la modificación presupuestaria de gastos N° 05/2026 de la entidad 30–Instituto de Desarrollo Rural de Corrientes y de recursos N° 85/2026"
+     },
+     {
+      "norma": "Decreto 1977",
+      "fecha": "2026-09-01",
+      "que": "Aprueba la Resolución N° 355 del 24/6/2026, dictada por el Ministro de Coordinación y Planificación"
+     },
+     {
+      "norma": "Decreto 1978",
+      "fecha": "2026-09-01",
+      "que": "Aprueba la Resolución Nº 3456 del 30/4/2026 dictada por el Ministro de Salud Pública"
+     },
+     {
+      "norma": "Decreto 1976",
+      "fecha": "2026-09-01",
+      "que": "Aprueba la Resolución N° 0488 del 11/6/2026, dictada por el Instituto de Cultura de Corrientes"
+     },
+     {
+      "norma": "Decreto 2791",
+      "fecha": "2026-12-11",
+      "que": "Declara asueto administrativo los días 24, y 31 de diciembre de 2026, en el ámbito de la Administración pública provincial central, órganos descentralizados y entes autárquicos"
+     },
+     {
+      "norma": "Decreto 2830",
+      "fecha": "2026-12-14",
+      "que": "Declara feria administrativa para las reparticiones de la Administración pública provincial central, organismos descentralizados y autárquicos, que será utilizada en uno de los siguientes periodos: entre el 28 de diciembre de 2026 y el 06 de enero inclusive, y del 07 al 15 de enero de 2027 inclusive, con excepción de las áreas de: Salud, Seguridad, el Instituto de Cardiología, la Dirección Provincial de Energía de…"
+     }
+    ]
    },
    {
-    "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno de Milei oficializó la aprobación del acuerdo de libre comercio con Suiza, Noruega, Islandia y Liechtenstein",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZTBZdjVVallNN2ZzdktGTUVhUk84MHpTbnRIMDFnSmVUZ1FGX1FiRU80dmVWbk5UOEI3bWNyajBfaGx4bFBWakR3bWxnWHlOUEhJWGcyTUtoU0pxUmNCamNESkpaU2R4eUxlcV9QRHpTQUxCb0NFZk9YRTdTTzU1dnd0VWRPVGstazJWdDhJdjRXVnhBNlVxYlBJU2w2VG1uVzMteFJ5aVEtY3p2Z25RNGphcnk4b0dKemFHa2Jjb1dtQXhrWXo3aVN3STlPcHNMM3JPSXZBTFVfRTgyQkV2YnhoRTJZQXpFeWFocE5pd1VtbUJYSHc?oc=5"
+    "fecha": "2026-12-15",
+    "link": "https://boletin.corrientes.gob.ar/29273/boletin-oficial-15-12-2026",
+    "archivos": [
+     {
+      "nombre": "Edición completa",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113960/CfDJ8G7K3VpSyDlPq8neuQH3xDo8nKQD9YKuKCrJXlhaxLJErWXiW_wfjjZ9jDeleoEhfvQfahCr0VfKwegsqmfYIDTN98FeCwZqFfepcaq7IYrx19AdcfDnWXZonsefNgkgTEuptCvrfwgP7OpkebB5mg0/15-12-2026pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: ICAA",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113961/CfDJ8G7K3VpSyDlPq8neuQH3xDre1EFxqcIoSQvE1T46MNZJ1PLsIX_-YfLZRgzRppgwThE-rj0JLoXYcGrMtpuqyVV7llVHf2s6OuIGyb26cy7GZGQMTs9zOF3eXopxwcfvDjLS7eF7zDy4LSMKuvIofhoM-jTnWbrbmEbyQVb1J07A/Anexo-BO-15-12-2026---ICAApdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Munic de Yofre",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113962/CfDJ8G7K3VpSyDlPq8neuQH3xDpNk_n1rh1icfe8d5zkG9L29Y4Uc6T5oJRSmvsnQRchW1y3XPFRd9jngpnG7PG5CLUyDbBM8X7HFK8j0er92GnASGusn7Mi3qoMX7IbzlWRr4-9xFlbJK5YFbwEghhbkWrZoPEYW4UT-Re1ZAGrewpa/Anexo-BO-15-12-2026---Munic-de-Yofrepdf.pdf"
+     }
+    ],
+    "numero": "29.607",
+    "actos": [
+     {
+      "norma": "Decreto 1971",
+      "fecha": "2026-09-01",
+      "que": "Aprueba las modificaciones presupuestarias de gastos N° 10/2026 de la Jurisdicción 04–Ministerio de Salud Pública, y de recursos N° 84/2026"
+     },
+     {
+      "norma": "Decreto 1972",
+      "fecha": "2026-12-01",
+      "que": "Aprueba la Resolución Nº 973 del 27/8/2026, dictada por el Ministro de Turismo"
+     },
+     {
+      "norma": "Decreto 1973",
+      "fecha": "2026-12-01",
+      "que": "Aprueba la Resolución Nº 932 del 18/8/2026, dictada por el Ministro de Turismo de la Provincia de Corrientes"
+     },
+     {
+      "norma": "Decreto 1974",
+      "fecha": "2026-09-01",
+      "que": "Aprueba la Resolución Nº 635 del 24/8/2026, dictada por el Ministro de Obras y Servicios Públicos"
+     },
+     {
+      "norma": "Decreto 2781",
+      "fecha": "2026-12-09",
+      "que": "Otorga por única vez, para los agentes del Poder Ejecutivo Provincial, un Plus Extraordinario de carácter excepcional, no remunerativo y no bonificable, por la suma de $ 600.000"
+     }
+    ]
    },
    {
-    "organismo": "Corrientes Hoy",
-    "detalle": "La gobernadora demócrata de Virginia oficializó una enmienda que consagra el el aborto hasta el nacimiento",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeDQ0cXYxbkZLZXhUWWZtZW5RLU4wSnBZUjBWTXh3Yno1bHZ3clBYN29yQk1wUUZRVjUxVTRvOEtyNENSWXNyTEpBOUd2ZWkzNUwxUjM4R2NiS3p0X3lOUHB0WGMydGJEUzBIYmpYOGNyQl84eDBUUjhqbzRaTThBQTBnNUZPRmhBbnFELWZDYXV3eEtFblhxYUM0SkN5VUxzU2s1MHJrRjlfZzRwY2RIb2h0TnpfTm5qbXlYZGFlNmJad0ZPQ2lMZE8zeHRESXRPUkc3VF9kMkFoNnlaSjN6SXVLRWhTQQ?oc=5"
-   },
-   {
-    "organismo": "Corrientes Hoy",
-    "detalle": "Cambios en ARCA: oficializaron la renuncia de Mariano Mengochea al frente de la DGI",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObGdMYzgzc29QMHBOUFloMUR0TU9fS19pVjRtRGZsQ0Z1U0U5cDdHbmlDdTU5MTdHTkc4WVRrNzlFa19xYnNDek9FYlplTVBFTW9vSkdEQ0lyT1ZBV01sdHVNRktKODFyRWRGc1N0ZjYzYl9nUWdXa0h2WjN5bUdSbDNKVEUtOXdzS21kVmQtY3luXzlHOHhLb1AyU292V2prcTE3WkRCWWFJV3IxcG41QUNRTXRsa3ZtbkNmQjU0Rk1IZW9SdHc?oc=5"
+    "fecha": "2026-12-14",
+    "link": "https://boletin.corrientes.gob.ar/29272/boletin-oficial-14-12-2026",
+    "archivos": [
+     {
+      "nombre": "Edición completa",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113963/CfDJ8G7K3VpSyDlPq8neuQH3xDo2Wn0Mtuz1iHBq2kb5H1Zo9onW6-fct4QKxr3en-KMVbmaLQGzDeji1QIgWd2q-N_ZHFMxoNyvgZoxaZ4qO43z8R-D10Qre5N9XdRn9raUM5DmrboLLqKCEeneeJFqox4/14-12-2026pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Ley 6771",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113959/CfDJ8G7K3VpSyDlPq8neuQH3xDoRX7nYNCNYN673jgFcGNI1GQLXL2ROxZB8sfEL3RVYRBuTEQ9_GES1dsq9zGRZZVvF8XiMl5ngkTNeLu5HXLcQ4mo9sZO4akycF2pOWjsuV-InmsZn7qb1LnhFSSITgkhI1RMjLmf_huC4tHLiBUQK/Anexo-BO-14-12-2026---ley-6771pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Ag de Bienes del Estado",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113958/CfDJ8G7K3VpSyDlPq8neuQH3xDo4HLG3evctaeSTqBPsWllMpde6oZybAQh4QKimequhHpu6N5aWMmC7ZcWbX8y2Il1ThQyHKKTCqX-rX5u_OiiQ9zHKLMy6uurRcKeajjVsvt3ow4tS3wVKYa3BqOSaNLBjv7K1a2zDFYN1J4i7QN_lGg7FeJwtjRRItfcapTtSuA/Anexo-BO-14-12-2026---Ag-de-Bienes-del-Estado-pdf.pdf"
+     },
+     {
+      "nombre": "Sucesorios",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113964/CfDJ8G7K3VpSyDlPq8neuQH3xDoRzlMENVS_ze87E7Xx0eDtS75Os5YlRiOTRrjBzWQKKKi3U7eII_7s9QBBdoBc98d1a-BW-pHg5qLS9uDwP5RKNPPcoKhUKDtmSra5O-J_FsLTow_LKZLRVU9HyRzdum4/Sucesorios-14-12-2026pdf.pdf"
+     }
+    ],
+    "numero": "29.606",
+    "actos": [
+     {
+      "norma": "Ley 6771",
+      "fecha": "",
+      "que": "Tiene por objeto la aprobación del Presupuesto General de Gastos y Cálculo de Recursos de la Administración Pública Provincial-Ejercicio 2027"
+     }
+    ]
    }
   ]
  },
  "hcd_od": {
-  "titulo": "2ª Sesión Extraordinaria del 9 de diciembre de 2026 - Hora 10",
-  "rotulo": "09/12/2026 - 2ª - S. Extraord.",
-  "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Extraordinaria-09-12-26.pdf",
-  "informe": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Informe-Ext.-09-12-26.pdf",
+  "sesion": "2ª Sesión Extraordinaria",
+  "fecha": "2026-12-09",
+  "hora": "10",
   "asuntos": [
    {
     "item": "01",
-    "seccion": "Preferencia - leyes",
+    "seccion": "Con preferencia",
+    "tipo": "Ley",
+    "votar": true,
     "expte": "20683",
     "nota": "",
-    "texto": "Despacho 3383 de la Comisión de Hacienda, Presupuesto e Impuestos que aconseja SANCIÓN FAVORABLE SIN MODIFICACIONES al proyecto de ley venido en revisión del Honorable Senado de Presupuesto General de Gastos y Cálculo de Recursos de la Administración Pública Provincial, ejercicio 2027. Poder Ejecuti",
-    "autores": "",
-    "leconte": false
+    "texto": "Despacho 3383 de la Comisión de Hacienda, Presupuesto e Impuestos que aconseja SANCIÓN FAVORABLE SIN MODIFICACIONES al proyecto de ley venido en revisión del Honorable Senado de Presupuesto General de Gastos y Cálculo de Recursos de la Administración Pública Provincial, ejercicio 2027.",
+    "autores": "Poder Ejecutivo.",
+    "leconte": false,
+    "tema": "Presupuesto General de Gastos y Cálculo de Recursos de la Administración Pública Provincial, ejercicio 2027.",
+    "despacho": "3383",
+    "comision": "Hacienda, Presupuesto e Impuestos",
+    "dictamen": "sanción favorable sin modificaciones"
    },
    {
     "item": "02",
-    "seccion": "Preferencia - leyes",
+    "seccion": "Con preferencia",
+    "tipo": "Ley",
+    "votar": true,
     "expte": "20681",
     "nota": "",
-    "texto": "Despacho 3384 de la Comisión de Ecología y Ambiente que aconseja SANCIÓN FAVORABLE SIN MODIFICACIONES al proyecto de ley venido en revisión del Honorable Senado que crea la Reserva Natural, con la denominación “Mocoretá”, inmueble ubicado en el departamento de Monte Caseros -Corrientes-, matrícula N",
-    "autores": "",
-    "leconte": false
+    "texto": "Despacho 3384 de la Comisión de Ecología y Ambiente que aconseja SANCIÓN FAVORABLE SIN MODIFICACIONES al proyecto de ley venido en revisión del Honorable Senado que crea la Reserva Natural, con la denominación “Mocoretá”, inmueble ubicado en el departamento de Monte Caseros -Corrientes-, matrícula Nº 929, según plano de mensura 740-R.",
+    "autores": "Poder Ejecutivo.",
+    "leconte": false,
+    "tema": "Crea la Reserva Natural, con la denominación “Mocoretá”, inmueble ubicado en el departamento de Monte Caseros -Corrientes-, matrícula Nº 929, según plano de mensura 740-R.",
+    "despacho": "3384",
+    "comision": "Ecología y Ambiente",
+    "dictamen": "sanción favorable sin modificaciones"
    },
    {
     "item": "03",
-    "seccion": "Preferencia - leyes",
+    "seccion": "Con preferencia",
+    "tipo": "Ley",
+    "votar": true,
     "expte": "20682",
     "nota": "",
-    "texto": "Despacho 3382 de la Comisión de Asuntos Constitucionales y Legislación General que aconseja SANCIÓN FAVORABLE SIN MODIFICACIONES al proyecto de ley venido en revisión del Honorable Senado que declara de interés público provincial, ambiental, social y de la seguridad vial, a la preservación, ordenami",
-    "autores": "",
-    "leconte": false
+    "texto": "Despacho 3382 de la Comisión de Asuntos Constitucionales y Legislación General que aconseja SANCIÓN FAVORABLE SIN MODIFICACIONES al proyecto de ley venido en revisión del Honorable Senado que declara de interés público provincial, ambiental, social y de la seguridad vial, a la preservación, ordenamiento e infraestructura del “Corredor Belgrano”.",
+    "autores": "Poder Ejecutivo.",
+    "leconte": false,
+    "tema": "Declara de interés público provincial, ambiental, social y de la seguridad vial, a la preservación, ordenamiento e infraestructura del “Corredor Belgrano”.",
+    "despacho": "3382",
+    "comision": "Asuntos Constitucionales y Legislación General",
+    "dictamen": "sanción favorable sin modificaciones"
    }
   ],
+  "rotulo": "09/12/2026 - 2ª - S. Extraord.",
+  "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Extraordinaria-09-12-26.pdf",
+  "informe": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Informe-Ext.-09-12-26.pdf",
   "anteriores": [
    {
     "rotulo": "01/12/2026 - 1ª - S. Extraord.",
-    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Extraordinaria-01-12-26.pdf"
+    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Extraordinaria-01-12-26.pdf",
+    "informe": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Informe-Ext.-01-12-26-1.pdf"
    },
    {
     "rotulo": "01/12/2026 Asamblea Leg.",
-    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Orden-Asamblea-2.pdf"
+    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Orden-Asamblea-2.pdf",
+    "informe": ""
    },
    {
     "rotulo": "18/11/2026 - 19ª - S.O.",
-    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Ordinaria-18-11-26.pdf"
+    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Ordinaria-18-11-26.pdf",
+    "informe": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/Informe-18-11-26-1.pdf"
+   },
+   {
+    "rotulo": "28/10/2026 - 18ª - S.O.",
+    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/10/Ordinaria-28-10-26.pdf",
+    "informe": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/10/Informe-28-10-26.pdf"
+   },
+   {
+    "rotulo": "14/10/2026 - 17ª - S.O.",
+    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/10/Ordinaria-14-10-26.docx.pdf",
+    "informe": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/10/Informe-14-10-26.pdf"
+   },
+   {
+    "rotulo": "23/09/2026 - 16ª - S.O.",
+    "pdf": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/09/Ordinaria-23-09-26.pdf",
+    "informe": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/09/Informe-23-09-26.pdf"
    }
   ]
  },
@@ -212,22 +501,28 @@
    "fuente": "Agencia Noticias Argentinas"
   },
   {
-   "titulo": "El Gobierno de Corrientes tomó posesión de Vías Navegables",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3JKbnRyNzd2QmRuT0ItN2w5RmRpWEFQalNWLUh2Vk1yYy1MNVExTmZ2SUxDb2xfVzZ3QTkyTWVLNVhUbl9UTTdsRzVnY3dOV0xwdDctQ0JBcWVLcG5FY3BMcmJOSEFEZ2JFWnR0eU9icEc4b2ZteTdLN3BQMS1YYXMyRE83OFdvMDBOQkl0RjJENGpPRGJWOWZ0czlCSWNKdnJ0ZUhQRF9XV3FGM01zSlU2aS1kVXfSAbcBQVVfeXFMT2NySm50cjc3dkJkbk9CLTdsOUZkaVhBUGpTVi1IdlZNcmMtTDVRMU5mdklMQ29sX1c2d0E5Mk1lSzVYVG5fVE03bEc1Z2N3TldMcHQ3LUNCQXFlS3BuRWNwTHJiTkhBRGdiRVp0dHlPYnBHOG9mbXk3SzdwUDEtWGFzMkRPNzhXbzAwTkJJdEYyRDRqT0RiVjlmdHM5QkljSnZydGVIUERfV1dxRjNNc0pVNmktZFV3?oc=5",
-   "fecha": "Tue, 22 Dec 2026 12:36:44 GMT",
-   "fuente": "Radio Sudamericana"
-  },
-  {
    "titulo": "El Poder Judicial despidió al juez Guillermo Horacio Semhan con un homenaje",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRDhBTWs4dTl1WU4xcmw1X1pYWXlJTzJiU05GZ3V2bGptOFpWbDN5SEJ0WUhZYnNWelBUZzY2UXpjazREU3I4dGxlTUQ5bHJWNTczOGdvZkdlbV9NM3U4dVdsVEF6TDJBTkQzS0hJYXNhcDR6eGIxczBHeE1ObWtaUUVoaG9xd3U4Sm01X3g4YUpHT21INE1uZGU0QlFNRWJiRXdvSkVfZ0JxM3JHaFBpTENZOGhCekhnUTlFQjZVV3BMdw?oc=5",
    "fecha": "Tue, 22 Dec 2026 15:35:24 GMT",
    "fuente": "Momarandu Corrientes"
   },
   {
+   "titulo": "El Gobierno de Corrientes tomó posesión de Vías Navegables",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkpUbUdFVHpYTjlNem80YmVoNWlsM2RVQmQwRjE5U3luNFVMMHBVVzFOYjkyc1FGdloxWDYtSnNrRV9PN0pRXzFqWUtvalNmOWpVNzlsa3g1N2tCQ1dpM2lycEVnYVFCNU56SkJvNFdRLVlCdWlZT3BWVEZEMjJuM0RwQXdIVUZNTnZObm1WMmF1Qko1bkpqNUVWcTNmUXRrTHc5YkZjMHVVZUd1NTdWd19GS1PSAbcBQVVfeXFMT2NySm50cjc3dkJkbk9CLTdsOUZkaVhBUGpTVi1IdlZNcmMtTDVRMU5mdklMQ29sX1c2d0E5Mk1lSzVYVG5fVE03bEc1Z2N3TldMcHQ3LUNCQXFlS3BuRWNwTHJiTkhBRGdiRVp0dHlPYnBHOG9mbXk3SzdwUDEtWGFzMkRPNzhXbzAwTkJJdEYyRDRqT0RiVjlmdHM5QkljSnZydGVIUERfV1dxRjNNc0pVNmktZFV3?oc=5",
+   "fecha": "Tue, 22 Dec 2026 13:06:47 GMT",
+   "fuente": "Radio Sudamericana"
+  },
+  {
    "titulo": "Corrientes suma un parque solar que abastecerá a 13.000 hogares",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZEZhcmliZ1NLbWt0TmR1ZGN6SHI4VjZucE96cjJWXzRCb3lUcU5JeHd4NzBpNnFxUEsweTBGNzVLT1hMVVBuMkhPbWF0NVVUdmpiTm5lNjlQbGp6ck0yRE0wS2tsV0lwUlppV0QySnlzRVlRY0R6ZGF6YjluUXJudDRZLWx4WWdQeHFtVjd1TGJMYkFuZGstSg?oc=5",
    "fecha": "Tue, 22 Dec 2026 17:10:39 GMT",
    "fuente": "Diario El Norte - San Nicolás"
+  },
+  {
+   "titulo": "Corrientes suma un parque solar de casi 26 MWp con 41.216 paneles",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNldFd2FPT3hKaU1WVXExa1N1S09SdUgyU1pJbURCLUsyemN2TzZTOWhpaUhsLTMtRktOdVo2QTUzNmtncG1VbU5NeVJfM0xNUXI1dzZOTzRCV3hUX1EydFgwQUplaHRYUjJuWnQzWS1vTnRhWHNqa09iRnYzeWczU21XMWRkazBTTzk2OWZibXUwVkhKNXEwSWcyc1FILU5COTlvcVBmT01yQWZJVnRBWFpSMA?oc=5",
+   "fecha": "Tue, 22 Dec 2026 17:26:47 GMT",
+   "fuente": "El Argentino Diario"
   },
   {
    "titulo": "Alerta naranja por tormentas para este martes 22 de diciembre en la ciudad de Corrientes",
@@ -254,10 +549,10 @@
    "fuente": "Diario El Libertador de Corrientes"
   },
   {
-   "titulo": "Semhan se despide del Superior Tribunal de Justicia de Corrientes tras 23 años de trayectoria",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUHhLQ19Bb18weG5lUFdlS0tzN1FCVV9mUkRUV0k2Q21sSUNpUE5rV25GdWZKM1FCN1lpXzlMRmM1bzQ5M05XTTNldWh4RHlXSDBmOW1HQm5xdmFNYVJDZWw3Znh3dDZwM2ZNOTVjT0pORlpJWEc2WW9jaVoyVWtHV2pQcGtOMTZLUjVTWi1oWVNTQlRQOHJ6MkdsQ1U0TVpOU2pZUnBoSWJLRWFHXzNPbXE0MGlra3NWcC1aUGtxWGpwblpSLUtYM0xEX3J2Tnc?oc=5",
-   "fecha": "Tue, 22 Dec 2026 16:54:14 GMT",
-   "fuente": "Corrientes al Día"
+   "titulo": "Javier Milei cedió al gobierno de Corrientes el puerto de la capital correntina",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHJDRWU5Z3ZIakctV2ZzRDUwSlFfV2lpcjBabWY0ME1rVnlZVmk2MFUzcnlIUlZ6cFpMOXFJOUFOc3dpbGZYYktPbHBpMzZUR2N3V2JzUlZKOFh2V1J6X1E1dzRRV1dPV2MtU3dUaFFJTFNwWXoyVXVoV3k3Z2tmTEhkNDNSaGtzSTRWekxFV3R1THBUQUlsUlR2OE9UOHRtY1dKNXQ5WmZ5U3kwcGtOZm80UnRCZw?oc=5",
+   "fecha": "Tue, 22 Dec 2026 14:38:29 GMT",
+   "fuente": "Corrientes Hoy"
   },
   {
    "titulo": "Horacio Ortega juró como ministro del STJ de Corrientes: \"Este lugar requiere una responsabilidad enorme”",
@@ -266,16 +561,16 @@
    "fuente": "Perfil"
   },
   {
-   "titulo": "Inundaciones en Corrientes: en zonas suburbanas de Itatí más de 60 familias están aisladas",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk9wcXZ3YzQ1T29UZDZ5R2VRZk1xVEdNRnlKckh3OXhiSEl5VUQ2OUpmVFI3Nl9ObXA1QVlaTGNwdE5LcUQ3alRnT3pXMmpkNHo5T3VYajF4VS1qN19ZUnY5Y0wyOUJncS0yT0tqQjh2UmJXNHQ0N3FiYjltMERjbDBmb1ZoN0xRMG1veEljTlNXUDBObmUxbnFCRDgwaVQ5Wjc4bDhFbGJfZWNXRHJZdkg0OVdvQzE2OGl1R3QxTHhzdw?oc=5",
-   "fecha": "Tue, 22 Dec 2026 11:17:32 GMT",
-   "fuente": "Radio Dos Corrientes"
+   "titulo": "Gustavo Valdés realizó un balance del año legislativo durante 2026",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjhTWV9WZjA2R0xNY2V5bU1GQ1pSY2dmWXJOZXdsMDhnRG85OGhVdEhCcTlvbTRQc0JwMVJNNFlIWEtPQ3huV19qTEw0V0tZSHRNYmtlbEJYNU5ITkFTUGgxRWF5OE5aa3NfZG5DZ2dCNzBod3NJSm9NU2RJUHkybncybnpIUFVYS2pYVjFzVUF5aTMxMmxjUTZiZ0d3TmsxRjZlZXZETG9KUzJFelFoSmxhS2Zqellmbm1JYzZTYjl5Z9IBwgFBVV95cUxNVjhTWV9WZjA2R0xNY2V5bU1GQ1pSY2dmWXJOZXdsMDhnRG85OGhVdEhCcTlvbTRQc0JwMVJNNFlIWEtPQ3huV19qTEw0V0tZSHRNYmtlbEJYNU5ITkFTUGgxRWF5OE5aa3NfZG5DZ2dCNzBod3NJSm9NU2RJUHkybncybnpIUFVYS2pYVjFzVUF5aTMxMmxjUTZiZ0d3TmsxRjZlZXZETG9KUzJFelFoSmxhS2Zqellmbm1JYzZTYjl5Zw?oc=5",
+   "fecha": "Tue, 22 Dec 2026 15:49:41 GMT",
+   "fuente": "Radio Sudamericana"
   },
   {
-   "titulo": "La Provincia tomó posesión del Puerto local tras el traspaso desde Nación",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaTdFQVBQMWpheFpHc2V0Ul9UTGpRQ1Fsel9icWNjdEFTVDFPVEladTFneV9rMi1KbUw4ZnZDRWlNLVN5SUZqX2hOa24tUGZQNmhlTHRhTlNGaWZPNFgwZjRtamVyai1LZ3dVaUE2ME5FSkY4NEhzeXA3LV81MFg3bU9HZngwb1Z2MGRYRmFKajlPQm8?oc=5",
-   "fecha": "Tue, 22 Dec 2026 15:03:28 GMT",
-   "fuente": "Diario El Libertador de Corrientes"
+   "titulo": "Diputados sesiona para tratar el Presupuesto 2027 y el Súper RIGI",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOG9sazRIUHlZRE5GOVVsVVBZSmFGY1RTaHpBRWxvajdoS1dmUEl1VzB6djJZc1ptajNOalhtams2RXdUcnljRV84RmtmVzFkU0cyb1dxQ0p3Y2U5OUoteVVwS0d4R3Nka0dGLUEzYnNQNTV0QUpteEhvalUxN2FGTWZPRFNvM3pqLXF6UGRTR1hqNGJWdVJLemRET3otck9kanljRDlrbHpCZEpDMEs0?oc=5",
+   "fecha": "Tue, 22 Dec 2026 17:21:54 GMT",
+   "fuente": "Corrientes Hoy"
   },
   {
    "titulo": "Juan Pablo Valdés le tomó juramento al nuevo fiscal de Estado y anticipó reclamos a Nación",
@@ -284,28 +579,22 @@
    "fuente": "El Litoral | Novedades de Corrientes"
   },
   {
-   "titulo": "Gustavo Valdés realizó un balance del año legislativo durante 2026",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYUdHZEFkOXY0cUpkMXlHZ2pJalBFN291VW5xbldyY0V4bkgzRVJFejBwVjUyWnk2MDEwSmNhb3R2MUN5NmNlNzFxOXNDMU1sNVRuaFNMczVsS1hSSU1IX1ZpZDUxRmM4RWs0QTBhMzN4T1ZDeDl4TVM1VExSaHdtNDN0cWczeW5Ddkh0ampTa1VfMkliai1nOURHRWt5NWtNaHUxN3JZQkVrb1hwWG5HQjJRTll0N0k2WHRwd2hrdnNkY1lnVTVzQzNLa9IBwgFBVV95cUxNVjhTWV9WZjA2R0xNY2V5bU1GQ1pSY2dmWXJOZXdsMDhnRG85OGhVdEhCcTlvbTRQc0JwMVJNNFlIWEtPQ3huV19qTEw0V0tZSHRNYmtlbEJYNU5ITkFTUGgxRWF5OE5aa3NfZG5DZ2dCNzBod3NJSm9NU2RJUHkybncybnpIUFVYS2pYVjFzVUF5aTMxMmxjUTZiZ0d3TmsxRjZlZXZETG9KUzJFelFoSmxhS2Zqellmbm1JYzZTYjl5Zw?oc=5",
-   "fecha": "Tue, 22 Dec 2026 15:49:40 GMT",
-   "fuente": "Radio Sudamericana"
-  },
-  {
    "titulo": "Valdés: “La seguridad del expredio de Vías Navegables pasa a ser responsabilidad de la Provincia”",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc29ZQk4xczBvM09NVTM3YVVrNS00U3pJeGlIRGFUUWk1YzFOWDBzRWowX05ta09IaTZ2dWZjVzY4dFFIQkMxYnlidnZVaW50THNCZko4YTRwNF9mNkEtMjR6c193VDFpblZEeHlESVVhTzJjTTJkTFdPdlY5LXY3QVRITmRpdVhNb0FqZ3dadTZ3Sl9UTkJkcVRyWV9BWEgzZDNIaGFWYVJOZU5rQzNEQWJaczU0WDdsTy1keTRVc3pPYUI2WjdBUjcxVVNBcmkxeTQtWG5RdEg2QmJB?oc=5",
    "fecha": "Tue, 22 Dec 2026 14:47:10 GMT",
    "fuente": "Cadena de Radios"
   },
   {
-   "titulo": "La Legislatura bonaerense no hará este martes la doble sesión por la Ley de Financiamiento",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1NxQUFWbElzdTRZQkk1OEszUERDZU5qcE1jYU9FQ1kweDlVdUpHN3dFRXFSNkxLdVRuaF91QmtOTnM5eFVXeUdhVzh1NHIyTnFoRTRvRTJmT3c0ZkFIdHBsTVNXd3ZNYWdDNWlNQ1g5N0dNTlpGNDJfQVg3cDNCbHMySVQ4NTZ4ZjlGbFd6VUJXU3IwQTBvOExiTl9oaGRPVGRvdHllRVhyY1VudGxRcnVkUlN1UTdHUloxM1dNMFVYR2ZjcDg0YlQzOUt3Q085?oc=5",
-   "fecha": "Tue, 22 Dec 2026 09:52:00 GMT",
-   "fuente": "Corrientes Hoy"
-  },
-  {
    "titulo": "Gustavo Valdés defendió la inversión provincial en infraestructura con créditos a largo plazo ante la falta de obras de Nación",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWV8waDdfRjJON2FFQXo1dExpTjhCVElmZUVTOXByenpaTTdLZDFoejdNN3BndllyNXcxaEVFR3VEM2ptcWFPQUtIM3NpbTZkQUN3WHNIMkRYNENqNnQwanNvRWdxZjEydzIzMVVMcU5zc2FPamNIZlZoeE5OQWQtUzlNZ0g4a3JUWWdoLTBsSDRNMjh4R3ktOVhtWmYxWWthVjMweDNiYmxTd1dNb3pxNHNmaDJYbW1hZGJHOWNsVzNlc2R6by1IdXNrb21uUEtVVXB4VFV1OF9VWnN3YlBncTNwZ0draUttdTJzSF9DWG9adw?oc=5",
    "fecha": "Tue, 22 Dec 2026 14:52:27 GMT",
    "fuente": "LT7Noticias"
+  },
+  {
+   "titulo": "El gobernador de Corrientes pidió una \"gran discusión\" en la UCR: \"Nos falta trabajar en la construcción de un proyecto propio\"",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQno1OWxLSzNCVnJjZWNWMFd1ZzBJbEd1bnludFcxZGlTSTJLY2FSa1pnU2lmTGlvZnFSTjlLUkZiRGE0VjFuVlVtTDFySDVJb1NsdkxGdW54aTVxaEQ4M0Y4aS0zV1RTYUFnaXJzZWd5VFpMTXczdlZXTkxRcWJIUXlMb2p0ZFRBM1FEaXN4OGQxMXZ4Q1EtcVdtb1B1aTlmV3VqdjZFOTliRHpXeU4zSDIxU2ZRX1ZZeDYxSG1EeWFnNXFRMFByME5QSlJEZEhONEtEQ1YtUEFHb0F0ekk0Sy1mZTV4dlRZOFFPQzV6SnV1M1Jo?oc=5",
+   "fecha": "Mon, 21 Dec 2026 14:23:22 GMT",
+   "fuente": "Perfil"
   }
  ],
  "expedientes": {
@@ -535,12 +824,16 @@
    "antes": ""
   }
  },
- "errores": {
-  "mercado": "no hay un resumen de la jornada en los últimos mensajes"
- },
- "actualizado": "2026-12-22T14:24-03:00",
+ "errores": {},
+ "actualizado": "2026-12-22T14:50-03:00",
  "medios": {
   "derecha_diario": [
+   {
+    "titulo": "La Corte Suprema le prohibió a Gildo Insfrán volver a presentarse como gobernador de Formosa en 2027",
+    "link": "https://derechadiario.com.ar/politica/corte-suprema-prohibio-gildo-insfran-volver-presentarse-como-gobernador-formosa-en-2027",
+    "fecha": "Tue, 22 Dec 2026 17:43:02 GMT",
+    "fuente": "La Derecha Diario"
+   },
    {
     "titulo": "El Gobierno reconvirtió \"Un Café con Perón\" en un centro de capacitación para personas con discapacidad",
     "link": "https://derechadiario.com.ar/economia/gobierno-reconvirtio-cafe-peron-en-centro-capacitacion-personas-discapacidad",
@@ -582,33 +875,27 @@
     "link": "https://derechadiario.com.ar/economia/record-2019-banco-central-volvio-comprar-dolares-reservas-subieron-hacia-usd-52-000-millones",
     "fecha": "Tue, 22 Dec 2026 12:41:11 GMT",
     "fuente": "La Derecha Diario"
-   },
-   {
-    "titulo": "Trump invitó a Milei a Mar-a-Lago para blindar el Escudo de las Américas contra China y el narcoterrorismo",
-    "link": "https://derechadiario.com.ar/politica/trump-invito-milei-mar-lago-blindar-escudo-americas-china-narcoterrorismo",
-    "fecha": "Tue, 22 Dec 2026 12:40:00 GMT",
-    "fuente": "La Derecha Diario"
    }
   ]
  },
  "nacionales": [
   {
-   "titulo": "Se cayó la sesión en el Senado: el oficialismo no juntó el quórum para tratar el acuerdo con Estados Unidos",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3REU0p5T1dQTmhudlBQc3M0cktsc0RNckZZZ0xvYjZHR0NCd21vTEk0NHpxTTVXM2Q4VmtfN2p3ZlUwaDhzZnp1WExyREZvTWlwZE43MHYwY01Jbm5CeVRMcWJoRWJIcTNCR2NMa1NpeGtEZFlhc29rSHpld1lfYXJFSHFYcjFpdTBPVWZienJERVZvUzRrMExhVnk3cE04bFEwZXk3SHBlOEg5dGpWbmxfelhKRE1xOGV3eE53enQ?oc=5",
-   "fecha": "Tue, 22 Dec 2026 15:43:43 GMT",
+   "titulo": "Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. en el día de la cadena nacional de Milei",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdmlxSF9LMDRtYTd1M2Ficmduc3lhT0pfemtXQU84SWJyNXlkdmQzRW5VZUlGM3ZsVEt5ZXZnaVcycnF2ZzB4STdrRDJjRExJczJDTmR0Zm1CR0ljWklBNFZycEVidDRNRGMzaGVvMG52ZkFrVU5Ka1U3WURjcFE5LU9aZEZ6eHZMSm5JU2VxVmNvVTR5ZG5zVldmZEthdkRoc0tCUEZEbmhsWGdqLUVEODJtcXN6U015SHBTWmo5aTNjS2hoTDRlblV5OFAyWFFFbnhScnVrVTIweHNuZ2RCRGVxTQ?oc=5",
+   "fecha": "Tue, 22 Dec 2026 17:38:00 GMT",
+   "fuente": "La Nación"
+  },
+  {
+   "titulo": "Senado, EN VIVO: tras las críticas de Villarruel, se pospuso la sesión por el acuerdo comercial entre Argentina y EE.UU.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjZGWGNocHQ4NFp4RHlSLXcxbENQWjVXaGliVUNmWDNtY0ZsZVQ0VDUtZjJVWjNYRm5sLXlVWXBtUk0xTTF6MXJvemRTNWhaTjFCX0xaQk9tMk9lZDBLelV0XzJqckw2ZzUyZXdPM1V0WUNxMG02OXJBYXhweGRsUVNOVUxEWDRZMHV6YzJSWkRWTmx4Ym95eWw0dkI2VlJMUmVLaFBNeVgzd0R0N3RCREcxVTVHS2xaRmxSd3JBUnN1UQ?oc=5",
+   "fecha": "Tue, 22 Dec 2026 16:04:16 GMT",
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "La Corte Suprema frenó la intención de Gildo Insfrán de competir por novena vez consecutiva por la Gobernación en Formosa",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM25DdWxqVy1yX05ZUmRUWGdkVFlrZ0ZoT04wR0ZmdlYxTGRmVFgwNnBhZmFoVTI3X3NqN2Vlck1aTk56V1ZJLWxXNndvSDdrWjVpaFJlcV9BSEJOODJJOU4xWDJEY2YxYzhJc1p4em8tTUV3dUFpSjBPSVRKS3pMaml2ZDM4U3c2NnA2NTVYY1ZKRGUweUE5cGtDZElIRjJzc2gwbURWLWVqS0NsTEpobVVzYk1JMHNWRkhYU3B4LW9nR2tWSnNZNlB4NFFuNjkxYUtDQ0xjdGJnV2Rya1paSkh6N254cXZuXzN6N2FnQ3hmZXVGdmhNTnN5d3DSAZcCQVVfeXFMTTlHSF9tcVF6c1pRaXdqakpYZjdvbjFac0ZDY1dhcUZpSkYwQWRIZ01FN0diMFJCLUg1X3lOVXJlOTdaTDVxTVk1REZUM0JXQkJoQlUydDFFWTlmUHFjWk9IWFVMcHJ5YzZxR1JxRWtyRl9WOFlDaEtFU0ZLTE9vMGUyQnQyeS1PUTl1bWllRFgxU2ZKQWJRSk10OEJLUGM0M1Z4VzkzVVhtNUZmSzB2YUU5ajVaT1lBdU5pQlVFb1phbzNja2F6Z0VwSnA4c0I5aGttam5uaUpfTm5HYm8xdnZvQlpLeElHbXFMX3JsUFNNMnpBeXh0alJfMnJXcVFLN29nVk1IZk8tNTBhYy1Lby1iV3lINVpj?oc=5",
-   "fecha": "Tue, 22 Dec 2026 17:01:00 GMT",
-   "fuente": "Infobae"
-  },
-  {
-   "titulo": "Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. en el día de la cadena nacional de Milei",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdmlxSF9LMDRtYTd1M2Ficmduc3lhT0pfemtXQU84SWJyNXlkdmQzRW5VZUlGM3ZsVEt5ZXZnaVcycnF2ZzB4STdrRDJjRExJczJDTmR0Zm1CR0ljWklBNFZycEVidDRNRGMzaGVvMG52ZkFrVU5Ka1U3WURjcFE5LU9aZEZ6eHZMSm5JU2VxVmNvVTR5ZG5zVldmZEthdkRoc0tCUEZEbmhsWGdqLUVEODJtcXN6U015SHBTWmo5aTNjS2hoTDRlblV5OFAyWFFFbnhScnVrVTIweHNuZ2RCRGVxTQ?oc=5",
-   "fecha": "Tue, 22 Dec 2026 17:04:00 GMT",
-   "fuente": "La Nación"
+   "titulo": "Ignacio Torres tampoco tendrá que competir contra listas de LLA en Chubut",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEt3T0hyN3JucVJMeXQ3UVhIUThRZWphRGdpamhhTFNUbDVRZXpLazZMd1FScWQ1Slc1bm1nV0RJQWZUd1FOelNhaDQxMUIxV2Eya19NUWFuY1RDcWZvcG5Ea25jRXJRUXpCVTRXRjNidEw0UWlLRVpTWFZ2T0ZGWlphMW1LTTNicUpEMTdHTkpRZTZkN0tjSU1kcjdUcjZvOE1pcU12REVGUEdoMmc?oc=5",
+   "fecha": "Tue, 22 Dec 2026 04:15:45 GMT",
+   "fuente": "El Destape"
   },
   {
    "titulo": "Habrá asueto el 24 y el 31 de diciembre en La Plata, la Provincia y Nación",
@@ -617,16 +904,16 @@
    "fuente": "Diario El Día de La Plata"
   },
   {
-   "titulo": "Jujuy: Carlos Sadir le pidió la renuncia a todo su gabinete y escala la pelea con Gerardo Morales",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZC01VUk5LTRKTWlKNXpybWV0VkpLTmpDMFVLWmxKbl9KMHowVWJzZjE3ek5UaXA4a1oyUlFNeFVUU1p2ZVF4UTlKeW4zUGpWWXBGMlhaMDN3VGdxOXVfbVNmY2kxWlI4MVA4VWJ4S3JVNWg3QWY0dmtEUWIzcGpYWktRcGIybEs2SW9NeVFuQ2V1T2ljcXozcmdMdXRodmFxOTY0MUlwWnFUWU9TMnRHWlY0bEEtNHZJaE1aelFWc1dXSG56NzBnR21fTmFadWJTbzNsT9IB2gFBVV95cUxQOUhvTm1kM0dKR0JULVV0NEVJMjBQQlJzNFVNVEg4YW5UQ3JnU0NtQS1jSDVSc2ZXOFJtRnFleFZLVko3R0tyVEk4SjUyUlo3bjM0RUlDbUFSOE05YkZJQU9FRVBBSGFhd3kwbElRMlAyc0N1YnJsLXhtcC03YU83Q01LWmUzZllEQWliTEJSYlpvdlhoMVZ6bUhlSWdYTElkRm5xeUZIaVJLVUxuTGdVVmFHWm95bVp0UGV0SEU4NVlLa1BsdC1yVmlpbTBaSFVMQmNLdEdkcFZGZw?oc=5",
-   "fecha": "Mon, 21 Dec 2026 19:44:00 GMT",
-   "fuente": "Ambito"
-  },
-  {
    "titulo": "El “súper Niño” golpea Corrientes: Paso de la Patria bajo el agua y el Paraná con crecida histórica",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONG10NE4zOW51a05TbXhBMktkdnUzczBZbFQyMFdGaTRnLVN1TnRIdjhuNFhKUTlZaTMzQXpaRUh6bmFWYTgtQmRPMTdEWEdPUmQ1cDNoWDVQQ09PRHNXZUh0bllWNUJUODBaM0V1Z01NLWhhTVFyR3lLejdUNFRkVHczWUtMeTNvQ1VvUmM2bTVoMjVtSXhENTM4Sk5DRFc5OGVVM0YzZmswNUQyOWxsYTk1cmFVRzlMQzA4NElrTXZ2OXRyaGZPRXBuYmdqVjlnMGRnZFJnLU05Z2FiM2p3NmR3UldYajZlWnFGSHVqYUIxMTlIUy1uV1Yzaw?oc=5",
    "fecha": "Tue, 22 Dec 2026 11:16:54 GMT",
    "fuente": "Cadena 3 Argentina"
+  },
+  {
+   "titulo": "La Corte Suprema frenó la intención de Gildo Insfrán de competir por novena vez consecutiva por la Gobernación en Formosa",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM25DdWxqVy1yX05ZUmRUWGdkVFlrZ0ZoT04wR0ZmdlYxTGRmVFgwNnBhZmFoVTI3X3NqN2Vlck1aTk56V1ZJLWxXNndvSDdrWjVpaFJlcV9BSEJOODJJOU4xWDJEY2YxYzhJc1p4em8tTUV3dUFpSjBPSVRKS3pMaml2ZDM4U3c2NnA2NTVYY1ZKRGUweUE5cGtDZElIRjJzc2gwbURWLWVqS0NsTEpobVVzYk1JMHNWRkhYU3B4LW9nR2tWSnNZNlB4NFFuNjkxYUtDQ0xjdGJnV2Rya1paSkh6N254cXZuXzN6N2FnQ3hmZXVGdmhNTnN5d3DSAZcCQVVfeXFMTTlHSF9tcVF6c1pRaXdqakpYZjdvbjFac0ZDY1dhcUZpSkYwQWRIZ01FN0diMFJCLUg1X3lOVXJlOTdaTDVxTVk1REZUM0JXQkJoQlUydDFFWTlmUHFjWk9IWFVMcHJ5YzZxR1JxRWtyRl9WOFlDaEtFU0ZLTE9vMGUyQnQyeS1PUTl1bWllRFgxU2ZKQWJRSk10OEJLUGM0M1Z4VzkzVVhtNUZmSzB2YUU5ajVaT1lBdU5pQlVFb1phbzNja2F6Z0VwSnA4c0I5aGttam5uaUpfTm5HYm8xdnZvQlpLeElHbXFMX3JsUFNNMnpBeXh0alJfMnJXcVFLN29nVk1IZk8tNTBhYy1Lby1iV3lINVpj?oc=5",
+   "fecha": "Tue, 22 Dec 2026 17:01:00 GMT",
+   "fuente": "Infobae"
   },
   {
    "titulo": "Uno de los organismos del Estado que mejores sueldos paga busca trabajadores: qué puestos ofrece y cómo postularse",
@@ -635,16 +922,22 @@
    "fuente": "Infobae"
   },
   {
+   "titulo": "Inundaciones, evacuados y cierre de pasos fronterizos en el Noreste argentino",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXltVkhmSWJqRnlfNVhzblRnNGRJYXNrVG5ORG5BZk41OFVqeUtmOXRNWkxuSHhKbExWS2xPaGpJbEV5RkN3RzVjaVl4YkJzbENtYXdiYlVBNVlDLUpJOExVVFFTU29kTmZIOENDVmZpX1ZsRmR4ZmRfQ2JILTNsdjZ3eVpNcl9NZWV4ZlYxcHBuSVlOYVU5N0EzWWdPVmtESEhVaC01N2xvU0NwdVNDWkRuSHRWaXM?oc=5",
+   "fecha": "Mon, 21 Dec 2026 22:01:00 GMT",
+   "fuente": "Página|12"
+  },
+  {
    "titulo": "Un fuerte temporal azotó Paraná: hubo caída de árboles, destrozos y un corte general de energía",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVzYzV1Q2M1pBX09rVnVXU1BVMUI4NXYta2hJam9GMWxWbGZpa1llaUZZLXNpdWM0Y3RfQVFpdGpWWlU5Z0I2d1VxeGFqUnI5Mjl1d21IOHFMOENTOFZaNnR6QmZyMjNRUmxvM3NYQlMxcGVmR1M5QnpnbVQwU19fM2NsRFFUWWNYcTdtTWgxTWNNYkxVNHJyRzFhX3JkdWw1UkRBYm5ocmdrVVRUbXdHVVhPNS01RTdGVFNmMl9LNzdSOElQX3FmeEQxU1JvVmVlX3dSQUd0UTlkY2xrTFI5T9IB5gFBVV95cUxNX2QyVlgtMEM3c3NzcFJ3RE1EcmhwaU1kb3BmQzhKUm9FWEJMdUdLZHR0a0VKMDlXZDc4aXNHUy1zU29VRXdKLXVKQXZRajkzaEhuN19vYURXWjVZNHhRTnQ3U3lXOVBGMjVrSWxrM25ra2RTSEpPT1FoblltZWh5ZUZ2U1ljaTIzMG5PWXQzTWwwVEJ4V2RsZEdDakdHVEU3aW1wc2JfOU5OMDJCaUN5WnpWcjN0SlBXVDFOZVVhQUVXRjRPSjRfbHZla3lNMUt5T3BXM283VnhEMFpELU9XMkpLUC1mdw?oc=5",
    "fecha": "Tue, 22 Dec 2026 02:44:00 GMT",
    "fuente": "Uno Entre Rios"
   },
   {
-   "titulo": "Inundaciones, evacuados y cierre de pasos fronterizos en el Noreste argentino",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXltVkhmSWJqRnlfNVhzblRnNGRJYXNrVG5ORG5BZk41OFVqeUtmOXRNWkxuSHhKbExWS2xPaGpJbEV5RkN3RzVjaVl4YkJzbENtYXdiYlVBNVlDLUpJOExVVFFTU29kTmZIOENDVmZpX1ZsRmR4ZmRfQ2JILTNsdjZ3eVpNcl9NZWV4ZlYxcHBuSVlOYVU5N0EzWWdPVmtESEhVaC01N2xvU0NwdVNDWkRuSHRWaXM?oc=5",
-   "fecha": "Mon, 21 Dec 2026 22:01:00 GMT",
-   "fuente": "Página|12"
+   "titulo": "Abrieron las inscripciones para acceder a viajes gratis, descuentos y reintegros de Verano Cordobés: cómo anotarse",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORUxBUnFfLTV6bmdhN2duNDdXUUNSam1fd3Z6ZEZVNFFrZzBkYzhTVFNEX21YdzhZcEdtdUhZdF9lQ3pCcU9pdU02VDAtRkY3WW1mME9lNHluemdUZFVESEwzR1BwVUlJTVVKUWI4LXlFelhZVDVEakxLaFgxZVZQZjR3UXY1QTRNdXp3eGhDb1U3bFgzUzBTbzVlaHBFYkczNTZueHFuNEtNaWRCT3ZhWG9hZTQySng3MXRhNmFXXzhoVVp4WWlsdUgwYlRpSkxJeDY4Z2lpVDlfQzZjdEhaZEZkLTByeEZr0gH8AUFVX3lxTE1iUWh0WUdSUHpaQk1FNlB2VFA5cE1LdDZ2bDlOUEJqbmNJMlVGV01Nc3ZZM195UTRWVWdIWFMyVnVzSVUzWUIwc08xSklRaVQzWGR6dFpnRnNrSTlCTWFreXc1LUx5c201ZWFqOG45Umt0V2owc1ByTmhtSlRpMzE2UnZiTE5tbThQaTlFaTktcHczV3N4VDRRUHBFVEVrRTRzeFFEaGh1UWZsaWsxZkRaNXpmczcxbFpSWS1lTEhJamlGVHJRU1lHTEdVUUVvOTF4NHV2UENXZXBkS0J2d3JuaEctTXhuUTNkU05sRy1KalY4SFVtQlU1QUYzeA?oc=5",
+   "fecha": "Tue, 22 Dec 2026 12:49:21 GMT",
+   "fuente": "eldoce"
   },
   {
    "titulo": "Rigen alertas por tormentas en todo Entre Ríos hasta el jueves: prevén granizo y lluvias de hasta 100 mm",
@@ -665,16 +958,10 @@
    "fuente": "Diario El Día de La Plata"
   },
   {
-   "titulo": "Paro de la CGT: Jorge Sola denunció la pérdida de 360.000 empleos y reclamó respuestas al Gobierno",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWDdHWmlVY0xoY3NBbnNwRVhENFZNMWt1ZThGZDktN0tzZVV4Y2tCN2hZWXpDcDZsRGlOTDRrLVJNaG4wcW5qVjA2YUp3cGd3T1FuX2tYSDA1Z0h1RWMxVnQ2UElPNnFVUUV1dWc5aFdyTXA5ZXJpdVlQUTF4Y1pCVFhyODZIaUxJcFZTcVZVMnFiY2FGMGZ2RWhjTmxsdDBSRjRwTUZvX2F1QVBCYllIT2Q0aDJaeksta05v0gHAAUFVX3lxTE1MRkZiUG50MjVNZG5ITTc2cS1famUyR0FIaXphSFRVNjk3YUg4N1BTUkJxNS1xMjMwZkgwOXZvY0Jzd0l2dzRvOTNmdEZwNkNtMGFiWkFXcWlpUDVUMUFCNVNYVVdUb1pYWGdXZzJtZDlYYzBNb3VNWG5oelhxekNSRGFnWHpHc2VaeUlkazJOQnlzaHVHMzlXblgzUFV2R1ZWRVAxSVNNdGd4dFFNWERqZ2hQVUFxQmxKN0tSakJWdQ?oc=5",
-   "fecha": "Mon, 21 Dec 2026 21:00:55 GMT",
-   "fuente": "Ambito"
-  },
-  {
-   "titulo": "Una nueva encuesta marca empate entre La Libertad Avanza y el peronismo, pero 30% ve \"un futuro negro\"",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR3JRN2Y4OF80UV9oYkFfaDJmeEFQNmpObzA2LXdBM2E5UDBpQW5tcG9nVVR5Rm9waGhyVVFxUV9pMTBVSmNFT1JMWnkwRnNNYUNvX3d0NklXYXpwTnFTcFJmeVU2bmx3MTdpRmpBU295WGE5VC16WE01cUJZV05nRkVhZElGSzlYaXItRlJIYWlvR3NyZHNFcEE2MDd2Z2xOSUc1TXYzWTFfa0JKaE81akRqOWtWQndvQ2xUbnd2RXNjUTVteW41V0Z4czMtQdIB0wFBVV95cUxQZjNLSGNVWDR3UVNCR1hDUzZfdGtxa1JjelZ5YmtNbmhUTjBfV0VvaUpFenlNTkxNNmM4dlJFZWpLbElDbDRhbVpRV29jSnVjdUNzR3BqV1lUVUxlRmZiYXpZb2stRWRmcTJ5UXVJbGhwQUpPQVlTUFFxelBzcTd1eWNfb08zcU13akJyRzM3SGZHUF9TU2pGRU1vU2ZfejdCSklDNUVQdmV3dVB0VmhSelNxMHd6V2NsUlo5ZGlOOHVEQUFOX2tUZlIwQUVxUW1EM2U0?oc=5",
-   "fecha": "Mon, 21 Dec 2026 18:09:05 GMT",
-   "fuente": "Ambito"
+   "titulo": "Cómo funcionará el servicio de recolección por las celebraciones de navidad",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmRGczY4b2ZfTnNpVFExSnpmRE5BaDd5LWpYQ1N5dXhuQkdKN0pHeVdzVlZkSGNmYzdhN29jMWtVQldrZXJKUXh4NlV4Q1lqd2xmNkVXTFJpMmJuS0Zua09WMHhKZldTTU9hREo5Tno2REFHR3JTLTlFQ2I1YXZkZVdEM3ZyYUM0QmlYaTZ1MkV2bVBwSU5ITWRPdElsRWxVSDlNTHFiZw?oc=5",
+   "fecha": "Mon, 21 Dec 2026 22:43:59 GMT",
+   "fuente": "Diario Panorama"
   },
   {
    "titulo": "El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las Fiestas",
@@ -683,10 +970,10 @@
    "fuente": "La Nación"
   },
   {
-   "titulo": "Cómo funcionará el servicio de recolección por las celebraciones de navidad",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmRGczY4b2ZfTnNpVFExSnpmRE5BaDd5LWpYQ1N5dXhuQkdKN0pHeVdzVlZkSGNmYzdhN29jMWtVQldrZXJKUXh4NlV4Q1lqd2xmNkVXTFJpMmJuS0Zua09WMHhKZldTTU9hREo5Tno2REFHR3JTLTlFQ2I1YXZkZVdEM3ZyYUM0QmlYaTZ1MkV2bVBwSU5ITWRPdElsRWxVSDlNTHFiZw?oc=5",
-   "fecha": "Mon, 21 Dec 2026 22:43:59 GMT",
-   "fuente": "Diario Panorama"
+   "titulo": "Paro de la CGT: Jorge Sola denunció la pérdida de 360.000 empleos y reclamó respuestas al Gobierno",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWDdHWmlVY0xoY3NBbnNwRVhENFZNMWt1ZThGZDktN0tzZVV4Y2tCN2hZWXpDcDZsRGlOTDRrLVJNaG4wcW5qVjA2YUp3cGd3T1FuX2tYSDA1Z0h1RWMxVnQ2UElPNnFVUUV1dWc5aFdyTXA5ZXJpdVlQUTF4Y1pCVFhyODZIaUxJcFZTcVZVMnFiY2FGMGZ2RWhjTmxsdDBSRjRwTUZvX2F1QVBCYllIT2Q0aDJaeksta05v0gHAAUFVX3lxTE1MRkZiUG50MjVNZG5ITTc2cS1famUyR0FIaXphSFRVNjk3YUg4N1BTUkJxNS1xMjMwZkgwOXZvY0Jzd0l2dzRvOTNmdEZwNkNtMGFiWkFXcWlpUDVUMUFCNVNYVVdUb1pYWGdXZzJtZDlYYzBNb3VNWG5oelhxekNSRGFnWHpHc2VaeUlkazJOQnlzaHVHMzlXblgzUFV2R1ZWRVAxSVNNdGd4dFFNWERqZ2hQVUFxQmxKN0tSakJWdQ?oc=5",
+   "fecha": "Mon, 21 Dec 2026 21:00:55 GMT",
+   "fuente": "Ambito"
   }
  ],
  "finanzas_argy": [
@@ -762,12 +1049,5 @@
    "fuente": "Finanzas Argy",
    "link": "https://t.me/FinanzasArgy/28144"
   }
- ],
- "mercado": {
-  "riesgo_pais": {
-   "valor": 925.0,
-   "variacion": 8.6,
-   "fecha": "2026-11-05"
-  }
- }
+ ]
 }
