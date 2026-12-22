@@ -27,8 +27,8 @@
   }
  ],
  "riesgo_pais": {
-  "valor": 805,
-  "fecha": "2026-12-18"
+  "valor": 785,
+  "fecha": "2026-12-21"
  },
  "bo_corrientes": {
   "modo": "noticias",
@@ -40,13 +40,13 @@
    },
    {
     "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno oficializó cambios en la Fuerza Aérea, la Procuración del Tesoro y la DGI",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRURfRUZQOFFMNktlcnRIOVRHRzJ3NmdHWkIzd1Jfc2t4TFVjWGlpNW5OTkNhMWhFLWIzcktpLU05aXMxWVlpekhZNklXRENELTVmc0VhMl93S09sSzJMaFVCT3FiV1NQOXMxTkxxNkZUdFlnc0FIVFNMM1dMY1FrVTdjZ3VndDc2Q2loZ3BRMktTS1pSTmRCaDlFcmxvY3o5cE16aU1QR01haExhUDYyREwxeFRHTDdhZ0FSOEJ5ZnhzUFZsZ1pLXw?oc=5"
+    "detalle": "El Gobierno de Milei oficializó penas de hasta 10 años de prisión por vandalismo rural",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjlxZzJZWlNCWENXQjVYZlNjVVVRREY5ZjRqaFNQQURVamVXM3AtLWpuTU1vZkF6Tm5oWXR4eDBGMjVwR0VoemRzWHU5RlpuY0dVYXVwd2taMGJFNV9mS0FJeFJ6ZFJTU051U2lpMXF1eHVPR3dCbGZNLWZfMVo4all5Yk02aE1qT3d4UE9sVnZCMVVnUFFlOHBtNU0yUFZnQWd1WHZ5bldTeEllWk9pUmhLUkpfZ0U0NVVvTTRob1dxLV9fWnAxR2dNNTQ?oc=5"
    },
    {
     "organismo": "Corrientes Hoy",
-    "detalle": "El Gobierno de Milei oficializó penas de hasta 10 años de prisión por vandalismo rural",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjlxZzJZWlNCWENXQjVYZlNjVVVRREY5ZjRqaFNQQURVamVXM3AtLWpuTU1vZkF6Tm5oWXR4eDBGMjVwR0VoemRzWHU5RlpuY0dVYXVwd2taMGJFNV9mS0FJeFJ6ZFJTU051U2lpMXF1eHVPR3dCbGZNLWZfMVo4all5Yk02aE1qT3d4UE9sVnZCMVVnUFFlOHBtNU0yUFZnQWd1WHZ5bldTeEllWk9pUmhLUkpfZ0U0NVVvTTRob1dxLV9fWnAxR2dNNTQ?oc=5"
+    "detalle": "El Gobierno oficializó cambios en la Fuerza Aérea, la Procuración del Tesoro y la DGI",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRURfRUZQOFFMNktlcnRIOVRHRzJ3NmdHWkIzd1Jfc2t4TFVjWGlpNW5OTkNhMWhFLWIzcktpLU05aXMxWVlpekhZNklXRENELTVmc0VhMl93S09sSzJMaFVCT3FiV1NQOXMxTkxxNkZUdFlnc0FIVFNMM1dMY1FrVTdjZ3VndDc2Q2loZ3BRMktTS1pSTmRCaDlFcmxvY3o5cE16aU1QR01haExhUDYyREwxeFRHTDdhZ0FSOEJ5ZnhzUFZsZ1pLXw?oc=5"
    },
    {
     "organismo": "El Litoral | Novedades de Corrientes",
@@ -531,9 +531,10 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-22T00:09-03:00",
+ "actualizado": "2026-12-22T01:06-03:00",
  "medios": {
   "derecha_diario": [
    {
@@ -590,13 +591,19 @@
   {
    "titulo": "Javier Milei, EN VIVO: el Presidente reunió a los legisladores de La Libertad Avanza en una cena en Olivos",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMDVtZnppN0h3cFVUQ25yUllwWldyVEdvMFNvRTJRN3ZJUTVNb2dLSW4yaUV6VUJPVFdpMG9Pb0o0TE9lb2NrRkZIdG41MnU1djlXdHRvblpQckQzWWd0SjVja1RtMUZFQ1ktVlF5Mmp3OEdGWk13SHRtU3pLc05kRWNHeXZDQm9LQnh1Zk9icW1ET25uZ3pjbHFsaGg4S3dhcG91TzBKLW13UUlzVXQxdGI3ZWg1dmNlUXN1TUFzLTJsbGwtUXVnQ0FZWDlnb3J2cHhuaw?oc=5",
-   "fecha": "Tue, 22 Dec 2026 01:10:30 GMT",
+   "fecha": "Tue, 22 Dec 2026 03:00:50 GMT",
    "fuente": "Clarin.com"
   },
   {
-   "titulo": "Lula invitó a Villarruel a su asunción, pero todavía no a Milei",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVpZNnNnT2oyTmM2VEc3N2NjcDR5eW84NUx3RVRQRTY0YzVvMWhTQXpBU1RmM2VtRnY5NHFlZ0cxTWR3VFlObG00b3hzTFRnZ0FoSnFQcG1tNGlNR1RjVk1KU0xXekhMajlndFlDS2EzZDVxQVNEZDZZWDhNdFBvLXQtR1lpTms2RmtKa2V0d1JtMHlxWXVFMjctd0tQdGs5cHdRRU1pem9sN0toOTloSTBn?oc=5",
-   "fecha": "Mon, 21 Dec 2026 22:03:00 GMT",
+   "titulo": "“Primera potencia mundial”: Milei se adelantó al Día de los Inocentes",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeklmUDBJOTJUeFJsYnIxc0hIMi0zTTlWV215by1SVmFUTFpzUGpmRWFhSFpiT2FsNDFvU1ZXbjJrcXFBTWpFMml6LWhUU1U4am5HSmEtUEhvXzhhSWxKUjhmRnNfal9vOXA4M2FScmRianVjV1NIM0ZVLWxJNTgzTDBmN1JRUUVxelhOcUwzemRKSlRvcldsVHc0bVlKRXBfZXFROTlB?oc=5",
+   "fecha": "Mon, 21 Dec 2026 12:55:39 GMT",
+   "fuente": "Página|12"
+  },
+  {
+   "titulo": "Milei confirmó que Diego Santilli será candidato a gobernador de la provincia de Buenos Aires",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ1VGZTNnRTg5RHRtTkR0ZTNSWF9wN3h3UzZIVzVlSnl3SGVlcE9ObXFwdjNNNzJoS0pFRGRXMDNxbVppd0hNZ2diZ2xvb2s1SWdKamUxMVFZWnNaNVpvbk5LWkZMR2JyenlFSFhkWUFUOGZZVWNrYkQzVmkwbDVEZ2l1cTFaUVdvSDhuT191SkhQY0dSUlcwM0Exb0xZTS11QjBDc1lJajZFZ012eHNDVjlSMEJKWU4wQUtKZTlBSW9ma3lMUlRxTEJlN1BCeVo4WFhoMUpWUUI1dVA2VU5sdw?oc=5",
+   "fecha": "Tue, 22 Dec 2026 03:04:00 GMT",
    "fuente": "La Nación"
   },
   {
@@ -612,10 +619,16 @@
    "fuente": "Ambito"
   },
   {
-   "titulo": "Acuerdo con Estados Unidos: 136 obligaciones para la Argentina, 8 para Washington",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa1d5d2JnV3BsVWJXbC1VcEtCTTROcW1zOG9OdWptdmtFZXp2WTVzTUZJWlBYR2k1dk51QXlfTEJsLWpOa2ZIaU01QWVrVElrbXBHT2o1SkJxWnRiSHROY1B5eUU2SVdsdDEySGlWN1RkVmZyREh0V2RoVmJZaG9PdklOeWtLaHdMZmFOTjNGNWw0eXAtNXBUNGZPM3F2eWMzM1NjVHZiaUstUUtBc0xqc3dDU0FXeFRTOHZj?oc=5",
-   "fecha": "Mon, 21 Dec 2026 23:59:18 GMT",
-   "fuente": "Página|12"
+   "titulo": "Senado: libertarios hacen cuentas de cara a la última sesión por el acuerdo comercial con los Estados Unidos",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMUlCQTRTSEE4R0NKX0tub0lMdnpwMUtLcE1KZU0wQ2dWY25lNVBMdXU2ZnJ4YThJRzhnX0lVakNlYXdRUWUxVklrN0h0dldPUTdCcGw4eFhKV1FzVUxpQ3VXV1lqekNWUDBoSDdzeEJFM1dZWnNaalp3c21tSGFNTUNFZmZ0a0RWMXRpTEdoYjZYejFuTHNFTGEyNzNKQnNFYUF5NHZ5UjQzcG1mQlF6V0NGMVJSRnQzN3JteENKekF4N2I2RlRiOGotT2lZc3JsdXFNaHhQTjY2YkdKdnA3bXBHODBFaW_SAYICQVVfeXFMUFhBYTFLSnZuWncxRV9VdmpCVTZHTlBPYTNXU1dDRm5taDF2N3E4NktxUzdlSEFCa0FEWG5sd25wNUYybVRoZXhyU3RTblJ4VC11SnR3NDJTeGdudTU0ZHBTS0k4VzJmeGpsZDdkdmRNOU1iZ2h0MVpXb2RXRURYSjliVjdFTkhDN0wyRzVYb0N4Wm1JNEQtQ3hlbG50YlpZOVYwNEFSTjlfZl8tM0VCMk5kZGJlVDhhMkdhVUdWNzB2X0lNbTNjaDd5aGVRQk5hem1JQmgtaDFvdUI4Nm5BaE1mN0NydHFSNVNNWGFRd1dzSUlhU0E5YmtIRkpuUW5hM3l3?oc=5",
+   "fecha": "Mon, 21 Dec 2026 10:41:00 GMT",
+   "fuente": "Infobae"
+  },
+  {
+   "titulo": "A 25 años del estallido de 2001: el crimen impune en Cipolletti",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVE2T2JKY0kwQnFaU0oybExzY3cxUS1lTFh5Sk1tVzc5UXZRb2d1cVRJRjBKa1RuVjdkSnRCYTE4YmNPUVVQd0ZJSW9qS2U3LVVxbnhJMkxsVEdhRnplazEzemlZbmF6OXZXSHA1Mk55T2hjb1dNcnlJbWRDeHEydHJha01ibkN1dFFiRllwb2wxMzRZVFBWOUx4MUk2NkNZYVhvaUhYaznSAa4BQVVfeXFMTkVUTVBBQVN3Y2tsSmxOYmQzdEJja3FjM2ZxZThGQ1p4UHFkVmFoRE1kcVpKVE9FbjVkODRuWjczU3R6RDJsMGVsVmFtNl9jdTZ1VzFDWk80ejgySjlRbW1aa2lXdlZNWW05MllHMzBrUnhId2hEWHU4X0dteVF1WW8yRlI5eEJkczRZTXhOVjBncmRmNzc0S0J3SFpZbFBBZ2dreFd0c2xRZDNhUW5R?oc=5",
+   "fecha": "Sun, 20 Dec 2026 16:24:00 GMT",
+   "fuente": "LM Cipolletti"
   },
   {
    "titulo": "Rosario, bajo alerta por tormentas: el temporal golpeó a la región y seguirá lloviendo los próximos días",
@@ -628,6 +641,12 @@
    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdU5xZUVycjN3YkhHRDVJR1h4ZmprN0M1R09lcnRpdm55UHI5UTBwdk9DbUlWLTZrZ2prbC0ybGNkWHdud2Zabl9hcEhBaFA2QktXaWJockllNDdsV1V1LXJ0VDB2dFhjekJka3ZoRVFjWEwxZU1qTUgtaWFhNkdGSDJydzJfSUNCUHFlSWU5YmtCeF8wLTJRUEJybHhTODNvcGZXbVo4TUNqdEhES2FfT1FYdFBaOWNDSXE0TkEzNEFlMWlUZ3Z5OWdLdEV4TThQbUFVdXRDTjl6QnZWVmhUOW9IQVFKbWlLNEN6Q0hWTkFKNWEyWkZ3c1o4dkFhUDF4bkZ1bHdWem5sSFJF?oc=5",
    "fecha": "Mon, 21 Dec 2026 22:02:34 GMT",
    "fuente": "El Litoral"
+  },
+  {
+   "titulo": "Milei puso bajo la lupa al jefe de la SIDE por sus vínculos con la familia Báez y respaldó a Santiago Caputo",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQmVXalhuejZrOFJNNUR5T1U1MTZlam9aTlM0MlZTbHZZMXVRUW0yOEFVY3BubWFfXzh2QTlMMUtiSldPZDgyclhibzFFYzNrZjNxdnBYRXFJY1FJLThkMWtDcUtpNU14RWsydElCX3hhcUxlVUpHZWwwNFZxNHo5NXpibkVnb0JDY0NoZDM2T0dpOTBBdkhETEdtVU9mRGU3RzNHenBNTGlsT0NGVnkwYzNkZ2RBYW02ek1VS3ZRQQ?oc=5",
+   "fecha": "Mon, 21 Dec 2026 19:26:33 GMT",
+   "fuente": "Clarin.com"
   },
   {
    "titulo": "El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las Fiestas",
@@ -660,28 +679,10 @@
    "fuente": "Infobae"
   },
   {
-   "titulo": "Quedó preso Matías Gazzani, jefe de Los Menores: \"No tengo nada que ver con la bajada de avionetas\"",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcm95YXFDemhpcEJiSWpSTzh3akVBdHVhSlA1WEExckZyRm9wRm82MWs2aXk5SnBncWdkeWtjQnJWSzdEYk5MNzhuMUtNdEk4Uks0eW45bEJCcFpKRnhvNWVQZHpMOVFFckljcUxHbG96OHNyci1SZEdqZjV5RlhpVS1MZzc4WUdfWFNpUjhaV3RyZ3FFOXE1cWtnNnRaRG5wZThGNlNCYzJ6QVVQRnpWVFFQeTBTX0phbHpaZG5MYkNNbkhtMXlzSWtlQkliaV9kZWJ5bjd4dkZHb3U5dmhwOXZQUUzSAeQBQVVfeXFMUHJveWFxQ3poaXBCYklqUk84d2pFQXR1YUpQNVhBMXJGckZvcEZvNjFrNml5OUpwZ3FnZHlrY0JyVks3RGJOTDc4bjFLTXRJOFJLNHluOWxCQnBaSkZ4bzVlUGR6TDlRRXJJY3FMR2xvejhzcnItUmRHamY1eUZYaVUtTGc3OFlHX1hTaVI4Wld0cmdxRTlxNXFrZzZ0WkRucGU4RjZTQmMyekFVUEZ6VlRRUHkwU19KYWx6WmRuTGJDTW5IbTF5c0lrZUJJYmlfZGVieW43eHZGR291OXZocDl2UFFM?oc=5",
-   "fecha": "Tue, 22 Dec 2026 02:09:45 GMT",
+   "titulo": "Tres personas aprehendidas y droga secuestrada en dos allanamientos vinculados a la causa de Gazzani",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTHo0ZEpMdFJlNFk5NDZ5NlN3MVhZRHB6eHFjMTUtbS13NVI4cXlKbjdObnZlZEhmLThvQ0ZYRHJVTUcySnRKeTd3UExsQTdJWnY3NjR1Y1R6MHhVWm1zXzh6ZFFpVGVIN1lyTnhSVU9rR01mcjk3QlV1MW85bFFqeGdmbDdaemVQeTZ4eWdybVlzU25NYzVpZHNKZkVGUHRyek9ISVlRREZqSlEwZGJLUlVwZlpaOXE2V1FrXzhHR3hiNFIzU0czZmtfelFpams0UGtEeXphWEhPVE5odUtTd25USG13b1hZVU5F0gHrAUFVX3lxTE5MejRkSkx0UmU0WTk0Nnk2U3cxWFlEcHp4cWMxNS1tLXc1UjhxeUpuN05udmVkSGYtOG9DRlhEclVNRzJKdEp5N3dQTGxBN0ladjc2NHVjVHoweFVabXNfOHpkUWlUZUg3WXJOeFJVT2tHTWZyOTdCVXUxbzlsUWp4Z2ZsN1p6ZVB5Nnh5Z3JtWXNTbk1jNWlkc0pmRUZQdHJ6T0hJWVFERmpKUTBkYktSVXBmWlo5cTZXUWtfOEdHeGI0UjNTRzNma196UWlqazRQa0R5emFYSE9UTmh1S1N3blRIbXdvWFlVTkU?oc=5",
+   "fecha": "Mon, 21 Dec 2026 22:34:00 GMT",
    "fuente": "Rosario3"
-  },
-  {
-   "titulo": "Las impactantes imágenes del fuerte temporal que azota a las provincias de Buenos Aires, Córdoba y Santa Fe",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZE5UcFZtRWZnTjVIdC1WZ2RYZ3JUMFpjMjBVZEpOM1JVQXJVOWFIUndiMHFYa21SazNKLVdtYzhfaXZmRWNHLWowM3hxMjFuaWZYbHVZaVZZd2NEcUp3Z3NLNXhhT2dtZURWS0NDT19pT1NzT29jU0RKRmJDMFVycWpsZkFyd2t5ZkduYlVGWE9aWlJrWHY5SGJKNTNRdEVkcG52bnZUM1psaUUtR1RqNkdlaC1BZnV1RmExYk0wZmFFYi1NOGFfNWhodGpzWHMwN0U4aHVlXzN6My1EblBWSXJycw?oc=5",
-   "fecha": "Mon, 21 Dec 2026 23:17:00 GMT",
-   "fuente": "La Nación"
-  },
-  {
-   "titulo": "A 25 años de 2001: el arte como espejo de una sociedad en transformación",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ21Cd1cxWGM3S1ZQb2owYW02aVEwT3Zha3ZHcVBCaTM5R2RVY0RMekVmY253SlhjcVppaGVvVVAxYzhkbEI5UzBMa2ktaHQ3VXR2Y0t2QkJHR1VLc2U2UDVIdEtJWEJ4VFBtMWFJTG9zaGJ6UThKQVZMUnBVbHZYWDNyWFZ4SGZOTlBmN05KcEo3a05UM0lTdC13SVVjcVBVWDBPWlZMUDRTMUnSAbABQVVfeXFMTWEzVTFBckNTMEFQZ0tRQjZPdDhyLUN4YjFFSGUtVmlZZk0wMml2Q196X1ROYlo3OTdZNGlITU94ZjZSLWhwZjBKTUI0dlRERnpNQV9YdVZNN2ZiaVdhSU81VjA3SWVoTFM1cnV5Y0Z0STZzX1FNb1hEU0E5cWpQQWRDYXJFVVZFejFwWnZpZW50YzVoQ3Q0UlRjN1k0ZXc4YmdVcllyaXc1SEJjaW93ai0?oc=5",
-   "fecha": "Sun, 20 Dec 2026 23:09:54 GMT",
-   "fuente": "Ambito"
-  },
-  {
-   "titulo": "BCRA activó USD 1.788 millones del swap con China; \"El 2026 ha sido un año muy duro\"; Ginóbili ingresará al Salón de la Fama; y más...",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVkZmYVhUQ0wxRC1SaVN2V1pncDh4RjJIYS1YVTY2azlabTlPTVpmQWtrcHRpcHktdjlXTE1wSWpHeXEydHVXcnh4QTVBNEdWN1F2djRwSEQycjZtZWp2bzRjaGdRSHVWa3VQZGJaMEtreVAzcUF2N0ltMTlhUDVBamh2bUFpcERYZ3dmTnhUQXlsRVBocUJHX3dfTVNyMWZqT3RxbldsQmUzY3BrYUQ3TXFJZFhMWU1UX2ZtLUhVODQ1Vjk5eTlwNjBDdDNvWUVkUmpka1QtSVczU3pNMjUzejJNczV4T0M4MHhFQjZLcjQ3bDRuWWxkNldPbw?oc=5",
-   "fecha": "Mon, 21 Dec 2026 15:59:14 GMT",
-   "fuente": "Filo News"
   }
  ],
  "finanzas_argy": [
