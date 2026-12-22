@@ -39,12 +39,14 @@ jobs:
         run: |
           python3 scripts/actualizar.py
           python3 scripts/diputados.py || true
+          python3 scripts/economia.py || true
       - name: Guardar cambios
         if: steps.cadena.outputs.seguir == 'si'
         run: |
           git config user.name "panel-bot"
           git config user.email "panel-bot@users.noreply.github.com"
           git add data/live.json data/diputados.json data/cache-diputados.json
+          git add data/economia.json informes/economia 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Datos $(TZ=America/Argentina/Buenos_Aires date '+%d/%m %H:%M')" && (git push || (git pull --rebase -X theirs origin main && git push)))
       - name: Esperar y lanzar la próxima corrida
         if: steps.cadena.outputs.seguir == 'si' && steps.cadena.outputs.otras == '0'
