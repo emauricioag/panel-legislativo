@@ -119,7 +119,7 @@ def actos(paginas):
             que = "Resuelve un recurso administrativo"  # son planteos de particulares: sin nombres
         else:
             que = prolijo(que)
-        norma = f"{m.group(1).capitalize()} {re.sub(r'[.\s]', '', m.group(2))}"
+        norma = m.group(1).capitalize() + " " + re.sub(r"[.\s]", "", m.group(2))
         if len(que) > 12:
             lista.setdefault(norma, {"norma": norma, "fecha": _fecha(cuerpo[:220]), "que": que[:420]})
     return list(lista.values())
