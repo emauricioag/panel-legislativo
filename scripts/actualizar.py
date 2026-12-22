@@ -46,13 +46,11 @@ def _completar_cadena(host):
         if not m:
             return
         der = urllib.request.urlopen(m.group(1), timeout=30).read()
+        cert = der.decode() if der.startswith(b"-----BEGIN") else ssl.DER_cert_to_PEM_cert(der)
         try:
-            cert = der.decode("ascii")  # ya venía en PEM
-        except UnicodeDecodeError:
-            cert = ssl.DER_cert_to_PEM_cert(der)
-        if "BEGIN CERTIFICATE" not in cert:
+            _CTX.load_verify_locations(cadata=cert)
+        except ssl.SSLError:  # el último eslabón suele venir en otro formato (.p7c) y ya no hace falta
             return
-        _CTX.load_verify_locations(cadata=cert)
 
 
 def get(url, timeout=40):
