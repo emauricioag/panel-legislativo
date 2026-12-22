@@ -175,11 +175,12 @@ def hcd_ordenes():
     def lista(pagina):
         return [(u, r.strip()) for u, r in re.findall(r"href='([^']+\.pdf)'[^>]*class='item-lista'\s*>([^<]+)",
                                                       texto(f"{HCD}/sesiones/{pagina}/"))]
-    ods, informes = lista("orden-del-dia"), lista("informe-del-orden-del-dia")
-    url, rotulo = ods[0]
-    informe = next((u for u, r in informes if r[:10] == rotulo[:10]), "")  # el de la misma fecha
-    return dict(ordenes.leer(pdf_a_texto(url)), rotulo=rotulo, pdf=url, informe=informe,
-                anteriores=[{"rotulo": r, "pdf": u} for u, r in ods[1:7]])
+    def fecha(rotulo):  # "09/12/2026 - 2ª - S. Extraord." y "09/12/26 2ª S.E." son la misma sesión
+        return re.sub(r"^(\d\d/\d\d/)(?:20)?(\d\d)\b.*", r"\1\2", rotulo)
+    informes = {fecha(r): u for u, r in lista("informe-del-orden-del-dia")}
+    ods = [{"rotulo": r, "pdf": u, "informe": "" if "Asamblea" in r else informes.get(fecha(r), "")}
+           for u, r in lista("orden-del-dia")[:7]]
+    return {**ordenes.leer(pdf_a_texto(ods[0]["pdf"])), **ods[0], "anteriores": ods[1:]}
 
 
 def hcd_noticias():

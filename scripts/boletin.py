@@ -97,6 +97,11 @@ def prolijo(t, sin_cola=True):
     return t[:1].upper() + t[1:]
 
 
+def recorta(t, n):
+    """Corta en la última palabra entera y lo avisa con puntos suspensivos."""
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(" ,;:.-–") + "…"
+
+
 def _fecha(texto):
     m = FECHA.search(texto)
     return f"{m.group(3).replace('.', '')}-{MESES[m.group(2).lower()]:02d}-{int(m.group(1)):02d}" if m else ""
@@ -123,7 +128,7 @@ def actos(paginas):
             que = prolijo(que)
         norma = m.group(1).capitalize() + " " + re.sub(r"[.\s]", "", m.group(2))
         if len(que) > 12:
-            lista.setdefault(norma, {"norma": norma, "fecha": _fecha(cuerpo[:220]), "que": que[:420]})
+            lista.setdefault(norma, {"norma": norma, "fecha": _fecha(cuerpo[:220]), "que": recorta(que, 420)})
     return list(lista.values())
 
 
@@ -136,7 +141,8 @@ def leyes(paginas):
         numero = m.group(1).replace(".", "")
         if len(numero) == 4 and not any(s["norma"] == f"Ley {numero}" for s in salida):
             que = prolijo(m.group(2), sin_cola=False)
-            salida.append({"norma": f"Ley {numero}", "fecha": "", "que": que[:420]})
+            que = "Tiene por objeto " + que[:1].lower() + que[1:]  # así lo dice el decreto que la promulga
+            salida.append({"norma": f"Ley {numero}", "fecha": "", "que": recorta(que, 420)})
     return salida
 
 

@@ -7,8 +7,7 @@ Lo usa actualizar.py. Hay dos formatos y un mismo PDF puede mezclarlos:
 """
 import re
 
-MESES = {m: n for n, m in enumerate(
-    "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(), 1)}
+from boletin import MESES, recorta
 
 # Títulos sin letra que abren una sección. Otras mayúsculas ("SANCIÓN FAVORABLE") son parte de un asunto.
 TITULO = re.compile(r"^(?:PREFERENCIAS?\b.*|EXPEDIENTES?\b.*|TEMAS?\s+A\s+TRATAR|PODER EJECUTIVO|PROYECTOS?\b.*"
@@ -49,13 +48,13 @@ def _asunto(renglones, seccion, tipo, votar):
     c = re.sub(r"^(?:Expte\.?\s*[\d.]+[^:]*:|Notas?\s[\d, y.]+:)\s*", "", c)
     a = {"item": m.group(1), "seccion": seccion, "tipo": tipo, "votar": votar,
          "expte": ex.group(1).replace(".", "") if ex else "", "nota": nota.group(1).replace(".", "") if nota else "",
-         "texto": c[:700], "autores": re.sub(r"\s+", " ", " ".join(autores)).strip(" .") + ("." if autores else ""),
+         "texto": recorta(c, 700), "autores": re.sub(r"\s+", " ", " ".join(autores)).strip(" .") + ("." if autores else ""),
          "leconte": any("Leconte" in r for r in renglones)}
     d = DESPACHO.match(c)
     if d and d["tema"]:
         tema = re.sub(r"^(?:que|de la|del|de|sobre|por el que se)\s+", "", d["tema"])
         dictamen = d["dic"].lower().replace("el pase al archivo", "pase al archivo")
-        a.update(tipo=d["tipo"].capitalize(), tema=(tema[:1].upper() + tema[1:])[:600],
+        a.update(tipo=d["tipo"].capitalize(), tema=recorta(tema[:1].upper() + tema[1:], 600),
                  despacho=d["n"], comision=re.sub(r"\s+", " ", d["com"]), dictamen=dictamen)
     return a
 
