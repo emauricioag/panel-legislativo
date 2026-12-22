@@ -68,7 +68,7 @@ def _verbo(m):
     return v.capitalize() + " "
 
 
-def prolijo(t):
+def prolijo(t, sin_cola=True):
     """Deja legible el objeto de una norma sin cambiar lo que dice."""
     t = DOCUMENTO.sub("", t)
     t = re.sub(r"PESOS [A-ZÁÉÍÓÚÑ ]+\(\s*\$\s*([\d.]+)(?:,00)?((?:,\d+)?)\s*\)", r"$ \1\2", t)
@@ -81,7 +81,9 @@ def prolijo(t):
     t = re.sub(r"\bde 2\.0(\d\d)\b", r"de 20\1", t)
     t = re.sub(r"(?<![.\w])[A-ZÁÉÍÓÚÑ]{2,}(?:,? (?:[A-ZÁÉÍÓÚÑ]{1,}\b(?!\.)))*(?![.\w])", _titulo, t)
     t = re.sub(r"\s+([,.;:)])", r"\1", re.sub(r"\s+", " ", t)).strip()
-    t = COLA.sub("", t)
+    t = re.sub(r"([,;])(?=[A-Za-zÁÉÍÓÚÑáéíóúñ\"“])", r"\1 ", t)
+    if sin_cola:
+        t = COLA.sub("", t)
     # corta en el primer punto que cierra una oración (no en "Dr." ni en "N.")
     for m in re.finditer(r"\.\s+(?=[A-ZÁÉÍÓÚÑ\"“])", t):
         previa = re.search(r"([\wáéíóúñ]+)$", t[:m.start()])
@@ -133,7 +135,7 @@ def leyes(paginas):
                          r"\.\s*(?:Que\b|Por ello)", t):
         numero = m.group(1).replace(".", "")
         if len(numero) == 4 and not any(s["norma"] == f"Ley {numero}" for s in salida):
-            que = prolijo(m.group(2))
+            que = prolijo(m.group(2), sin_cola=False)
             salida.append({"norma": f"Ley {numero}", "fecha": "", "que": que[:420]})
     return salida
 
