@@ -1,0 +1,215 @@
+{
+ "actualizado": "2026-12-22T09:05-03:00",
+ "informe": "261222 Informe Datos económicos B1.md",
+ "firma": "[[\"ipc_nea\", \"2026-10-01\", \"1,5%\"], [\"ipc\", \"2026-10-01\", \"2,2%\"], [\"salarios\", \"2026-08-01\", \"+1,1%\"], [\"emae\", \"2026-08-01\", \"−1,7%\"], [\"reservas\", \"2026-12-17\", \"US$ 51.577 M\"], [\"dolar\", \"2026-12-21\", \"$ 1.627,89\"]]",
+ "periodos": {
+  "ipc_nea": "2026-10-01",
+  "ipc": "2026-10-01",
+  "salarios": "2026-08-01",
+  "emae": "2026-08-01",
+  "reservas": "2026-12-17",
+  "dolar": "2026-12-21"
+ },
+ "base_del_dia": {
+  "periodos": {}
+ },
+ "indicadores": [
+  {
+   "clave": "ipc_nea",
+   "nombre": "Inflación en el NEA (IPC regional)",
+   "periodo": "2026-10-01",
+   "periodo_txt": "octubre 2026",
+   "cifra": "1,5%",
+   "clase": "buena",
+   "titular": "La inflación de octubre en el NEA fue 1,5%, por debajo de la nacional (2,2%).",
+   "filas": [
+    [
+     "Mensual NEA",
+     "1,5%"
+    ],
+    [
+     "Mensual nacional",
+     "2,2%"
+    ],
+    [
+     "Mes anterior NEA",
+     "1,7%"
+    ],
+    [
+     "Interanual NEA",
+     "35,9%"
+    ],
+    [
+     "Acumulada NEA",
+     "28,4%"
+    ],
+    [
+     "Acumulada nacional",
+     "26,3%"
+    ]
+   ],
+   "angulos": [
+    "La inflación de octubre en el NEA fue 1,5%, por debajo de la nacional (2,2%).",
+    "En el NEA la inflación bajó de 1,7% a 1,5%."
+   ],
+   "ig": "Baja la inflación en Corrientes y el NEA 📉\n\nSegún el INDEC, en octubre los precios en la región NEA (Corrientes, Chaco, Misiones y Formosa) subieron 1,5%, por debajo del 2,2% nacional.\n\nEl orden macroeconómico llega a la mesa de los correntinos.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #NEA",
+   "x": "📉 En octubre la inflación del NEA fue 1,5%, por debajo del 2,2% nacional (INDEC). #Corrientes #LaLibertadAvanza",
+   "aviso": "Ojo: el acumulado del año en el NEA (28,4%) está por encima del nacional (26,3%). No protagonizar.",
+   "nota": "Fuente: INDEC, IPC región Noreste (serie 148.3_INIVELNEA_DICI_M_21).",
+   "nuevo": true
+  },
+  {
+   "clave": "ipc",
+   "nombre": "Inflación nacional (IPC)",
+   "periodo": "2026-10-01",
+   "periodo_txt": "octubre 2026",
+   "cifra": "2,2%",
+   "clase": "mala",
+   "titular": "La inflación de octubre fue de 2,2% (el mes anterior, 1,9%).",
+   "filas": [
+    [
+     "Mensual",
+     "2,2%"
+    ],
+    [
+     "Mes anterior",
+     "1,9%"
+    ],
+    [
+     "Interanual",
+     "33,1%"
+    ],
+    [
+     "Acumulada del año",
+     "26,3%"
+    ]
+   ],
+   "angulos": [],
+   "ig": "Sigue bajando la inflación 📉\n\nSegún el INDEC, la inflación de octubre fue de 2,2%, por debajo del 1,9% del mes anterior. La interanual se ubicó en 33,1%.\n\nEl orden de las cuentas sigue dando resultados.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #Inflación",
+   "x": "📉 La inflación de octubre fue de 2,2% (INDEC), por debajo del 1,9% del mes anterior. #LaLibertadAvanza #Corrientes",
+   "nota": "Fuente: INDEC, IPC cobertura nacional (serie 148.3_INIVELNAL_DICI_M_26).",
+   "nuevo": true
+  },
+  {
+   "clave": "salarios",
+   "nombre": "Salario real",
+   "periodo": "2026-08-01",
+   "periodo_txt": "agosto 2026",
+   "cifra": "+1,1%",
+   "clase": "buena",
+   "titular": "El salario real subió 1,1% en agosto.",
+   "filas": [
+    [
+     "Salarios (nominal, mensual)",
+     "+2,7%"
+    ],
+    [
+     "Inflación del mes",
+     "1,7%"
+    ],
+    [
+     "Salario real (mensual)",
+     "+1,1%"
+    ],
+    [
+     "Salario real (interanual)",
+     "+1,6%"
+    ]
+   ],
+   "angulos": [
+    "El salario real subió 1,1% en agosto."
+   ],
+   "ig": "Los salarios le ganan a la inflación 💪\n\nSegún el INDEC, en agosto los salarios subieron 2,7% y la inflación fue de 1,7%: el salario real creció 1,1%.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #Salarios",
+   "x": "💪 En agosto los salarios subieron 2,7% y la inflación fue 1,7% (INDEC). #LaLibertadAvanza",
+   "nota": "Salario real = índice de salarios del INDEC (serie 149.1_TL_INDIIOS_OCTU_0_21) deflactado por el IPC nacional. Cálculo propio con datos del INDEC.",
+   "nuevo": true
+  },
+  {
+   "clave": "emae",
+   "nombre": "Actividad económica (EMAE)",
+   "periodo": "2026-08-01",
+   "periodo_txt": "agosto 2026",
+   "cifra": "−1,7%",
+   "clase": "mixta",
+   "titular": "La actividad económica cayó 1,7% interanual y creció 0,1% frente a julio (sin estacionalidad).",
+   "filas": [
+    [
+     "Mensual, desestacionalizada",
+     "+0,1%"
+    ],
+    [
+     "Interanual, serie original",
+     "−1,7%"
+    ]
+   ],
+   "angulos": [],
+   "ig": "La economía crece 📈\n\nSegún el INDEC, en agosto la actividad económica cayó 1,7% interanual y creció 0,1% frente a julio (sin estacionalidad).\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #Actividad",
+   "x": "📈 La actividad económica cayó 1,7% interanual y creció 0,1% frente a julio (sin estacionalidad). (INDEC, EMAE) #LaLibertadAvanza",
+   "nota": "Fuente: INDEC, EMAE (series 143.3_NO_PR_2004_A_31 y 143.3_NO_PR_2004_A_21).",
+   "nuevo": true
+  },
+  {
+   "clave": "reservas",
+   "nombre": "Reservas del BCRA",
+   "periodo": "2026-12-17",
+   "periodo_txt": "17/12/2026",
+   "cifra": "US$ 51.577 M",
+   "clase": "buena",
+   "titular": "Las reservas subieron US$ 1.836 M en los últimos 30 días.",
+   "filas": [
+    [
+     "Reservas brutas al 17/12/2026",
+     "US$ 51.577 M"
+    ],
+    [
+     "Variación 30 días",
+     "+US$ 1.836 M"
+    ],
+    [
+     "Variación en 2026",
+     "+US$ 10.482 M"
+    ],
+    [
+     "Variación desde el 07/12/2023",
+     "+US$ 30.368 M"
+    ]
+   ],
+   "angulos": [
+    "Las reservas subieron US$ 1.836 M en los últimos 30 días.",
+    "En 2026 las reservas aumentaron US$ 10.482 M.",
+    "Desde diciembre de 2023 las reservas crecieron US$ 30.368 M."
+   ],
+   "ig": "Crecen las reservas del país 📈\n\nSegún el BCRA, las reservas internacionales llegaron a US$ 51.577 M al 17/12/2026. En lo que va de 2026 sumaron US$ 10.482 M, y desde diciembre de 2023, US$ 30.368 M.\n\nMás reservas son más respaldo para la moneda.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #Reservas",
+   "x": "📈 Las reservas del BCRA llegaron a US$ 51.577 M (17/12/2026): +US$ 30.368 M desde diciembre de 2023. #LaLibertadAvanza",
+   "diario": true,
+   "nota": "Fuente: BCRA, API de estadísticas, variable 1 (reservas internacionales).",
+   "nuevo": true
+  },
+  {
+   "clave": "dolar",
+   "nombre": "Dólar mayorista",
+   "periodo": "2026-12-21",
+   "periodo_txt": "21/12/2026",
+   "cifra": "$ 1.627,89",
+   "clase": "mixta",
+   "titular": "El dólar mayorista varió +3,3% en 30 días.",
+   "filas": [
+    [
+     "Dólar mayorista (21/12/2026)",
+     "$ 1.627,89"
+    ],
+    [
+     "Variación 30 días",
+     "+3,3%"
+    ]
+   ],
+   "angulos": [],
+   "ig": "Dólar estable 💵\n\nSegún el BCRA, el dólar mayorista cerró en $ 1.627,89 el 21/12/2026, con una variación de +3,3% en los últimos 30 días.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía",
+   "x": "💵 Dólar mayorista: $ 1.627,89 (21/12/2026), +3,3% en 30 días (BCRA). #LaLibertadAvanza",
+   "diario": true,
+   "nota": "Fuente: BCRA, API de estadísticas, variable 5 (tipo de cambio mayorista, Com. A 3500).",
+   "nuevo": true
+  }
+ ],
+ "errores": []
+}
