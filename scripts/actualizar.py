@@ -26,43 +26,55 @@ UA = "Mozilla/5.0"  # un UA de navegador completo dispara el desafío anti-bots 
 HCD = "https://hcdcorrientes.gov.ar"
 
 
-_CTX = {}
+_CTX = ssl.create_default_context()
+# La cadena tiene que terminar en una raíz del sistema: los intermedios que se suman abajo
+# ayudan a armarla, pero no alcanzan por sí solos.
+_CTX.verify_flags &= ~getattr(ssl, "VERIFY_X509_PARTIAL_CHAIN", 0)
+_COMPLETADOS = set()
 
 
-def _contexto_completo(host):
-    """Algunos sitios oficiales no envían el certificado intermedio. Se lo baja
-    de la dirección que indica el propio certificado (AIA) y se agrega a los
-    certificados de confianza del sistema: la verificación sigue siendo completa."""
-    if host in _CTX:
-        return _CTX[host]
-    hoja = ssl.get_server_certificate((host, 443))
-    texto_cert = subprocess.run(["openssl", "x509", "-noout", "-text"], input=hoja,
-                                capture_output=True, text=True).stdout
-    m = re.search(r"CA Issuers - URI:(\S+)", texto_cert)
-    if not m:
-        raise ValueError("el certificado no indica dónde bajar el intermedio")
-    der = urllib.request.urlopen(m.group(1), timeout=30).read()
-    try:
-        pem = ssl.DER_cert_to_PEM_cert(der)
-    except Exception:  # noqa: BLE001  (ya venía en PEM)
-        pem = der.decode()
-    ctx = ssl.create_default_context()
-    ctx.load_verify_locations(cadata=pem)
-    _CTX[host] = ctx
-    return ctx
+def _completar_cadena(host):
+    """Algunos sitios oficiales no envían el certificado intermedio. Se lo baja de la
+    dirección que indica el propio certificado (AIA) y se suma al contexto: la
+    verificación sigue siendo completa."""
+    _COMPLETADOS.add(host)
+    cert = ssl.get_server_certificate((host, 443))
+    for _ in range(3):  # a veces falta más de un eslabón
+        texto_cert = subprocess.run(["openssl", "x509", "-noout", "-text"], input=cert,
+                                    capture_output=True, text=True).stdout
+        m = re.search(r"CA Issuers - URI:(http\S+)", texto_cert)
+        if not m:
+            return
+        der = urllib.request.urlopen(m.group(1), timeout=30).read()
+        try:
+            cert = der.decode("ascii")  # ya venía en PEM
+        except UnicodeDecodeError:
+            cert = ssl.DER_cert_to_PEM_cert(der)
+        if "BEGIN CERTIFICATE" not in cert:
+            return
+        _CTX.load_verify_locations(cadata=cert)
 
 
 def get(url, timeout=40):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-AR,es"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.read()
-    except urllib.error.URLError as e:
-        if "CERTIFICATE_VERIFY_FAILED" not in str(e):
-            raise
-        ctx = _contexto_completo(urllib.parse.urlparse(url).hostname)
-        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
-            return r.read()
+    host = [urllib.parse.urlparse(url).hostname]
+
+    class Sigue(urllib.request.HTTPRedirectHandler):
+        """Anota a qué sitio lleva cada redirección: el certificado que falla puede ser el del destino."""
+
+        def redirect_request(self, *a):
+            host[0] = urllib.parse.urlparse(a[-1]).hostname
+            return super().redirect_request(*a)
+
+    while True:
+        try:
+            abridor = urllib.request.build_opener(Sigue, urllib.request.HTTPSHandler(context=_CTX))
+            with abridor.open(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.URLError as e:
+            if "CERTIFICATE_VERIFY_FAILED" not in str(e) or host[0] in _COMPLETADOS:
+                raise
+            _completar_cadena(host[0])
 
 
 def texto(url):
