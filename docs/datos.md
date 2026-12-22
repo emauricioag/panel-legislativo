@@ -6,31 +6,43 @@ Todo lo que muestra el panel sale de los archivos de `data/`. Algunos los escrib
 
 | Archivo | Quién lo escribe | Para qué |
 |---|---|---|
-| `base.json` | A mano | Proyectos de Leconte, diputados, bloques, comisiones y senadores |
-| `live.json` | Robot (`actualizar.py`) | Todo lo que cambia solo: dólar, orden del día, BO, noticias, fichas de expedientes |
+| `base.json` | A mano | Proyectos de Leconte, diputados, bloques, comisiones, senadores y períodos de sesiones |
+| `live.json` | Robot (`actualizar.py`) | Todo lo que cambia solo: dólar, orden del día, Boletín Oficial, noticias, fichas de expedientes |
 | `diputados.json` | Robot (`diputados.py`) | Asistencias y proyectos de cada diputado |
 | `cache-diputados.json` | Robot (`diputados.py`) | Lo ya leído; la página no lo usa |
 | `elecciones.json` | A mano | Calendario electoral 2027 y regla del simulador |
 | `resultados.json` | `resultados.py` (una vez) + a mano | Resultados de elecciones pasadas |
 | `encuestas.json` | A mano | Encuestas 2027 |
 | `intendencias.json` | A mano | Intendentes de los 74 municipios de Corrientes |
+| `economia.json` | Robot (`economia.py`) | Indicadores del informe económico diario; la página no lo usa |
 | `mapa-argentina.json` | Una vez, del IGN | Contornos de provincias, departamentos y municipios; no hace falta tocarlo |
 
 Los archivos a mano tienen que seguir siendo JSON válido (comillas dobles, comas entre elementos y sin coma después del último). Si un archivo queda roto, esa parte del panel no carga. Varios traen un campo `_ayuda` o `nota` con instrucciones.
 
 ## `base.json`
 
+### `periodos`
+
+Los períodos fuera del ordinario, para que el encabezado diga en qué está la Cámara:
+
+```json
+{"nombre": "Extraordinarias", "desde": "2026-12-01", "hasta": "2026-12-31", "fuente": "Decreto 2608/26"}
+```
+
+El ordinario (del 1/3 al 30/11, art. 99 de la Constitución de Corrientes) no se carga: el panel lo calcula solo. Fuera de ese período y de los que estén en esta lista, dice "Receso". Si se prorrogan las ordinarias o se convoca a extraordinarias, sumar una entrada con su decreto.
+
 ### `proyectos`
 
 Uno por proyecto de Leconte, del más nuevo al más viejo.
 
 ```json
-{"expte": "20619", "tipo": "Ley", "tema": "Silencio positivo en las autorizaciones administrativas", "comision": "Asuntos Constitucionales y Legislación General", "estado": "Media sanción (18/11)"}
+{"expte": "20619", "tipo": "Ley", "tema": "Silencio positivo en las autorizaciones administrativas", "comision": "Asuntos Constitucionales y Legislación General", "estado": "En comisión"}
 ```
 
 - `expte`: número sin punto. Vacío (`""`) si todavía no tiene número; en ese caso agregar `"buscar"` con una palabra del asunto (expresión regular, sin distinguir mayúsculas). Cuando el robot trae la ficha nueva que coincide, la tarjeta se reemplaza sola.
 - `tipo`: `Ley`, `Resolución` o `Declaración` (con tilde; así funcionan los filtros).
-- `estado`: texto libre. Los filtros lo leen por palabras: "aprob" o "sanci" (aprobado), "media sanci", "comisi" o "ingres" (en comisión), "prefer" (con preferencia, por ejemplo "Con preferencia para la próxima sesión"). Si la ficha de la Cámara muestra algo más nuevo, el panel lo usa en lugar de este texto.
+- `comision`: si son varias, separadas con punto y coma. De acá sale el cuadro "En qué comisión están" y su filtro.
+- `estado`: texto libre. Lo que va después de un punto y coma se muestra abajo, en chico (por ejemplo, "Media sanción (18/11); pasa al Senado"). Los filtros lo leen por palabras: "aprob" o "sanci" (aprobado), "media sanci", "comisi" o "ingres" (en comisión), "prefer" (con preferencia, por ejemplo "Con preferencia para la próxima sesión"). Si la ficha de la Cámara muestra algo más nuevo, el panel lo usa en lugar de este texto.
 
 ### `diputados`
 
@@ -48,7 +60,7 @@ Los 30 diputados de la Cámara.
 
 ### `partidos`
 
-Lista de bloques con su color (`{"nombre": "PJ", "color": "#1f5fbf"}`). **El orden de la lista es el orden en el hemiciclo, de izquierda a derecha.**
+Lista de bloques con su color (`{"nombre": "PJ", "color": "#1f5fbf"}`). **El orden de la lista es el orden en el hemiciclo, de izquierda a derecha.** Los colores muy oscuros se aclaran solos para que se vean sobre el fondo.
 
 ### `comisiones`
 
@@ -64,7 +76,12 @@ Lista oficial del Senado de Corrientes (`lista` con nombre, apellido, mandato y 
 
 ## `live.json`
 
-Lo escribe el robot en cada corrida; **no se edita a mano** (se pisaría en la próxima). Sus claves están en [Robot de datos](robot.md#scriptsactualizarpy).
+Lo escribe el robot en cada corrida; **no se edita a mano** (se pisaría en la próxima). Sus claves están en [Robot de datos](robot.md#scriptsactualizarpy). Las que tienen más estructura:
+
+- `hcd_od`: `sesion`, `fecha`, `hora`, `rotulo`, `pdf`, `informe`, `asuntos` y `anteriores` (`rotulo`, `pdf`, `informe`). Cada asunto lleva `item`, `seccion`, `tipo`, `votar`, `expte` o `nota`, `texto`, `autores` y `leconte`; si tiene despacho, también `tema`, `despacho`, `comision` y `dictamen`.
+- `bo_corrientes.items`: una entrada por edición, con `fecha`, `numero`, `link`, `archivos` (`nombre` y `link`) y `actos` (`norma`, `fecha` y `que`, el comienzo del artículo 1º). Una edición sin `actos` se vuelve a leer en la próxima corrida.
+- `dolar` y `riesgo_pais`: además del valor, `fecha` y `antes` (el valor del día hábil anterior).
+- `errores`: una entrada por fuente que falla, con `desde` (fecha y hora de la primera falla) y `detalle`. Vacío si anda todo.
 
 ## `diputados.json`
 
@@ -89,7 +106,7 @@ Lo escribe el robot en cada corrida; **no se edita a mano** (se pisaría en la p
 
 - `estado` pinta el mapa: `oficial`, `anunciada`, `nacional` (vota con la nacional), `desdobla` (sin fecha), `sin` (sin definir) o `ninguna` (sin elección provincial).
 - En cada hito, `tipo` es `oficial` (ley, decreto o cronograma de un tribunal) o `medio` (nota periodística). `fecha` va solo si hay día cierto; `texto` es lo que se muestra. Una etapa sin hitos se muestra como "Sin definir".
-- `alta`: el día en que se cargó; durante 7 días se marca como **Nuevo** en la cuenta regresiva.
+- `alta`: el día en que se cargó; durante 7 días se marca como **Nuevo** en "Lo que viene".
 - `fuenteGeneral` (opcional): fuente de la jurisdicción entera.
 - `reparto`: `piso` (porcentaje mínimo del simulador), `texto` y `fuente`.
 - Subir `actualizado` al editar.

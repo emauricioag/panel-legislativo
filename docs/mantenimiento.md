@@ -18,13 +18,17 @@ Editar su entrada en `diputados` de `base.json` (partido, mandato, comisiones, c
 
 ## Cambiar dónde se sienta un diputado
 
-1. Abrir el Mapa con `?s=mapa&bancas` para ver los números.
+1. Abrir la sección Cámara con `?s=mapa&bancas` para ver los números.
 2. Las bancas se numeran por fila, de adelante hacia atrás y de izquierda a derecha: 1 a 6, 7 a 16 y 17 a 29. La presidencia va aparte.
 3. Agregar `"banca": N` al diputado en `base.json`. Los que no tienen banca ocupan las libres, agrupados por bloque en el orden de `partidos`.
 
 ## Cambiar días u horarios de comisiones
 
 Editar `comisiones` en `base.json`.
+
+## Cargar una prórroga o un período extraordinario
+
+Sumar una entrada a `periodos` en `base.json` (ver [Archivos de datos](datos.md#periodos)). El encabezado lo muestra desde el día que empieza hasta el que termina.
 
 ## Cargar una fecha electoral
 
@@ -36,17 +40,37 @@ Ver `encuestas.json` y `prov2025` en [Archivos de datos](datos.md).
 
 ## Cambiar la página
 
-Todo está en `index.html`: estilos al principio, estructura en el medio y código al final, sin librerías externas (solo la tipografía de Google Fonts). Las secciones están en la lista `SECCIONES`; cada una tiene su función `paginas()`, su esqueleto en `ESQUELETOS` y su columna lateral en `LATERALES`. Las vistas del Mapa electoral están en `VISTAS_ELEC` (a la vista) y `MENU_ELEC` (botón Más).
+Todo está en `index.html`: estilos al principio, estructura en el medio y código al final, sin librerías externas. El código sigue este orden:
 
-Para probar en la computadora antes de publicar: en la carpeta del repositorio, `python3 -m http.server 8000` y abrir `http://localhost:8000`. Con `?s=` se va directo a la sección que se está tocando.
+| Parte | Qué hay |
+|---|---|
+| Datos y textos | Fechas, números, estados de los proyectos, armado de cada tarjeta |
+| `SECCIONES` | Una entrada por pestaña: `titulo`, `acciones` (botones de arriba), `hoja` (el contenido), `lateral` (la columna) y `punto` (cuándo avisa que hay algo nuevo) |
+| Mapa electoral | Las vistas a la vista están en `VISTAS` y las del botón Más, en `MAS`; cada una tiene su función `vista…()` |
+| Pintar y rotar | `mostrar()` cambia de sección, `repintar()` la vuelve a armar sin perder el lugar y `tramosDe()` decide dónde se corta |
+| `ACCIONES` | Lo que hace cada botón, según su atributo `data-a` |
+
+Los colores y las medidas están como variables al principio de los estilos (`:root`). Todo se mide en `rem`, que depende del tamaño de la pantalla y de A− / A+; no usar píxeles para letras ni márgenes.
+
+La tipografía es Inter, guardada en `assets/inter.woff2` para que la página no dependa de otro sitio. Sale del paquete `@fontsource-variable/inter` (alfabeto latino) y tiene licencia libre SIL OFL 1.1.
+
+### Probar antes de publicar
+
+En la carpeta del repositorio, `python3 -m http.server 8000` y abrir `http://localhost:8000`. Con `?s=` se va directo a la sección que se está tocando. Conviene mirar, como mínimo:
+
+1. TV (1920×1080), notebook (1366×600, que es lo que queda libre con las barras de Chrome) y teléfono (360 de ancho). En Chrome: F12 y el ícono del teléfono.
+2. Una vuelta completa de rotación. Con `?t=5` va rápido.
+3. La letra más chica y la más grande (`?z=0.8` y `?z=1.6`).
+4. Que no haya errores en la consola (F12).
 
 ## Problemas frecuentes
 
 | Qué pasa | Qué revisar |
 |---|---|
-| El pie dice "sin actualizar" en ámbar o rojo | Pestaña **Actions**: si no hay corrida andando, la cadena se cortó. Lanzar una con **Run workflow**. |
-| Una sección quedó con datos viejos y el resto anda | Esa fuente está fallando; el motivo figura en `live.json` → `errores`. El panel muestra el último dato bueno. |
-| Una sección dice "Sin datos", o la página dice "Sin conexión" aunque haya internet | Probablemente un JSON a mano quedó roto (si es `base.json`, no carga nada). Revisar el último cambio de ese archivo. |
+| La hora de los datos está en ámbar o en rojo | Si son datos de hace más de 3 horas: pestaña **Actions**; si no hay corrida andando, la cadena se cortó y hay que lanzar una con **Run workflow**. Si dice "fuente caída", es una sola: ver la fila que sigue. |
+| Dice "1 fuente caída" o una sección avisa que un sitio no responde | La ayuda (tecla `?`) dice cuál y desde cuándo; el motivo figura en `live.json` → `errores`. El panel muestra el último dato bueno. Si dura varios días, el sitio cambió y hay que tocar el robot (ver [Fuentes con mañas](robot.md#fuentes-con-mañas)). |
+| Una sección dice "No se pudieron leer los datos", o la página dice "Sin conexión" aunque haya internet | Probablemente un JSON a mano quedó roto (si es `base.json`, no carga nada). Revisar el último cambio de ese archivo. |
 | Una foto nueva no aparece en la app instalada | Falta subir `CACHE` en `sw.js`. |
-| El orden del día muestra 0 asuntos | Cambió el formato del PDF de la Cámara; revisar `hcd_ordenes()` en `actualizar.py`. |
+| El orden del día dice que no trae asuntos numerados | Puede ser una asamblea, que no los tiene. Si no, cambió el formato del PDF de la Cámara: revisar `ordenes.py`. |
+| El Boletín muestra "El detalle de las normas está en el PDF" | Esa edición vino escaneada o con otro formato: revisar `actos()` en `boletin.py`. |
 | La letra se ve muy grande o muy chica | A− y A+ (se guarda en ese navegador) o `?z=` en la dirección. |

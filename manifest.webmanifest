@@ -1,7 +1,7 @@
 {
   "name": "Panel legislativo · Dip. Leconte",
   "short_name": "Panel",
-  "description": "Proyectos, orden del día, comisiones, noticias y mapa de la Cámara de Diputados de Corrientes.",
+  "description": "Proyectos, orden del día, comisiones, Boletín Oficial, noticias y mapas de la Legislatura de Corrientes.",
   "lang": "es-AR",
   "start_url": "./",
   "scope": "./",
@@ -13,5 +13,11 @@
     {"src": "assets/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
     {"src": "assets/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
     {"src": "assets/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Orden del día", "url": "./?s=od", "icons": [{"src": "assets/icono-192.png", "sizes": "192x192"}]},
+    {"name": "Boletín Oficial", "url": "./?s=boctes", "icons": [{"src": "assets/icono-192.png", "sizes": "192x192"}]},
+    {"name": "Noticias", "url": "./?s=noticias", "icons": [{"src": "assets/icono-192.png", "sizes": "192x192"}]},
+    {"name": "Mapa electoral", "url": "./?s=electoral", "icons": [{"src": "assets/icono-192.png", "sizes": "192x192"}]}
   ]
 }

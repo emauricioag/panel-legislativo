@@ -4,30 +4,47 @@
 
 ## En la TV o en una computadora
 
-Al abrir la página arranca en modo **rotación**: muestra cada sección unos 20 segundos y pasa a la siguiente. Si una sección no entra en la pantalla, espera 3 segundos arriba, baja despacio hasta el final, espera otros 3 y recién ahí cambia. La barra fina que se llena arriba muestra cuánto falta para el cambio.
+Al abrir la página arranca en modo **rotación**: muestra cada sección unos 20 segundos y pasa a la siguiente. La pestaña de la sección que se ve se va llenando para mostrar cuánto falta.
 
-Arriba están las pestañas de las secciones. Tocar una la deja **fija**: no rota más y, si es larga, baja, vuelve arriba y repite. El botón **Pausar / Rotar** alterna entre los dos modos.
+Si una sección no entra en la pantalla, avanza **por tramos** de unos 14 segundos. Cada tramo empieza al borde de una tarjeta y lo que no entra entero queda para el siguiente, así nunca se ve una tarjeta cortada. Rotando, cada sección muestra como mucho cuatro tramos; con la sección fija, los muestra todos y vuelve a empezar.
 
-La rotación también se pausa sola cuando alguien mueve la rueda del mouse sobre la sección, hace clic (por ejemplo, para abrir un PDF) o llega con el teclado. Así se puede leer algo con calma sin que la pantalla cambie.
+Arriba están las pestañas de las secciones. Tocar una la deja **fija**: no pasa a otra hasta que se toque **Rotar**. Un punto ámbar en la pestaña avisa que hay algo nuevo: un proyecto que se movió, una sesión por venir o una edición del Boletín de hoy.
 
-El puntero del mouse se esconde a los 3 segundos de no moverlo, y la página le pide al sistema que no apague la pantalla mientras está a la vista.
+En el encabezado, además de la hora, figuran la próxima sesión, la próxima comisión que integra Leconte y en qué período está la Cámara (ordinario, extraordinario o receso).
 
-### Botones de la esquina
+**Si alguien lo está usando, no se mueve nada.** Con un clic, la rueda del mouse o el teclado, la pantalla queda quieta dos minutos y después sigue sola desde donde quedó. Con solo mover el mouse, espera unos segundos.
+
+El puntero y los botones del pie se esconden a los 3 segundos de no usarlos. La página le pide al sistema que no apague la pantalla mientras está a la vista.
+
+### Botones del pie
+
+Aparecen al mover el mouse o tocar una tecla.
 
 | Botón | Tecla | Qué hace |
 |---|---|---|
-| A− y A+ | `−` y `+` | Achica o agranda la letra (de 0,8 a 1,6). Se recuerda en ese navegador. |
+| A− y A+ | `−` y `+` | Achica o agranda la letra (de 80 % a 160 %). Se recuerda en ese equipo. |
 | Pantalla completa | `F` | Entra o sale de pantalla completa. |
-| Actualizar | `R` | Relee los datos publicados. Antes avisa que no gasta tokens y dice de qué hora son los datos que se ven. |
-| Pausar / Rotar | barra espaciadora | Deja fija la sección actual o vuelve a rotar. |
+| ? | `?` | Ayuda: las teclas y el estado de cada fuente. |
+| Pausar / Rotar | barra espaciadora | Frena la pantalla o vuelve a rotar. |
+| Datos: hh:mm | `R` | Está siempre a la vista. Relee los datos publicados y dice de qué hora son. No gasta tokens. |
 
-Las flechas **izquierda** y **derecha** pasan a la sección anterior o siguiente (y vuelven a rotar). Sirven con el control remoto de muchas TV.
+### Otras teclas
 
-Ctrl + y Ctrl − del navegador no sirven para la letra, porque todo se mide por el ancho de la pantalla: hay que usar A− y A+.
+| Tecla | Qué hace |
+|---|---|
+| `←` y `→` | Sección anterior o siguiente. Sirven con el control remoto de muchas TV. |
+| `↑` y `↓` (o Re Pág y Av Pág) | Sube o baja un tramo. |
+| `Inicio` y `Fin` | Va al principio o al final de la sección. |
+| `1` a `7` | Va directo a esa sección y la deja fija. |
+| `Tab` y `Enter` | Recorre y abre todo lo que se puede tocar, también las bancas y las provincias. |
 
-### Aviso de datos viejos
+Ctrl + y Ctrl − del navegador no sirven para la letra, porque todo se mide por el tamaño de la pantalla: hay que usar A− y A+.
 
-En el pie, a la izquierda, figura la hora de los últimos datos. Si tienen más de 3 horas se pone en ámbar ("sin actualizar"); con más de 8 horas o sin conexión, en rojo. A la derecha del pie van el dólar (oficial, blue, MEP y CCL), el riesgo país y el Merval cuando hay dato del último cierre. Si no entra todo, se ocultan primero los menos importantes.
+### Pie
+
+A la izquierda van el dólar (oficial, blue, MEP y CCL) y el riesgo país, con la variación del último día hábil. Si no entra todo, se ocultan primero los menos importantes.
+
+A la derecha, la hora de los últimos datos. Se pone en ámbar si tienen más de 3 horas o si alguna fuente lleva más de un día sin responder ("1 fuente caída"), y en rojo con más de 8 horas o sin conexión. La sección afectada también lo avisa arriba, con la fecha.
 
 ## En el teléfono
 
@@ -35,8 +52,8 @@ Con menos de 900 píxeles de ancho la página cambia de forma:
 
 - No rota. Cada pestaña muestra su sección completa y se baja con el dedo.
 - Las pestañas quedan fijas arriba, debajo del encabezado.
-- La columna lateral (resúmenes, números, ficha del diputado) va entre las pestañas y la sección. En el Mapa va después del hemiciclo.
-- Las cotizaciones del pie pasan como una cinta que se desliza sola.
+- El resumen de cada sección va arriba de la lista y el resto de la columna lateral, abajo. En la Cámara, la ficha del diputado va debajo del hemiciclo.
+- Las cotizaciones del pie pasan como una cinta que se desliza sola. Al tocarla se frena un rato.
 
 Para instalarla como app, ver [App (PWA)](pwa.md).
 
@@ -46,16 +63,17 @@ Se agregan después de la dirección, por ejemplo `https://emauricioag.github.io
 
 | Parámetro | Ejemplo | Qué hace |
 |---|---|---|
-| `s` | `?s=od` | Abre con esa sección fija. Valores: `proyectos`, `od`, `comisiones`, `boctes`, `noticias`, `mapa`, `electoral`. |
+| `s` | `?s=od` | Abre con esa sección fija. Valores: `proyectos`, `od`, `comisiones`, `boctes`, `noticias`, `mapa` (Cámara), `electoral`. |
+| `f` | `?s=proyectos&f=media` | Filtro. En Proyectos: `aprob`, `media`, `pref`, `comision`, `Ley`, `Resolución`, `Declaración` o una comisión (`com:Hacienda`). En Noticias: `corrientes`, `nacionales`, `finanzas`, `derecha`. |
+| `v` | `?s=electoral&v=comparar` | Vista del Mapa electoral: `comparar`, `bancas`, `lla`, `encuestas`, `padron`, `intendencias`, `simulador`. |
 | `t` | `?t=30` | Segundos por sección en la rotación (mínimo 5; por defecto 20). |
-| `f` | `?f=media` | Filtro de la sección Proyectos: `todos`, `aprob`, `media`, `comision`, `pref`, `Ley`, `Resolución`, `Declaración`. |
-| `z` | `?z=1.3` | Tamaño de letra inicial (de 0,8 a 1,6). |
-| `bancas` | `?s=mapa&bancas` | Muestra el número de cada banca en el Mapa (sirve para cargar dónde se sienta cada uno). |
+| `z` | `?z=1.3` | Tamaño de letra al abrir (de 0.8 a 1.6). |
+| `bancas` | `?s=mapa&bancas` | Muestra el número de cada banca (sirve para cargar dónde se sienta cada uno). |
 
-La dirección se actualiza sola al elegir una sección o un filtro, así que se puede copiar y compartir tal cual.
+La dirección se actualiza sola al elegir una sección, un filtro o una vista, así que se puede copiar y compartir tal cual.
 
 ## Actualización sola
 
-- La página relee los datos cada 10 minutos.
-- Si se publicó una versión nueva de la página (`index.html` cambió), se recarga sola. También se recarga cada 6 horas. Antes de recargar comprueba que haya conexión, para que la TV no quede en una página de error.
-- Si no hay conexión al abrir, muestra "Sin conexión" y vuelve a intentar cada minuto (o abre la última copia guardada, si la app ya estaba instalada).
+- La página relee los datos cada 10 minutos, y también al volver a la app si pasaron más de 5.
+- Si se publicó una versión nueva de la página (`index.html` cambió), se recarga sola. También se recarga cada 6 horas. Antes comprueba que haya conexión, para que la TV no quede en una página de error, y espera a que nadie la esté usando.
+- Si no hay conexión al abrir, muestra la última copia guardada. Si es la primera vez que se abre en ese equipo, avisa y vuelve a intentar cada minuto.

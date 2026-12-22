@@ -1,38 +1,37 @@
 // Service worker del panel: permite instalarlo como app y abrirlo sin conexión con los últimos datos.
-// La página y los datos se piden siempre a la red primero (así revisarVersion() ve el HTML nuevo);
-// solo si no hay conexión se usa la copia guardada. Fotos, íconos y fuentes salen de la copia.
-const CACHE = 'panel-v6';
-const BASICO = ['./', 'index.html', 'manifest.webmanifest', 'assets/escudo-corrientes.svg', 'assets/icono-192.png',
+// La página y los datos se piden siempre a la red primero (así revisarVersion() ve el HTML nuevo). Si no hay conexión, o si la
+// red tarda más de 5 segundos, se usa la copia guardada. Fotos, íconos y tipografía salen directamente de la copia.
+const CACHE = 'panel-v7';   // subirlo cuando cambie algo de assets/
+const ESPERA = 5000;
+const BASICO = ['./', 'index.html', 'manifest.webmanifest', 'assets/inter.woff2', 'assets/escudo-corrientes.svg', 'assets/lla.svg', 'assets/icono-192.png',
   'data/base.json', 'data/live.json', 'data/diputados.json', 'data/elecciones.json', 'data/mapa-argentina.json', 'data/resultados.json', 'data/encuestas.json', 'data/intendencias.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASICO)).then(() => self.skipWaiting()));
 });
 
-self.addEventListener('activate', e => {
+self.addEventListener('activate', e => {   // borra solo las copias viejas de este panel
   e.waitUntil(caches.keys()
-    .then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(ks => Promise.all(ks.filter(k => k.startsWith('panel-') && k !== CACHE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
+const guardar = (clave, resp) => {
+  if (resp.ok) { const copia = resp.clone(); caches.open(CACHE).then(c => c.put(clave, copia)); }
+  return resp;
+};
+
 self.addEventListener('fetch', e => {
-  const r = e.request;
-  if (r.method !== 'GET') return;
-  const u = new URL(r.url);
-  const propio = u.origin === location.origin;
-  const fuente = /fonts\.(googleapis|gstatic)\.com$/.test(u.hostname);
-  if (!propio && !fuente) return;
-  const clave = propio ? u.origin + u.pathname : r.url;   // sin el ?v= que agrega la página
-  const red = propio && (r.mode === 'navigate' || /\.(html|json|webmanifest)$/.test(u.pathname) || u.pathname.endsWith('/'));
-  if (red) {
-    e.respondWith(fetch(r).then(resp => {
-      if (resp.ok) { const copia = resp.clone(); caches.open(CACHE).then(c => c.put(clave, copia)); }
-      return resp;
-    }).catch(() => caches.match(clave).then(m => m || (r.mode === 'navigate' ? caches.match('index.html') : Response.error()))));
+  const r = e.request, u = new URL(r.url);
+  if (r.method !== 'GET' || u.origin !== location.origin) return;
+  const clave = u.origin + u.pathname;   // sin el ?v= que agrega la página
+  if (r.mode === 'navigate' || /(\.(html|json|webmanifest)|\/)$/.test(u.pathname)) {
+    const copia = () => caches.match(clave).then(m => m || (r.mode === 'navigate' ? caches.match('index.html') : undefined));
+    const red = fetch(r).then(resp => guardar(clave, resp));
+    const tarde = new Promise(ok => setTimeout(ok, ESPERA)).then(copia).then(m => m || red);
+    e.waitUntil(red.catch(() => {}));   // aunque llegue tarde, la copia queda al día
+    e.respondWith(Promise.race([red, tarde]).catch(() => copia().then(m => m || Response.error())));
   } else {
-    e.respondWith(caches.match(clave).then(m => m || fetch(r).then(resp => {
-      if (resp.ok || resp.type === 'opaque') { const copia = resp.clone(); caches.open(CACHE).then(c => c.put(clave, copia)); }
-      return resp;
-    })));
+    e.respondWith(caches.match(clave).then(m => m || fetch(r).then(resp => guardar(clave, resp))));
   }
 });

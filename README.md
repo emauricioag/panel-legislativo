@@ -1,6 +1,6 @@
 # Panel legislativo
 
-Panel del despacho del Dip. Ricardo Guillermo Leconte (HCD Corrientes, bloque La Libertad Avanza) para proyectar en una TV y para mirar en el teléfono como aplicación. Muestra los proyectos del diputado, el orden del día, las comisiones, el Boletín Oficial de Corrientes, noticias, el mapa de la Cámara y el mapa electoral 2027.
+Panel del despacho del Dip. Ricardo Guillermo Leconte (HCD Corrientes, bloque La Libertad Avanza) para proyectar en una TV y para mirar en el teléfono como aplicación. Muestra los proyectos del diputado, el orden del día, las comisiones, el Boletín Oficial de Corrientes, noticias, la Cámara de Diputados y el mapa electoral 2027.
 
 **Dirección:** https://emauricioag.github.io/panel-legislativo/
 
@@ -8,10 +8,11 @@ Es gratis de punta a punta: la página la sirve GitHub Pages y los datos los baj
 
 ## En dos minutos
 
-- **En la TV:** abrir la dirección, tocar la tecla **F** (pantalla completa) y dejarla. Pasa sola de una sección a otra cada 20 segundos y baja despacio por las que son largas.
+- **En la TV:** abrir la dirección, tocar la tecla **F** (pantalla completa) y dejarla. Pasa sola de una sección a otra. Si una no entra entera, la muestra por partes, sin cortar tarjetas por la mitad.
 - **En el teléfono:** abrir la dirección e instalarla como app ("Agregar a la pantalla de inicio"). No rota: cada pestaña muestra su sección completa.
 - **Para dejar fija una sección:** tocar su pestaña. "Rotar" vuelve al modo automático.
-- **Datos nuevos:** el robot los busca cada 25 minutos de día y cada 55 de noche; la página los relee cada 10 minutos. El botón de actualizar (tecla **R**) los relee en el momento.
+- **Datos nuevos:** el robot los busca cada 25 minutos de día y cada 55 de noche; la página los relee cada 10 minutos. Tocar "Datos: hh:mm" abajo a la derecha (tecla **R**) los relee en el momento.
+- **Ayuda en pantalla:** tecla **?**. Muestra las teclas y si cada fuente está respondiendo.
 
 ## Documentación
 
@@ -22,7 +23,7 @@ Es gratis de punta a punta: la página la sirve GitHub Pages y los datos los baj
 | [App (PWA)](docs/pwa.md) | Cómo se instala, cómo funciona sin conexión y cómo se actualiza sola |
 | [Robot de datos](docs/robot.md) | El workflow de GitHub Actions, los scripts, las fuentes y qué hacer si una falla |
 | [Archivos de datos](docs/datos.md) | Cada archivo de `data/`, qué lo escribe y qué campos tiene |
-| [Mantenimiento](docs/mantenimiento.md) | Tareas comunes a mano (sumar un proyecto, un diputado, una fecha electoral) y problemas frecuentes |
+| [Mantenimiento](docs/mantenimiento.md) | Tareas comunes a mano (sumar un proyecto, un diputado, una fecha electoral), pruebas antes de publicar y problemas frecuentes |
 
 ## Archivos del repositorio
 
@@ -30,10 +31,13 @@ Es gratis de punta a punta: la página la sirve GitHub Pages y los datos los baj
 index.html               toda la página: estilos, estructura y código (sin dependencias)
 manifest.webmanifest     datos de la app instalable
 sw.js                    service worker: copia para usar sin conexión
-assets/                  escudo, íconos de la app, logo de LLA y fotos de los diputados
+assets/                  escudo, íconos de la app, logo de LLA, tipografía y fotos de los diputados
 data/                    los datos que lee la página (ver docs/datos.md)
-scripts/actualizar.py    robot: dólar, riesgo país, BO, orden del día, noticias, expedientes
+scripts/actualizar.py    robot: dólar, riesgo país, Boletín Oficial, orden del día, noticias, expedientes
+scripts/boletin.py       robot: lee cada edición del Boletín Oficial y qué normas trae
+scripts/ordenes.py       robot: lee el PDF del orden del día y separa sus asuntos
 scripts/diputados.py     robot: asistencias y proyectos de cada diputado (cada 12 horas)
+scripts/economia.py      robot: informe diario de datos económicos (informes/economia/); el panel no lo usa
 scripts/resultados.py    se corre a mano una vez: resultados electorales de la DINE
 .github/workflows/       el workflow "Actualizar datos del panel"
 ```
