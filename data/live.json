@@ -531,9 +531,11 @@
   }
  },
  "errores": {
+  "noticias": "HTTP Error 429: Too Many Requests",
+  "nacionales": "HTTP Error 429: Too Many Requests",
   "mercado": "no hay un resumen de la jornada en los últimos mensajes"
  },
- "actualizado": "2026-12-22T04:52-03:00",
+ "actualizado": "2026-12-22T05:48-03:00",
  "medios": {
   "derecha_diario": [
    {
