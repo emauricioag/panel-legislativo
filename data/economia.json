@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-22T18:02-03:00",
- "informe": "261222 Informe Datos económicos B1.md",
+ "actualizado": "2026-12-23T00:21-03:00",
+ "informe": "261223 Informe Datos económicos B1.md",
  "firma": "[[\"ipc_nea\", \"2026-10-01\", \"1,5%\"], [\"ipc\", \"2026-10-01\", \"2,2%\"], [\"salarios\", \"2026-08-01\", \"+1,1%\"], [\"emae\", \"2026-08-01\", \"−1,7%\"], [\"reservas\", \"2026-12-18\", \"US$ 51.833 M\"], [\"dolar\", \"2026-12-22\", \"$ 1.627,71\"]]",
  "periodos": {
   "ipc_nea": "2026-10-01",
@@ -11,7 +11,14 @@
   "dolar": "2026-12-22"
  },
  "base_del_dia": {
-  "periodos": {}
+  "periodos": {
+   "ipc_nea": "2026-10-01",
+   "ipc": "2026-10-01",
+   "salarios": "2026-08-01",
+   "emae": "2026-08-01",
+   "reservas": "2026-12-18",
+   "dolar": "2026-12-22"
+  }
  },
  "indicadores": [
   {
@@ -56,7 +63,7 @@
    "x": "📉 En octubre la inflación del NEA fue 1,5%, por debajo del 2,2% nacional (INDEC). #Corrientes #LaLibertadAvanza",
    "aviso": "Ojo: el acumulado del año en el NEA (28,4%) está por encima del nacional (26,3%). No protagonizar.",
    "nota": "Fuente: INDEC, IPC región Noreste (serie 148.3_INIVELNEA_DICI_M_21).",
-   "nuevo": true
+   "nuevo": false
   },
   {
    "clave": "ipc",
@@ -88,7 +95,7 @@
    "ig": "Sigue bajando la inflación 📉\n\nSegún el INDEC, la inflación de octubre fue de 2,2%, por debajo del 1,9% del mes anterior. La interanual se ubicó en 33,1%.\n\nEl orden de las cuentas sigue dando resultados.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #Inflación",
    "x": "📉 La inflación de octubre fue de 2,2% (INDEC), por debajo del 1,9% del mes anterior. #LaLibertadAvanza #Corrientes",
    "nota": "Fuente: INDEC, IPC cobertura nacional (serie 148.3_INIVELNAL_DICI_M_26).",
-   "nuevo": true
+   "nuevo": false
   },
   {
    "clave": "salarios",
@@ -122,7 +129,7 @@
    "ig": "Los salarios le ganan a la inflación 💪\n\nSegún el INDEC, en agosto los salarios subieron 2,7% y la inflación fue de 1,7%: el salario real creció 1,1%.\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #Salarios",
    "x": "💪 En agosto los salarios subieron 2,7% y la inflación fue 1,7% (INDEC). #LaLibertadAvanza",
    "nota": "Salario real = índice de salarios del INDEC (serie 149.1_TL_INDIIOS_OCTU_0_21) deflactado por el IPC nacional. Cálculo propio con datos del INDEC.",
-   "nuevo": true
+   "nuevo": false
   },
   {
    "clave": "emae",
@@ -146,7 +153,7 @@
    "ig": "La economía crece 📈\n\nSegún el INDEC, en agosto la actividad económica cayó 1,7% interanual y creció 0,1% frente a julio (sin estacionalidad).\n\n👉 Guardá esta publicación y compartila.\n\n#Corrientes #LaLibertadAvanza #Economía #Actividad",
    "x": "📈 La actividad económica cayó 1,7% interanual y creció 0,1% frente a julio (sin estacionalidad). (INDEC, EMAE) #LaLibertadAvanza",
    "nota": "Fuente: INDEC, EMAE (series 143.3_NO_PR_2004_A_31 y 143.3_NO_PR_2004_A_21).",
-   "nuevo": true
+   "nuevo": false
   },
   {
    "clave": "reservas",
@@ -183,7 +190,7 @@
    "x": "📈 Las reservas del BCRA llegaron a US$ 51.833 M (18/12/2026): +US$ 30.624 M desde diciembre de 2023. #LaLibertadAvanza",
    "diario": true,
    "nota": "Fuente: BCRA, API de estadísticas, variable 1 (reservas internacionales).",
-   "nuevo": true
+   "nuevo": false
   },
   {
    "clave": "dolar",
@@ -208,7 +215,7 @@
    "x": "💵 Dólar mayorista: $ 1.627,71 (22/12/2026), +3,3% en 30 días (BCRA). #LaLibertadAvanza",
    "diario": true,
    "nota": "Fuente: BCRA, API de estadísticas, variable 5 (tipo de cambio mayorista, Com. A 3500).",
-   "nuevo": true
+   "nuevo": false
   }
  ],
  "errores": []

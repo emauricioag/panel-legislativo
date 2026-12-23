@@ -1,80 +1,22 @@
 # Datos económicos · Despacho del Dip. Leconte
 
-Martes 22 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob.ar) y BCRA. Informe automático: revisá cada dato antes de publicar.
+Miércoles 23 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob.ar) y BCRA. Informe automático: revisá cada dato antes de publicar.
 
 ## Lo nuevo y qué hacer
 
 | Dato | Cifra | Lectura | Qué hacer |
 |---|---|---|---|
-| Inflación en el NEA (IPC regional) (octubre 2026) | **1,5%** | 🟢 Buena noticia: La inflación de octubre en el NEA fue 1,5%, por debajo de la nacional (2,2%). | **Publicar** · Destacado · Hoy, martes 22/12 |
-| Inflación nacional (IPC) (octubre 2026) | **2,2%** | 🔴 Titular negativo: La inflación de octubre fue de 2,2% (el mes anterior, 1,9%). | No publicar |
-| Salario real (agosto 2026) | **+1,1%** | 🟢 Buena noticia: El salario real subió 1,1% en agosto. | **Publicar** · Destacado · Miércoles 23 de diciembre |
-| Actividad económica (EMAE) (agosto 2026) | **−1,7%** | 🟡 Dato mixto: La actividad económica cayó 1,7% interanual y creció 0,1% frente a julio (sin estacionalidad). | Solo como apoyo |
-| Reservas del BCRA (18/12/2026) | **US$ 51.833 M** | 🟢 Buena noticia: Las reservas subieron US$ 2.280 M en los últimos 30 días. | **Publicar** · Carrusel «Cuentas en orden» · Viernes 25 de diciembre |
-| Dólar mayorista (22/12/2026) | **$ 1.627,71** | 🟡 Dato mixto: El dólar mayorista varió +3,3% en 30 días. | Solo como apoyo |
+| Sin datos nuevos desde el último informe | | | |
 
 ## Agenda de publicación
 
 | Día | Qué | Formato |
 |---|---|---|
-| Hoy, martes 22/12 | 1. Inflación en el NEA (IPC regional) | Destacado |
-| Miércoles 23 de diciembre | 2. Salario real | Destacado |
-| Viernes 25 de diciembre | 3. Reservas del BCRA | Carrusel «Cuentas en orden» |
+| Viernes 25 de diciembre | 1. Reservas del BCRA | Carrusel «Cuentas en orden» |
 
 ## Textos para publicar
 
-### 1. Inflación en el NEA (IPC regional) · Hoy, martes 22/12
-
-**Por qué:** La inflación de octubre en el NEA fue 1,5%, por debajo de la nacional (2,2%).
-
-**Ángulos (todos verdaderos, del más fuerte al más débil):**
-1. La inflación de octubre en el NEA fue 1,5%, por debajo de la nacional (2,2%).
-2. En el NEA la inflación bajó de 1,7% a 1,5%.
-
-> Ojo: el acumulado del año en el NEA (28,4%) está por encima del nacional (26,3%). No protagonizar.
-
-**Instagram**
-
-> Baja la inflación en Corrientes y el NEA 📉
->
-> Según el INDEC, en octubre los precios en la región NEA (Corrientes, Chaco, Misiones y Formosa) subieron 1,5%, por debajo del 2,2% nacional.
->
-> El orden macroeconómico llega a la mesa de los correntinos.
->
-> 👉 Guardá esta publicación y compartila.
->
-> #Corrientes #LaLibertadAvanza #Economía #NEA
-
-**X**
-
-> 📉 En octubre la inflación del NEA fue 1,5%, por debajo del 2,2% nacional (INDEC). #Corrientes #LaLibertadAvanza
-
-_Texto automático: revisalo antes de publicar._
-
-### 2. Salario real · Miércoles 23 de diciembre
-
-**Por qué:** El salario real subió 1,1% en agosto.
-
-**Ángulos (todos verdaderos, del más fuerte al más débil):**
-1. El salario real subió 1,1% en agosto.
-
-**Instagram**
-
-> Los salarios le ganan a la inflación 💪
->
-> Según el INDEC, en agosto los salarios subieron 2,7% y la inflación fue de 1,7%: el salario real creció 1,1%.
->
-> 👉 Guardá esta publicación y compartila.
->
-> #Corrientes #LaLibertadAvanza #Economía #Salarios
-
-**X**
-
-> 💪 En agosto los salarios subieron 2,7% y la inflación fue 1,7% (INDEC). #LaLibertadAvanza
-
-_Texto automático: revisalo antes de publicar._
-
-### 3. Reservas del BCRA · Viernes 25 de diciembre
+### 1. Reservas del BCRA · Viernes 25 de diciembre
 
 **Por qué:** Las reservas subieron US$ 2.280 M en los últimos 30 días.
 
