@@ -10,19 +10,22 @@
    "casa": "Blue",
    "compra": 1685,
    "venta": 1705,
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-23",
+   "antes": 1705
   },
   {
    "casa": "Bolsa",
    "compra": 1662.6,
    "venta": 1673.7,
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-23",
+   "antes": 1673.7
   },
   {
    "casa": "Contado con liquidación",
    "compra": 1756.2,
    "venta": 1757.6,
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-23",
+   "antes": 1757.6
   },
   {
    "casa": "Mayorista",
@@ -40,20 +43,78 @@
   "modo": "directo",
   "items": [
    {
+    "fecha": "2026-12-22",
+    "link": "https://boletin.corrientes.gob.ar/29278/boletin-oficial-22-12-2026",
+    "archivos": [
+     {
+      "nombre": "Edición completa",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113982/CfDJ8G7K3VpSyDlPq8neuQH3xDqAXhpGkMm77Eliyw_IcWUuCLeXNSo0hfIYdqI899d3DSSLSn8UTFUPtCpvhD6jBrcsEF_gm0r17YEsZexqe8Nf4CdCf4U-98H5TAdt4CD9DrAl7oCy3bLGJlNdPqgVDEM/22-12-2026pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Ley 6770",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113984/CfDJ8G7K3VpSyDlPq8neuQH3xDrKbakIy72FlL9fGtGC9-wt0WDVp22uXyIhbJ2vQFxRDIYCzHQxs4AQ8kTWyUSjfFHmzVKOucooa0cIjqBpFZKexTRc2ZFu08Xa4CqI2Kst7r2PqDhs_gXw6xfJLtkd7Y6YVs2tWYh_rP0UrEZKy3zN/Anexo-BO-22-12-2026--Ley-6770pdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Acobe",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113983/CfDJ8G7K3VpSyDlPq8neuQH3xDpk8qDOodJwUnbUFp-zFSIFfM9XGUV2Uxy-eTraVfN_1jsYr8mxhJME7t7uW1tz5ztb8rRu5jxbo8Jd33J1uv7i5s65XV9rZedggwAWQ8pyh2JCNXRlH-OkkNDqC4yHfKvo7XnWSko3Qg9hxTtE8EdF/Anexo-BO-22-12-2026--Acobepdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Compromiso Correntino",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113986/CfDJ8G7K3VpSyDlPq8neuQH3xDp1i8yqa6DUaIDXUpXgGmXMOngC5nN-6sMmZsLhd0ffHvzjg6QEX5_6r5HiuTc3bItIIKEj53lJUJTLXaeFXQti78jrdJ9smlzdFCiKUPtf84lyzslVgRc7cOhqUnZ-gAYK_kKP41sn1tclLBtrndxk9Vimc6jDk-ljontz5_RTLQ/Anexo-BO-22-12-2026---Compromiso-Correntinopdf.pdf"
+     },
+     {
+      "nombre": "Anexo: Dpec Epre",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113987/CfDJ8G7K3VpSyDlPq8neuQH3xDqatpmDziYs_idrcpU79uAMdsu5h2CGHZy3a5kzoidmTKEhk_kaIq1DqzqeMQx5ICdO32jCGaYUQD8w4BAzaj4hwm17I2c7vFNLe6hbPaWC2mPSHk3QomqxvKWczQZsgtOCyJATnC4iH8rAX9dvQwbg/Anexo-BO-22-12-2026--Dpec-Eprepdf.pdf"
+     },
+     {
+      "nombre": "Sucesorios",
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113985/CfDJ8G7K3VpSyDlPq8neuQH3xDqntXI9LTHBszEGhMaxoXpd_gTdWe9-9h_vZyTL2w835vQ8ATUcCxGXBXbl_nQApwrsBvqAQpPvy8663EfAmfqgnWAfuDfavTved3sJFS8KFH5eSWJnt_kXVOwrHwivnKo/Sucesorios-22-12-2026pdf.pdf"
+     }
+    ],
+    "numero": "29.612",
+    "actos": [
+     {
+      "norma": "Decreto 1910",
+      "fecha": "2026-08-20",
+      "que": "7 inciso f) que es facultad del Directorio, la de aceptar donaciones, debiendo pedir autorización al Poder Ejecutivo cuando la misma es con cargo"
+     },
+     {
+      "norma": "Decreto 1911",
+      "fecha": "2026-08-20",
+      "que": "Aprueba las Resoluciones N° 427 del 10/4/2026 y N° 475 del 17 de abril de 2026, ambas dictadas por el Interventor de la Dirección Provincial de Energía de Corrientes, por"
+     },
+     {
+      "norma": "Decreto 2899",
+      "fecha": "2026-12-18",
+      "que": "Aprueba la Resolución Nº 233 emitida por el Ente Regulador de la Administración Obras Sanitarias Corrientes en fecha 09 de diciembre de 2026 con sus respectivos anexos"
+     },
+     {
+      "norma": "Decreto 2900",
+      "fecha": "2026-12-21",
+      "que": "Aprobar el procedimiento aplicado por la Dirección Provincial de Energía de Corrientes (DPEC) dispuesto en la Resolución Intervención N° 1.420/26 del 2/12/2026, incorporada a fojas 48 a 64"
+     },
+     {
+      "norma": "Decreto 2918",
+      "fecha": "2026-12-21",
+      "que": "Aprueba el “Convenio entre la provincia de Corrientes y la Agencia Nacional de Puertos y Navegación (ANPyN)”, que se detalla en la copia que se adjunta y pasa a formar parte del presente acto administrativo"
+     }
+    ]
+   },
+   {
     "fecha": "2026-12-21",
     "link": "https://boletin.corrientes.gob.ar/29277/boletin-oficial-21-12-2026",
     "archivos": [
      {
       "nombre": "Edición completa",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113978/CfDJ8G7K3VpSyDlPq8neuQH3xDrNXzOSUdwQxZO5vD_Be1h4MhJC2gS0aOAh45ueEdDgFyEMQgbqqO0skNSQk5Xs0z8s1reKzhyKN1GefXlUxN1zwvGsKIzCfVvKLz-LHOiuVPhcW7qNCZD63aRJWmLsdlc/21-12-2026pdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113978/CfDJ8G7K3VpSyDlPq8neuQH3xDrxIqIPkgPLPu7iaWk45IeXwLU6dw_hHauB49tzOsEoYYpawIJfscQ7GzeNbAxrDlZMXmTnklHGdmBxC2k2bHRzxl3A2HVGorIZThfm8Oql4-uT4KIP2QbJecqGGQ3D9L8/21-12-2026pdf.pdf"
      },
      {
       "nombre": "Anexo: ACOBE",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113979/CfDJ8G7K3VpSyDlPq8neuQH3xDoDXquDMOhXZLDAtx6VGcoDy1v25vsACJlEzMQcKcf9BOhEwZdLGWGLx3QNxocqc5vU0yJNIAz2d_40rWV2A1Z8zMh9lcMT2WZy8sBmucJnXgQnE3o118jtxPlPFwkIw7p9fOjp0IFb0QPAuXKGIn1X/Anexo-BO-21-12-2026---ACOBEpdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113979/CfDJ8G7K3VpSyDlPq8neuQH3xDrfNb9qmOTEgeiKMSpPvxBgl2MOsz1Wgpv44_85vCs5JvtwVofGz7nD7GK2ZuYN9IeIzTU56rD9wzYytFCfZtk5fdQ0TbCWc5C4j_EDEw_0C6Zn7wl5MWEGXEKGGmH_Cy459MkY5f3FixeI8GDiBFi2/Anexo-BO-21-12-2026---ACOBEpdf.pdf"
      },
      {
       "nombre": "Sucesorios",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113980/CfDJ8G7K3VpSyDlPq8neuQH3xDpDJZc17CZtp6dmVfnV2ChPLCwn3Kg_EEHjAMe-oXAfu5PZ3tLyf2TssdQagbKE2cpzy_GFm4m7TfW3XQlFrFkwNY79xNYVXuGLnLqQi2taXOQq7UORCZnsH70S9Hixd8k/Sucesorios-21-12-2026pdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113980/CfDJ8G7K3VpSyDlPq8neuQH3xDpzRvrxhWIMzil9MhFnN3DJjQAHWTUTReo9tuw-WU6W-wNBfXT0_UF1XvbnzXyHBvU4CRnIUOa5rqS8Lk2HkFM1zS-D9iOAP8ZFxTD6cn_V4FEQpJJugxxiHzMZAR5VmLo/Sucesorios-21-12-2026pdf.pdf"
      }
     ],
     "numero": "29.611",
@@ -76,23 +137,23 @@
     "archivos": [
      {
       "nombre": "Edición completa",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113973/CfDJ8G7K3VpSyDlPq8neuQH3xDoCfKR_IgWfNAv3-mf4zf4Z-IKi6sD4XdZhT6E_8cqhrEpk3beDslT0Xg2TWpFGCpPo8cUOwPbdG7n_zK0avnbBVXBxoOyN0uCCe9S3rDxXd26xoO--ruyciOpu9EI7ZGc/18-12-2026pdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113973/CfDJ8G7K3VpSyDlPq8neuQH3xDqodJKrmBTI925e1q-HNg8n8L1MH4XRCA_zXrQHdXWTCuqIoIGMzF1sNUl0c2HpuVKeF625MZcbeAp9nEPXSU_LKQYC1J9PxLpNLDrMFQnFABJRiM85WO6XHsSZiZs9Ug4/18-12-2026pdf.pdf"
      },
      {
       "nombre": "Anexo: Agencia Bs del Estado",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113974/CfDJ8G7K3VpSyDlPq8neuQH3xDprUze4epZLj_OaLeVLs1J9B2SGlVtvCfYe0Y14ajw6L90zc-8TIT4OuWfA-yYikpXYYXkQYTjOr6LhGamKs_on8JXeA3lVWTp_sqi4w00NlOrrJzc-qdhorcosR3avrdHF92--A7qNSWPp3mAo7MD2dTKv4TJaPuyy77t5GgAkOA/Anexo-BO-18-12-2026---Agencia-Bs-del-Estadopdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113974/CfDJ8G7K3VpSyDlPq8neuQH3xDpkcwPxfQSCG3ydVDbczeog-b_K6O441ROuohW2aUguppRn7qqcp0Qg4SbyRA1_Obyv5OhhF4VgexOqyN9UUdFn1LfoKNr5tOD2ss5WABoui2AVWvt1ArRcAIGFZgz9tcxoB3jjGnyJTKr7Gtesm2JabFeuK0NQ_plHVDreQq7Fwg/Anexo-BO-18-12-2026---Agencia-Bs-del-Estadopdf.pdf"
      },
      {
       "nombre": "Anexo: CPCE",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113976/CfDJ8G7K3VpSyDlPq8neuQH3xDqXs37VILzZjnXSBlRQVqIFzMkkjEw7dWZbeiPdo6FpaUugVTv_pgxHBTeAGsFLj-Z5ePHSYL4HSjWS5UEXdV3hFaHRcnO2FERSDTk5kTUWimAhNHnHjcqtIq1zvqkZlv6TzEKdjC61BQC-a4BGJ6q-/Anexo-BO-18-12-2026---CPCEpdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113976/CfDJ8G7K3VpSyDlPq8neuQH3xDqpdPxCMtg4qoehXUU6-sXCF80O_dUNLU0C20XYjNSZxYI7S6e9Y_lUPAjT3aPjQEwUvSRuQ05EZ_edtNbTmq9bk-DzLBjdDQ6pyAYBY1t-Clz35-1vDxXQTH9uCGzLTjaa8RiE10iNoaDklOCUkden/Anexo-BO-18-12-2026---CPCEpdf.pdf"
      },
      {
       "nombre": "Anexo: Inst LOTERIA Y CASINOS",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113977/CfDJ8G7K3VpSyDlPq8neuQH3xDqLO6W8WbNiOkk2DP9TcXYzDsm0qZLCFXm1HsGKZyOhwzPIdJ1lBq5ckmTz9IGNP-cZ5V7h8o6cWarLA0GOHHWDNwUfmEF3AdXvbl2DnKtCNzUAFKV_GoBnUlTRhIXS9gVk-Ziv117hEK6LphLFd_9eCueXVOxvNEYw5jSbUDfaLA/Anexo-BO-18-12-2026---Inst-LOTERIA-Y-CASINOSpdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113977/CfDJ8G7K3VpSyDlPq8neuQH3xDqzx3PlyN-mieHphilrsviWYu7fV7iieWpnDlJiFD0j2sfsk16QjW5VfPLJ4A4_lthwV1vQkINcx6SS3caUHjFTBnW-QSrFet6qvSnCizkk-Ab7Ii6oTNd_4weOZL7iRGpDvZsBF2FaY710086WhkiUEjZ7hAXoEw4_oZhova9SNA/Anexo-BO-18-12-2026---Inst-LOTERIA-Y-CASINOSpdf.pdf"
      },
      {
       "nombre": "Sucesorios",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113975/CfDJ8G7K3VpSyDlPq8neuQH3xDoyG6ASB5LcAw-90veMoAEn2MGhAtkTsQ3FaU8-gZlexYFc5GFpHwM1egSthpufDF3SvxXdHXXYvmgdtGUbgHhg8Zl8sOHulm4jj8EBqA8oGDf-T1WHQUqHZ3zmxfsgfLI/Sucesorios-18-12-2026pdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113975/CfDJ8G7K3VpSyDlPq8neuQH3xDrw3EYBKgjYQxiLyot1Eb3ZM4-v3_zRZmsFjops8WktvCz2Vl0Ipv-V7156rOspwX_arudCUCXvm0ZGPWVzmK1pZdscwdcfiMkWf-3Wz2NjoRbDxBefG9sJNKtZTkhBcHc/Sucesorios-18-12-2026pdf.pdf"
      }
     ],
     "numero": "29.610",
@@ -140,23 +201,23 @@
     "archivos": [
      {
       "nombre": "Edición completa",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113972/CfDJ8G7K3VpSyDlPq8neuQH3xDq2OpMhBdTj_jUcP9kcdQJ9MZbZkeOSTYxzu5uW2u1IMDrr4yVvNekn53TRfw9P1Gpxg5x9MLwf7L8TA-ywGTge2LD1hmfHnspbgctri2ruX-69wDBkPsG6OfAmXxQJpU8/17-12-2026pdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113972/CfDJ8G7K3VpSyDlPq8neuQH3xDo_TMXWvQXyLGLhsGY7rwtL2ukmAe_UEJa1NnWhb5hMF8EVpmyqYOIEbJxciikKIhlvMAFhg2-09_oR6s2gbn2ywEeULOYaRsMx5HLtkIdrxolkXqAvkgVNdPwq6OF6Xeo/17-12-2026pdf.pdf"
      },
      {
       "nombre": "Anexo: Ley 6772 y Ley 6773",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113970/CfDJ8G7K3VpSyDlPq8neuQH3xDqlUCM8GWZCgtenguDf7kru3-YlyrobLsgnYFnwOYHpfK3rLfboi8fuvnuNzRL98LUBfJLTMtKP8L8OrgmfPPQG7q8vt3Qav3jhc4hOiUY8Ju5yqBn-nf47vGP6OHZkYZiSH0WxmPF0JXFMsvfNPpOw9XZo1HVMw8iR5ofJqnEUlg/Anexo-BO-17-12-2026--Ley-6772--Ley-6773pdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113970/CfDJ8G7K3VpSyDlPq8neuQH3xDpQBV0zbrzyobUfEXfJnbWKCtAdxJfHm3EdX1b37FK6Eq3_nQZdwcpA9tyOv3BhqsK2RLCTAO_T2oK_46s1jMS1a98KbKi-rClQ-_3STYalAEO0i9upSLRVp9LGib79_xDs6bdGxZMyrdaaMCx60G9pEeTrBMw3hG_9-VwICZGvyw/Anexo-BO-17-12-2026--Ley-6772--Ley-6773pdf.pdf"
      },
      {
       "nombre": "Anexo: Agencia Bs del Estado",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113968/CfDJ8G7K3VpSyDlPq8neuQH3xDqoCgdfVUxbfX1dBx98FZIhQkEpqOwrAPTYRU4XpNqZVFcTRZyyDqSTtx6fHTgtvpIM3kYtBwu6GI3AVFgwRBEZmkxgreemQfdduiWr_B9ZB2cCKVV5LJxPjBkZjzmIBB_UkHSyjyC5y3pKHlGrGJIcYR3xICXdLvEUt3jYIdkdOw/Anexo-BO-17-12-2026--Agencia-Bs-del-Estadopdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113968/CfDJ8G7K3VpSyDlPq8neuQH3xDrJpjQhy-xWF_kv8fKH_7ro5rT78nxmD3i_Af8yWHXY2KjNt3guxnjStnfbZHaSisrFPMoEnVQ1hSKN9qEOxpRs1ztWiqrvry6oQH59QbIDU_9FbtVUj4oDgFGDhJTFyASfUKrOrC7qw-nilBNcUlEpnRKRTy8MFLJ5uYlR2NEjRw/Anexo-BO-17-12-2026--Agencia-Bs-del-Estadopdf.pdf"
      },
      {
       "nombre": "Anexo: Cons prf de Cs Economicas",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113969/CfDJ8G7K3VpSyDlPq8neuQH3xDoCvb39fS0hjZYJRaYeO_CRfBwp9IAAAx73RkHsdc46b8GgFr4XxLPlTOrlgnTHPshgfGx9GmA6kpSdQOUOLLZNwb9hS0o8fSBgC2scARsPQcHK-gYhp_8Um9bYYgaNnAPjZ_5GuDK0-vqG-KdfOceJv8oZ7q7rnql9RVCOVJL36Q/Anexo-BO-17-12-2026--Cons-prf-de-Cs-Economicaspdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113969/CfDJ8G7K3VpSyDlPq8neuQH3xDqFzp1vYuoDvre_9Y8TmMjPUA-7qEZUx1yT40Jv1dATjWuZVtcBrnVXLgQzO1_HwZdVzCwqvN-ZR5hSlyLzTn1wJ80NelAY7t_h82eiuVOcy2HFtD6JGtj9emy6JjdBs4SOQDLUTC7Y4IWYmvH-8pyLgihs7g3TvIunK46wZhd1iA/Anexo-BO-17-12-2026--Cons-prf-de-Cs-Economicaspdf.pdf"
      },
      {
       "nombre": "Anexo: Municipalidad de Yapeyu",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113971/CfDJ8G7K3VpSyDlPq8neuQH3xDrcXN3AoXhIdQ0jFesHEbsPPpY825v0NevlAC5R2HqqgQ7S-iDeZfNfzA3sC54Rs1fGj7EsjKOUIpbsh7chXgC8P-Syvur7Eo7l47wMXJVGf6OZ8A7Sju0GzA-oEenXICs_Y4njbjNjyJ9NVspub7ZP5gwnvqwcWlWh8aLmMoqbSw/Anexo-BO-17-12-2026--Municipalidad-de-Yapeyupdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113971/CfDJ8G7K3VpSyDlPq8neuQH3xDrKjXO6BQqpnvTUf1rF0TQI73bVH3bO5SZsXi75hrqzzCATe5nO4835lBC5gvoPrqFZ1vkgo3Wc4hqI4nU6toh2DXx2HN4Dc7VyMCvhWiGiZV8dZ34ajVUu8uchLXAy08kytfu7S0wV3S7LlECN89XYoEJ1OErHqoVRsHjhgfJYDQ/Anexo-BO-17-12-2026--Municipalidad-de-Yapeyupdf.pdf"
      }
     ],
     "numero": "29.609",
@@ -199,15 +260,15 @@
     "archivos": [
      {
       "nombre": "Edición completa",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113965/CfDJ8G7K3VpSyDlPq8neuQH3xDr0ikDRKFqqXY9QoW3P7ZxzqbhaPNAFiBYR_gb6zOnzMvRPxJ4QVzPPhYysdyqWN5ClJzL-KA6tr0sLHrl2Zb-Eyy-r94xofIeMAf8AA9THC_aQA0tE0nU5KhTwm_D0ov0/16-12-2026pdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113965/CfDJ8G7K3VpSyDlPq8neuQH3xDrtZlmD8yKpDEFzBOpOsHsRnMG5tp0EC9sp7EaoDkrqx7dZLBiuH655B0mZB7DD7HnAhYmYmRxrax1t_uP6fM5ofz9YWbXhBVZeoI6Whecv3VQnHQuWlOUtjDG2DhEdBrY/16-12-2026pdf.pdf"
      },
      {
       "nombre": "Anexo: Agencia Ctina Bs de Estado",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113966/CfDJ8G7K3VpSyDlPq8neuQH3xDoaJkJ3svKpFQ7wG1SJRGtLD0Ugm7dds_W1_-hUgMauy2FAbao1N5UtCzsnq4xetKIXxR5bFtYCjLfeq3F93_MY8r6kD5cJYNFhSQ-2_ik6L680C6FLL5WjHKooYaVCbVNNBKziReNb5-prXiKKMX4ZSfdI6c7Bi2nFeKItDoOwhw/Anexo-BO-16-12-2026---Agencia-Ctina-Bs-de-Estadopdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113966/CfDJ8G7K3VpSyDlPq8neuQH3xDqPoupRfjvl68AJjF2hIhgL8TmNOIBEPgigY1eM61ERAZqVXGqxM6PcxAmr1pnFXpcCfCyj4n7gLQNS4hIyZtsZkLLi0J7bBg5F4cyf9IIQ1yzTktTuMM_UH206TqG2eT0IjcZwNd1CUcutFbiQdIV3LesO4WyC1713SuOiFQhobA/Anexo-BO-16-12-2026---Agencia-Ctina-Bs-de-Estadopdf.pdf"
      },
      {
       "nombre": "Sucesorios",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113967/CfDJ8G7K3VpSyDlPq8neuQH3xDruoivSAaL8faBLaVsCZQ1CZ60BO_AmK6NetD23pN09l50xodpRTWtB0CEeI_o6qZGa4FK4pB2YDYSphZFm45XacuzOAILoNGxmfavVzJ3D87EFrhRAaBIE3uPIbPozK-w/Sucesorios-16-12-2026pdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113967/CfDJ8G7K3VpSyDlPq8neuQH3xDpiW6TELdzo-tyl7eBc2f6wLF-Sb1f5fTtl550YHE6ngVOUQ7-vIrt8pF3Lowb0NlnaL_J8DS2lvssmmesbnJoZN8mvUKWq4n_VMnhiwXDsIazvO2Axj9LJcjMxIqPxZ00/Sucesorios-16-12-2026pdf.pdf"
      }
     ],
     "numero": "29.608",
@@ -250,15 +311,15 @@
     "archivos": [
      {
       "nombre": "Edición completa",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113960/CfDJ8G7K3VpSyDlPq8neuQH3xDpAbBIve5P846zUyPKG4RnUuuiQK7Fh_1u5K5-E_8k2n61eEt-2yO3JHnKgauXoRP9OieUv2Ohb0OIChZHNB0bKW_Z1DXzswuBmtSzdKmmrDas4MmqWajsflrSeYy1KsZI/15-12-2026pdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113960/CfDJ8G7K3VpSyDlPq8neuQH3xDoKeNtKl_fgUJMWIrVi4wO4KfUbhyBXZmT7PkgUXDlQqbVJ3DPbcvqDUavoqhgH7hKYE4QFEanc3m2kjCwKMy3c5VO-vYdOSWNnuLrmcZGfl_ghAU64d-nQTa-v4eHCco4/15-12-2026pdf.pdf"
      },
      {
       "nombre": "Anexo: ICAA",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113961/CfDJ8G7K3VpSyDlPq8neuQH3xDqcRT-YdRQV_nuMqH3r3CSEzzEufO688ZThvBlbL9Xq7dncMEf4RVIJm-dC0YYMvglXGVZqJFFkmjpKRTSZeB_BIsP1G9bB8s5anN6Em_z6aM0vonUMjS8teRbFEfbi-lfbvQN9Yo2Umo7KZ5JpGTd_/Anexo-BO-15-12-2026---ICAApdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113961/CfDJ8G7K3VpSyDlPq8neuQH3xDp_91GdnPoTX4gldu1zuZ9-3ZQkLs3i5UCzGaj_jrNJIjVwID5mt2foW3EYtyozm-Kr-Bbrf2znCg-IVCYeY78TMb7p29Bvb8xRSZUgL-UiX3w4gxzM0cuGEkeKwidpwCgecVdHvG6TrHCBKD9bqcRe/Anexo-BO-15-12-2026---ICAApdf.pdf"
      },
      {
       "nombre": "Anexo: Munic de Yofre",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113962/CfDJ8G7K3VpSyDlPq8neuQH3xDoX6eX8AyeYFqZJR0N_h3ny6sXzyYVTSevrZLlusQrb3O_2VQydvmIqfTTF6jYWBqg3q_xiJ8nHp2fbi2BCYtdQ6qvb5R6T_isqFi1VhA1UQ_8TmIxqO-X1EiSoe0WOong6DdGVT9OWZGQyp40SXZbY/Anexo-BO-15-12-2026---Munic-de-Yofrepdf.pdf"
+      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113962/CfDJ8G7K3VpSyDlPq8neuQH3xDrVdRP-0R3OuDe34613d6V4eGVtacAAkxRgxKoZm9n8aE-ZTylBEGpuZY7JeYhfiOePt5FdMHdDWx-VTFwcHpiwmgOuQ_lY2NHOQpn8B0I1au_98I7I8JAOcqclRewbvFF4z_Z4fbOJTGg9twWhnybn/Anexo-BO-15-12-2026---Munic-de-Yofrepdf.pdf"
      }
     ],
     "numero": "29.607",
@@ -287,36 +348,6 @@
       "norma": "Decreto 2781",
       "fecha": "2026-12-09",
       "que": "Otorga por única vez, para los agentes del Poder Ejecutivo Provincial, un Plus Extraordinario de carácter excepcional, no remunerativo y no bonificable, por la suma de $ 600.000"
-     }
-    ]
-   },
-   {
-    "fecha": "2026-12-14",
-    "link": "https://boletin.corrientes.gob.ar/29272/boletin-oficial-14-12-2026",
-    "archivos": [
-     {
-      "nombre": "Edición completa",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113963/CfDJ8G7K3VpSyDlPq8neuQH3xDralvrp0H3kOZMZjlez1btQZdELxB9D2Llms35JCMDeq8JqSRI9w8005nlSESpSJg05BReuYw36JZAJAsqwofkA06zbkWGAlOdHvhQoW1FX9elZBx1cagSQlhvHe-dJaYA/14-12-2026pdf.pdf"
-     },
-     {
-      "nombre": "Anexo: Ley 6771",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113959/CfDJ8G7K3VpSyDlPq8neuQH3xDq7m7kS7Ly8SfzkiOapZ1W_6Oyj5ktQxUpmgAPlmBgndx0TldHxSVUBxqz-DTWHNg0Kw5aidCoYPXe-LKsF6bkaRBMu18ajgNbmK5x0ffEYWiLA76vr5xvnlaEE29eJXsxpO4gkB34onoKk54jXjsoL/Anexo-BO-14-12-2026---ley-6771pdf.pdf"
-     },
-     {
-      "nombre": "Anexo: Ag de Bienes del Estado",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113958/CfDJ8G7K3VpSyDlPq8neuQH3xDriGn6obILqPdcrhHcPo7A6BDNtA-rAw7cgr3lDy_SilNz5Y3y9il0p6OY0Ryzs_3iFn0JwIgwuz9LUVY-q4LQz7gdfiKRcyBQA10pQKYcXXOWlA8HnmIInMo2dda0Gxqi58ZmcXFbVjWHyYZWqOzW2yx6JbitagP6p_QAlXODmuQ/Anexo-BO-14-12-2026---Ag-de-Bienes-del-Estado-pdf.pdf"
-     },
-     {
-      "nombre": "Sucesorios",
-      "link": "https://boletin.corrientes.gob.ar/articuloarchivo/113964/CfDJ8G7K3VpSyDlPq8neuQH3xDpAzptNRjUJn-x1w21FJLPXR1as_gfWSSwLlfwOL3uxA5M-dQLQtI48C-mTcfB63USCQ8MYimKkquYBTOgAvdxnVBV9NWHlSU2Xr5iEPj33GkgGlxOx_bqEdHIjLuQ22e0/Sucesorios-14-12-2026pdf.pdf"
-     }
-    ],
-    "numero": "29.606",
-    "actos": [
-     {
-      "norma": "Ley 6771",
-      "fecha": "",
-      "que": "Tiene por objeto la aprobación del Presupuesto General de Gastos y Cálculo de Recursos de la Administración Pública Provincial-Ejercicio 2027"
      }
     ]
    }
@@ -825,8 +856,17 @@
    "antes": ""
   }
  },
- "errores": {},
- "actualizado": "2026-12-23T08:48-03:00",
+ "errores": {
+  "noticias": {
+   "desde": "2026-12-23T09:17-03:00",
+   "detalle": "HTTP Error 503: Service Unavailable"
+  },
+  "nacionales": {
+   "desde": "2026-12-23T09:17-03:00",
+   "detalle": "HTTP Error 503: Service Unavailable"
+  }
+ },
+ "actualizado": "2026-12-23T09:17-03:00",
  "medios": {
   "derecha_diario": [
    {
