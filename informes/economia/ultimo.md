@@ -1,6 +1,6 @@
 # Datos económicos · Despacho del Dip. Leconte
 
-Sábado 26 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob.ar) y BCRA. Informe automático: revisá cada dato antes de publicar.
+Domingo 27 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob.ar) y BCRA. Informe automático: revisá cada dato antes de publicar.
 
 ## Lo nuevo y qué hacer
 
