@@ -6,7 +6,8 @@ Lunes 28 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob
 
 | Dato | Cifra | Lectura | Qué hacer |
 |---|---|---|---|
-| Sin datos nuevos desde el último informe | | | |
+| Reservas del BCRA (23/12/2026) | **US$ 52.676 M** | 🟢 Buena noticia: Las reservas subieron US$ 3.309 M en los últimos 30 días. | **Publicar** · Carrusel «Cuentas en orden» · Viernes 1 de enero |
+| Dólar mayorista (28/12/2026) | **$ 1.630,00** | 🟢 Buena noticia: El dólar mayorista se mantuvo estable: +1,8% en 30 días. | No publicar |
 
 ## Agenda de publicación
 
@@ -18,18 +19,18 @@ Lunes 28 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob
 
 ### 1. Reservas del BCRA · Viernes 1 de enero
 
-**Por qué:** Las reservas subieron US$ 2.748 M en los últimos 30 días.
+**Por qué:** Las reservas subieron US$ 3.309 M en los últimos 30 días.
 
 **Ángulos (todos verdaderos, del más fuerte al más débil):**
-1. Las reservas subieron US$ 2.748 M en los últimos 30 días.
-2. En 2026 las reservas aumentaron US$ 11.020 M.
-3. Desde diciembre de 2023 las reservas crecieron US$ 30.906 M.
+1. Las reservas subieron US$ 3.309 M en los últimos 30 días.
+2. En 2026 las reservas aumentaron US$ 11.581 M.
+3. Desde diciembre de 2023 las reservas crecieron US$ 31.467 M.
 
 **Instagram**
 
 > Crecen las reservas del país 📈
 >
-> Según el BCRA, las reservas internacionales llegaron a US$ 52.115 M al 22/12/2026. En lo que va de 2026 sumaron US$ 11.020 M, y desde diciembre de 2023, US$ 30.906 M.
+> Según el BCRA, las reservas internacionales llegaron a US$ 52.676 M al 23/12/2026. En lo que va de 2026 sumaron US$ 11.581 M, y desde diciembre de 2023, US$ 31.467 M.
 >
 > Más reservas son más respaldo para la moneda.
 >
@@ -39,7 +40,7 @@ Lunes 28 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob
 
 **X**
 
-> 📈 Las reservas del BCRA llegaron a US$ 52.115 M (22/12/2026): +US$ 30.906 M desde diciembre de 2023. #LaLibertadAvanza
+> 📈 Las reservas del BCRA llegaron a US$ 52.676 M (23/12/2026): +US$ 31.467 M desde diciembre de 2023. #LaLibertadAvanza
 
 _Texto automático: revisalo antes de publicar._
 
@@ -51,8 +52,8 @@ _Texto automático: revisalo antes de publicar._
 | Inflación nacional (IPC) | octubre 2026 | 2,2% | 🔴 Titular negativo: La inflación de octubre fue de 2,2% (el mes anterior, 1,9%). |
 | Salario real | agosto 2026 | +1,1% | 🟢 Buena noticia: El salario real subió 1,1% en agosto. |
 | Actividad económica (EMAE) | agosto 2026 | −1,7% | 🟡 Dato mixto: La actividad económica cayó 1,7% interanual y creció 0,1% frente a julio (sin estacionalidad). |
-| Reservas del BCRA | 22/12/2026 | US$ 52.115 M | 🟢 Buena noticia: Las reservas subieron US$ 2.748 M en los últimos 30 días. |
-| Dólar mayorista | 24/12/2026 | $ 1.629,93 | 🟡 Dato mixto: El dólar mayorista varió +2,4% en 30 días. |
+| Reservas del BCRA | 23/12/2026 | US$ 52.676 M | 🟢 Buena noticia: Las reservas subieron US$ 3.309 M en los últimos 30 días. |
+| Dólar mayorista | 28/12/2026 | $ 1.630,00 | 🟢 Buena noticia: El dólar mayorista se mantuvo estable: +1,8% en 30 días. |
 
 ## Detalle
 
@@ -102,23 +103,23 @@ Salario real = índice de salarios del INDEC (serie 149.1_TL_INDIIOS_OCTU_0_21) 
 
 Fuente: INDEC, EMAE (series 143.3_NO_PR_2004_A_31 y 143.3_NO_PR_2004_A_21).
 
-### Reservas del BCRA · 22/12/2026
+### Reservas del BCRA · 23/12/2026
 
 | | |
 |---|---|
-| Reservas brutas al 22/12/2026 | US$ 52.115 M |
-| Variación 30 días | +US$ 2.748 M |
-| Variación en 2026 | +US$ 11.020 M |
-| Variación desde el 07/12/2023 | +US$ 30.906 M |
+| Reservas brutas al 23/12/2026 | US$ 52.676 M |
+| Variación 30 días | +US$ 3.309 M |
+| Variación en 2026 | +US$ 11.581 M |
+| Variación desde el 07/12/2023 | +US$ 31.467 M |
 
 Fuente: BCRA, API de estadísticas, variable 1 (reservas internacionales).
 
-### Dólar mayorista · 24/12/2026
+### Dólar mayorista · 28/12/2026
 
 | | |
 |---|---|
-| Dólar mayorista (24/12/2026) | $ 1.629,93 |
-| Variación 30 días | +2,4% |
+| Dólar mayorista (28/12/2026) | $ 1.630,00 |
+| Variación 30 días | +1,8% |
 
 Fuente: BCRA, API de estadísticas, variable 5 (tipo de cambio mayorista, Com. A 3500).
 
