@@ -197,9 +197,36 @@ def dolar(previo):
     return al_dia(out, max(d["fecha"] for d in out))
 
 
-def riesgo_pais(previo):
+def _riesgo_argentinadatos():
     d = json.loads(get("https://api.argentinadatos.com/v1/finanzas/indices/riesgo-pais/ultimo"))
-    return al_dia(con_anterior({"valor": d["valor"], "fecha": d["fecha"]}, previo or {}, "valor"), d["fecha"])
+    return {"valor": d["valor"], "fecha": d["fecha"]}
+
+
+def _riesgo_ambito():
+    """{"ultimo": "803", "fecha": "29-12-2026", "variacion": "1,13%"}. Trae la variación del día: de ahí sale "antes"."""
+    d = json.loads(get("https://mercados.ambito.com//riesgopais/variacion"))
+    dia, mes, anio = d["fecha"].split("-")
+    out = {"valor": int(d["ultimo"].replace(".", "")), "fecha": f"{anio}-{mes}-{dia}"}
+    m = re.match(r"-?\d+(?:,\d+)?", d.get("variacion") or "")
+    if m:
+        out["antes"] = round(out["valor"] / (1 + float(m.group(0).replace(",", ".")) / 100))
+    return out
+
+
+def riesgo_pais(previo, fuentes=(_riesgo_argentinadatos, _riesgo_ambito)):
+    """Se consultan las dos fuentes y vale la del dato más nuevo: cada una se ha quedado días sin actualizar."""
+    datos, fallas = [], []
+    for fuente in fuentes:
+        try:
+            datos.append(fuente())
+        except Exception as e:  # noqa: BLE001
+            fallas.append(f"{fuente.__name__[8:]}: {e}")
+    if not datos:
+        raise ValueError("; ".join(fallas)[:180])
+    d = max(datos, key=lambda x: x["fecha"])  # con la misma fecha, la primera
+    if "antes" in d:
+        return al_dia(d, d["fecha"])
+    return al_dia(con_anterior(d, previo or {}, "valor"), d["fecha"])
 
 
 def hcd_ordenes():

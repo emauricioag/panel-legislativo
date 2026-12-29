@@ -42,7 +42,7 @@ Cada fuente va por separado: **si una falla, se conserva el último dato bueno**
 | Clave en `live.json` | Fuente | Qué guarda |
 |---|---|---|
 | `dolar` | dolarapi.com | Compra y venta de oficial, blue, MEP, CCL y mayorista, con el valor del día hábil anterior (`antes`) |
-| `riesgo_pais` | api.argentinadatos.com | Último valor y fecha, con el anterior |
+| `riesgo_pais` | api.argentinadatos.com y mercados.ambito.com | Último valor y fecha, con el anterior. Se consultan las dos y vale la del dato más nuevo; si una no responde, alcanza con la otra |
 | `bo_corrientes` | boletin.corrientes.gob.ar | Últimas 6 ediciones, con sus PDF y las normas que trae cada una |
 | `hcd_od` | hcdcorrientes.gov.ar → Orden del día (PDF) | Último orden del día con todos sus asuntos y el informe; enlaces a las sesiones anteriores |
 | `hcd_noticias` | Feed de hcdcorrientes.gov.ar | Novedades de la Cámara |
