@@ -1,7 +1,7 @@
 // Service worker del panel: permite instalarlo como app y abrirlo sin conexión con los últimos datos.
 // La página y los datos se piden siempre a la red primero (así revisarVersion() ve el HTML nuevo). Si no hay conexión, o si la
 // red tarda más de 5 segundos, se usa la copia guardada. Fotos, íconos y tipografía salen directamente de la copia.
-const CACHE = 'panel-v7';   // subirlo cuando cambie algo de assets/
+const CACHE = 'panel-v8';   // subirlo cuando cambie algo de assets/
 const ESPERA = 5000;
 const BASICO = ['./', 'index.html', 'manifest.webmanifest', 'assets/inter.woff2', 'assets/escudo-corrientes.svg', 'assets/lla.svg', 'assets/icono-192.png',
   'data/base.json', 'data/live.json', 'data/diputados.json', 'data/elecciones.json', 'data/mapa-argentina.json', 'data/resultados.json', 'data/encuestas.json', 'data/intendencias.json'];
@@ -27,7 +27,9 @@ self.addEventListener('fetch', e => {
   const clave = u.origin + u.pathname;   // sin el ?v= que agrega la página
   if (r.mode === 'navigate' || /(\.(html|json|webmanifest)|\/)$/.test(u.pathname)) {
     const copia = () => caches.match(clave).then(m => m || (r.mode === 'navigate' ? caches.match('index.html') : undefined));
-    const red = fetch(r).then(resp => guardar(clave, resp));
+    // Un JSON mal formado (un archivo editado a mano con un error) no se guarda ni se entrega: sigue valiendo la copia buena.
+    const sano = resp => !/\.json$/.test(u.pathname) || !resp.ok ? Promise.resolve(true) : resp.clone().json().then(() => true, () => false);
+    const red = fetch(r).then(resp => sano(resp).then(ok => ok ? guardar(clave, resp) : copia().then(m => m || resp)));
     const tarde = new Promise(ok => setTimeout(ok, ESPERA)).then(copia).then(m => m || red);
     e.waitUntil(red.catch(() => {}));   // aunque llegue tarde, la copia queda al día
     e.respondWith(Promise.race([red, tarde]).catch(() => copia().then(m => m || Response.error())));

@@ -81,7 +81,8 @@ Lo escribe el robot en cada corrida; **no se edita a mano** (se pisaría en la p
 - `hcd_od`: `sesion`, `fecha`, `hora`, `rotulo`, `pdf`, `informe`, `asuntos` y `anteriores` (`rotulo`, `pdf`, `informe`). Cada asunto lleva `item`, `seccion`, `tipo`, `votar`, `expte` o `nota`, `texto`, `autores` y `leconte`; si tiene despacho, también `tema`, `despacho`, `comision` y `dictamen`.
 - `bo_corrientes.items`: una entrada por edición, con `fecha`, `numero`, `link`, `archivos` (`nombre` y `link`) y `actos` (`norma`, `fecha` y `que`, el comienzo del artículo 1º). Una edición sin `actos` se vuelve a leer en la próxima corrida.
 - `dolar` y `riesgo_pais`: además del valor, `fecha` y `antes` (el valor del día hábil anterior).
-- `errores`: una entrada por fuente que falla, con `desde` (fecha y hora de la primera falla) y `detalle`. Vacío si anda todo.
+- `errores`: una entrada por fuente que falla, con `desde` (fecha y hora de la primera falla) y `detalle`. Vacío si anda todo. Si el detalle empieza con "la fuente responde", el sitio contesta pero con un dato atrasado, y `desde` es el día de ese dato.
+- `expedientes_visto`: fecha y hora de la última relectura de las fichas de los proyectos.
 
 ## `diputados.json`
 

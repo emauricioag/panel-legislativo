@@ -23,7 +23,7 @@ En la pantalla de inicio aparece como **Panel**. En Android y en la computadora,
 
 El service worker usa dos reglas:
 
-1. **La página y los datos** (`index.html`, `manifest.webmanifest` y todo `data/*.json`): **primero la red**. Pide la versión publicada y guarda una copia. Si no hay conexión usa la copia, y también si la red tarda más de 5 segundos; en ese caso lo nuevo queda guardado igual cuando termina de llegar.
+1. **La página y los datos** (`index.html`, `manifest.webmanifest` y todo `data/*.json`): **primero la red**. Pide la versión publicada y guarda una copia. Si no hay conexión usa la copia, y también si la red tarda más de 5 segundos; en ese caso lo nuevo queda guardado igual cuando termina de llegar. Un JSON mal formado (un archivo editado a mano con un error) no se guarda ni se entrega: sigue valiendo la copia buena.
 2. **Fotos, íconos y tipografía**: **primero la copia**. Si ya los tiene, no los vuelve a bajar.
 
 Al instalarse guarda de entrada lo básico: la página, el manifest, la tipografía, el escudo, el ícono y los archivos de datos. Las fotos de los diputados se guardan la primera vez que se ven.
@@ -34,5 +34,5 @@ Si no hay conexión, el pie se pone en rojo junto a la hora de los datos que se 
 
 - **Datos:** la página los relee cada 10 minutos, al volver a la app y al tocar la hora de los datos (tecla R).
 - **Diseño:** si cambia `index.html`, la página lo detecta en la próxima vuelta y se recarga sola cuando nadie la está usando. No hace falta reinstalar la app.
-- **Imágenes:** como salen de la copia, **si se cambia o se agrega una foto, un ícono o cualquier archivo de `assets/`, hay que subir el número de `CACHE` en `sw.js`** (por ejemplo, de `panel-v7` a `panel-v8`). Al ver un `sw.js` distinto, el navegador instala el nuevo y borra la copia vieja.
+- **Imágenes:** como salen de la copia, **si se cambia o se agrega una foto, un ícono o cualquier archivo de `assets/`, hay que subir el número de `CACHE` en `sw.js`** (por ejemplo, de `panel-v8` a `panel-v9`). Al ver un `sw.js` distinto, el navegador instala el nuevo y borra la copia vieja.
 - **Archivos de datos nuevos:** si se suma un `.json` a `data/` que la página necesita, agregarlo a la lista `BASICO` de `sw.js` (y subir `CACHE`) para que también ande sin conexión.

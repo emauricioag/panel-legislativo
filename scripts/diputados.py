@@ -15,6 +15,7 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fichas as lector  # noqa: E402
 from actualizar import AR, BASE, HCD, RAIZ, get, limpio, pdf_a_texto, texto  # noqa: E402
 
 SALIDA = os.path.join(RAIZ, "data", "diputados.json")
@@ -92,16 +93,11 @@ def numeros_del_periodo():
 
 
 def ficha(ex):
-    t = limpio(texto(f"{HCD}/expedientes/{ex}/"))
-    def campo(patron):
-        m = re.search(patron, t)
-        return m.group(1).strip() if m else ""
-    com = campo(r"Comisi[oó]n:\s*(.*?)\s*Expediente completo").rstrip(".")
-    asunto = campo(r"Asunto:\s*(.*?)\s*Autor/es:")
-    return {"tipo": campo(r"Tipo de Proyecto:\s*([\wáéíóúñ]+)"), "autores": campo(r"Autor/es:\s*(.*?)\s*Bloque:"),
-            "ingreso": iso(campo(r"Ingreso H\.C\.D\.:\s*([\d/]+)")), "comision": com[:160], "asunto": asunto[:220],
-            "aprobado": bool(re.search(r"Aprobaci[oó]n:|Sanci[oó]n", com + " " + asunto, re.I)),
-            "visto": dt.datetime.now(AR).date().isoformat()}
+    f = lector.leer(limpio(texto(f"{HCD}/expedientes/{ex}/")))
+    com = f["comision"].rstrip(".")
+    return {"tipo": f["tipo"], "autores": f["autores"], "ingreso": iso(f["ingreso"]), "comision": com[:160],
+            "asunto": f["asunto"][:220], "aprobado": bool(re.search(r"Aprobaci[oó]n:|Sanci[oó]n", com + " " + f["asunto"], re.I)),
+            "visto": dt.datetime.now(AR).date().isoformat(), "v": 2}
 
 
 def main():
@@ -132,8 +128,10 @@ def main():
         nums = []
     # primero las fichas nuevas; después, las no aprobadas que hace más tiempo no se miran
     nuevas = [n for n in dict.fromkeys(nums) if n not in fichas]
-    viejas = sorted((n for n, f in fichas.items() if not f["aprobado"]), key=lambda n: fichas[n]["visto"])
-    tanda = (nuevas + viejas)[:MAX_FICHAS]
+    # las que el lector anterior dejó sin autor o sin asunto se releen una vez (las fichas sin "Bloque" lo confundían)
+    rotas = [n for n, f in fichas.items() if f.get("v", 1) < 2 and not (f["autores"] and f["asunto"])]
+    viejas = sorted((n for n, f in fichas.items() if not f["aprobado"] and n not in rotas), key=lambda n: fichas[n]["visto"])
+    tanda = (nuevas + rotas + viejas)[:MAX_FICHAS]
     with cf.ThreadPoolExecutor(6) as ex:
         for n, r in zip(tanda, ex.map(lambda n: _seguro(n), tanda)):
             if r:

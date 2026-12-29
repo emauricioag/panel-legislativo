@@ -20,6 +20,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 import boletin
+import fichas
 import ordenes
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -79,9 +80,16 @@ def get(url, timeout=40):
                 raise
             time.sleep(6)
         except urllib.error.URLError as e:
-            if "CERTIFICATE_VERIFY_FAILED" not in str(e) or host[0] in _COMPLETADOS:
+            if "CERTIFICATE_VERIFY_FAILED" in str(e) and host[0] not in _COMPLETADOS:
+                _completar_cadena(host[0])
+            elif "CERTIFICATE_VERIFY_FAILED" in str(e) or intento:
                 raise
-            _completar_cadena(host[0])
+            else:
+                time.sleep(4)  # corte o demora de la conexión: una vez más
+        except (TimeoutError, ConnectionError):
+            if intento:
+                raise
+            time.sleep(4)
     raise urllib.error.URLError(f"no se pudo leer {url}")
 
 
@@ -154,6 +162,30 @@ def con_anterior(nuevo, viejo, campo):
     return dict(nuevo, antes=antes) if antes else nuevo
 
 
+def habiles_desde(fecha):
+    """Días de lunes a viernes que pasaron después de esa fecha, contando hoy."""
+    d, n = dt.date.fromisoformat(fecha[:10]), 0
+    while d < HOY.date():
+        d += dt.timedelta(days=1)
+        n += d.weekday() < 5
+    return n
+
+
+class DatoViejo(Exception):
+    """La fuente responde, pero con un dato atrasado. Lleva la fecha de ese dato."""
+
+    def __init__(self, fecha, dato):
+        super().__init__(f"la fuente responde, pero su último dato es del {fecha[8:10]}/{fecha[5:7]}")
+        self.fecha, self.dato = fecha, dato
+
+
+def al_dia(dato, fecha):
+    """Los feriados largos atrasan el dato hasta tres días hábiles; con cuatro ya es la fuente la que no se actualiza."""
+    if habiles_desde(fecha) >= 4:
+        raise DatoViejo(fecha, dato)
+    return dato
+
+
 def dolar(previo):
     viejos = {d["casa"]: d for d in previo or []}
     out = []
@@ -162,12 +194,12 @@ def dolar(previo):
             dia = dt.datetime.fromisoformat(d["fechaActualizacion"].replace("Z", "+00:00")).astimezone(AR).date()
             out.append(con_anterior({"casa": d["nombre"], "compra": d.get("compra"), "venta": d.get("venta"),
                                      "fecha": dia.isoformat()}, viejos.get(d["nombre"], {}), "venta"))
-    return out
+    return al_dia(out, max(d["fecha"] for d in out))
 
 
 def riesgo_pais(previo):
     d = json.loads(get("https://api.argentinadatos.com/v1/finanzas/indices/riesgo-pais/ultimo"))
-    return con_anterior({"valor": d["valor"], "fecha": d["fecha"]}, previo or {}, "valor")
+    return al_dia(con_anterior({"valor": d["valor"], "fecha": d["fecha"]}, previo or {}, "valor"), d["fecha"])
 
 
 def hcd_ordenes():
@@ -197,8 +229,16 @@ def senado_corrientes():
     return out
 
 
-def expedientes_leconte(base, previo):
-    """Revisa la ficha de cada expediente y marca los que cambiaron."""
+CADA_HORAS_FICHAS = 3   # los miércoles, día de sesión, cada hora
+
+
+def expedientes_leconte(base, previo, visto=""):
+    """Revisa la ficha de cada expediente y marca los que cambiaron. Devuelve (estado, hora de la última lectura).
+
+    El feed de expedientes a nombre de Leconte se mira en cada corrida, así uno nuevo aparece
+    enseguida. Las fichas ya conocidas se releen cada tres horas: cambian con las sesiones, y no
+    hace falta pedirle 25 páginas a la Cámara cada media hora.
+    """
     nuevos = []
     try:
         for i in rss(HCD + "/?autor-res=Leconte&post_type=expedientes&feed=rss2", 20):
@@ -209,19 +249,17 @@ def expedientes_leconte(base, previo):
         print("feed Leconte:", e)
     conocidos = [p["expte"] for p in base["proyectos"] if p["expte"]]
     lista = conocidos + [n for n in nuevos if n not in conocidos]
+    cada = 1 if HOY.weekday() == 2 else CADA_HORAS_FICHAS
+    toca = not visto or (HOY - dt.datetime.fromisoformat(visto)).total_seconds() >= cada * 3600 - 300
     estado = {}
     for ex in lista:
         ant = previo.get(ex, {})
+        if ant and not toca:
+            estado[ex] = dict(ant, nuevo=ex not in conocidos)
+            continue
         try:
-            t = limpio(texto(f"{HCD}/expedientes/{ex}/"))
-            asunto = re.search(r"Asunto:\s*(.*?)\s*Autor(?:/es|es)?\s*:", t)  # no cortar en "Autorizaciones"
-            comision = re.search(r"Comisi[oó]n:\s*(.*?)\s*Expediente completo", t)
-            tipo = re.search(r"Tipo de Proyecto:\s*(\w+)", t)
-            reg = {
-                "asunto": asunto.group(1) if asunto else "",
-                "comision": comision.group(1).rstrip(".") if comision else "",
-                "tipo": tipo.group(1) if tipo else "",
-            }
+            f = fichas.leer(limpio(texto(f"{HCD}/expedientes/{ex}/")))
+            reg = {"asunto": f["asunto"], "comision": f["comision"].rstrip("."), "tipo": f["tipo"]}
         except Exception as e:  # noqa: BLE001
             print("expediente", ex, e)
             if ant:
@@ -238,12 +276,13 @@ def expedientes_leconte(base, previo):
             reg["cambio"] = ant.get("cambio", "")
             reg["antes"] = ant.get("antes", "")
         estado[ex] = reg
-    return estado
+    return estado, HOY.isoformat(timespec="minutes") if toca else visto
 
 
 def noticias_corrientes():
     vistos, out = set(), []
-    for q in ["Corrientes provincia when:1d", "Corrientes Valdés OR Legislatura OR diputados when:2d"]:
+    for n, q in enumerate(["Corrientes provincia when:1d", "Corrientes Valdés OR Legislatura OR diputados when:2d"]):
+        time.sleep(3 * n)  # dos búsquedas pegadas hacen que Google conteste "demasiados pedidos"
         for i in gnews(q, 15):
             clave = i["titulo"].lower()[:60]
             if clave not in vistos:
@@ -321,6 +360,8 @@ def main():
             print(f"[{clave}] falló: {e}")
             antes = previo.get("errores", {}).get(clave)
             desde = antes["desde"] if isinstance(antes, dict) else HOY.isoformat(timespec="minutes")
+            if isinstance(e, DatoViejo):  # se muestra igual, con su fecha, y cuenta como caída desde ese día
+                live[clave], desde = e.dato, e.fecha + "T23:59-03:00"
             errores[clave] = {"desde": desde, "detalle": str(e)[:200]}
 
     correr("dolar", lambda: dolar(previo.get("dolar")))
@@ -333,7 +374,11 @@ def main():
     correr("nacionales", noticias_nacionales)
     correr("medios", medios_afines)
     correr("finanzas_argy", finanzas_argy)
-    correr("expedientes", lambda: expedientes_leconte(base, previo.get("expedientes", {})))
+
+    def expedientes():
+        estado, live["expedientes_visto"] = expedientes_leconte(base, previo.get("expedientes", {}), previo.get("expedientes_visto", ""))
+        return estado
+    correr("expedientes", expedientes)
 
     live["errores"] = errores
     sin_hora = {k: v for k, v in live.items() if k != "actualizado"}

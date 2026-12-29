@@ -23,7 +23,7 @@ Es gratis de punta a punta: la página la sirve GitHub Pages y los datos los baj
 | [App (PWA)](docs/pwa.md) | Cómo se instala, cómo funciona sin conexión y cómo se actualiza sola |
 | [Robot de datos](docs/robot.md) | El workflow de GitHub Actions, los scripts, las fuentes y qué hacer si una falla |
 | [Archivos de datos](docs/datos.md) | Cada archivo de `data/`, qué lo escribe y qué campos tiene |
-| [Mantenimiento](docs/mantenimiento.md) | Tareas comunes a mano (sumar un proyecto, un diputado, una fecha electoral), pruebas antes de publicar y problemas frecuentes |
+| [Mantenimiento](docs/mantenimiento.md) | Tareas comunes a mano (sumar un proyecto, un diputado, una fecha electoral), pruebas automáticas y a mano, y problemas frecuentes |
 
 ## Archivos del repositorio
 
@@ -36,8 +36,11 @@ data/                    los datos que lee la página (ver docs/datos.md)
 scripts/actualizar.py    robot: dólar, riesgo país, Boletín Oficial, orden del día, noticias, expedientes
 scripts/boletin.py       robot: lee cada edición del Boletín Oficial y qué normas trae
 scripts/ordenes.py       robot: lee el PDF del orden del día y separa sus asuntos
+scripts/fichas.py        robot: lee la ficha de un expediente de la Cámara (la usan actualizar.py y diputados.py)
 scripts/diputados.py     robot: asistencias y proyectos de cada diputado (cada 12 horas)
 scripts/economia.py      robot: informe diario de datos económicos (informes/economia/); el panel no lo usa
+scripts/avisos.py        robot: avisa por GitHub y por mail cuando algo lleva más de un día fallando
 scripts/resultados.py    se corre a mano una vez: resultados electorales de la DINE
-.github/workflows/       el workflow "Actualizar datos del panel"
+tests/                   pruebas automáticas del robot, de los datos y de la página
+.github/workflows/       los workflows "Actualizar datos del panel" y "Pruebas"
 ```
