@@ -133,6 +133,26 @@ class Cotizaciones(unittest.TestCase):
         mismo_dia = actualizar.con_anterior({"valor": 795, "fecha": "2026-12-23"}, {"valor": 791, "fecha": "2026-12-23", "antes": 780}, "valor")
         self.assertEqual(mismo_dia["antes"], 780)
 
+    def test_riesgo_pais_usa_la_fuente_con_el_dato_mas_nuevo(self):
+        hoy = actualizar.HOY.date()
+        vieja = lambda: {"valor": 791, "fecha": (hoy - dt.timedelta(days=4)).isoformat()}  # noqa: E731
+        nueva = lambda: {"valor": 803, "fecha": hoy.isoformat(), "antes": 794}  # noqa: E731
+
+        def caida():
+            raise OSError("sin respuesta")
+        self.assertEqual(actualizar.riesgo_pais({}, (vieja, nueva)), {"valor": 803, "fecha": hoy.isoformat(), "antes": 794})
+        self.assertEqual(actualizar.riesgo_pais({}, (caida, nueva))["valor"], 803)
+        with self.assertRaises(ValueError):
+            actualizar.riesgo_pais({}, (caida, caida))
+
+    def test_riesgo_pais_de_ambito(self):
+        original = actualizar.get
+        actualizar.get = lambda url: b'{"ultimo":"803","fecha":"29-12-2026","variacion":"1,13%","class-variacion":"up-red"}'
+        try:
+            self.assertEqual(actualizar._riesgo_ambito(), {"valor": 803, "fecha": "2026-12-29", "antes": 794})
+        finally:
+            actualizar.get = original
+
     def test_dato_viejo(self):
         hoy = actualizar.HOY.date()
         self.assertEqual(actualizar.al_dia("x", hoy.isoformat()), "x")
