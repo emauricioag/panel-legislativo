@@ -498,6 +498,8 @@ const FUENTES = {
 };
 const falla = k => (LIVE.errores || {})[k]?.desde || '';
 const caida = k => falla(k) && Date.now() - Date.parse(falla(k)) > 864e5;   // más de un día sin responder
+const viejo = k => /^la fuente responde/.test((LIVE.errores || {})[k]?.detalle || '');   // contesta, pero con un dato atrasado
+const diasDe = iso => iso ? Math.round((Date.parse(hoyISO()) - Date.parse(iso.slice(0, 10))) / 864e5) : 0;
 const avisoFuente = (k, t) => caida(k) ? `<div class="aviso">${t} no responde desde el ${fecha(diaAR(new Date(falla(k))))}. Se muestra lo último que se pudo leer.</div>` : '';
 
 // Constitución de Corrientes, art. 99: ordinarias del 1° de marzo al 30 de noviembre. Lo demás se carga en base.json → periodos.
@@ -1238,10 +1240,11 @@ function viene() {   // la próxima sesión, la próxima comisión de Leconte y 
 let sinConexion = false;
 const GIRO = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 4v7h-7"/></svg>';
 function pie() {
+  const al = f => diasDe(f) > 1 ? ` <small>al ${fecha(f.slice(0, 10))}</small>` : '';   // un dato de anteayer o más viejo va con su fecha
   const dif = (v, a) => { const d = a ? (v / a - 1) * 100 : null; return d == null ? '' : ` <small>${Math.abs(d) < .05 ? 'sin cambios' : (d > 0 ? '▲ ' : '▼ ') + pct(Math.abs(d))}</small>`; };
   const casas = {Oficial: ['Dólar oficial', 6], Blue: ['Blue', 5], Bolsa: ['MEP', 2], 'Contado con liquidación': ['CCL', 1]}, r = LIVE.riesgo_pais;
-  const xs = (LIVE.dolar || []).filter(d => casas[d.casa]).map(d => `<div data-p="${casas[d.casa][1]}"><span>${casas[d.casa][0]}</span> <b>$ ${num(d.venta)}</b>${dif(d.venta, d.antes)}</div>`);
-  if (r) xs.push(`<div data-p="4"><span>Riesgo país</span> <b>${num(r.valor)}</b>${dif(r.valor, r.antes)}</div>`);
+  const xs = (LIVE.dolar || []).filter(d => casas[d.casa]).map(d => `<div data-p="${casas[d.casa][1]}"><span>${casas[d.casa][0]}</span> <b>$ ${num(d.venta)}</b>${al(d.fecha) || dif(d.venta, d.antes)}</div>`);
+  if (r) xs.push(`<div data-p="4"><span>Riesgo país</span> <b>${num(r.valor)}</b>${al(r.fecha) || dif(r.valor, r.antes)}</div>`);
   // en el teléfono es una cinta que se desliza sola; el contenido va dos veces para que el giro no tenga cortes
   poner('cot', MOVIL.matches && !CALMA.matches && xs.length ? `<div class="pista"><div class="vuelta">${xs.join('')}</div><div class="vuelta" aria-hidden="true">${xs.join('')}</div></div>` : xs.join(''));
   const pista = $('cot').querySelector('.pista'); if (pista) pista.style.setProperty('--dur', Math.max(12, pista.scrollWidth / 70) + 's');
@@ -1261,7 +1264,8 @@ function ayuda() {
   const teclas = {'← →': 'sección anterior o siguiente', '↑ ↓': 'subir o bajar', '1 a 7': 'ir directo a una sección', Espacio: 'pausar o seguir rotando', '+ −': 'tamaño de la letra', F: 'pantalla completa', R: 'volver a leer los datos'};
   d.innerHTML = `<div class="cierre"><h2 id="ayuda-t">Ayuda del panel</h2><button type="button" class="boton" data-a="ayuda">Cerrar</button></div>
     <div class="dos"><section><h3>Teclas</h3><dl>${Object.entries(teclas).map(([k, t]) => `<dt>${k}</dt><dd>${t}</dd>`).join('')}</dl></section>
-    <section><h3>Fuentes</h3><dl>${Object.entries(FUENTES).map(([k, t]) => { const f = falla(k); return `<dt>${t}</dt><dd>${f ? `<span class="chip ojo">sin respuesta desde el ${fecha(diaAR(new Date(f)))}</span>` : 'al día'}</dd>`; }).join('')}</dl></section></div>
+    <section><h3>Fuentes</h3><dl>${Object.entries(FUENTES).map(([k, t]) => { const f = falla(k); return `<dt>${t}</dt><dd>${f ? `<span class="chip ojo">${viejo(k) ? 'sin datos nuevos' : 'sin respuesta'} desde el ${fecha(diaAR(new Date(f)))}</span>` : 'al día'}</dd>`; }).join('')}</dl></section>
+    <section><h3>Datos cargados a mano</h3><dl>${[['Calendario electoral', ELEC], ['Encuestas', ENC], ['Intendencias', INT]].map(([t, d]) => `<dt>${t}</dt><dd>${!d?.actualizado ? 'sin leer' : diasDe(d.actualizado) > 30 ? `<span class="chip ojo">del ${fecha(d.actualizado, true)}: conviene revisarlo</span>` : 'del ' + fecha(d.actualizado, true)}</dd>`).join('')}</dl></section></div>
     <p class="fte">Un robot gratuito de GitHub lee las fuentes cada media hora. Ni el panel ni el robot gastan tokens de Claude: solo se gastan al pedirle cambios en el chat.</p>`;
   d.showModal();
 }

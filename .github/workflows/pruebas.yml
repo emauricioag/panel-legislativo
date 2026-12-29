@@ -1,0 +1,36 @@
+name: Pruebas
+
+# Corre con cada cambio que no sea del robot. Si algo falla, GitHub le avisa por mail a quien hizo el cambio:
+# un JSON mal editado, un lector que dejó de entender un formato o una sección de la página que no abre.
+on:
+  pull_request: {}
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/live.json"
+      - "data/diputados.json"
+      - "data/cache-diputados.json"
+      - "data/economia.json"
+      - "informes/**"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Robot y datos
+        run: |
+          sudo apt-get install -y -qq poppler-utils python3-pypdf >/dev/null
+          python3 -m unittest discover -s tests -v
+      - name: Página en cuatro pantallas
+        run: |
+          npm install --no-save --silent playwright
+          npx playwright install --with-deps chromium >/dev/null
+          python3 -m http.server 8000 >/dev/null 2>&1 &
+          sleep 2
+          node tests/pagina.mjs

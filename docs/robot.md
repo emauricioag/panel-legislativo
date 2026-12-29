@@ -19,9 +19,10 @@ El cron (`7,37 * * * *`) queda solo para **rearrancar la cadena** si se corta. S
 
 1. Se fija si ya hay una cadena andando.
 2. Baja el repositorio e instala `pdftotext` (poppler-utils) y `pypdf`, para leer los PDF.
-3. Corre `scripts/actualizar.py` y después `scripts/diputados.py` y `scripts/economia.py` (si alguno de estos dos falla, la corrida sigue igual).
+3. Corre `scripts/actualizar.py`, `scripts/diputados.py` y `scripts/economia.py`, cada uno en su paso. Si uno falla, los demás siguen igual y la cadena no se corta.
 4. Si algo cambió, hace un commit con el mensaje "Datos dd/mm hh:mm" a nombre de `panel-bot` y lo sube a `main`.
-5. Espera y lanza la próxima corrida.
+5. Corre `scripts/avisos.py`: avisa si algo lleva más de un día fallando (ver [Avisos](#avisos-cuando-algo-falla)).
+6. Espera y lanza la próxima corrida.
 
 Cada corrida dura entre 25 y 60 minutos, casi todo de espera; el límite es 80. Los commits "Datos …" que se ven en el historial son del robot.
 
@@ -58,12 +59,19 @@ Detalles:
 - Algunos sitios oficiales no mandan el certificado intermedio. El script lo baja de la dirección que indica el propio certificado y reintenta; la verificación sigue siendo completa.
 - Si un sitio responde que está saturado (429, 502, 503 o 504), espera 6 segundos y prueba una vez más.
 - La variación diaria del dólar y del riesgo país sale de comparar con el valor guardado del día anterior: después de un corte largo, tarda un día hábil en volver a aparecer.
+- **Dato viejo.** Si la fuente del dólar o del riesgo país responde pero su último dato tiene cuatro días hábiles o más, se anota en `errores` como si estuviera caída ("la fuente responde, pero su último dato es del dd/mm"). El dato se muestra igual. Aparte, el pie de la página pone la fecha ("al 25/12") al lado de cualquier cotización que no sea de hoy o de ayer.
+- **Fichas de los proyectos de Leconte.** El feed de expedientes a su nombre se mira en cada corrida, así uno nuevo aparece enseguida. Las fichas ya conocidas se releen cada 3 horas (los miércoles, día de sesión, cada hora): `expedientes_visto` guarda la hora de la última lectura.
+- Ante un corte o una demora de la conexión, espera 4 segundos y prueba una vez más. Las dos búsquedas de Google Noticias van separadas por 3 segundos.
 - Usa un "User-Agent" corto a propósito: uno de navegador completo dispara el desafío anti-bots del Senado.
 - Un asunto que antes salía cortado y ahora sale completo no cuenta como cambio.
 
 ### El Boletín Oficial: `scripts/boletin.py`
 
 Lee la lista de ediciones y baja el PDF de cada una (una sola vez: lo ya leído se conserva). De cada norma guarda el nombre, la fecha y **el comienzo de su artículo 1º**, tal como está: solo acomoda el verbo ("DESÍGNASE" pasa a "Designa"), las mayúsculas y las fechas, y saca documentos y claves de personas. No resume ni interpreta. Si un PDF viene escaneado, la edición sale igual, sin el detalle.
+
+### Las fichas de los expedientes: `scripts/fichas.py`
+
+Pasa el texto de la ficha de un expediente (`hcdcorrientes.gov.ar/expedientes/N/`) a sus campos: tipo, asunto, autores, partido, ingreso, comisión y, en los que vienen del Senado o del Ejecutivo, origen. Las fichas no traen siempre los mismos campos (las de varios autores no tienen "Bloque" y algunas no tienen autor): cada campo termina donde empieza el rótulo que sigue. La usan `actualizar.py` y `diputados.py`.
 
 ### El orden del día: `scripts/ordenes.py`
 
@@ -76,11 +84,31 @@ Escribe `data/diputados.json` (lo que muestra la ficha de cada diputado en la se
 - Corre en cada vuelta del robot pero **trabaja como mucho una vez cada 12 horas**.
 - **Asistencias:** lee la portada de cada versión taquigráfica de la Cámara (presentes y ausentes) desde el 10/12/2025, inicio de la composición actual.
 - **Proyectos:** recorre las fichas de los expedientes del período y los atribuye a cada autor (resuelve los apellidos repetidos por la inicial o el nombre). Lee hasta 200 fichas nuevas o por revisar por corrida; primero las nuevas, después las no aprobadas que hace más tiempo no mira.
+- Las fichas guardadas llevan `"v": 2`. Las anteriores que habían quedado sin autor o sin asunto (el lector viejo se confundía con las fichas sin "Bloque") se releen una vez.
 - Mandato y comisiones de cada diputado no salen de acá sino de `base.json`.
 
 ## `scripts/economia.py`
 
 Arma el informe diario de datos económicos para redes (`data/economia.json` e `informes/economia/`). El panel no lo usa.
+
+## Avisos cuando algo falla
+
+`scripts/avisos.py` corre al final de cada vuelta y avisa **una sola vez por problema**:
+
+- una fuente que lleva más de un día sin responder, o que responde con datos atrasados;
+- un script del robot que terminó con error.
+
+Abre un *issue* en el repositorio con la etiqueta `robot`, asignado al dueño: GitHub se lo manda por mail a la dirección de su cuenta. Cuando el problema se arregla, cierra el issue solo. Los cortes de menos de un día no se avisan: se arreglan solos.
+
+**Para que además llegue por mail a otras direcciones** hay que cargar tres secretos en GitHub (Settings → Secrets and variables → Actions → New repository secret). No se escriben en el código porque el repositorio es público:
+
+| Secreto | Qué va |
+|---|---|
+| `MAIL_USUARIO` | La cuenta de Gmail que manda el aviso |
+| `MAIL_CLAVE` | Una "contraseña de aplicación" de esa cuenta (myaccount.google.com/apppasswords; pide tener la verificación en dos pasos). No es la clave común |
+| `MAIL_PARA` | Las direcciones que reciben el aviso, separadas por coma |
+
+Sin esos secretos, el aviso sale igual por el issue.
 
 ## `scripts/resultados.py`
 

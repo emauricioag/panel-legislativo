@@ -54,6 +54,18 @@ Los colores y las medidas están como variables al principio de los estilos (`:r
 
 La tipografía es Inter, guardada en `assets/inter.woff2` para que la página no dependa de otro sitio. Sale del paquete `@fontsource-variable/inter` (alfabeto latino) y tiene licencia libre SIL OFL 1.1.
 
+### Pruebas automáticas
+
+Con cada cambio que no sea del robot, GitHub corre el workflow **Pruebas** (`.github/workflows/pruebas.yml`). Si falla, le manda un mail a quien hizo el cambio y queda una cruz roja en el commit. Revisa:
+
+- que todos los JSON de `data/` estén bien formados y que `base.json` tenga lo que la página necesita;
+- los lectores de fichas, del orden del día y del Boletín, con textos guardados en `tests/datos/`;
+- la página en Chromium: cada sección en TV, notebook, tableta y teléfono, con la letra más chica y la más grande, sin errores de código, sin secciones vacías y sin nada que se salga por el costado.
+
+A mano: `python3 -m unittest discover -s tests` y, con el servidor local andando, `node tests/pagina.mjs` (necesita `npm install playwright`).
+
+Si la Cámara cambia el formato de un PDF o de las fichas, sumar un ejemplo nuevo a `tests/datos/` junto con el arreglo.
+
 ### Probar antes de publicar
 
 En la carpeta del repositorio, `python3 -m http.server 8000` y abrir `http://localhost:8000`. Con `?s=` se va directo a la sección que se está tocando. Conviene mirar, como mínimo:
@@ -69,7 +81,9 @@ En la carpeta del repositorio, `python3 -m http.server 8000` y abrir `http://loc
 |---|---|
 | La hora de los datos está en ámbar o en rojo | Si son datos de hace más de 3 horas: pestaña **Actions**; si no hay corrida andando, la cadena se cortó y hay que lanzar una con **Run workflow**. Si dice "fuente caída", es una sola: ver la fila que sigue. |
 | Dice "1 fuente caída" o una sección avisa que un sitio no responde | La ayuda (tecla `?`) dice cuál y desde cuándo; el motivo figura en `live.json` → `errores`. El panel muestra el último dato bueno. Si dura varios días, el sitio cambió y hay que tocar el robot (ver [Fuentes con mañas](robot.md#fuentes-con-mañas)). |
-| Una sección dice "No se pudieron leer los datos", o la página dice "Sin conexión" aunque haya internet | Probablemente un JSON a mano quedó roto (si es `base.json`, no carga nada). Revisar el último cambio de ese archivo. |
+| Una sección dice "No se pudieron leer los datos", o la página dice "Sin conexión" aunque haya internet | Probablemente un JSON a mano quedó roto (si es `base.json`, no carga nada). Revisar el último cambio de ese archivo; el workflow Pruebas lo marca con una cruz roja. Donde el panel ya se había abierto antes, sigue mostrando la última copia buena. |
+| Llegó un mail o un issue "sin respuesta desde…" o "sin datos nuevos desde…" | Lo manda `avisos.py` cuando una fuente lleva más de un día sin datos. Se cierra solo cuando vuelve. Ver [Avisos](robot.md#avisos-cuando-algo-falla). |
+| La ayuda marca un dato cargado a mano con "conviene revisarlo" | Ese archivo (calendario electoral, encuestas o intendencias) tiene más de 30 días. Revisarlo y subir su `actualizado`. |
 | Una foto nueva no aparece en la app instalada | Falta subir `CACHE` en `sw.js`. |
 | El orden del día dice que no trae asuntos numerados | Puede ser una asamblea, que no los tiene. Si no, cambió el formato del PDF de la Cámara: revisar `ordenes.py`. |
 | El Boletín muestra "El detalle de las normas está en el PDF" | Esa edición vino escaneada o con otro formato: revisar `actos()` en `boletin.py`. |
