@@ -1,13 +1,12 @@
 # Datos económicos · Despacho del Dip. Leconte
 
-Lunes 28 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob.ar) y BCRA. Informe automático: revisá cada dato antes de publicar.
+Martes 29 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob.ar) y BCRA. Informe automático: revisá cada dato antes de publicar.
 
 ## Lo nuevo y qué hacer
 
 | Dato | Cifra | Lectura | Qué hacer |
 |---|---|---|---|
-| Reservas del BCRA (23/12/2026) | **US$ 52.676 M** | 🟢 Buena noticia: Las reservas subieron US$ 3.309 M en los últimos 30 días. | **Publicar** · Carrusel «Cuentas en orden» · Viernes 1 de enero |
-| Dólar mayorista (28/12/2026) | **$ 1.630,00** | 🟢 Buena noticia: El dólar mayorista se mantuvo estable: +1,8% en 30 días. | No publicar |
+| Sin datos nuevos desde el último informe | | | |
 
 ## Agenda de publicación
 
