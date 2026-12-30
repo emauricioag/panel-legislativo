@@ -1,6 +1,7 @@
 // Prueba de la página: la abre en Chromium en cada sección y en cuatro pantallas, y falla si hay un error
 // de código, una sección vacía o algo que se sale por el costado. En Proyectos, además, toca un renglón.
-// Al final prueba el recorrido con Tab, el corte de los textos largos, el uso con el dedo y las zonas de toque del teléfono.
+// Al final prueba el recorrido con Tab, el corte de los textos largos, el uso con el dedo, las zonas de toque del teléfono
+// y el mapa electoral en el teléfono.
 // A mano:  python3 -m http.server 8000 &   y después   node tests/pagina.mjs
 import { createRequire } from 'module';
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -107,6 +108,33 @@ for (const [nombre, [width, height]] of Object.entries(PANTALLAS)) {
     }).filter(Boolean));
     if (chicos.length) fallas.push(`telefono ${s}: enlaces difíciles de tocar: ${[...new Set(chicos)].slice(0, 4).join(', ')}`);
   }
+  await contexto.close();
+}
+// En el teléfono, el mapa electoral muestra primero el título y después el mapa. El de la Argentina lleva las referencias
+// al costado (debajo, si la letra es muy grande) y al tocar una provincia sigue a la vista, para tocar otra.
+{
+  const contexto = await navegador.newContext({ viewport: { width: 390, height: 760 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce', serviceWorkers: 'block' });
+  const pagina = await contexto.newPage();
+  const medir = () => pagina.evaluate(() => {
+    const r = s => document.querySelector('#escena ' + s).getBoundingClientRect(), d = r('.dato'), m = r('.mapa svg'), l = r('.leyenda');
+    return { titulo: d.bottom <= m.top + 1, alCostado: l.left >= m.right && l.top < m.bottom, debajo: l.top >= m.bottom - 1, aLaVista: m.top >= 0 && m.bottom <= innerHeight, sobra: document.documentElement.scrollWidth - innerWidth };
+  });
+  for (const [v, z, donde] of [['calendario', '1', 'alCostado'], ['calendario', '1.6', 'debajo'], ['intendencias', '1', 'debajo']]) {
+    await pagina.goto(`${BASE}?s=electoral&v=${v}&z=${z}`);
+    await pagina.waitForSelector('#escena .mapa svg');
+    const m = await medir();
+    if (!m.titulo) fallas.push(`telefono mapa ${v} z=${z}: el mapa va antes que su título`);
+    if (!m[donde]) fallas.push(`telefono mapa ${v} z=${z}: las referencias no van ${donde === 'debajo' ? 'debajo' : 'al costado'} del mapa`);
+    if (m.sobra > 2) fallas.push(`telefono mapa ${v} z=${z}: se sale ${m.sobra} px por el costado`);
+  }
+  await pagina.goto(`${BASE}?s=electoral&v=calendario`);
+  await pagina.waitForSelector('#escena .prov[data-v="18"]');
+  const [x, y] = await pagina.evaluate(() => { const r = document.querySelector('#escena .prov[data-v="18"]').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+  await pagina.touchscreen.tap(x, y);
+  await pagina.waitForFunction(() => document.querySelector('#escena .tema')?.textContent === 'Corrientes', null, { timeout: 5000 })
+    .catch(() => fallas.push('telefono mapa: tocar Corrientes no muestra su calendario'));
+  await pagina.waitForTimeout(300);
+  if (!(await medir()).aLaVista) fallas.push('telefono mapa: después de tocar una provincia el mapa no queda a la vista');
   await contexto.close();
 }
 await navegador.close();

@@ -512,6 +512,19 @@ dialog .fte{margin-top:1.4rem}
   .der-t :is(td,th){padding-right:.3rem}
   .padron :is(td,th):nth-child(4){display:none}
   .numeros b{font-size:2.7rem}
+  /* mapa electoral: primero el título y el dato, después el mapa y sus referencias */
+  .mapa{display:grid;grid-template-columns:minmax(0,1fr);gap:0 1.6rem}
+  .lado{display:contents}
+  .dato{grid-row:1;margin-bottom:1.6rem}
+  .mapa svg{grid-row:2}
+  .lado .leyenda{grid-row:3}
+  /* el de la Argentina es alto y angosto: va a media pantalla, con las referencias al costado; si la letra no entra (.grande), van debajo */
+  body:not(.grande) .mapa.pais{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+  body:not(.grande) .pais .dato{grid-column:1/-1}
+  body:not(.grande) .pais svg{max-height:52vh}
+  body:not(.grande) .pais .leyenda{grid-area:2/2;align-self:center;flex-direction:column;flex-wrap:nowrap;gap:1rem;margin:0}
+  body:not(.grande) .pais .leyenda.larga{gap:.75rem}
+  body:not(.grande) .pais .leyenda b{margin-left:auto}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -1074,13 +1087,14 @@ function mapaCtes(a, elegido, zonas, pinta) {   // departamentos o municipios, s
   return `<svg viewBox="${GEO.corrientes.viewBox}" role="group" aria-label="Mapa de Corrientes">${base}${Object.entries(zonas).sort((x, y) => (x[0] === elegido) - (y[0] === elegido))
     .map(([n, d]) => { const [c, t] = pinta(n); return trazo(a, n, d, c, ' dep', `${n}: ${t}`, n === elegido); }).join('')}</svg>`;
 }
-const conMapa = (mapa, texto, ley, filas = '') => cuadro(`${filas}<div class="mapa">${mapa}<div class="lado"><div class="dato" aria-live="polite">${texto}</div>${ley}</div></div>`, 'lienzo');
+// En el teléfono el título va antes que el mapa (por CSS: el orden del código no cambia). El de la Argentina (pais), que es alto y angosto, lleva además las referencias al costado.
+const conMapa = (mapa, texto, ley, filas = '', pais = false) => cuadro(`${filas}<div class="mapa${pais ? ' pais' : ''}">${mapa}<div class="lado"><div class="dato" aria-live="polite">${texto}</div>${ley}</div></div>`, 'lienzo');
 
 // Calendario 2027: tocar una provincia muestra sus fechas; tocarla otra vez vuelve a la elección nacional.
 function vistaCalendario() {
   const J = ELEC.jurisdicciones, k = J[EL.jur] ? EL.jur : 'nacional', j = J[k], est = x => ESTADOS[J[x]?.estado] || ESTADOS.sin, cuantas = e => Object.keys(J).filter(x => x !== 'nacional' && J[x].estado === e).length;
   const e = conMapa(mapaPais('jur', EL.jur, x => [est(x)[1], est(x)[0]]), ant(k === 'nacional' ? 'Elecciones 2027' : esc(est(k)[0])) + tema(k === 'nacional' ? 'Elección nacional' : esc(j.nombre), 3.8) + `<p class="com">${esc(j.resumen)}</p>`,
-    leyenda(Object.entries(ESTADOS).filter(([x]) => cuantas(x)).map(([x, [, c, t]]) => [c, t, cuantas(x)])));
+    leyenda(Object.entries(ESTADOS).filter(([x]) => cuantas(x)).map(([x, [, c, t]]) => [c, t, cuantas(x)])), '', true);
   const etapas = `<p class="nota" data-u><b>Qué se elige:</b> ${esc(minus(j.cargos))}.</p>` + ELEC.etapas.map(et => {
     const hs = (j.hitos || []).filter(h => h.etapa === et.id);
     if (!hs.length && et.id === 'ballotage') return '';   // balotaje: solo donde hay dato
@@ -1126,7 +1140,7 @@ function vistaComparar() {
   const r = resDe(e, k), g = ganador(r), dia = r?.fecha || e.fecha, url = r && urlOficial(e, k, r);
   const texto = ant(`${esc(anioDe(e))}`) + tema(esc(nomLugar(k)), 3.8) + `<p class="com">${g ? `Ganó ${esc(nomPartido(g.n))} con el ${pct(g.p)}` : 'Sin resultados cargados'}</p>` + (EL.lugar ? boton('lugar', '', `Ver el total de ${ctes ? 'Corrientes' : 'la elección'}`) : '');
   const comparada = RES.elecciones.map(x => { const y = resDe(x, k), w = ganador(y), l = y?.partidos.find(p => esLLA(p.n)); return y ? `<tr class="${x === e ? 'on' : ''}"><td><button type="button" class="enlace" data-a="eleccion" data-v="${x.id}">${esc(anioDe(x))}</button></td><td>${w ? `${esc(nomPartido(w.n))}, ${pct(w.p)}` : '–'}</td><td>${l ? pct(l.p) : '–'}</td></tr>` : ''; }).join('');
-  return {h: `${mayus(esc(r?.cargo || (e.nombre.split(' · ')[1] || 'Resultados')))}${dia ? `, ${fecha(dia, 1)}` : ''}`, e: conMapa(mapa, texto, leyenda(Object.entries(cuenta).sort((a, b) => b[1][1] - a[1][1]).slice(0, 9).map(([n, [c, x]]) => [c, n, x])), filas),
+  return {h: `${mayus(esc(r?.cargo || (e.nombre.split(' · ')[1] || 'Resultados')))}${dia ? `, ${fecha(dia, 1)}` : ''}`, e: conMapa(mapa, texto, leyenda(Object.entries(cuenta).sort((a, b) => b[1][1] - a[1][1]).slice(0, 9).map(([n, [c, x]]) => [c, n, x])), filas, !ctes),
     p: (r ? barras(r.partidos.slice(0, 6)) + `<p class="nota" data-u>${[r.participacion && 'Participación: ' + pct(r.participacion), r.mesas && num(r.mesas) + ' mesas', (r.recuento || e.recuento) && !/sin dato/.test(r.recuento) && 'Recuento ' + (r.recuento || e.recuento).toLowerCase()].filter(Boolean).join('. ')}.${insignia(r.tipo || 'oficial')}<br>
       ${url ? enlace(url, 'Ver en la fuente oficial') + '. ' : ''}${r.url && r.url !== url ? fuente(r.fuente, r.url) : esc(r.fuente || RES.fuente)}${e.nota ? '. ' + esc(e.nota) : ''}</p>` : vacio('Sin resultados cargados para esta elección.'))
       + (comparada ? `<div class="tabla" data-u><table><thead><tr><th>Elección</th><th>Ganó</th><th>LLA</th></tr></thead><tbody>${comparada}</tbody></table></div>` : '')};
