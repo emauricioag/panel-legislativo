@@ -16,7 +16,7 @@ En el encabezado, además de la fecha y la hora, va lo próximo: la sesión que 
 
 En **Proyectos**, tocar un renglón sube ese proyecto a la franja violeta, con su estado y su recorrido, y al lado de cada uno aparecen el ojo (ver el texto) y la flecha (descargarlo). `Esc` vuelve al de siempre. El detalle está en [Secciones](secciones.md#proyectos-sproyectos).
 
-El puntero y los botones del pie se esconden a los 3 segundos de no usarlos. La página le pide al sistema que no apague la pantalla mientras está a la vista.
+El puntero y los botones del pie se esconden a los 3 segundos de no usarlos. En una pantalla que se maneja con el dedo (una tableta apaisada, una TV táctil) aparecen al tocar cualquier parte y duran 8 segundos, para llegar a tocarlos. La página le pide al sistema que no apague la pantalla mientras está a la vista.
 
 ### Botones del pie
 
@@ -38,7 +38,7 @@ Aparecen al mover el mouse o tocar una tecla.
 | `↑` y `↓` (o Re Pág y Av Pág) | Tramo anterior o siguiente. |
 | `Inicio` y `Fin` | Va al principio o al final de la sección. |
 | `1` a `7` | Va directo a esa sección y la deja fija. |
-| `Tab` y `Enter` | Recorre y abre todo lo que se puede tocar, también las bancas y las provincias. |
+| `Tab` y `Enter` | Recorre y abre todo lo que se puede tocar, también las bancas y las provincias. Recorrer con `Tab` cuenta como usar el panel: la pantalla queda quieta dos minutos y en Proyectos aparecen ver y descargar. |
 | `Esc` | Cierra el menú o la ayuda que esté abierta. En Proyectos, suelta el proyecto elegido. |
 
 Ctrl + y Ctrl − del navegador no sirven para la letra, porque todo se mide por el tamaño de la pantalla: hay que usar A− y A+.
@@ -57,6 +57,7 @@ Con menos de 900 píxeles de ancho la página cambia de forma:
 - Las secciones quedan fijas arriba al bajar.
 - Lo que va en grande está arriba y la lista, abajo. En la Cámara, la ficha del diputado va debajo del hemiciclo.
 - En Proyectos, tocar un renglón lo abre ahí mismo con su recorrido; tocarlo otra vez lo cierra. El ojo y la flecha de cada proyecto están siempre a la vista.
+- Los enlaces chicos ("Abrir el PDF", "Leer la nota", "Orden del día", el número de cada Boletín) se tocan en una zona de unos 40 píxeles de alto, más grande que su letra. No cambia lo que se ve.
 - Las cotizaciones del pie pasan como una cinta que se desliza sola. Al tocarla se frena un rato.
 
 Para instalarla como app, ver [App (PWA)](pwa.md).

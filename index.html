@@ -179,14 +179,14 @@ body.quieto .pagina{scrollbar-color:transparent transparent}
 .pr .t:focus-visible{outline:0}
 .pr .t:focus-visible::after{outline:.25rem solid var(--vivo);outline-offset:-.25rem}
 .pr:hover .t{color:var(--vivo)}
-.ops{position:relative;z-index:1;display:flex;justify-content:flex-end;transition:opacity .2s,visibility .2s}
+.ops{position:relative;z-index:1;display:flex;justify-content:flex-end;transition:opacity .2s}
 .op{display:inline-flex;align-items:center;justify-content:center;gap:.4em;text-decoration:none;white-space:nowrap}
 .ops .op{width:calc(2.6*var(--p));height:calc(2.5*var(--p));font-size:calc(1.7*var(--p));color:var(--suave);transition:color .15s,background-color .15s}
 .ops .op:hover{color:var(--vivo);background:#efe9f8}
 .acc{display:flex;gap:1.8rem}
-.ant .op{transition:opacity .2s,visibility .2s,color .15s}
+.ant .op{transition:opacity .2s,color .15s}
 .ant .op .ico{font-size:1.25em}
-body:not(.uso) :is(.ops,.ant .op):not(:focus-within){opacity:0;visibility:hidden}   /* ver y descargar aparecen cuando alguien usa el panel */
+body:not(.uso) :is(.ops,.ant .op):not(:focus-within){opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}   /* ver y descargar aparecen, sin demora, cuando alguien usa el panel */
 .cierra,.resumen{display:none}
 .n{font-size:calc(1.55*var(--p));font-weight:700;color:var(--vivo);white-space:nowrap;font-variant-numeric:tabular-nums}
 .t{display:block;font-size:calc(1.58*var(--p));font-weight:700;line-height:1.18;letter-spacing:-.012em;text-wrap:balance;overflow-wrap:break-word}
@@ -408,6 +408,12 @@ dialog .fte{margin-top:1.4rem}
   .ant{flex-wrap:wrap;gap:.1rem 1.6rem;font-size:1.7rem}
   .ant a{padding:.5rem 0;font-size:1.45rem}
   .acc{flex-wrap:wrap;gap:0 1.8rem}   /* con la letra grande, descargar baja a otro renglón */
+  /* los enlaces chicos se tocan en una zona de 40 px de alto o más, más grande que su letra, sin que cambie lo que se ve */
+  .ant .acc{margin-block:-.6rem}
+  .ant .acc .op{padding-block:1.1rem}
+  :is(.ant a:not(.op),.co small a,.g small a){position:relative}
+  .ant a:not(.op)::after,.co small a::after{content:"";position:absolute;inset:-1.3rem -.6rem}
+  .g small a::after{content:"";position:absolute;inset:-1.3rem -.6rem -.6rem}   /* el número del Boletín crece menos hacia abajo: ahí empieza el primer renglón */
   body.quieto .ant a:not(:focus-visible){opacity:1}
   .tema,[data-d=b] .tema{margin-top:.4rem;font-size:3.1rem;line-height:1.09;overflow-wrap:break-word}
   .tema.largo,[data-d=b] .tema.largo{font-size:2.35rem;line-height:1.16;letter-spacing:-.025em}
@@ -581,11 +587,19 @@ function hace(cuando) {
   const f = faltan(diaAR(d));
   return f === 0 ? `hace ${Math.round(min / 60)} h` : `${f === -1 ? 'ayer' : fecha(diaAR(d))} ${horaAR(d)}`;
 }
-// Un texto largo se corta donde termina una idea, nunca con puntos suspensivos ni en medio de una cita.
+// Un texto largo se corta donde termina una idea, nunca con puntos suspensivos ni en medio de una cita. Por unas pocas letras
+// de más no se corta. Si hay dos puntos, punto o punto y coma cerca del largo pedido, se corta ahí antes que en una coma: una coma
+// puede caer en medio de una enumeración. No cierran la idea una coma cuando el verbo de la frase todavía no llegó
+// ("Determina que la designación de Farías, Eduardo, mediante Decreto 46, se realizó a propuesta de…") ni el punto de una abreviatura ("fs. 277").
+const VERBO = /(?:^|, )(?:se|es|son|fue|fueron|serán?|están?|quedan?|quedó|deberán?|tendrán?|podrán?|rigen?|regirán?|corresponden?|tienen?|han?|había|pasan?) /i;
+const ABREV = /(?:^|[\s(])(?:dra?|sra?|srta|ing|lic|arq|prof|cr|cdora?|cpn|arts?|incs?|fs|nro|núm|tel|pcia|ctes|av|bs|as|\p{L})$/iu;
 function corto(t, max) {
-  t = comillas(t).trim(); if (t.length <= max) return t;
-  const cortes = [...t.matchAll(/[:.;,] /g)].map(m => m.index).filter(k => k > 45 && (t.slice(0, k).match(/“/g) || []).length === (t.slice(0, k).match(/”/g) || []).length);
-  return t.slice(0, cortes.filter(k => k <= max).pop() || cortes[0] || t.length);
+  t = comillas(t).trim(); const tope = max * 1.12; if (t.length <= tope) return t;
+  const pares = k => (t.slice(0, k).match(/“/g) || []).length === (t.slice(0, k).match(/”/g) || []).length;
+  const cortes = [...t.matchAll(/[:.;,] /g)].map(m => ({k: m.index, s: m[0][0], sigue: t.slice(m.index + 2)})).filter(c => c.k > 45 && pares(c.k)
+    && !(c.s === ',' && VERBO.test(c.sigue.split(/[:;] |\. (?=\p{Lu})/u)[0])) && !(c.s === '.' && (ABREV.test(t.slice(0, c.k)) || !/^[\p{Lu}“¿¡]/u.test(c.sigue))));
+  const fuerte = cortes.filter(c => c.s !== ',' && c.k <= tope).pop(), coma = cortes.filter(c => c.s === ',' && c.k <= max).pop();
+  return t.slice(0, (fuerte && fuerte.k >= max * .55 ? fuerte : coma || fuerte || cortes[0] || {k: t.length}).k);
 }
 const numExpte = n => n ? String(n).replace(/^(\d{2})(\d{3})$/, '$1.$2') : 'Sin N.º';
 // los PDF que enlaza la propia Cámara en el orden del día
@@ -1498,6 +1512,7 @@ document.addEventListener('keydown', e => {
   if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
   avivar();
   const k = e.key, t = e.target;
+  if (k === 'Tab') usar(120);   // recorrer con Tab es usar el panel: ver y descargar ya están a la vista cuando el foco llega
   if (k === 'Escape' && abierto) { abierto = ''; return marco(); }
   if (k === 'Escape' && elegido && actual === 'proyectos' && !$('ayuda').open) { elegir(''); return url(); }
   if (t.matches?.('input') || $('ayuda').open) return;
@@ -1524,11 +1539,13 @@ document.addEventListener('mousemove', e => {
   usar(modo === 'rota' ? 10 : 120);
   avivar();
 });
-function avivar() {   // el puntero y los controles se esconden solos a los 3 segundos, para la TV
+function avivar(ms = 3000) {   // el puntero y los controles se esconden solos a los 3 segundos, para la TV
   const b = document.body.classList; clearTimeout(esconder);
   if (b.contains('quieto')) { b.remove('quieto'); ajustarPie(); }
-  esconder = setTimeout(() => { b.add('quieto'); ajustarPie(); }, 3000);
+  esconder = setTimeout(() => { b.add('quieto'); ajustarPie(); }, ms);
 }
+// un dedo no "mueve el mouse": al tocar la pantalla los controles aparecen igual, y duran más porque hay que llegar hasta ellos
+document.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') avivar(8000); }, {passive: true});
 document.addEventListener('toggle', e => {
   const g = e.target.dataset?.g; if (!g || !vista) return;
   if (e.target.open) abiertos.add(g); else abiertos.delete(g);

@@ -69,7 +69,7 @@ Detalles:
 
 ### El Boletín Oficial: `scripts/boletin.py`
 
-Lee la lista de ediciones y baja el PDF de cada una (una sola vez: lo ya leído se conserva). De cada norma guarda el nombre, la fecha y **el comienzo de su artículo 1º**, tal como está: solo acomoda el verbo ("DESÍGNASE" pasa a "Designa"), las mayúsculas y las fechas, y saca documentos y claves de personas. No resume ni interpreta. Si un PDF viene escaneado, la edición sale igual, sin el detalle.
+Lee la lista de ediciones y baja el PDF de cada una (una sola vez: lo ya leído se conserva). De cada norma guarda el nombre, la fecha y **el comienzo de su artículo 1º**, tal como está: solo acomoda el verbo ("DESÍGNASE" pasa a "Designa"), las mayúsculas y las fechas, y saca documentos y claves de personas. Lo que viene todo en mayúsculas pasa a nombre propio ("HORACIO DAVID ORTEGA" a "Horacio David Ortega"), con las preposiciones y los meses en minúscula ("ANTE LA COMISIÓN" a "ante la Comisión", "1 DE ENERO" a "1 de enero"); un artículo que abre el nombre conserva su mayúscula ("La Cruz", "La Libertad Avanza"). No resume ni interpreta. Si un PDF viene escaneado, la edición sale igual, sin el detalle.
 
 ### Las fichas de los expedientes: `scripts/fichas.py`
 

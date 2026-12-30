@@ -31,7 +31,8 @@ COLA = re.compile(r"\s*(?:,?\s*\b(?:la|el|los|las) (?:que|cual|cuales),?"
                   r"|,\s*(?:conforme|de conformidad|de acuerdo|por los argumentos|por las razones|en virtud"
                   r"|cuyos?|cuyas?|que como anexo)\b|\s+obrantes?\b|;|:\s*\*).*$", re.I)
 ABREVIATURAS = "dr dra sr sra srta ing lic arq prof esc cr cdor cdora cpn art arts inc incs fs nro no núm tel pcia ctes av bs as".split()
-CHICAS = set("de del la las el los y e o u para por en a al con sin".split())
+CHICAS = set("de del la las el los y e o u para por en a al con sin ante bajo contra desde entre hacia hasta según sobre tras".split())
+ARTICULOS = set("la las el los".split())  # al empezar un nombre pueden ser parte de él: "La Cruz", "El Sombrero"
 
 
 def _junta(linea):
@@ -50,12 +51,21 @@ def _sin_marco(pagina):
 
 
 def _titulo(m):
-    """'HORACIO DAVID ORTEGA' a 'Horacio David Ortega'. Una palabra suelta queda en minúscula."""
+    """'HORACIO DAVID ORTEGA' a 'Horacio David Ortega'. Una palabra suelta queda en minúscula.
+
+    Las preposiciones y los meses van en minúscula ("ANTE LA COMISIÓN" a "ante la Comisión", "1 DE ENERO"
+    a "1 de enero"). Un artículo que abre el tramo en mayúsculas conserva la suya: puede ser parte del nombre.
+    """
     palabras = m.group(0).split(" ")
     if len(palabras) == 1:
         p = palabras[0]
         return p.lower() if len(p) > 4 and p.isalpha() else p
-    return " ".join(p.lower() if p.lower().strip(",") in CHICAS and i else
+    sigue = bool(re.search(r"[\da-záéíóúñ] $", m.string[:m.start()]))  # el tramo continúa una frase: "del 1 DE ENERO"
+
+    def chica(i, p):
+        p = p.lower().strip(",")
+        return p in MESES or p in CHICAS and (i > 0 or sigue and p not in ARTICULOS)
+    return " ".join(p.lower() if chica(i, p) else
                     (p if "." in p or len(p.strip(",")) < 3 and p.lower() not in CHICAS else p.capitalize())
                     for i, p in enumerate(palabras))
 

@@ -155,6 +155,15 @@ class Boletin(unittest.TestCase):
         self.assertEqual(boletin.prolijo("DESÍGNASE al Dr. JUAN PÉREZ, D.N.I. N° 12.345.678, en el cargo de Director. Artículo 2°"),
                          "Designa al Dr. Juan Pérez, en el cargo de Director")
 
+    def test_preposiciones_y_meses_en_minuscula(self):
+        self.assertEqual(boletin.prolijo("APRUÉBASE el Convenio entre la DELEGACIÓN ARGENTINA ANTE LA COMISIÓN TÉCNICA MIXTA DE SALTO GRANDE y la PROVINCIA DE CORRIENTES"),
+                         "Aprueba el Convenio entre la Delegación Argentina ante la Comisión Técnica Mixta de Salto Grande y la Provincia de Corrientes")
+        self.assertEqual(boletin.prolijo("CRÉASE el PROGRAMA DE ASISTENCIA, DESDE EL 1 DE ENERO HASTA EL 31 DE DICIEMBRE"),
+                         "Crea el Programa de Asistencia, desde el 1 de enero hasta el 31 de diciembre")
+        # un artículo que abre el nombre conserva su mayúscula
+        self.assertEqual(boletin.prolijo("ACÉPTASE la renuncia del intendente de LA CRUZ, a propuesta de LA LIBERTAD AVANZA"),
+                         "Acepta la renuncia del intendente de La Cruz, a propuesta de La Libertad Avanza")
+
     def test_norma_con_su_articulo_primero(self):
         pagina = "\n".join(["Decreto N° 1795", "Corrientes, 10 de diciembre de 2026", "VISTO: el expediente; y CONSIDERANDO: que corresponde.",
                             "EL GOBERNADOR DE LA PROVINCIA DECRETA:", "ARTÍCULO 1°: APRUÉBASE el convenio marco de cooperación con la Universidad.",
