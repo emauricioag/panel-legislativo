@@ -37,7 +37,9 @@ for (const [nombre, [width, height]] of Object.entries(PANTALLAS)) {
   await pagina.mouse.move(width / 2 + 9, height / 2 + 9);   // alguien lo está usando: aparecen los íconos
   const fila = pagina.locator('.pagina.ver .pr:not(.fuera)').filter({ has: pagina.locator('.ops .op') }).first();
   const expte = await fila.getAttribute('data-id');
-  if (await fila.locator('.ops .op:visible').count() !== 2) fallas.push(`${nombre}: el proyecto ${expte} no muestra ver y descargar`);
+  const iconos = fila.locator('.ops .op:visible');
+  await iconos.nth(1).waitFor({ timeout: 5000 }).catch(() => {});   // aparecen con una transición: hay que darles un instante
+  if (await iconos.count() !== 2) fallas.push(`${nombre}: el proyecto ${expte} no muestra ver y descargar`);
   await fila.locator('.t').click();
   await pagina.waitForFunction(k => new URLSearchParams(location.search).get('p') === k && (MOVIL.matches
     ? document.querySelector('.pr.abierto')?.dataset.id === k && document.querySelector('.pr.abierto .resumen .ruta')
