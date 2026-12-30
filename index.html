@@ -372,7 +372,8 @@ dialog .fte{margin-top:1.4rem}
   .camara{height:3rem}
   .tope .lla{height:4.1rem}
   .sep{height:3rem}
-  .reloj{flex:1 0 100%;margin:0;text-align:left}
+  .reloj{flex:1 0 100%;margin:0;text-align:left;white-space:normal}
+  .grande .sep{display:none}   /* los logos van uno debajo del otro */
   .reloj b,#fecha{display:none}
   nav{position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top);background:var(--violeta)}
   .tabs{display:flex;padding:.9rem var(--lado) .7rem}
@@ -414,7 +415,7 @@ dialog .fte{margin-top:1.4rem}
   .tb.pr .t{grid-column:2;grid-row:1}
   .tb.pr .n{grid-column:2;grid-row:2;font-size:1.4rem}
   .tb.pr .via{grid-column:2;grid-row:3;--fin:1.7rem}
-  .donde{font-size:1.4rem}
+  .donde{margin-left:max(0px,min((100% - var(--fin))/4*var(--k) - .3rem,100% - 13.8rem));font-size:1.4rem}   /* debajo de su parada, pero siempre con lugar para la palabra más larga */
   .tb.od{grid-template-columns:minmax(0,1fr) auto;gap:.3rem 1.2rem}
   .tb.od .n{grid-column:1}
   .tb.od .t{grid-column:1/-1;grid-row:2}
@@ -659,7 +660,7 @@ function recorrido(p) {
   const hs = /Expediente H\.?S\.?:\s*(\d+)/i.exec(c)?.[1], com = tablas || en === 1 ? '' : partes(p.comision).join(', '), suelto = !ley && resto ? '' : resto;
   const det = [en === 1 && /present/i.test(p.comision) ? minus(p.comision) : '', [com, en === 2 && !/comisi/i.test(e) && minus(e), en === 2 && suelto].filter(Boolean).join('; '),
     media ? `media sanción${cuando ? ` el\u00a0${cuando}` : ''}` : aprob && !ley ? [tablas ? 'sobre tablas' : 'aprobada', cuando && `el\u00a0${cuando}`].filter(Boolean).join(' ') + (acto && !/^\d/.test(acto) ? `, ${acto}` : '') : '',
-    media && hs ? `${ficha(p).cambio ? `desde el\u00a0${fecha(ficha(p).cambio)}, ` : ''}Expte. ${hs}` : '', en === 5 ? acto : ''];
+    media && hs ? `${ficha(p).cambio ? `desde el\u00a0${fecha(ficha(p).cambio)}, ` : ''}Expte.\u00a0${hs}` : '', en === 5 ? acto : ''];
   const frase = {1: mayus(det[0]) || 'Ingresado', 2: `En comisión: ${det[1] || 'sin asignar'}`, 3: mayus(det[2]), 4: `${mayus(det[2])}. En el Senado ${det[3]}`, 5: `Es ley: ${acto}`}[en];
   return {en, det, acto, frase, salta: tablas, fin: ley ? 5 : 3};
 }
@@ -1447,7 +1448,7 @@ function letra(d) {
   acomodar();
 }
 function acomodar() {
-  const b = document.body.classList, t = $('tabs'); b.remove('justo'); b.toggle('justo', !MOVIL.matches && t.scrollWidth > t.clientWidth + 1); b.toggle('grande', innerWidth / rem() < 33.5);
+  const b = document.body.classList, t = $('tabs'); b.remove('justo'); b.toggle('justo', !MOVIL.matches && t.scrollWidth > t.clientWidth + 1); b.toggle('grande', innerWidth / rem() < 34);
   if (vista) { const {i} = vista; repintar(); medir(i); } ajustarPie(); }
 let espera;
 addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(acomodar, 150); });
