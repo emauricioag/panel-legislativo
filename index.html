@@ -3,437 +3,503 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Panel legislativo · Dip. Leconte</title>
+<title>Panel legislativo, Dip. Leconte</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Proyectos, orden del día, comisiones, Boletín Oficial, noticias y mapas de la Legislatura de Corrientes.">
-<meta name="theme-color" content="#0b1220">
+<meta name="theme-color" content="#341660">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icono-192.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Medidas: todo va en rem. En la TV y la computadora el rem sale de la ventana (--u), con un piso de 15px;
-   en el teléfono es el tamaño de letra del navegador. --z es lo que se elige con A− y A+. */
+/* Dos disposiciones con las mismas piezas (body[data-d]):
+     b: la escena va arriba, en violeta, y la tabla abajo, en blanco (Proyectos, Orden del día y Comisiones);
+     a: la escena va a la izquierda y la lista a la derecha, en blanco (Boletín, Noticias, Cámara y Mapa electoral).
+   En la escena hay un solo tema en grande; ese tema no se repite en la lista.
+   Todo va en rem. En la TV y la computadora el rem sale de la ventana (16 px en 1920×1080, con un piso de 10 px); en el teléfono,
+   del tamaño de letra del navegador. --z es lo que se elige con A− y A+: en la pantalla grande cambia sobre todo la lista (--p, su
+   unidad), porque lo de la escena ya es grande; en el teléfono, todo por igual. */
 :root{
-  --fondo:#0b1220; --panel:#131d31; --panel2:#1b2741; --borde:#2a3857;
-  --texto:#ebf0f9; --suave:#a6b3cc; --acento:#b898ff; --activo:#6a3fd1;
-  --ok:#3ccf91; --alerta:#ffb547; --rojo:#ff7d7d;
-  --u:min(1vw,1.7778vh); --z:1; --lado:2rem;
+  --violeta:#341660; --raya:#6a4aa6; --lila:#d6caec; --amarillo:#ffc23d;
+  --tinta:#231137; --suave:#5b4b73; --linea:#ddd3ec; --vivo:#5a2ea6; --bien:#0a6e45; --mal:#b3203a;
+  --ley:#6c4c99; --res:#2fb5e6; --dec:#efb042;
+  --u:min(1vw,1.7778vh); --z:1; --ze:calc(1 + (var(--z) - 1)*.2); --p:calc(1rem*var(--z)/var(--ze)); --lado:3.4rem; --col:42%;
 }
-@font-face{font-family:Inter;src:url(assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
-*{box-sizing:border-box;margin:0;padding:0}
+@font-face{font-family:Montserrat;src:url(assets/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
 [hidden]{display:none!important}
-html{color-scheme:dark;font-size:calc(max(15px,var(--u)*1.25)*var(--z))}
+html{color-scheme:dark;font-size:calc(max(10px,var(--u)*.8333)*var(--ze))}
 body{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr);
-  font:400 1rem/1.35 Inter,system-ui,sans-serif;color:var(--texto);-webkit-tap-highlight-color:transparent;
-  background:radial-gradient(120% 80% at 85% -10%,#1b1640 0,transparent 55%),radial-gradient(90% 70% at 0 110%,#0f2238 0,transparent 60%),var(--fondo)}
+  font:500 1.5rem/1.3 Montserrat,system-ui,sans-serif;color:#fff;background:var(--violeta);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 body.quieto,body.quieto *{cursor:none!important}
 a{color:inherit}
-button,input{font:inherit;color:inherit}
-button{cursor:pointer;touch-action:manipulation}
-:focus-visible{outline:3px solid var(--alerta);outline-offset:2px}
-.saltar{position:absolute;left:1rem;top:-4rem;z-index:20;padding:.5rem 1rem;border-radius:.5rem;background:var(--activo);color:#fff}
-.saltar:focus{top:.5rem}
+ol{list-style:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation;border:0;background:none;text-align:left}
+:focus-visible{outline:.25rem solid var(--amarillo);outline-offset:.2rem}
+.panel :focus-visible,[data-d=b] footer :focus-visible{outline-color:var(--vivo)}
+.saltar{position:absolute;left:1rem;top:-6rem;z-index:20;padding:.8rem 1.4rem;background:var(--amarillo);color:var(--tinta);font-weight:700}
+.saltar:focus{top:.6rem}
+.ico{width:1em;height:1em;vertical-align:-.14em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.solo-movil{display:none}
 
-/* encabezado: identidad, lo que viene y reloj; las pestañas, en su propia fila */
-header{background:#080e1ad9;border-bottom:1px solid var(--borde)}
-.tope{display:flex;align-items:center;gap:1.1rem;padding:.55rem var(--lado) .3rem}
-.logos{display:flex;align-items:center;gap:.9rem;flex:none}
-.logos img{display:block;width:auto;height:2.9rem}
-.logos .lla{height:2.2rem}
-.ident{padding-left:1.1rem;border-left:1px solid var(--borde);min-width:0}
-.ident b{color:var(--acento)}
-.ident p{font-size:1.3rem;font-weight:800;line-height:1.2;letter-spacing:-.01em}
-.ident small{display:block;font-size:.85rem;color:var(--suave)}
-#viene-movil{display:none}
-.viene{flex:1 100 0;min-width:0;height:2.1rem;display:flex;flex-wrap:wrap;place-content:flex-start flex-end;align-items:center;gap:0 .5rem;overflow:hidden;font-size:.9rem;font-weight:600}   /* lo que no entra entero, no se muestra */
-.viene::before{content:"";height:100%;margin-right:-.5rem}
-.viene span{white-space:nowrap;padding:.3rem .85rem;border:1px solid var(--borde);border-radius:99px;background:var(--panel)}
-.viene .va{border-color:var(--acento)}
-.viene .hoy{border-color:var(--alerta);color:var(--alerta)}
-.reloj{flex:none;text-align:right;line-height:1.1}
-.reloj b{display:block;font-size:2rem;font-weight:700;font-variant-numeric:tabular-nums}
-.reloj span{font-size:.85rem;color:var(--suave)}
-.reloj .breve{display:none}
-.tabs{display:flex;gap:.35rem;padding:.3rem var(--lado) .5rem;overflow-x:auto;scrollbar-width:none}
+/* encabezado: marcas y reloj; debajo, las secciones como estaciones de una línea */
+.tope{display:flex;align-items:center;gap:2.8rem;padding:1.5rem var(--lado) 0}
+.tope img{display:block;flex:none;width:auto}
+.camara{height:4.1rem}
+.tope .lla{height:5.4rem}
+.sep{flex:none;width:1px;height:4.1rem;background:#ffffff47}
+.reloj{flex:none;display:flex;align-items:center;gap:1.5rem;margin-left:auto;font-size:1.35rem;line-height:1.3;text-align:right;color:var(--lila);white-space:nowrap}
+.reloj span{display:block}
+.reloj b{font-size:4rem;font-weight:700;line-height:1;letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums}
+#viene.hoy{color:var(--amarillo);font-weight:700}
+.tabs{display:grid;grid-template-columns:repeat(6,minmax(max-content,1fr)) auto;padding:1.2rem var(--lado);overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tabs a{position:relative;overflow:hidden;flex:none;padding:.36rem 1rem;border:1px solid transparent;border-radius:99px;
-  font-weight:600;font-size:.98rem;color:var(--suave);text-decoration:none;white-space:nowrap;touch-action:manipulation;transition:background-color .15s,color .15s}
-.tabs a:hover{color:var(--texto);background:var(--panel2)}
-.tabs a[aria-current]{background:var(--activo);border-color:#8c66e8;color:#fff}
-.tabs a::before{content:"";position:absolute;inset:0;background:#ffffff21;transform:scaleX(var(--avance,0));transform-origin:left}   /* cuánto falta para rotar */
-.tabs a span{position:relative}
-.tabs .punto::after{content:"";display:inline-block;width:.42rem;height:.42rem;margin-left:.4rem;border-radius:50%;background:var(--alerta);vertical-align:.14rem}
+.tabs a{position:relative;padding:2.3rem 1.4rem 0 0;font-size:1.5rem;font-weight:600;line-height:1.3;color:var(--lila);text-decoration:none;white-space:nowrap;touch-action:manipulation;transition:color .15s}
+.tabs a:last-child{padding-right:0}
+.tabs a:hover{color:#fff}
+.tabs a::before,.tabs i{content:"";position:absolute;top:.98rem;left:.6rem;width:100%;height:.36rem;background:var(--raya)}
+.tabs .pasada::before{background:var(--lila)}
+.tabs i{background:var(--amarillo);transform:scaleX(var(--avance,0));transform-origin:left;transition:transform .25s linear}   /* cuánto falta para pasar a la sección siguiente */
+.tabs a:last-child::before,.tabs a:last-child i{display:none}
+.tabs a::after{content:"";position:absolute;z-index:1;top:.35rem;left:0;width:1.62rem;height:1.62rem;border-radius:50%;background:var(--violeta);border:.26rem solid var(--lila)}
+.tabs a:hover::after{border-color:#fff}
+.tabs a[aria-current]{color:var(--amarillo);font-weight:800}
+.tabs a[aria-current]::after{top:0;width:2.32rem;height:2.32rem;background:var(--amarillo);border-color:var(--amarillo)}
+.tabs span{position:relative;display:inline-block}
+.tabs span::before{content:attr(data-t);display:block;height:0;overflow:hidden;font-weight:800;visibility:hidden}   /* reserva el ancho en negrita: al cambiar de sección no se corre nada */
+.tabs .punto span::after{content:"";position:absolute;left:100%;top:.62rem;width:.7rem;height:.7rem;margin-left:.45rem;border-radius:50%;background:var(--amarillo)}   /* hay algo nuevo */
 
-/* cuerpo: título con sus filtros a todo el ancho; debajo, la hoja y la columna de tarjetas */
-.cuerpo{display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) 23rem;gap:.6rem 1rem;padding:.6rem var(--lado);min-height:0}
-.cabeza{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .8rem;min-height:2.1rem}
-h1{font-size:1.5rem;font-weight:800;line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
-h1 small{margin-left:.5rem;font-size:.95rem;font-weight:500;letter-spacing:0;color:var(--suave)}
-h1 .chip{vertical-align:.22em;letter-spacing:0}
-.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;margin-left:auto}
-.acciones .raya{width:1px;height:1.4rem;margin:0 .25rem;background:var(--borde)}
-.boton{display:inline-block;padding:.3rem .8rem;border:1px solid var(--borde);border-radius:99px;background:var(--panel);
-  font-size:.88rem;font-weight:600;line-height:1.35;color:var(--suave);text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s,border-color .15s}
-.boton b{color:var(--texto);font-variant-numeric:tabular-nums}
-.boton:hover{color:var(--texto);border-color:var(--suave)}
-.boton.on{background:var(--activo);border-color:#8c66e8;color:#fff}
-.boton.on b{color:#fff}
+main{display:grid;min-height:0}
+[data-d=a] main{grid-template-columns:minmax(0,1fr) minmax(0,40%);gap:3rem;padding:.6rem var(--lado) 0}
+[data-d=b] main{grid-template-rows:min(var(--franja,17rem),44%) minmax(0,1fr)}
+[data-s=od]{--franja:14.5rem}
+[data-s=comisiones]{--franja:13.4rem}
+[data-s=electoral] main{grid-template-columns:minmax(0,1fr) minmax(0,46%)}
+
+/* escena */
+#escena{position:relative;min-width:0;min-height:0}
+.cuadro{position:absolute;inset:0;display:flex;flex-direction:column;padding:1.6rem 0 1.4rem}
+#escena,.cabeza,#hoja{transition:opacity .35s}
+#main.cambia :is(#escena,.cabeza,#hoja),#hoja.cambia{opacity:0;transition-duration:.2s}
+[data-d=b] .cuadro{display:grid;grid-template-columns:minmax(0,1fr) var(--col);gap:3rem;padding:.4rem var(--lado) 1.5rem}
+[data-d=b] .cuadro>*{margin-block:auto}
+.ant{display:flex;align-items:baseline;gap:2rem;font-size:2.3rem;font-weight:700;line-height:1.2;color:var(--amarillo)}
+.ant a{font-size:1.45rem;font-weight:600;white-space:nowrap;text-underline-offset:.25em;color:var(--lila);transition:opacity .2s}
+.ant a:hover{color:#fff}
+.ant small{font-size:1.45rem;font-weight:600;color:#fff}
+body.quieto .ant a:not(:focus-visible){opacity:0}
+.tema{margin-top:.8rem;font-size:calc(var(--t,4)*1rem);font-weight:800;line-height:1.05;letter-spacing:-.034em;text-wrap:balance}
+[data-d=b] .tema{margin-top:.5rem}
+.com{font-size:calc(1.75rem*var(--c,1));line-height:1.38;color:var(--lila)}
+.tema+.com{margin-top:1rem}
+.com.abajo{margin-top:auto;padding-top:1.4rem}
+.cifras{display:flex;gap:.6rem 2.4rem}
+.cifras>*{flex:0 1 auto;min-width:0;font-size:1.45rem;font-weight:600;line-height:1.2;color:var(--lila)}
+.cifras button:hover{color:#fff}
+.cifras b{display:block;margin-bottom:.4rem;font-size:5.4rem;font-weight:800;line-height:1;letter-spacing:-.045em;color:#fff;font-variant-numeric:tabular-nums}
+
+/* recorrido de un proyecto: una línea con paradas. Relleno, lo que ya pasó; en amarillo, dónde está hoy */
+.ruta{--hecha:#fff;--vacia:var(--raya);--hoy:var(--amarillo);--fondo:var(--violeta);display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) var(--fin,5rem)}
+.ruta li{position:relative;padding-top:3.8rem;font-size:1.7rem;font-weight:600;line-height:1.2;color:var(--lila)}
+.ruta li::before{content:"";position:absolute;top:1.05rem;left:.5rem;width:100%;height:.8rem;background:var(--vacia)}
+.ruta li:last-child::before,.ruta .fin::before{display:none}
+.ruta i{position:absolute;z-index:1;top:.45rem;left:0;width:2rem;height:2rem;border-radius:50%;background:var(--fondo);border:.45rem solid var(--vacia)}
+.ruta .h{color:#fff}
+.ruta .h::before{background:var(--hecha)}
+.ruta .h i{background:var(--hecha);border-color:var(--hecha)}
+.ruta .y{color:var(--hoy);font-weight:800}
+.ruta .y i{top:0;left:-.45rem;width:2.9rem;height:2.9rem;background:var(--hoy);border:.55rem solid var(--fondo);box-shadow:0 0 0 .4rem var(--hoy)}
+.ruta .ok i{border:0;box-shadow:none;background:var(--hoy) url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M5.2 10.4l3.2 3.2 6.3-7" fill="none" stroke="%23341660" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')}
+.ruta small{display:block;margin-top:.35rem;padding-right:.4rem;font-size:1.3rem;font-weight:500;line-height:1.28;color:var(--lila)}
+.ruta .y small{width:calc(100%*var(--libre,1))}   /* a la derecha de la parada de hoy no hay nada: el texto puede seguir */
+.ruta .no{visibility:hidden}
+.ruta.varias{grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+.ruta.chica{--hecha:var(--c,var(--ley));--vacia:#d8d0e4;--hoy:var(--tinta);--fondo:#fff}
+.ruta.chica li{height:calc(1.7*var(--p));padding:0}
+.ruta.chica li::before{top:calc(.65*var(--p));left:calc(.4*var(--p));height:calc(.4*var(--p))}
+.ruta.chica i{top:calc(.35*var(--p));width:var(--p);height:var(--p);border-width:calc(.22*var(--p));background:var(--fondo)}
+.ruta.chica .h i{background:var(--fondo);border-color:var(--hecha)}
+.ruta.chica .y i{top:0;left:calc(-.35*var(--p));width:calc(1.7*var(--p));height:calc(1.7*var(--p));box-shadow:none;background:var(--fondo);border:calc(.42*var(--p)) solid var(--hoy)}
+.ruta.chica .ok i{border:0;background:var(--hoy) url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M5.2 10.4l3.2 3.2 6.3-7" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')}
+.ruta .sal i{display:none}   /* se votó sobre tablas: no pasó por comisión */
+.ruta:not(.chica) .sal{font-size:0}
+.ruta em{position:absolute;left:calc(2*var(--p));top:calc(-.05*var(--p));font-style:normal;font-size:calc(1.4*var(--p));font-weight:600;line-height:1.3;white-space:nowrap;color:var(--suave)}
+.via{display:block;min-width:0;--fin:5rem}
+.donde{display:block;margin:calc(.15*var(--p)) 0 0 calc((100% - var(--fin))/4*var(--k) - calc(.3*var(--p)));font-size:calc(1.3*var(--p));font-weight:500;line-height:1.25;color:var(--suave)}   /* debajo de la parada: en qué comisión está o con qué número */
+.bola{flex:none;display:grid;place-items:center;width:calc(2.5*var(--p));height:calc(2.5*var(--p));border-radius:50%;font-style:normal;font-weight:800;font-size:calc(1.35*var(--p));line-height:1;color:var(--tinta);background:var(--c)}
+.ley{--c:var(--ley)}.bola.ley{color:#fff}.res{--c:var(--res)}.dec{--c:var(--dec)}.otro{--c:#b9a9d6}
+
+/* panel blanco: título, filtros y lista */
+.panel{--borde:2.1rem;color-scheme:light;display:flex;flex-direction:column;min-width:0;min-height:0;background:#fff;color:var(--tinta)}
+[data-d=b] .panel{--borde:var(--lado)}
+.cabeza{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem 1.8rem;padding:1.4rem var(--borde) 1rem}
+h1{font-size:1.9rem;font-weight:800;line-height:1.2;letter-spacing:-.02em}
+h1 small{font-size:1.4rem;font-weight:500;letter-spacing:0;color:var(--suave)}
+#acciones,.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.7rem;min-width:0}
+#acciones:empty{display:none}
+.boton{display:inline-flex;align-items:center;gap:.5rem;padding:.2rem 0 .15rem;border-bottom:.2rem solid transparent;font-size:1.42rem;font-weight:600;line-height:1.3;color:var(--suave);text-decoration:none;white-space:nowrap;transition:color .15s,border-color .15s}
+.boton:hover{color:var(--vivo)}
+.boton.on{gap:.3rem;color:var(--vivo);border-color:var(--vivo)}
+.boton .bola{width:1.9rem;height:1.9rem;font-size:1.05rem}
+a.boton{color:var(--vivo);text-decoration:underline;text-underline-offset:.25em}
+#escena .boton{color:var(--lila)}
+#escena .boton:hover{color:#fff}
+#escena .boton.on{color:var(--amarillo);border-color:var(--amarillo)}
+.cuentas{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.25rem}
+.elegir{max-width:24rem;padding:.15rem .3rem;border:1px solid #b9a5da;background:#fff;font-size:1.35rem;font-weight:600;color:var(--vivo)}
+[data-s=proyectos] .cabeza{display:grid;grid-template-columns:auto minmax(0,1fr) var(--col)}   /* los tipos, sobre la columna de los recorridos */
+[data-s=proyectos] #acciones{display:contents}
 .menu{position:relative}
-.menu>div{position:absolute;right:0;top:calc(100% + .35rem);z-index:9;display:grid;min-width:15rem;padding:.35rem;border:1px solid var(--borde);border-radius:.7rem;background:var(--panel2);box-shadow:0 .8rem 2rem #000a}
-.menu>div button{padding:.5rem .8rem;border:0;border-radius:.45rem;background:none;text-align:left;font-size:.95rem;font-weight:600}
-.menu>div button:hover,.menu>div button.on{background:var(--activo);color:#fff}
-#hoja{position:relative;min-width:0;min-height:0}
-.pagina{position:absolute;inset:0;overflow-y:auto;opacity:0;transition:opacity .45s;scrollbar-width:thin;scrollbar-color:#3b4b70 transparent}
-.pagina.ver{opacity:1}
-.pagina.ya{transition:none}
-.pagina .cortada{opacity:0}   /* en la rotación, la tarjeta que no entra entera espera al tramo siguiente */
-.pagina .item,.pagina .fila,.pagina h2,.pagina tr{transition:opacity .3s}
+.menu>div{position:absolute;right:0;top:calc(100% + .4rem);z-index:9;display:grid;width:max-content;min-width:20rem;padding:.5rem;background:var(--violeta);color:#fff}
+.menu>div button{padding:.8rem 1.1rem;font-size:1.45rem;font-weight:600}
+.menu>div button:hover{background:var(--raya)}
+.menu>div button.on{background:var(--amarillo);color:var(--tinta)}
+.menu>div :focus-visible{outline-color:var(--amarillo);outline-offset:-.25rem}
+#hoja{position:relative;flex:1;min-height:0;margin:0 calc(var(--borde) - 1rem) .9rem}
+.pagina{position:absolute;inset:0;padding:0 1rem;overflow-y:auto;scrollbar-width:thin;scrollbar-gutter:stable;scrollbar-color:#bda9de transparent}
 body.quieto .pagina{scrollbar-color:transparent transparent}
-body.ancha .cuerpo{grid-template-columns:minmax(0,1fr)}
-.cuentas{display:contents}
+.pagina .fuera{display:none!important}   /* lo que está en la escena no se repite en la lista; rotando, tampoco va lo que no entra entero */
 
-/* piezas */
-h2{display:flex;align-items:baseline;gap:.5rem;font-size:1.05rem;font-weight:700;line-height:1.25;margin-bottom:.5rem}
-h2 small{font-size:.9rem;font-weight:600;color:var(--suave)}
-.grupo+.grupo,.grilla+h2,.lista+h2{margin-top:1rem}
-.grilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
-.lista{display:grid;gap:.6rem}
-.item{display:block;min-width:0;padding:.6rem .85rem;border:1px solid var(--borde);border-radius:.6rem;background:linear-gradient(170deg,#16213a,#121b2e);
-  line-height:1.32;text-decoration:none;overflow-wrap:break-word}
-a.item{transition:border-color .15s,background-color .15s,opacity .3s}
-a.item:hover{border-color:var(--suave)}
-.item.propio{border-color:#7f5fd6;background:linear-gradient(100deg,#2a1d4d,#141d31 65%)}
-.item.nuevo{border-color:var(--alerta)}
-.linea{display:flex;flex-wrap:wrap;align-items:center;gap:.15rem .55rem;margin-bottom:.15rem;font-size:.86rem;color:var(--suave)}
-.linea .n{font-weight:800;color:var(--acento);font-variant-numeric:tabular-nums}
-.linea .der{margin-left:auto}
-.item .t{font-weight:600;text-wrap:pretty}
-.item .meta{margin-top:.15rem;font-size:.86rem;color:var(--suave)}
-.corto .t{font-weight:500;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.chip{display:inline-block;padding:.08rem .55rem;border-radius:99px;background:#24324f;color:#c3cfe6;font-size:.82rem;font-weight:700;line-height:1.45}
-.chip.bien{background:#123d2c;color:#62dfa9}
-.chip.medio{background:#143454;color:#8ecbff}
-.chip.ojo{background:#45330f;color:#ffc66d}
-.chip.mal{background:#4a1f28;color:#ff9d9d}
-.chip.lila{background:#33265c;color:#cdb8ff}
-.vacio{padding:1.5rem 0;font-size:1.15rem;color:var(--suave)}
-.fte{margin-top:.6rem;font-size:.82rem;line-height:1.35;color:var(--suave)}
-.widget .fte{margin-top:0}
-.aviso{margin-bottom:.6rem;padding:.45rem .85rem;border:1px solid #6b4f1a;border-radius:.6rem;background:#33260c;color:#ffd596;font-size:.92rem}
-.gris{animation:pulso 1.6s ease-in-out infinite;border-color:transparent;background:var(--panel2)}
-@keyframes pulso{50%{opacity:.45}}
-details{margin-top:1rem}
-summary{display:inline-block;padding:.35rem .9rem;border:1px solid var(--borde);border-radius:99px;background:var(--panel);font-weight:600;color:var(--suave);cursor:pointer;list-style:none}
+/* renglones: --mas reparte entre ellos lo que sobra de alto */
+.tb,.fila,.bloque,.co{border-top:1px solid var(--linea);padding-block:calc((.5*var(--p)) + var(--mas,0px)/2)}
+.tb{display:grid;grid-template-columns:calc(2.5*var(--p)) calc(6.6*var(--p)) minmax(0,1fr) var(--col);align-items:center;gap:0 calc(1.2*var(--p));padding-block:calc((.32*var(--p)) + var(--mas,0px)/2);text-decoration:none}
+.tb.od{grid-template-columns:calc(8*var(--p)) minmax(0,1fr) auto;padding-block:calc((.5*var(--p)) + var(--mas,0px)/2)}
+.n{font-size:calc(1.55*var(--p));font-weight:700;color:var(--vivo);white-space:nowrap;font-variant-numeric:tabular-nums}
+.t{display:block;font-size:calc(1.58*var(--p));font-weight:700;line-height:1.18;letter-spacing:-.012em;text-wrap:balance;overflow-wrap:break-word}
+.m{display:block;margin-top:calc(.2*var(--p));font-size:calc(1.32*var(--p));font-weight:500;line-height:1.3;letter-spacing:0;color:var(--suave);text-wrap:wrap}
+.m b{font-weight:700;color:var(--vivo)}
+.der{font-size:calc(1.4*var(--p));font-weight:600;text-align:right;color:var(--suave)}
+.der.bien{color:var(--bien)}
+.der.mal{color:var(--mal)}
+.der a+a{margin-left:calc(1.6*var(--p))}
+.der a,.docs a,.nota a,.fte a,.det p a{color:var(--vivo);text-underline-offset:.2em}
+a.tb:hover .t,a.fila:hover .t,button.fila:hover .t{color:var(--vivo)}
+.fila{display:block;width:100%;padding-block:calc((.95*var(--p)) + var(--mas,0px)/2) calc((.9*var(--p)) + var(--mas,0px)/2);text-decoration:none}
+.propio{margin-inline:calc(-1*var(--p));padding-inline:var(--p);border-color:transparent;background:var(--amarillo)}   /* lo de Leconte */
+.propio :is(.n,.m,.m b,small,time){color:var(--tinta)}
+.g{display:flex;align-items:baseline;gap:calc(.8*var(--p));padding:calc(1.3*var(--p)) 0 calc(.6*var(--p));font-size:calc(1.5*var(--p));font-weight:800;line-height:1.25;color:var(--vivo)}
+.g:first-child{padding-top:calc(.2*var(--p))}
+.g small{font-size:calc(1.35*var(--p));font-weight:500;color:var(--suave)}
+summary.g{border-top:1px solid var(--linea);padding:var(--p) 0;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
-summary::after{content:" ▾"}
-details[open] summary::after{content:" ▴"}
-summary:hover{color:var(--texto);border-color:var(--suave)}
-details .grilla{margin-top:.6rem}
+summary::after{content:"+";font-size:calc(1.8*var(--p));line-height:1}
+details[open] summary::after{content:"−"}
+.docs{display:flex;flex-wrap:wrap;gap:calc(.2*var(--p)) calc(1.4*var(--p))}
+.par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 4.4rem}
+section+.par,details+.par{margin-top:1.3rem}
+.co{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 var(--p);width:100%;padding-block:calc((.2*var(--p)) + var(--mas,0px)/2)}
+button.co{padding-block:calc((.5*var(--p)) + var(--mas,0px)/2)}
+button.co:hover b{color:var(--vivo)}
+.co time{flex:0 0 calc(5.2*var(--p));font-size:calc(1.5*var(--p));font-weight:700;color:var(--vivo);font-variant-numeric:tabular-nums}
+.co b{flex:1 1 auto;min-width:0;max-width:calc(100% - calc(6.2*var(--p)));font-size:calc(1.5*var(--p));font-weight:700;line-height:1.2;letter-spacing:-.012em}
+.co small{display:flex;gap:calc(1.3*var(--p));margin-left:auto;font-size:calc(1.3*var(--p));color:var(--suave)}
+button.co time{flex-basis:calc(7*var(--p))}
+button.co b{max-width:calc(100% - calc(8*var(--p)))}
+.co.paso{opacity:.55}
+.co.dia{display:block;border-color:transparent;font-size:calc(1.55*var(--p));font-weight:800;line-height:1.25;color:var(--vivo)}
+.propio{width:auto}
+.nota{padding:var(--p) 0;font-size:calc(1.3*var(--p));line-height:1.4;color:var(--suave)}
+.vacio{padding:calc(2*var(--p)) 0;font-size:calc(1.8*var(--p));color:var(--suave)}
+.aviso{margin-bottom:calc(.8*var(--p));padding:calc(.8*var(--p)) calc(1.2*var(--p));background:#fff1cf;font-size:calc(1.35*var(--p));line-height:1.35;color:#5a3c05}
+.enlace{text-decoration:underline;text-decoration-color:currentColor;text-underline-offset:.2em}
+.gris{height:4rem;margin-bottom:1rem;background:#efe9f8;animation:pulso 1.6s ease-in-out infinite}
+@keyframes pulso{50%{opacity:.45}}
 
-/* columna de tarjetas */
-#lateral{display:flex;flex-direction:column;gap:.7rem;min-height:0;overflow:hidden}
-.widget{flex:none;display:grid;gap:.4rem;padding:.7rem .95rem;border:1px solid var(--borde);border-radius:.7rem;background:linear-gradient(170deg,#17223b,#121b2e)}
-.widget h2{justify-content:space-between;margin:0 0 .1rem;font-size:.84rem;text-transform:uppercase;letter-spacing:.05em;color:var(--acento)}
-.widget h2 small{text-transform:none;letter-spacing:0}
-.widget.corre{flex:0 1 auto;gap:.28rem;min-height:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#3b4b70 transparent}
-.renglon{display:grid;grid-template-columns:3.1rem minmax(0,1fr);gap:0 .6rem;font-size:.92rem;line-height:1.3;text-decoration:none}
-.renglon>b{font-variant-numeric:tabular-nums;white-space:nowrap}
-.renglon .t{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.renglon small{font-size:.88em;color:var(--suave)}
-.largo .t{-webkit-line-clamp:5}
-.breve .t{-webkit-line-clamp:2}
-a.renglon:hover .t,.renglon a:hover,.enlace:hover{text-decoration:underline;text-underline-offset:.2em}
-.medida{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.15rem .6rem;font-size:.92rem;line-height:1.3}
-.medida b{font-variant-numeric:tabular-nums}
-.medida i{grid-column:1/-1;height:.42rem;border-radius:.2rem;background:linear-gradient(90deg,var(--c,var(--acento)) var(--p),var(--panel2) 0)}
-.enlace{padding:0;border:0;background:none;text-align:left;text-decoration:none}
-.enlace[aria-pressed=true]{--c:var(--alerta);color:var(--alerta);font-weight:700}
-.numeros{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:.5rem}
-.numeros b{display:block;font-size:1.6rem;line-height:1.1;font-variant-numeric:tabular-nums}
-.numeros b small{font-size:.9rem;color:var(--suave)}
-.numeros span{display:block;font-size:.8rem;line-height:1.25;color:var(--suave)}
-
-@media (min-width:901px){
-  .solo-movil{display:none}
-  .lado-mapa.pais{flex-direction:row;justify-content:center;gap:1.2rem}   /* el país es angosto: la leyenda va al costado */
-  .pais svg{flex:none;width:auto;height:100%}
-  .pais .leyenda{display:grid}
-}
-
-/* comisiones */
-.dias{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem 1.2rem}
-.fila{display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:.6rem;padding:.42rem .8rem;border:1px solid transparent;border-radius:.5rem;background:var(--panel);line-height:1.28}
-.fila+.fila{margin-top:.35rem}
-.fila time{font-weight:700;font-variant-numeric:tabular-nums}
-.fila b{font-weight:600}
-.fila small{font-size:.86rem;color:var(--suave)}
-.fila.propio{border-color:#7f5fd6;background:#231b42}
-.fila.paso{background:none;border-color:var(--borde)}
-.fila.paso time,.fila.paso b{color:var(--suave)}
-
-/* Boletín Oficial */
-.edicion{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:.3rem 1rem}
-.edicion .dia b{display:block;font-size:1.15rem;line-height:1.2}
-.edicion .dia{position:sticky;top:.35rem;align-self:start;font-size:.86rem;color:var(--suave)}   /* la fecha acompaña a las ediciones largas */
-.edicion .dia b{color:var(--texto)}
-.norma{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:.7rem;padding:.12rem 0}
-.norma b{color:var(--acento);white-space:nowrap}
-.norma.ley b{color:#62dfa9}
-.norma span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-wrap:pretty}
-.docs{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.4rem}
-.docs .boton{font-size:.82rem;padding:.2rem .7rem;white-space:normal}
-
-/* Cámara: hemiciclo con las fotos */
-.hemi{display:block;width:100%;height:var(--alto,70vh)}
-.hemi .arco{fill:none;stroke:var(--borde);stroke-width:2}
-.hemi text{text-anchor:middle;fill:var(--texto);font-weight:600}
-.hemi .nom{font-size:15.5px;paint-order:stroke;stroke:var(--fondo);stroke-width:4px;stroke-linejoin:round}
-.hemi .chico{font-size:17px;fill:var(--suave)}
-.hemi .grande{font-size:38px;font-weight:800}
+/* Cámara */
+.lienzo{padding:.2rem 0 1rem}
+.hemi{flex:1;display:block;width:100%;min-height:0}
+.hemi .arco{fill:none;stroke:var(--raya);stroke-width:2}
+.hemi text{text-anchor:middle;fill:#fff;font-weight:600}
+.hemi .nom{font-size:16px;paint-order:stroke;stroke:var(--violeta);stroke-width:5px;stroke-linejoin:round}
+.hemi .chico{font-size:17px;fill:var(--lila)}
+.hemi .grande{font-size:42px;font-weight:800;letter-spacing:-.03em}
 .banca{cursor:pointer;outline:none}
 .banca .aro{fill:none;stroke:none}
-.banca.propia .aro{stroke:#fff;stroke-width:3}
-.banca.propia .nom{fill:var(--acento);font-weight:800}
-.banca:hover .aro{stroke:var(--suave);stroke-width:3}
-.banca.sel .aro,.banca:focus-visible .aro{stroke:var(--alerta);stroke-width:5}
-.bloque{display:grid;grid-template-columns:.8rem minmax(0,1fr);gap:0 .5rem;font-size:.9rem;line-height:1.32}
-.bloque i{width:.8rem;height:.8rem;margin-top:.2rem;border-radius:50%}
-.bloque .quienes{color:var(--suave)}
-.junto{white-space:nowrap}
-.bloque .enlace{color:var(--suave)}
-.bloque .enlace:hover{color:var(--texto)}
-.ficha{display:flex;align-items:center;gap:.8rem}
-.ficha img{width:4.4rem;height:4.4rem;flex:none;border:.2rem solid;border-radius:50%;object-fit:cover}
-.ficha strong{display:block;font-size:1.15rem;line-height:1.2}
-.ficha small{font-size:.86rem;color:var(--suave)}
+.banca.propia .aro{stroke:var(--amarillo);stroke-width:4}
+.banca.propia .nom{fill:var(--amarillo);font-weight:800}
+.banca:hover .aro{stroke:#fff;stroke-width:3}
+.banca.sel .aro,.banca:focus-visible .aro{stroke:var(--amarillo);stroke-width:5}
+.bloque{display:grid;grid-template-columns:calc(1.4*var(--p)) minmax(0,1fr) auto;align-items:baseline;gap:0 var(--p);padding-block:calc((.34*var(--p)) + var(--mas,0px)/2);font-size:calc(1.48*var(--p));font-weight:600;line-height:1.3}
+.bloque>i{align-self:center;width:calc(1.4*var(--p));height:calc(1.4*var(--p));border-radius:50%}
+.bloque>b{font-weight:800;font-variant-numeric:tabular-nums}
+.quienes{display:none}
+.ficha{display:flex;align-items:center;gap:calc(1.8*var(--p));padding:calc(.4*var(--p)) 0 calc(1.4*var(--p));font-size:calc(1.45*var(--p));line-height:1.35;color:var(--suave)}
+.ficha img{flex:none;width:calc(10*var(--p));height:calc(10*var(--p));border:calc(.45*var(--p)) solid;border-radius:50%;object-fit:cover}
+.ficha strong{display:block;font-size:calc(2.4*var(--p));font-weight:800;line-height:1.1;letter-spacing:-.025em;color:var(--tinta)}
+.numeros{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;padding:calc(1.1*var(--p)) 0 calc(.4*var(--p));border-top:1px solid var(--linea)}
+.numeros b{display:block;font-size:calc(3.2*var(--p));font-weight:800;line-height:1.05;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.numeros b small{font-size:calc(1.6*var(--p));font-weight:600;letter-spacing:0;color:var(--suave)}
+.numeros span{font-size:calc(1.32*var(--p));color:var(--suave)}
 
 /* mapa electoral */
-.elec{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1fr);gap:0 1.6rem}
-body.ancha .elec{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}
-.lado-mapa{position:sticky;top:0;display:flex;flex-direction:column;align-items:center;gap:.5rem;height:var(--alto,70vh)}
-.lado-mapa svg{flex:1;width:100%;min-height:0}
-.lado-mapa .acciones{margin:0;justify-content:center}
-.filas{margin:0 0 .6rem}
-.con-filas .lado-mapa{height:calc(var(--alto,70vh) - 2.7rem)}
-.prov{stroke:var(--fondo);stroke-width:1.6;cursor:pointer;outline:none}
+[data-s=electoral] #acciones{order:-1;flex:1 0 100%;margin-bottom:.5rem}
+#escena .acciones{flex:none;gap:0 1.9rem;margin-bottom:.6rem}
+.mapa{flex:1;display:grid;grid-template:minmax(0,1fr)/minmax(0,1.25fr) minmax(0,1fr);gap:2.4rem;min-height:0}
+.mapa svg{width:100%;height:100%;min-width:0;min-height:0}
+.lado{display:flex;flex-direction:column;justify-content:space-between;gap:1.6rem;min-width:0;padding-top:.6rem}
+.dato .boton{margin-top:.8rem}
+.camaras{justify-content:space-around;gap:1.6rem}
+.camaras .com.abajo{padding-top:0;margin-top:0;font-size:1.45rem}
+.reparto{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 1rem;padding-top:1.1rem;font-size:2rem;font-weight:600;line-height:1.2}
+.reparto .puntos{grid-column:1/-1}
+.prov{stroke:var(--violeta);stroke-width:1.6;cursor:pointer;outline:none}
 .dep{stroke-width:1.1}
-.prov:hover,.caba:hover circle{filter:brightness(1.22)}
-.prov.casa{stroke:#fff;stroke-width:3.5}
-.prov.sel,.prov:focus-visible{stroke:var(--alerta);stroke-width:7}
-.dep.sel,.dep:focus-visible{stroke-width:4}
-.base{fill:#1d2942;stroke:#3a4a6b;stroke-width:.8}
+.prov:hover,.caba:hover circle{filter:brightness(1.15)}
+.prov.casa{stroke:#fff;stroke-width:4}
+.prov.sel,.prov:focus-visible{stroke:var(--amarillo);stroke-width:8}
+.dep.sel,.dep:focus-visible{stroke-width:4.5}
+.base{fill:#43247a;stroke:#6b4aa8;stroke-width:.8}
 .caba{cursor:pointer;outline:none}
-.caba line{stroke:var(--suave);stroke-width:1.5}
-.caba circle{stroke:var(--fondo);stroke-width:2}
-.caba.sel circle,.caba:focus-visible circle{stroke:var(--alerta);stroke-width:5}
-.caba text{font-size:58px;font-weight:700;fill:var(--texto)}
-.leyenda{display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem .9rem;font-size:.86rem;line-height:1.35;color:var(--suave)}
-.leyenda span{display:flex;align-items:center;gap:.4rem}
-.leyenda.par{display:grid;grid-template-columns:auto auto}
-.leyenda i{flex:none;width:.8rem;height:.8rem;border-radius:.2rem;box-shadow:inset 0 0 0 1px #ffffff24}
-.leyenda .escala{width:12rem;height:.7rem;border-radius:99px}
-.det h2{display:block;font-size:1.45rem;font-weight:800;margin-bottom:.1rem}
-.det h3,.sub{font-size:.86rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--acento)}
-.det .res{margin:.4rem 0;font-size:1.05rem}
-.det p{color:var(--suave)}
-.det p b,.det .res{color:var(--texto)}
-.etapa{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:.3rem .8rem;margin-top:.45rem}
-.etapa h3{padding-top:.12rem}
-.etapa .fte{margin-top:.1rem}
-.etapa div>div+div{margin-top:.35rem;padding-top:.35rem;border-top:1px dashed var(--borde)}
-.etapa strong{font-weight:600}
-.etapa em{color:var(--suave)}
-.barra{margin-top:.5rem}
-.barra .medida{font-size:1rem}
-.barra .medida i{height:.6rem}
-.barra.lla span{color:#cdb8ff;font-weight:700}
-.barra small{font-size:.8rem;color:var(--suave)}
-.tabla{overflow-x:auto;margin-top:.6rem}
-table{width:100%;border-collapse:collapse;font-size:.95rem}
-th{padding:.25rem .5rem;text-align:left;font-size:.84rem;font-weight:600;color:var(--suave)}
-td{padding:.34rem .5rem;border-top:1px solid var(--borde);font-variant-numeric:tabular-nums}
-tr.on td{background:#2a1d4d}
-.der-t td:not(:first-child),.der-t th:not(:first-child){text-align:right}
-td .enlace{text-decoration:underline;text-decoration-color:var(--borde);text-underline-offset:.2em}
-.puntos{display:flex;flex-wrap:wrap;gap:.25rem;margin:.2rem 0}
-.puntos i{width:1.05rem;height:1.05rem;border-radius:50%;border:.2rem solid var(--c);background:var(--c)}
+.caba line{stroke:var(--lila);stroke-width:2}
+.caba circle{stroke:var(--violeta);stroke-width:2}
+.caba.sel circle,.caba:focus-visible circle{stroke:var(--amarillo);stroke-width:7}
+.caba text{font-size:58px;font-weight:700;fill:#fff}
+.leyenda{flex:none;display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;font-size:1.42rem;font-weight:600;line-height:1.3;color:var(--lila)}
+.lado .leyenda{flex-direction:column;gap:.85rem}
+.lado .leyenda.larga{gap:.45rem;font-size:1.34rem}
+.leyenda.tono,.lado .leyenda.tono{display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:.6rem 1rem}
+.leyenda span{display:flex;align-items:center;gap:.8rem}
+.leyenda i{flex:none;width:1.4rem;height:1.4rem;border-radius:50%}
+.leyenda b{margin-left:auto;padding-left:.6rem;color:#fff;font-variant-numeric:tabular-nums}
+.leyenda .escala{grid-column:1/-1;width:100%;height:1.2rem;border-radius:0}
+.det{font-size:calc(1.5*var(--p));line-height:1.42;color:var(--suave)}
+.det b,.det .res{color:var(--tinta)}
+.det .res{margin-bottom:calc(.5*var(--p));font-size:calc(1.65*var(--p));font-weight:600;line-height:1.35}
+.muestra{display:inline-block;width:.8em;height:.8em;margin-right:.35em;border-radius:50%;vertical-align:-.03em}
+.etapa{display:grid;grid-template-columns:calc(12.5*var(--p)) minmax(0,1fr);gap:calc(.3*var(--p)) calc(1.2*var(--p));margin-top:calc(.9*var(--p));padding-top:calc(.85*var(--p));border-top:1px solid var(--linea);font-size:calc(1.45*var(--p));line-height:1.35}
+.etapa h3{font-size:calc(1.45*var(--p));font-weight:700;color:var(--vivo)}
+.etapa strong{font-weight:700}
+.etapa em{color:var(--suave);font-style:normal}
+.etapa div>div+div{margin-top:calc(.6*var(--p))}
+.fte{font-size:calc(1.25*var(--p));line-height:1.4;color:var(--suave)}
+.sello{font-size:.92em;font-weight:700;color:var(--bien)}
+.sello.medio{color:#8a5200}
+.barra{padding-top:calc(.8*var(--p))}
+.medida{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:calc(.25*var(--p)) var(--p);font-size:calc(1.5*var(--p));font-weight:600;line-height:1.3}
+.medida b{font-weight:800;font-variant-numeric:tabular-nums}
+.medida i{grid-column:1/-1;height:calc(.9*var(--p));background:linear-gradient(90deg,var(--c) var(--pc),var(--linea) 0)}
+.barra small{font-size:calc(1.22*var(--p));color:var(--suave)}
+.barra.lla .medida{font-weight:800}
+#escena .barra{padding-top:1.6rem}
+#escena .medida{font-size:2.1rem}
+#escena .medida i{height:1.6rem;background:linear-gradient(90deg,var(--c) var(--pc),var(--raya) 0)}
+.tabla{overflow-x:auto;padding-top:var(--p)}
+table{width:100%;border-collapse:collapse;font-size:calc(1.42*var(--p))}
+th{padding:calc(.35*var(--p)) calc(.6*var(--p)) calc(.35*var(--p)) 0;text-align:left;font-size:calc(1.25*var(--p));font-weight:600;color:var(--suave)}
+td{padding:calc(.42*var(--p)) calc(.6*var(--p)) calc(.42*var(--p)) 0;border-top:1px solid var(--linea);font-variant-numeric:tabular-nums}
+tr.on td{background:var(--amarillo)}
+.der-t :is(td,th):not(:first-child){text-align:right}
+td .enlace{text-decoration-color:#b9a5da}
+.puntos{display:flex;flex-wrap:wrap;gap:calc(.35*var(--p));margin:calc(.5*var(--p)) 0 calc(.3*var(--p))}
+.puntos i{width:calc(1.7*var(--p));height:calc(1.7*var(--p));border-radius:50%;border:calc(.32*var(--p)) solid var(--c);background:var(--c)}
 .puntos i.libre{background:none}
-.sim{display:grid;gap:.4rem;align-content:start}
-.sim label{display:grid;grid-template-columns:minmax(0,1fr) 5.5rem 1rem;align-items:center;gap:.5rem}
-.sim input{width:100%;padding:.32rem .6rem;border:1px solid var(--borde);border-radius:.45rem;background:var(--panel)}
-.sim input[type=number]{text-align:right}
-.ruta{font-weight:600;white-space:nowrap}
+#escena .puntos{gap:.8rem;margin:1.4rem 0 0}
+#escena .puntos i{width:3.1rem;height:3.1rem;border-width:.6rem}
+#escena .reparto .puntos{gap:.5rem;margin-top:.5rem}
+#escena .reparto .puntos i{width:2rem;height:2rem;border-width:0}
+.sim{display:grid;grid-template-columns:minmax(0,1fr) calc(9*var(--p)) calc(1.6*var(--p));align-items:center;gap:calc(.8*var(--p));padding:calc(.35*var(--p)) 0;font-size:calc(1.5*var(--p))}
+.sim input{width:100%;padding:calc(.6*var(--p)) calc(.9*var(--p));border:1px solid #b9a5da;background:#fff}
+.sim input[type=number]{text-align:right;font-variant-numeric:tabular-nums}
 
-/* pie: cotizaciones, hora de los datos y controles (se esconden con el puntero) */
-footer{display:flex;align-items:center;gap:1rem;padding:.38rem var(--lado);background:#080e1a;border-top:1px solid var(--borde);font-size:.98rem}
-.cot{flex:1;display:flex;gap:1.5rem;min-width:0;overflow:hidden;white-space:nowrap;font-variant-numeric:tabular-nums}
-.cot span{color:var(--suave)}
-.cot small{font-size:.85em;color:var(--suave)}
-.act{border:0;background:none;font-size:.86rem;color:var(--suave);white-space:nowrap}
-.act:hover{color:var(--texto)}
-.act.ojo{color:var(--alerta)}
-.act.mal{color:var(--rojo)}
-.ico{width:1em;height:1em;vertical-align:-.14em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* pie: cotizaciones, controles (se esconden con el puntero) y hora de los datos */
+footer{display:flex;align-items:center;gap:2rem;padding:1.1rem var(--lado) 1.3rem;font-size:1.4rem;line-height:1.3;color:var(--lila)}
+[data-d=b] footer{background:#fff;color:var(--suave);border-top:.18rem solid var(--tinta)}
+.cot{flex:1;display:flex;gap:2.6rem;min-width:0;overflow:hidden;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cot b{font-weight:700;color:#fff}
+[data-d=b] .cot b{color:var(--tinta)}
+.cot small{font-size:.88em}
+.act{color:inherit;white-space:nowrap}
+.act:hover{text-decoration:underline;text-underline-offset:.2em}
+.act.ojo{color:var(--amarillo)}
+.act.mal{color:#ff9fae}
+[data-d=b] .act.ojo{color:#8a5200}
+[data-d=b] .act.mal{color:var(--mal)}
 .gira .ico{animation:gira .8s linear infinite}
 @keyframes gira{to{transform:rotate(1turn)}}
-.ctl{display:flex;gap:.35rem}
-.ctl .boton{min-width:2.3rem;padding:.2rem .6rem;text-align:center}
-.ctl .on{background:#123d2c;border-color:var(--ok);color:#8ff0c4}
+.ctl{display:flex;align-items:center;gap:.3rem;margin-block:-.4rem}
+.ctl button{min-width:3.4rem;padding:.4rem .8rem;font-size:1.4rem;font-weight:700;text-align:center;color:#fff}
+.ctl button:hover{background:var(--raya)}
+[data-d=b] .ctl button{color:var(--tinta)}
+[data-d=b] .ctl button:hover{background:#efe9f8}
+.ctl .on,[data-d=b] .ctl .on:hover{background:var(--amarillo);color:var(--tinta)}
 body.quieto .ctl:not(:has(:focus-visible)){display:none}
-#globo{position:fixed;inset:auto 0 3.6rem;z-index:15;width:fit-content;max-width:min(38rem,92vw);margin:auto;padding:.6rem 1.1rem;border:1px solid var(--borde);border-radius:.7rem;background:var(--panel2);box-shadow:0 .8rem 2rem #000a;
-  transform:translateY(.6rem);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+#globo{position:fixed;inset:auto 0 6rem;z-index:15;width:fit-content;max-width:min(60rem,92vw);margin:auto;padding:1rem 1.8rem;background:var(--amarillo);color:var(--tinta);font-weight:600;transform:translateY(1rem);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 #globo.ver{opacity:1;transform:none}
-dialog{margin:auto;width:min(48rem,94vw);max-height:90vh;padding:1.2rem 1.5rem;border:1px solid var(--borde);border-radius:1rem;background:var(--panel);color:var(--texto);box-shadow:0 1.5rem 4rem #000a;overscroll-behavior:contain}
-dialog::backdrop{background:#050a14cc}
-dialog h2{font-size:1.25rem;margin:0;flex:1}
-dialog h3{margin:.9rem 0 .3rem;font-size:.86rem;letter-spacing:.03em;text-transform:uppercase;color:var(--acento)}
-dialog dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.25rem 1rem;font-size:.95rem}
+dialog{margin:auto;width:min(84rem,94vw);max-height:90vh;padding:2.2rem 2.8rem;border:0;background:#fff;color:var(--tinta);color-scheme:light;overscroll-behavior:contain}
+dialog::backdrop{background:#180733d9}
+dialog h2{flex:1;font-size:2.4rem;font-weight:800;letter-spacing:-.02em}
+dialog h3{margin:1.4rem 0 .5rem;font-size:1.5rem;font-weight:800;color:var(--vivo)}
+dialog dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.4rem 1.6rem;font-size:1.4rem}
 dialog dt{font-weight:700;white-space:nowrap}
 dialog dd{color:var(--suave)}
-dialog .cierre{display:flex;align-items:center;gap:1rem}
-dialog .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:0 2rem}
+dialog dd .ojo{font-weight:700;color:var(--mal)}
+dialog .cierre{display:flex;align-items:center;gap:1.6rem}
+dialog .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(28rem,1fr));gap:0 3.2rem}
+dialog .fte{margin-top:1.4rem}
 
-/* notebook: poca altura, así que logos, pestañas y reloj van en una sola fila */
+/* ventana ancha y baja (una notebook con el navegador abierto): marcas, secciones y reloj en una sola fila */
 @media (min-width:901px) and (max-height:760px){
-  :root{--lado:1.2rem}
-  header{display:flex;align-items:center;gap:.9rem;padding:.3rem var(--lado)}
+  :root{--lado:2.4rem}
+  header{display:flex;align-items:center;gap:2.2rem;padding:1.1rem var(--lado) .7rem}
   .tope{display:contents}
-  .logos{gap:.6rem}
-  .logos img{height:1.9rem}
-  .logos .lla{height:1.45rem}
-  .ident{padding-left:.8rem}
-  .ident p{font-size:.95rem;white-space:nowrap}
-  .ident small,.ident .largo,.reloj .larga{display:none}
-  nav{order:1;flex:0 1 auto;min-width:0}
-  .tabs{padding:.15rem .2rem;gap:.15rem}
-  .viene{order:2;height:1.3em;font-size:.86rem;line-height:1.3}
-  .viene span{padding:0;border:0;background:none;color:var(--suave)}
-  .viene .va,.viene .hoy{color:var(--alerta)}
-  .tabs a{font-size:.9rem;padding:.28rem .72rem}
-  .reloj{order:3;display:flex;align-items:baseline;gap:.5rem}
-  .reloj b{font-size:1.15rem;order:1}
-  .reloj .breve{display:inline}
-  .cuerpo{gap:.4rem .8rem;padding-block:.4rem}
-  .cabeza{min-height:1.9rem}
-  h1{font-size:1.3rem}
-  footer{padding-block:.25rem;font-size:.92rem}
-  .item{padding:.45rem .75rem}
-  .grilla,.lista{gap:.5rem}
+  .camara{height:3.3rem}
+  .tope .lla{height:4.4rem}
+  .sep{height:3.3rem;margin-inline:-.6rem}
+  nav{order:1;flex:1;min-width:0}
+  .tabs{padding:0}
+  .tabs a{font-size:1.3rem;padding-right:1.2rem}
+  .reloj{order:2;font-size:1.2rem}
+  .reloj b{font-size:3rem}
+  .cuadro{padding-top:.8rem;padding-bottom:.8rem}
+  [data-d=b] main{grid-template-rows:min(15.5rem,40%) minmax(0,1fr)}
+  [data-d=b] .cuadro{padding-top:0;padding-bottom:1rem}
+  .ant{font-size:1.9rem}
+  .cabeza{padding-block:1rem .7rem}
+  footer{padding-block:.7rem .8rem}
 }
-/* teléfono y tablet: la página se desplaza entera y no rota */
+@media (min-width:901px) and (max-width:1250px){.reloj div{display:none}}
+.justo .reloj div{display:none}   /* si las secciones no entran, se va la fecha */
+/* teléfono y tableta: la página se desplaza entera y no rota */
 @media (max-width:900px){
-  :root{--lado:max(1rem,env(safe-area-inset-left))}
-  html{font-size:calc(100%*var(--z));scroll-padding-top:4rem}
+  :root{--lado:max(1.7rem,env(safe-area-inset-left));--p:1rem}
+  html{font-size:calc(66%*var(--z));scroll-padding-top:7rem}
   body{display:flex;flex-direction:column;height:auto;min-height:100vh;min-height:100dvh;overflow:visible;overflow-x:clip}
   header{display:contents}
-  .tope{gap:.7rem;padding:calc(.7rem + env(safe-area-inset-top)) var(--lado) .5rem;background:#080e1ad9}
-  .logos{gap:.6rem}
-  .logos img{height:2.5rem}
-  .logos .lla{height:1.9rem}
-  .ident{padding-left:.7rem;flex:1}
-  .ident p{font-size:1rem}
-  .ident small{font-size:.8rem}
-  .ident .camara,.viene,.reloj{display:none}
-  #viene-movil{display:block}
-  nav{position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top);background:var(--fondo);border-bottom:1px solid var(--borde)}
-  .tabs{gap:.4rem;padding:.5rem 1.8rem .5rem var(--lado);   /* los bordes se esfuman para avisar que hay más pestañas */
-    -webkit-mask-image:linear-gradient(90deg,transparent,#000 1.1rem,#000 calc(100% - 1.6rem),transparent);mask-image:linear-gradient(90deg,transparent,#000 1.1rem,#000 calc(100% - 1.6rem),transparent)}
-  .tabs a{display:flex;align-items:center;min-height:2.75rem;padding:0 .95rem;border-color:var(--borde);background:var(--panel)}
-  .cuerpo{flex:1;display:flex;flex-direction:column;gap:.75rem;padding:.9rem var(--lado) 1.25rem}
-  #lateral{display:contents}
-  #lateral>*{order:3}
-  #lateral>.antes{order:1}
-  .cabeza{order:0;gap:.6rem}
-  #hoja{order:2}
-  h1{font-size:1.3rem}
-  h1 small{margin-left:0}
-  .acciones{margin-left:0;gap:.45rem}
-  .acciones .raya{display:none}
-  .boton{padding:.55rem .9rem;font-size:.9rem}
-  .docs .boton,.ctl .boton{padding:.5rem .85rem;font-size:.86rem}
-  .menu>div{left:0;right:auto}
-  .menu>div button{padding:.75rem .9rem}
-  summary{padding:.6rem 1rem}
-  .pagina{position:static;overflow:visible;padding:0;opacity:1}
-  .renglon{padding:.3rem 0;align-items:baseline}
-  .enlace{padding:.2rem 0}
-  .renglon .t a,.ruta{display:inline-block;padding:.35rem 0}
-  .item{padding:.7rem .85rem}
-  .hemi{height:auto}
-  .lado-mapa,.con-filas .lado-mapa{position:static;height:auto}
-  .lado-mapa svg{flex:none;height:auto;max-height:66vh}
-  .det{margin-top:1rem;scroll-margin-top:4.5rem}
-  .sim input{padding:.6rem .7rem;font-size:1rem}
-  footer{position:sticky;bottom:0;z-index:5;gap:.8rem;padding:.2rem var(--lado) calc(.2rem + env(safe-area-inset-bottom))}
+  .solo-movil{display:block}
+  .tope{flex-wrap:wrap;gap:.9rem 1.5rem;padding:calc(1.4rem + env(safe-area-inset-top)) var(--lado) .3rem}
+  .camara{height:3rem}
+  .tope .lla{height:4.1rem}
+  .sep{height:3rem}
+  .reloj{flex:1 0 100%;margin:0;text-align:left}
+  .reloj b,#fecha{display:none}
+  nav{position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top);background:var(--violeta)}
+  .tabs{display:flex;padding:.9rem var(--lado) .7rem}
+  .tabs a{flex:none;min-width:12.4rem;padding:2.5rem 1.6rem .5rem 0;font-size:1.48rem}
+  .tabs a:last-child{min-width:0}
+  main,[data-d=a] main,[data-d=b] main{flex:1;display:flex;flex-direction:column;gap:0;padding:0}
+  .cuadro,[data-d=b] .cuadro{position:static;display:block;padding:1.2rem var(--lado) 2.2rem}
+  .cuadro.lienzo{padding-block:.6rem 1.6rem}
+  [data-d=b] .cuadro>*{margin-block:0}
+  .ant{flex-wrap:wrap;gap:.1rem 1.6rem;font-size:1.7rem}
+  .ant a{padding:.5rem 0;font-size:1.45rem}
+  body.quieto .ant a:not(:focus-visible){opacity:1}
+  .tema,[data-d=b] .tema{margin-top:.4rem;font-size:3.1rem;line-height:1.09;overflow-wrap:break-word}
+  .tema.largo,[data-d=b] .tema.largo{font-size:2.35rem;line-height:1.16;letter-spacing:-.025em}
+  .com{font-size:1.5rem}
+  .cuadro .ruta{--fin:2.6rem;margin-top:2rem}
+  .cuadro .ruta li{padding-top:3.3rem;font-size:1.22rem}
+  .cuadro .ruta:not(.varias) small{display:none}
+  .grande .cuadro .ruta:not(.varias) li:not(.y){font-size:0}   /* con la letra muy grande, solo el nombre de la parada de hoy */
+  .cuadro .ruta.varias{grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+  .ruta small{font-size:1.28rem}
+  .ruta+.com{margin-top:1.4rem}
+  .grande .ruta.chica .ok{height:3.8rem}   /* el número va debajo de la parada, no al costado */
+  .grande .ruta em{top:1.9rem;left:auto;right:0}
+  .grande .boton{white-space:normal}
+  .cifras,[data-d=b] .cuadro>.cifras{flex-wrap:wrap;gap:1rem 1.8rem;margin-top:1.6rem}
+  .cifras>*{flex:1 1 9rem;max-width:20rem}
+  .cifras b{margin-bottom:.2rem;font-size:3.6rem}
+  .abajo{padding-top:1.2rem}
+  .panel,[data-d=b] .panel{--borde:var(--lado);flex:1}
+  .cabeza{padding-block:1.7rem 1rem}
+  #acciones,.cuentas{gap:0 1.7rem}
+  [data-s=proyectos] :is(.cabeza,#acciones){display:flex}
+  .boton,.elegir{padding:.85rem 0 .7rem;font-size:1.48rem}
+  .elegir{padding-inline:.6rem;margin-block:.5rem}
+  .menu>div button{padding:1.2rem 1.4rem}
+  .pagina{position:static;overflow:visible;padding-bottom:2rem}
+  .tb{grid-template-columns:2.5rem minmax(0,1fr);gap:.6rem 1.1rem;align-items:start;padding-block:1.2rem}
+  .tb.pr .t{grid-column:2;grid-row:1}
+  .tb.pr .n{grid-column:2;grid-row:2;font-size:1.4rem}
+  .tb.pr .via{grid-column:2;grid-row:3;--fin:1.7rem}
+  .donde{font-size:1.4rem}
+  .tb.od{grid-template-columns:minmax(0,1fr) auto;gap:.3rem 1.2rem}
+  .tb.od .n{grid-column:1}
+  .tb.od .t{grid-column:1/-1;grid-row:2}
+  .tb.od .der{grid-column:2;grid-row:1}
+  .t{font-size:1.66rem;text-wrap:wrap}
+  .m{font-size:1.42rem}
+  .fila{padding-block:1.2rem}
+  .docs a,.der a{padding:.6rem 0}
+  .par{display:block}
+  .co{padding-block:1rem}
+  .co b{flex-basis:calc(100% - 8rem);font-size:1.6rem}
+  .co small{width:calc(100% - 6.2rem);margin-left:6.2rem;font-size:1.4rem}
+  button.co small{width:calc(100% - 8rem);margin-left:8rem}
+  .grande .co :is(time,b,small){flex-basis:100%;width:auto;max-width:none;margin-left:0}
+  .hemi{flex:none;height:auto}
+  .bloque{padding-block:.9rem;font-size:1.6rem}
+  .quienes{display:block;font-size:1.45rem;font-weight:500;color:var(--suave)}
+  .quienes .enlace{padding:.35rem 0;text-decoration-color:#b9a5da}
+  .mapa{display:block}
+  .mapa svg{display:block;width:100%;height:auto;max-height:62vh}
+  .lado{display:block;padding-top:1.2rem}
+  .dato{scroll-margin-top:8rem}
+  .lado .leyenda,.lado .leyenda.larga{flex-direction:row;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1.4rem}
+  .camaras>div+div,.camaras .com.abajo{margin-top:2.2rem}
+  #escena .puntos i{width:2.3rem;height:2.3rem;border-width:.45rem}
+  .leyenda b{margin:0}
+  .panel{scroll-margin-top:6rem}
+  .sim input{padding:.9rem 1rem;font-size:1.55rem}   /* con menos de 16 px, el iPhone agranda la página al tocarlo */
+  footer,[data-d=b] footer{position:sticky;bottom:0;z-index:5;gap:1.4rem;padding:.2rem var(--lado) calc(.2rem + env(safe-area-inset-bottom));background:#26104a;color:var(--lila);border:0}
+  .cot b,[data-d=b] .cot b{color:#fff}
+  [data-d=b] .act.ojo{color:var(--amarillo)}
+  [data-d=b] .act.mal{color:#ff9fae}
   .cot .pista{display:flex;width:max-content;animation:cinta var(--dur,40s) linear infinite}
   .cot.toca .pista{animation-play-state:paused}
-  .cot .vuelta{display:flex;gap:1.2rem;padding-right:1.2rem}
-  .act{min-height:2.75rem;font-size:.82rem}
+  .cot .vuelta{display:flex;gap:2rem;padding-right:2rem}
+  .act{min-height:4.4rem;font-size:1.32rem}
   .ctl{display:none}
-  #globo{bottom:4.4rem}
+  #globo{bottom:7rem}
   .act .porque{display:none}
+}
+@media (min-width:641px) and (max-width:900px){
+  .tabs{display:grid;grid-template-columns:repeat(6,minmax(max-content,1fr)) auto}
+  .tabs a{min-width:0;padding-right:1rem;font-size:1.36rem}
 }
 @keyframes cinta{to{transform:translateX(-50%)}}
 @media (max-width:640px){
-  .chip{font-size:.78rem}
-  .boton{padding:.55rem .8rem;font-size:.87rem}
-  .der-t{font-size:.84rem}
-  .der-t th{font-size:.75rem}
-  .leyenda .escala{width:8rem}
-  .der-t :is(td,th){padding-inline:.3rem}
+  .etapa{grid-template-columns:minmax(0,1fr)}
+  .der-t{font-size:1.25rem}
+  .der-t th{font-size:1.1rem}
+  .der-t :is(td,th){padding-right:.3rem}
   .padron :is(td,th):nth-child(4){display:none}
-  .grilla,.dias,.elec,body.ancha .elec{grid-template-columns:minmax(0,1fr)}
-  .edicion,.etapa{grid-template-columns:minmax(0,1fr)}
-  .edicion .dia b{display:inline;margin-right:.5rem}
-  .edicion .dia{position:static}
-  .norma{grid-template-columns:minmax(0,1fr);gap:0}
-  .norma span{-webkit-line-clamp:6}
-  .docs{flex-wrap:nowrap;margin-inline:-.85rem;padding-inline:.85rem;overflow-x:auto;scrollbar-width:none}
-  .docs .boton{white-space:nowrap}
-  [data-s=proyectos] .antes .renglon:nth-of-type(n+5){display:none}
-  .cuentas{display:flex;flex:1 0 100%;flex-wrap:wrap;gap:.4rem}
-  .cuentas .boton{flex:1 1 0;min-width:min-content;padding:.4rem .15rem;border-radius:.7rem;font-size:.75rem;line-height:1.2;white-space:normal}
-  .cuentas .boton b{display:block;font-size:1.2rem;line-height:1.15}
-  .logos .lla{display:none}
+  .numeros b{font-size:2.7rem}
 }
 @media (prefers-reduced-motion:reduce){
-  *,*::before{animation:none!important;transition:none!important}
+  *,*::before,*::after{animation:none!important;transition:none!important}
   .cot{overflow-x:auto}
 }
 </style>
 </head>
-<body class="quieto">
+<body class="quieto" data-d="b">
 <a class="saltar" href="#hoja">Ir al contenido</a>
 <header>
   <div class="tope">
-    <div class="logos">
-      <img src="assets/escudo-corrientes.svg" alt="Escudo de la Provincia de Corrientes" width="283" height="402">
-      <img src="assets/lla.svg" alt="La Libertad Avanza" width="2477" height="845" class="lla">
-    </div>
-    <div class="ident">
-      <p><span class="largo">Despacho del </span>Dip. <b>Ricardo Leconte</b></p>
-      <small class="camara">Honorable Cámara de Diputados de Corrientes</small>
-      <small id="viene-movil"></small>
-    </div>
-    <div class="viene" id="viene"></div>
-    <div class="reloj"><b id="hora">--:--</b><span class="larga" id="fecha"></span><span class="breve" id="fecha-breve"></span></div>
+    <img class="camara" src="assets/camara.svg" alt="Cámara de Diputados de Corrientes" width="870" height="168">
+    <span class="sep"></span>
+    <img class="lla" src="assets/lla.svg" alt="La Libertad Avanza" width="2477" height="845">
+    <div class="reloj"><div><span id="fecha"></span><span id="viene"></span></div><b id="hora">--:--</b></div>
   </div>
   <nav aria-label="Secciones"><div class="tabs" id="tabs"></div></nav>
 </header>
-<main class="cuerpo" id="main">
-  <div class="cabeza"><h1 id="titulo">Panel legislativo</h1><div class="acciones" id="acciones"></div></div>
-  <div id="hoja" tabindex="-1" aria-busy="true"></div>
-  <aside id="lateral" aria-label="Resumen"></aside>
+<main id="main">
+  <section id="escena" aria-label="Lo destacado"></section>
+  <section class="panel" aria-labelledby="titulo">
+    <div class="cabeza"><h1 id="titulo">Panel legislativo</h1><div id="acciones"></div></div>
+    <div id="hoja" tabindex="-1" aria-busy="true"></div>
+  </section>
 </main>
 <footer>
   <div class="cot" id="cot" aria-label="Cotizaciones"></div>
   <div class="ctl">
-    <button type="button" class="boton" data-a="letra" data-v="-.1" aria-label="Achicar la letra" title="Achicar la letra (tecla −)">A−</button>
-    <button type="button" class="boton" data-a="letra" data-v=".1" aria-label="Agrandar la letra" title="Agrandar la letra (tecla +)">A+</button>
-    <button type="button" class="boton" data-a="pantalla" aria-label="Pantalla completa" title="Pantalla completa (tecla F)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-    <button type="button" class="boton" data-a="ayuda" aria-label="Ayuda y estado de las fuentes" title="Ayuda y estado de las fuentes (tecla ?)">?</button>
-    <button type="button" class="boton" id="control" data-a="rotar" title="Pausar o seguir rotando (barra espaciadora)"></button>
+    <button type="button" data-a="letra" data-v="-.1" aria-label="Achicar la letra" title="Achicar la letra (tecla −)">A−</button>
+    <button type="button" data-a="letra" data-v=".1" aria-label="Agrandar la letra" title="Agrandar la letra (tecla +)">A+</button>
+    <button type="button" data-a="pantalla" aria-label="Pantalla completa" title="Pantalla completa (tecla F)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <button type="button" data-a="ayuda" aria-label="Ayuda y estado de las fuentes" title="Ayuda y estado de las fuentes (tecla ?)">?</button>
+    <button type="button" id="control" data-a="rotar" title="Pausar o seguir rotando (barra espaciadora)"></button>
   </div>
   <button type="button" class="act" id="act" data-a="refrescar" title="Volver a leer los datos (tecla R). No gasta tokens."></button>
 </footer>
@@ -452,15 +518,19 @@ const $ = id => document.getElementById(id);
 // ---------------------------------------------------------------- textos y fechas
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const mayus = s => s ? s[0].toUpperCase() + s.slice(1) : '';
-const comillas = s => String(s ?? '').replace(/(^|[\s([¿¡–-])"(?=\S)/g, '$1“').replace(/"/g, '”');
+const minus = s => s ? s[0].toLowerCase() + s.slice(1) : '';
+const comillas = s => String(s ?? '').replace(/(^|[\s([¿¡–-])"(?=\S)/g, '$1“').replace(/"/g, '”')
+  .replace(/\b(Escuela|Ley|ley|Leyes|leyes|Ruta|ruta|Decreto|Res\.|Expte\.|art\.|ejercicio|N\.?º) (?=[\dN])/g, '$1\u00a0').replace(/ (?=\d+$)/, '\u00a0');   // el número no se separa de lo que numera
 const num = n => n == null ? '–' : Number(n).toLocaleString('es-AR', {maximumFractionDigits: 0});
 const pct = n => n == null ? '–' : Number(n).toLocaleString('es-AR', {minimumFractionDigits: 1, maximumFractionDigits: 1}) + '\u00a0%';
 const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
+const enlista = xs => xs.length > 1 ? xs.slice(0, -1).join(', ') + ' y ' + xs.at(-1) : xs[0] || '';
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
 const diaAR = d => d.toLocaleDateString('en-CA', {timeZone: TZ});
 const horaAR = d => d.toLocaleTimeString('es-AR', {timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23'});
 const hoyISO = () => diaAR(new Date());
 const faltan = iso => Math.round((Date.parse(iso) - Date.parse(hoyISO())) / 864e5);   // negativo: ya pasó
+const enDias = n => n ? 'faltan ' + plural(n, 'día', 'días') : 'es hoy';
 const fecha = (iso, anio) => { const [a, m, d] = iso.split('-'); return `${+d}/${+m}${anio ? '/' + a.slice(2) : ''}`; };
 const conDia = iso => DIAS[new Date(iso + 'T12:00').getDay()] + ' ' + fecha(iso);
 const isoDe = s => { const m = /(\d{2})[\/-](\d{2})[\/-](\d{4})/.exec(s || ''); return m ? `${m[3]}-${m[2]}-${m[1]}` : ''; };
@@ -472,22 +542,37 @@ function hace(cuando) {
   const f = faltan(diaAR(d));
   return f === 0 ? `hace ${Math.round(min / 60)} h` : `${f === -1 ? 'ayer' : fecha(diaAR(d))} ${horaAR(d)}`;
 }
-const numExpte = n => n ? String(n).replace(/^(\d{2})(\d{3})$/, '$1.$2') : 'Sin número';
+// Un texto largo se corta donde termina una idea, nunca con puntos suspensivos ni en medio de una cita.
+function corto(t, max) {
+  t = comillas(t).trim(); if (t.length <= max) return t;
+  const cortes = [...t.matchAll(/[:.;,] /g)].map(m => m.index).filter(k => k > 45 && (t.slice(0, k).match(/“/g) || []).length === (t.slice(0, k).match(/”/g) || []).length);
+  return t.slice(0, cortes.filter(k => k <= max).pop() || cortes[0] || t.length);
+}
+const numExpte = n => n ? String(n).replace(/^(\d{2})(\d{3})$/, '$1.$2') : 'Sin N.º';
 // los PDF que enlaza la propia Cámara en el orden del día
 const pdfExpte = n => n ? `https://www.hcdcorrientes.gov.ar/boletin/Expte%20${n}.pdf` : '';
 const pdfNota = n => `https://www.hcdcorrientes.gov.ar/boletin/Nota%20${n}.pdf`;
-const enlace = (href, txt, clase = 'boton') => `<a class="${clase}" href="${esc(href)}" target="_blank" rel="noopener">${txt}</a>`;
-// tarjeta que abre su documento en otra pestaña (si no hay documento, queda como tarjeta común)
-const caja = (href, clase, html) => href ? enlace(href, html, clase) : `<div class="${clase}">${html}</div>`;
+const enlace = (href, txt, clase = '') => `<a${clase && ` class="${clase}"`} href="${esc(href)}" target="_blank" rel="noopener">${txt}</a>`;
 const boton = (a, v, txt, on) => `<button type="button" class="boton${on ? ' on' : ''}" data-a="${a}" data-v="${esc(v)}" aria-pressed="${!!on}">${txt}</button>`;
-const W = (titulo, extra, cuerpo, clase = '') => cuerpo ? `<section class="widget ${clase}"><h2>${titulo}${extra ? `<small>${extra}</small>` : ''}</h2>${cuerpo}</section>` : '';
-const renglon = (h, t, href) => href ? enlace(href, `<b>${h}</b><span class="t">${t}</span>`, 'renglon') : `<div class="renglon"><b>${h}</b><span class="t">${t}</span></div>`;
-const vacio = t => `<div class="vacio">${t}</div>`;
+const vacio = t => `<p class="vacio">${t}</p>`;
+const icono = d => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const ABAJO = icono('M6 9l6 6 6-6'), GIRO = icono('M20 11a8 8 0 1 0-2.3 6.3M20 4v7h-7'), PAUSA = icono('M8 5v14M16 5v14'), SIGUE = icono('M8 5l11 7-11 7z'), CRUZ = icono('M6 6l12 12M18 6L6 18');
+
+// Piezas. data-u marca lo que en la TV pasa entero de un tramo al otro; con id, el renglón puede subir a la escena.
+function fila(clase, html, {href, id, a, v} = {}) {
+  const at = `class="${clase}" data-u${id ? ` data-id="${esc(id)}"` : ''}`;
+  return a ? `<button type="button" ${at} data-a="${a}" data-v="${esc(v)}">${html}</button>` : href ? `<a ${at} href="${esc(href)}" target="_blank" rel="noopener">${html}</a>` : `<div ${at}>${html}</div>`;
+}
+const grupo = (t, extra = '') => `<h2 class="g" data-u>${t}${extra && ` <small>${extra}</small>`}</h2>`;
+const cuadro = (html, clase = '') => `<div class="cuadro ${clase}">${html}</div>`;
+const ant = (t, links = '') => `<p class="ant"><span>${t}</span>${links}</p>`;
+const tema = (t, max = 4.1) => `<h2 class="tema${t.length > 60 ? ' largo' : ''}" data-max="${max}">${t}</h2>`;
+const menu = (id, texto, on, opciones) => `<div class="menu"><button type="button" class="boton${on ? ' on' : ''}" data-a="menu" data-v="${id}" aria-expanded="${abierto === id}">${texto} ${ABAJO}</button>${abierto === id ? `<div>${opciones.map(([a, v, t, si]) => `<button type="button" class="${si ? 'on' : ''}" data-a="${a}" data-v="${esc(v)}">${t}</button>`).join('')}</div>` : ''}</div>`;
 
 // ---------------------------------------------------------------- estado del panel
 let BASE = {}, LIVE = {}, DIPS = {};
 let completo = false;   // ya se pidió todo: lo que falte es porque no se pudo leer
-let actual = null, banca = null;            // sección a la vista y diputado elegido en el hemiciclo
+let actual = null, banca = null, abierto = '';   // sección a la vista, diputado elegido en el hemiciclo y menú desplegado
 let modo = P.get('s') ? 'fija' : 'rota';    // rota: pasa por todas · fija: una sección, tramo por tramo · quieta: pausada
 const filtro = {proyectos: 'todos', noticias: 'todas'};
 
@@ -500,7 +585,7 @@ const falla = k => (LIVE.errores || {})[k]?.desde || '';
 const caida = k => falla(k) && Date.now() - Date.parse(falla(k)) > 864e5;   // más de un día sin responder
 const viejo = k => /^la fuente responde/.test((LIVE.errores || {})[k]?.detalle || '');   // contesta, pero con un dato atrasado
 const diasDe = iso => iso ? Math.round((Date.parse(hoyISO()) - Date.parse(iso.slice(0, 10))) / 864e5) : 0;
-const avisoFuente = (k, t) => caida(k) ? `<div class="aviso">${t} no responde desde el ${fecha(diaAR(new Date(falla(k))))}. Se muestra lo último que se pudo leer.</div>` : '';
+const avisoFuente = (k, t) => caida(k) ? `<p class="aviso">${t} no responde desde el ${fecha(diaAR(new Date(falla(k))))}. Se muestra lo último que se pudo leer.</p>` : '';
 
 // Constitución de Corrientes, art. 99: ordinarias del 1° de marzo al 30 de noviembre. Lo demás se carga en base.json → periodos.
 function periodo() {
@@ -537,7 +622,7 @@ function estadoDe(p) {
   if (/ingres/i.test(p.estado) && c && !/sin asignar/i.test(c)) return 'En comisión';
   return p.estado;
 }
-const chipEstado = e => `<span class="chip der ${/media sanci/i.test(e) ? 'medio' : /aprob|sanci/i.test(e) ? 'bien' : /prefer/i.test(e) ? 'ojo' : /ingres/i.test(e) ? 'lila' : ''}">${esc(e)}</span>`;
+const clave = p => p.expte || p.tema;
 function proyectos() {
   const lista = BASE.proyectos || [], nuevos = Object.entries(LIVE.expedientes || {}).filter(([n, r]) => r.nuevo && !lista.some(p => p.expte === n));
   // un proyecto cargado sin número ("expte": "" y "buscar") se va solo cuando el robot trae su ficha
@@ -548,50 +633,61 @@ const reciente = p => { const c = ficha(p).cambio; return c && faltan(c) >= -7 ?
 const FILTROS = {
   todos: ['presentado', 'presentados', () => true],
   aprob: ['aprobado', 'aprobados', p => /aprob|sanci/i.test(estadoDe(p)) && !/media sanci/i.test(estadoDe(p))],
-  media: ['con media sanción', 'con media sanción', p => /media sanci/i.test(estadoDe(p))],
-  comision: ['en comisión', 'en comisión', p => /comisi|ingres|adjunt/i.test(estadoDe(p))],
+  media: ['media sanción', 'medias sanciones', p => /media sanci/i.test(estadoDe(p))],
   pref: ['con preferencia', 'con preferencia', p => /prefer/i.test(estadoDe(p))],
+  comision: ['en comisión', 'en comisión', p => /comisi|ingres|adjunt/i.test(estadoDe(p))],
   Ley: ['ley', 'leyes', p => p.tipo === 'Ley'],
   'Resolución': ['resolución', 'resoluciones', p => p.tipo === 'Resolución'],
   'Declaración': ['declaración', 'declaraciones', p => p.tipo === 'Declaración'],
 };
 const SIN_COMISION = 'Todavía sin asignar';
-// en qué comisiones está un proyecto en trámite; tocar una en la columna filtra por ella (f=com:Hacienda)
-const comisionesDe = p => (/ingres/i.test(estadoDe(p)) ? SIN_COMISION : p.comision || '').split(/;| - /).map(c => comCorta(c.trim())).filter(Boolean);
+const partes = s => (s || '').split(/;| - /).map(c => comCorta(c.trim())).filter(Boolean);
+const comisionesDe = p => /ingres/i.test(estadoDe(p)) ? [SIN_COMISION] : partes(p.comision);   // f=com:Hacienda filtra por una
 const pasaFiltro = k => k.startsWith('com:') ? p => FILTROS.comision[2](p) && comisionesDe(p).includes(k.slice(4)) : (FILTROS[k] || FILTROS.todos)[2];
-// qué pasó con cada proyecto y cuándo, según las fichas de la Cámara
-function movimientos() {
-  return proyectos().flatMap(p => {
-    const r = ficha(p), c = r.comision || '', de = rx => isoDe(rx.exec(c)?.[1]);
-    const ap = de(/Aprobaci[oó]n:\s*(\S+)/i), ms = de(/Media Sanci[oó]n[^:]*:\s*(\S+)/i), hs = /Expediente H\.?S\.?:\s*(\d+)/i.exec(c)?.[1];
-    return [ap && {f: ap, q: 'Aprobado'}, ms && {f: ms, q: 'Media sanción'}, hs && r.cambio > ms && {f: r.cambio, q: `Entró al Senado (Expte. ${hs})`},
-      !ap && !ms && r.cambio && {f: r.cambio, q: 'Pasó a comisión'}, r.nuevo && !r.cambio && {f: r.visto, q: 'Ingresó'}].filter(Boolean).map(x => ({...x, p}));
-  }).sort((a, b) => b.f.localeCompare(a.f)).filter((m, i, xs) => xs.findIndex(x => x.p === m.p) === i);   // de cada proyecto, lo último
+// lo que cambió en la semana, lo que tiene media sanción y después el resto, como está cargado
+const ordenados = () => { const v = p => reciente(p) ? 0 : FILTROS.media[2](p) ? 1 : 2; return proyectos().sort((a, b) => v(a) - v(b)); };
+
+// Por dónde va cada proyecto: 1 ingreso, 2 comisión, 3 aprobado en Diputados, 4 en el Senado, 5 ley.
+const PARADAS = ['Ingreso', 'Comisión', 'Diputados', 'Senado', 'Ley'];
+const TIPOS = {Ley: ['L', 'ley'], 'Resolución': ['R', 'res'], 'Declaración': ['D', 'dec']};
+const tipo = t => TIPOS[t] || [(t || '?')[0], 'otro'];
+const bola = t => `<i class="bola ${tipo(t)[1]}" title="${esc(t)}" aria-hidden="true">${tipo(t)[0]}</i>`;
+function recorrido(p) {
+  const [e, resto] = estadoDe(p).split(/;\s*(.+)/), c = ficha(p).comision || '', dia = rx => { const f = isoDe(rx.exec(c)?.[1]); return f && fecha(f); };
+  const media = FILTROS.media[2](p), aprob = FILTROS.aprob[2](p), ley = p.tipo === 'Ley', tablas = /tablas/i.test(p.comision), en = media ? 4 : aprob ? (ley ? 5 : 3) : /ingres/i.test(e) ? 1 : 2;
+  const acto = aprob ? (/\((.+?)\)/.exec(e)?.[1] || '').replace(' ', '\u00a0') : '', cuando = dia(media ? /Media Sanci[oó]n[^:]*:\s*(\S+)/i : /Aprobaci[oó]n:\s*(\S+)/i) || (/(\d+\/\d+)/.exec(media ? e : '') || [])[1];
+  const hs = /Expediente H\.?S\.?:\s*(\d+)/i.exec(c)?.[1], com = tablas || en === 1 ? '' : partes(p.comision).join(', '), suelto = !ley && resto ? '' : resto;
+  const det = [en === 1 && /present/i.test(p.comision) ? minus(p.comision) : '', [com, en === 2 && !/comisi/i.test(e) && minus(e), en === 2 && suelto].filter(Boolean).join('; '),
+    media ? `media sanción${cuando ? ` el\u00a0${cuando}` : ''}` : aprob && !ley ? [tablas ? 'sobre tablas' : 'aprobada', cuando && `el\u00a0${cuando}`].filter(Boolean).join(' ') + (acto && !/^\d/.test(acto) ? `, ${acto}` : '') : '',
+    media && hs ? `${ficha(p).cambio ? `desde el\u00a0${fecha(ficha(p).cambio)}, ` : ''}Expte. ${hs}` : '', en === 5 ? acto : ''];
+  const frase = {1: mayus(det[0]) || 'Ingresado', 2: `En comisión: ${det[1] || 'sin asignar'}`, 3: mayus(det[2]), 4: `${mayus(det[2])}. En el Senado ${det[3]}`, 5: `Es ley: ${acto}`}[en];
+  return {en, det, acto, frase, salta: tablas, fin: ley ? 5 : 3};
 }
-function tarjetaProyecto(p) {
-  const [estado, resto] = estadoDe(p).split(/;\s*(.+)/), c = reciente(p);
-  const donde = p.comision === 'Sin asignar' && ficha(p).comision ? ficha(p).comision : p.comision;
-  return caja(pdfExpte(p.expte), 'item' + (c ? ' nuevo' : ''), `<div class="linea"><span class="n">${numExpte(p.expte)}</span>${esc(p.tipo)}
-    ${c ? `<span class="chip ojo">Cambió el ${fecha(c)}</span>` : ''}${chipEstado(estado)}</div>
-    <div class="t">${esc(comillas(p.tema))}</div><div class="meta">${[donde, resto && mayus(resto)].filter(Boolean).map(esc).join(' · ')}</div>`);
+function ruta(p, grande) {
+  const {en, fin, salta, det, acto, frase} = recorrido(p);
+  const lis = PARADAS.map((x, i) => {
+    const k = i + 1, c = [k > fin ? 'no' : k < en ? 'h' : k === en ? 'y' : '', k === fin ? 'fin' : '', k === en && en === fin ? 'ok' : '', salta && k === 2 ? 'sal' : ''].filter(Boolean).join(' ');
+    return `<li${c && ` class="${c}"`}><i></i>${grande ? x + (det[i] && (k > 2 || k === en) ? `<small${k === en ? ` style="--libre:${Math.max(1, 5 - en)}"` : ''}>${esc(det[i])}</small>` : '') : k === en && en === fin ? `<em>${esc(acto)}</em>` : ''}</li>`;
+  }).join('');
+  if (grande) return `<ol class="ruta" aria-label="Recorrido del proyecto">${lis}</ol>`;
+  const donde = {1: det[0] || 'sin comisión asignada', 2: det[1], 4: det[3] || det[2]}[en];
+  return `<span class="via"><ol class="ruta chica ${tipo(p.tipo)[1]}" role="img" aria-label="${esc(frase)}">${lis}</ol>${donde ? `<span class="donde" style="--k:${en - 1}">${esc(mayus(donde))}</span>` : ''}</span>`;
 }
 
 // ---------------------------------------------------------------- orden del día
 const fechaOD = od => od?.fecha || isoDe(od?.rotulo);
 const horaOD = od => { const h = od?.hora || /Hora\s*(\d{1,2}(?::\d\d)?)/i.exec(od?.titulo)?.[1]; return h ? `, ${h} h` : ''; };
-const nomSesion = r => /asamblea/i.test(r) ? 'Asamblea Legislativa' : `${/\d+ª/.exec(r)?.[0] || ''} sesión ${/extra/i.test(r) ? 'extraordinaria' : 'ordinaria'}`;
+const nomSesion = r => /asamblea/i.test(r) ? 'Asamblea Legislativa' : `${/\d+ª/.exec(r)?.[0] || ''} sesión ${/extra/i.test(r) ? 'extraordinaria' : 'ordinaria'}`.trim();
 const aVotar = a => a.votar ?? /prefer|tratar/i.test(a.seccion);
-function tarjetaAsunto(a) {
-  const ref = a.expte ? 'Expte. ' + numExpte(a.expte) : a.nota ? 'Nota ' + esc(a.nota) : 'Punto ' + esc(a.item);
-  const dic = a.dictamen ? `<span class="chip der ${/favorable/.test(a.dictamen) ? 'bien' : /rechazo/.test(a.dictamen) ? 'mal' : ''}">${esc(mayus(a.dictamen.replace(/^sanción /, '').replace('modificaciones', 'cambios')))}</span>` : '';
-  const autor = (a.autores || '').replace(/(\w{4,})\.$/, '$1');
-  return caja(a.expte ? pdfExpte(a.expte) : a.nota ? pdfNota(a.nota) : '', `item${a.leconte ? ' propio' : ''}${aVotar(a) ? '' : ' corto'}`,
-    `<div class="linea"><span class="n">${ref}</span>${esc(a.tipo || '')}${dic}</div><div class="t">${esc(comillas(a.tema || a.texto))}</div>
-     <div class="meta">${[a.despacho && `Despacho ${a.despacho} de ${a.comision}`, autor].filter(Boolean).map(esc).join(' · ')}</div>`);
+function renglonAsunto(a) {
+  const ref = a.expte ? numExpte(a.expte) : a.nota ? 'Nota ' + esc(a.nota) : 'Punto ' + esc(a.item);
+  const dic = a.dictamen ? esc(mayus(a.dictamen.replace(/^sanción /, '').replace('modificaciones', 'cambios'))) : '', autor = (a.autores || '').replace(/(\w{4,})\.$/, '$1');
+  return fila(`tb od${a.leconte ? ' propio' : ''}`, `<span class="n">${ref}</span><span class="t">${esc(comillas(a.tema || a.texto).replace(/\.$/, ''))}<span class="m">${[autor, a.despacho && `Despacho ${a.despacho} de ${a.comision}`].filter(Boolean).map(esc).join('. ')}</span></span>
+    <span class="der${/favorable/i.test(dic) ? ' bien' : /rechazo/i.test(dic) ? ' mal' : ''}">${dic}</span>`, {href: a.expte ? pdfExpte(a.expte) : a.nota ? pdfNota(a.nota) : ''});
 }
 // los asuntos en el orden en que importan: lo que se vota, lo de Leconte, lo que tiene despacho y el resto por tipo
 function gruposOD(od) {
-  const todos = od.asuntos || [], voto = todos.filter(aVotar), otros = todos.filter(a => !aVotar(a));
+  const todos = od?.asuntos || [], voto = todos.filter(aVotar), otros = todos.filter(a => !aVotar(a));
   const propios = otros.filter(a => a.leconte), resto = otros.filter(a => !a.leconte), g = new Map();
   for (const a of resto) {
     const t = {Ley: 'Proyectos de ley', 'Resolución': 'Proyectos de resolución', 'Declaración': 'Proyectos de declaración'}[a.tipo];
@@ -599,49 +695,62 @@ function gruposOD(od) {
     g.set(k, [...(g.get(k) || []), a]);
   }
   const peso = k => [/despacho/i, /Ejecutivo/, /Senado|revisi/i, /de ley/, /resoluci/, /declaraci/].findIndex(r => r.test(k)) + 1 || 9;
-  return [['A votación', voto], ['Del Dip. Leconte', propios], ...[...g].sort((a, b) => peso(a[0]) - peso(b[0]))].filter(([, xs]) => xs.length);
+  return [['A votación', voto], ['De Leconte', propios], ...[...g].sort((a, b) => peso(a[0]) - peso(b[0]))].filter(([, xs]) => xs.length);
 }
 const abiertos = new Set();   // grupos desplegados a mano
+// dos columnas con los renglones alineados: cada altura es un solo renglón al pasar de tramo
+const enColumnas = (cols, clase = '') => `<div class="par ${clase}">${cols.map((xs, c) => xs.map(([clase, html], r) => `<div class="co ${clase}" data-u style="grid-area:${r + 1}/${c + 1}">${html}</div>`).join('')).join('')}</div>`;
 
 // ---------------------------------------------------------------- Boletín Oficial
-const TRAMITE = /^Aprueban? (?:la|las|el|los) (?:modificaci|resoluci)/i;   // partidas y resoluciones ministeriales: se agrupan en un renglón
-const queNorma = a => esc(comillas(mayus(a.que.replace(/^Tiene por objeto (?:(?:el|la|los|las) )?/i, ''))));   // las leyes: al grano
-function tarjetaEdicion(e) {
-  const actos = e.actos || [], fondo = actos.filter(a => !TRAMITE.test(a.que)), tramite = actos.filter(a => TRAMITE.test(a.que));
-  const nros = tramite.map(a => a.norma.replace(/^\D+/, ''));
-  const lista = nros.length > 1 ? nros.slice(0, -1).join(', ') + ' y ' + nros.at(-1) : nros[0];
-  return `<article class="item edicion"><div class="dia"><b>${mayus(conDia(e.fecha))}</b>${e.numero ? 'N.º ' + esc(e.numero) : ''}</div><div>
-    ${fondo.map(a => `<div class="norma${/^ley/i.test(a.norma) ? ' ley' : ''}"><b>${esc(a.norma)}</b><span>${queNorma(a)}</span></div>`).join('')}
-    ${tramite.length ? `<div class="meta">${fondo.length ? 'Además, ' : ''}${plural(tramite.length, 'decreto de trámite', 'decretos de trámite')} (${esc(lista)}): modificaciones presupuestarias y aprobación de resoluciones.</div>` : ''}
-    ${!actos.length ? '<div class="meta">El detalle de las normas está en el PDF.</div>' : ''}
-    <div class="docs">${(e.archivos || []).map(a => enlace(a.link, esc(a.nombre))).join('') || enlace(e.link, 'Abrir la edición')}</div></div></article>`;
+// partidas, resoluciones ministeriales y recursos administrativos: van juntos en un renglón
+const RECURSO = /\brecurso\b.{0,40}(?:administrativ|queja|jer[aá]rquic|apelaci|revocatoria|reconsideraci)/i;
+const esTramite = a => /^Aprueban? (?:la|las|el|los) (?:modificaci|resoluci)/i.test(a.que) || RECURSO.test(a.que);
+const claseTramite = a => RECURSO.test(a.que) ? 'recursos administrativos' : /presupuest/i.test(a.que) ? 'partidas de presupuesto' : 'aprobación de resoluciones';
+const LEGIBLE = /^[“"¿¡]?\p{Lu}/u;     // lo que el robot leyó desde la mitad de una frase no se muestra: queda el PDF
+function queNorma(a, max) {   // al grano, y cortado donde termina una idea
+  const t = comillas(mayus(a.que.replace(/^Tiene por objeto (?:(?:el|la|los|las) )?/i, ''))).replace(/,? (?:de acuerdo|suscripto|que se detalla|incorporad[ao]|conforme|en el marco|con sus respectivos)\b.*$/i, '');
+  return esc(corto(t, max));
 }
+const pesoNorma = a => /^ley/i.test(a.norma) ? 9 : /^(designa|acepta|crea|aprueba el|veta|promulga|reglament|convoca|declara|adhiere|autoriza|modifica|deroga|suspende)/i.test(a.que) ? 5 : 3;
+const idNorma = (e, a) => `${e.fecha} ${a.norma}`;
+const ediciones = () => (LIVE.bo_corrientes?.items || []).filter(e => e.fecha);
+const pdfNorma = (e, a) => ((e.archivos || []).find(x => x.nombre.includes(a.norma)) || (e.archivos || [])[0] || e).link;
+const aMostrar = e => (e.actos || []).filter(a => LEGIBLE.test(a.que) && !esTramite(a));
 
 // ---------------------------------------------------------------- noticias
+const de = (origen, xs) => (xs || []).map(i => ({...i, origen, fuente: (i.fuente || '').split(' | ')[0]}));
 const ORIGENES = {
-  todas: ['Todas', () => [...(LIVE.nacionales || []), ...(LIVE.finanzas_argy || []), ...(LIVE.noticias || []), ...(LIVE.medios?.derecha_diario || [])]],
-  corrientes: ['Corrientes', () => LIVE.noticias], nacionales: ['Nacionales', () => LIVE.nacionales],
-  finanzas: ['Finanzas Argy', () => LIVE.finanzas_argy], derecha: ['La Derecha Diario', () => LIVE.medios?.derecha_diario],
+  todas: ['Todas', () => ['corrientes', 'camara', 'nacionales', 'finanzas', 'derecha'].flatMap(k => ORIGENES[k][1]())],
+  corrientes: ['Corrientes', () => de('Corrientes', LIVE.noticias)], camara: ['Cámara', () => de('Cámara de Diputados', LIVE.hcd_noticias)], nacionales: ['Nacionales', () => de('Nacionales', LIVE.nacionales)],
+  finanzas: ['Finanzas Argy', () => de('Finanzas', LIVE.finanzas_argy)], derecha: ['La Derecha Diario', () => de('Nacionales', LIVE.medios?.derecha_diario)],
 };
 function noticias() {   // de la más reciente a la más vieja, sin repetir titulares
   const vistos = new Set();
-  return (ORIGENES[filtro.noticias][1]() || []).map(i => ({...i, d: +new Date(i.fecha) || 0})).sort((a, b) => b.d - a.d).filter(i => {
+  return ORIGENES[filtro.noticias][1]().map(i => ({...i, d: +new Date(i.fecha) || 0})).sort((a, b) => b.d - a.d).filter(i => {
     const k = i.titulo.toLowerCase().replace(/\W+/g, '').slice(0, 50);
     return !vistos.has(k) && vistos.add(k);
-  }).slice(0, 30);
+  }).slice(0, 32);
+}
+// en grande va, de cada tramo, lo más cercano al trabajo de la Cámara; las policiales nunca
+function pesoNoticia(i) {
+  const t = i.titulo;
+  if (/leconte/i.test(t)) return 9;
+  if (/crimen|asesin|mat[aóo]|muert|muri[oó]|viol[aó]|abus|homicid|detenid|\btiros?\b|baleado|robo|asalt|narco|droga|choque|accidente|cad[aá]ver|suicid/i.test(t)) return 0;
+  return (/creciente|crecida|inunda|emergencia|evacuad|alerta|legislatura|c[aá]mara|diputad|senado|\bley\b|proyecto|sesi[oó]n|presupuesto/i.test(t) ? 4 : /gobierno|milei|vald[eé]s|gobernador|econom|inflaci|d[oó]lar|riesgo pa[ií]s|reforma|elecci|inversi|reservas/i.test(t) ? 3 : 1) + (/corrientes/i.test(t) || i.origen !== 'Nacionales' ? 1 : 0);
 }
 
 // ---------------------------------------------------------------- Cámara
 const claveDip = d => d.apellido + '|' + d.nombre;
 const repetido = ap => (BASE.diputados || []).filter(x => x.apellido.split(' ')[0] === ap.split(' ')[0]).length > 1;   // hay dos Benítez: van con la inicial
-const colorBloque = p => aclara((BASE.partidos || []).find(x => x.nombre === p)?.color || '#7d8aa8');   // los colores muy oscuros se aclaran para que se vean
+const colorBloque = p => aclara((BASE.partidos || []).find(x => x.nombre === p)?.color || '#8d7fa5');   // los colores muy oscuros se aclaran para que se vean
+const elegida = () => (BASE.diputados || []).find(x => claveDip(x) === banca);
 function bloques() {   // La Libertad Avanza primero y después por cantidad de bancas
   return (BASE.partidos || []).map(p => ({...p, ds: BASE.diputados.filter(d => d.partido === p.nombre).sort((a, b) => a.apellido.localeCompare(b.apellido))}))
     .filter(b => b.ds.length).sort((a, b) => (b.nombre === 'La Libertad Avanza') - (a.nombre === 'La Libertad Avanza') || b.ds.length - a.ds.length);
 }
-// Filas de [radio, bancas] que empiezan y terminan sobre la misma base.
-const asientos = (filas, cx, cy) => filas.flatMap(([r, n]) => Array.from({length: n}, (_, i) => {
-  const a = Math.PI * (1 - i / (n - 1)); return {a: +a.toFixed(6), r, x: cx + r * Math.cos(a), y: cy - r * Math.sin(a)};
+// Filas de [radio, bancas] que empiezan y terminan sobre la misma base; alto estira el arco para llenar la pantalla.
+const asientos = (filas, cx, cy, alto = 1) => filas.flatMap(([r, n]) => Array.from({length: n}, (_, i) => {
+  const a = Math.PI * (1 - i / (n - 1)); return {a: +a.toFixed(6), r, x: cx + r * Math.cos(a), y: cy - r * alto * Math.sin(a)};
 }));
 const porAngulo = (p, q) => q.a - p.a || p.r - q.r;
 function hemiciclo() {
@@ -651,13 +760,13 @@ function hemiciclo() {
   // Filas de 6, 10 y 13 bancas, numeradas de adelante hacia atrás y de izquierda a derecha: 1 a 6, 7 a 16 y 17 a 29
   // (?bancas muestra los números). Quien tenga "banca": N en base.json se sienta ahí; el resto ocupa las libres en
   // el orden de los bloques, de izquierda a derecha, así cada bloque queda junto.
-  const CX = 500, CY = 452, filas = [[196, 6], [302, 10], [408, 13 + Math.max(0, resto.length - 29)]];
-  let sillas = asientos(filas, CX, CY).map((s, i) => ({...s, n: i + 1}));
+  const chico = MOVIL.matches && innerWidth <= 640, E = $('escena'), aspecto = E.clientWidth / Math.max(1, E.clientHeight - 20);
+  const alto = MOVIL.matches ? 1 : Math.max(1, Math.min(1.42, 1 + (912 / aspecto - 562) / 408)), CX = 500, CY = 44 + 408 * alto, filas = [[196, 6], [302, 10], [408, 13 + Math.max(0, resto.length - 29)]];
+  let sillas = asientos(filas, CX, CY, alto).map((s, i) => ({...s, n: i + 1}));
   for (const d of resto) { const s = sillas[d.banca - 1]; if (s && !s.d) s.d = d; }
   const libres = resto.filter(d => !sillas.some(s => s.d === d));
   [...sillas].sort(porAngulo).forEach(s => { s.d ||= libres.shift(); });
-  let R = 34, RP = 42, py = CY + 16, cx = CX, arcos = filas, vb = [CX - 456, 2, 912, 562];
-  const chico = MOVIL.matches && innerWidth <= 640;
+  let R = 34, RP = 42, py = CY + 16, cx = CX, arcos = filas, vb = [CX - 456, 2, 912, CY + 110];
   if (chico) {   // teléfono: cuatro filas, con bancas casi el doble de grandes y sin nombres; el orden de izquierda a derecha es el mismo
     arcos = [[100, 3], [218, 6], [336, 9], [454, 11 + Math.max(0, resto.length - 29)]]; R = RP = 54; py = 584; cx = 518;
     const de = sillas.sort(porAngulo).map(s => s.d);
@@ -669,16 +778,16 @@ function hemiciclo() {
   const dibuja = (d, x, y, r, n, rol) => {
     const X = x.toFixed(1), Y = y.toFixed(1), k = claveDip(d);
     return `<g class="banca${d.apellido === 'Leconte' ? ' propia' : ''}${k === banca ? ' sel' : ''}" data-a="banca" data-v="${esc(k)}" tabindex="0" role="button" aria-label="${esc(`${d.nombre} ${d.apellido}, ${d.partido}${d.cargo ? ', ' + d.cargo : ''}`)}">
-      <title>${esc(`${d.nombre} ${d.apellido} · ${d.partido}`)}</title><circle cx="${X}" cy="${Y}" r="${r}" fill="${colorBloque(d.partido)}"/>
+      <title>${esc(`${d.nombre} ${d.apellido}, ${d.partido}`)}</title><circle cx="${X}" cy="${Y}" r="${r}" fill="${colorBloque(d.partido)}"/>
       ${d.foto ? `<image href="${esc(d.foto)}" x="${(x - r + 4).toFixed(1)}" y="${(y - r + 4).toFixed(1)}" width="${2 * r - 8}" height="${2 * r - 8}" clip-path="url(#redondo)" preserveAspectRatio="xMidYMid slice"/>` : ''}
       <circle class="aro" cx="${X}" cy="${Y}" r="${r + 4}"/>
       ${chico ? '' : `<text class="nom" x="${X}" y="${(y + r + 17).toFixed(1)}">${numeros && n ? n + '. ' : ''}${esc(nombre(d))}</text>`}
       ${rol && !chico ? `<text class="chico" x="${X}" y="${(y + r + 37).toFixed(1)}">${rol}</text>` : ''}</g>`;
   };
-  return `<svg class="hemi" viewBox="${vb.join(' ')}" role="group" aria-label="Hemiciclo: ${dips.length} bancas">
+  return `<svg class="hemi" viewBox="${vb.map(n => +n.toFixed(1)).join(' ')}" role="group" aria-label="Hemiciclo: ${dips.length} bancas">
     <defs><clipPath id="redondo" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>
-    ${arcos.map(([r]) => `<path class="arco" d="M${cx - r} ${base}A${r} ${r} 0 0 1 ${cx + r} ${base}"/>`).join('')}
-    ${chico ? '' : `<text class="grande" x="${CX}" y="${CY - 80}">${dips.length} bancas</text><text class="chico" x="${CX}" y="${CY - 54}">${bloques().length} bloques</text>`}
+    ${arcos.map(([r]) => `<path class="arco" d="M${cx - r} ${base}A${r} ${r * (chico ? 1 : alto)} 0 0 1 ${cx + r} ${base}"/>`).join('')}
+    ${chico ? '' : `<text class="grande" x="${CX}" y="${(CY - 74 * alto).toFixed(1)}">${dips.length} bancas</text>`}
     ${sillas.filter(s => s.d).map(s => dibuja(s.d, s.x, s.y, R, s.n)).join('')}${presi ? dibuja(presi, cx, py, RP, 0, 'Presidente') : ''}</svg>`;
 }
 function fichaDiputado(d) {
@@ -690,177 +799,180 @@ function fichaDiputado(d) {
       tipos: Object.fromEntries(['Ley', 'Resolución', 'Declaración'].map(t => [t, n(t)])),
       ultimos: ps.slice(0, 5).map(p => ({expte: p.expte, asunto: p.tema, aprobado: FILTROS.aprob[2](p) || FILTROS.media[2](p)}))};
   }
-  const cab = W('Diputado', '<button type="button" class="enlace" data-a="banca" data-v="">‹ Volver a los bloques</button>', `<div class="ficha">
-    ${d.foto ? `<img src="${esc(d.foto)}" alt="" width="96" height="96" style="border-color:${colorBloque(d.partido)}">` : ''}<div><strong>${esc(d.nombre + ' ' + d.apellido)}</strong>
-    ${esc(d.partido)}<br><small>${d.cargo ? esc(d.cargo) + ' · ' : ''}Mandato ${esc((d.mandato || '').replace('-', ' a '))}</small></div></div>`, 'ficha-dip');
-  if (!r) return [cab, W('Labor', '', `<div class="fte">${DIPS.diputados ? 'Todavía no hay datos de su labor.' : completo ? 'No se pudieron leer los datos de su labor.' : 'Cargando…'}</div>`)];
-  const coautor = r.presentados - r.solo, tipos = Object.entries(r.tipos).filter(([, n]) => n).sort((a, b) => b[1] - a[1])
-    .map(([t, n]) => plural(n, t.toLowerCase(), {Ley: 'leyes', 'Resolución': 'resoluciones', 'Declaración': 'declaraciones'}[t] || t.toLowerCase())).join(', ');
-  return [cab,
-    W('Labor', `desde el ${fecha(DIPS.desde, 1)}`, `<div class="numeros"><div><b>${r.presentados}</b><span>proyectos</span></div><div><b>${r.aprobados}</b><span>aprobados</span></div>
+  const cab = `<div class="ficha" data-u>${d.foto ? `<img src="${esc(d.foto)}" alt="" width="160" height="160" style="border-color:${colorBloque(d.partido)}">` : ''}<div><strong>${esc(d.partido)}</strong>
+    ${d.cargo ? esc(d.cargo) + '. ' : ''}Mandato ${esc((d.mandato || '').replace('-', ' a '))}.${(d.comisiones || []).length ? ` ${d.comisiones.length > 1 ? 'Comisiones' : 'Comisión'}: ${esc(d.comisiones.map(comCorta).join(', '))}.` : ''}</div></div>`;
+  if (!r) return cab + `<p class="nota" data-u>${DIPS.diputados ? 'Todavía no hay datos de su labor.' : completo ? 'No se pudieron leer los datos de su labor.' : 'Cargando…'}</p>`;
+  const coautor = r.presentados - r.solo, tipos = enlista(Object.entries(r.tipos).filter(([, n]) => n).sort((a, b) => b[1] - a[1])
+    .map(([t, n]) => plural(n, t.toLowerCase(), {Ley: 'leyes', 'Resolución': 'resoluciones', 'Declaración': 'declaraciones'}[t] || t.toLowerCase())));
+  return cab + `<div class="numeros" data-u><div><b>${r.presentados}</b><span>proyectos</span></div><div><b>${r.aprobados}</b><span>aprobados</span></div>
       <div><b>${r.en_comision}</b><span>en trámite</span></div><div><b>${r.presentes}<small>/${r.presentes + r.ausencias}</small></b><span>asistencias</span></div></div>
-      <div class="fte">${[tipos, r.media && `${r.media} con media sanción`, coautor > 0 && `${coautor} con otros diputados`, r.ausencias && `Ausente el ${r.ultimas_ausencias.map(f => fecha(f)).join(', ')}`].filter(Boolean).join(' · ')}</div>`),
-    W('Comisiones', '', (d.comisiones || []).length ? `<div>${d.comisiones.map(esc).join(' · ')}</div>` : ''),
-    W('Últimos proyectos', '', r.ultimos.slice(0, 5).map(u => renglon(u.expte ? numExpte(u.expte) : 's/n', esc(comillas(u.asunto)) + (u.aprobado ? ' <span class="chip bien">Aprobado</span>' : ''), pdfExpte(u.expte))).join(''), 'breve'),
-    `<div class="fte">Asistencia: ${DIPS.sesiones} sesiones con versión taquigráfica, hasta el ${fecha(DIPS.ultima_sesion)}.</div>`];
+    <p class="nota" data-u>${[tipos && mayus(tipos), r.media && `${r.media} con media sanción`, coautor > 0 && `${coautor} con otros diputados`, r.ausencias && `Ausente el ${enlista(r.ultimas_ausencias.map(f => fecha(f)))}`].filter(Boolean).join('. ')}.
+      Proyectos desde el ${fecha(DIPS.desde, 1)}; asistencia de las ${DIPS.sesiones} sesiones con versión taquigráfica, hasta el ${fecha(DIPS.ultima_sesion)}.</p>
+    ${grupo('Últimos proyectos')}${r.ultimos.slice(0, 5).map(u => fila('fila', `<span class="t">${esc(comillas(u.asunto))}</span><span class="m"><b>${numExpte(u.expte)}</b>${u.aprobado ? ', aprobado' : ''}</span>`, {href: pdfExpte(u.expte)})).join('')}`;
 }
 
 // ---------------------------------------------------------------- secciones
-// Cada una arma su título, sus acciones (filtros o enlaces), la hoja y la columna. "punto" avisa en la pestaña que hay algo nuevo.
+// d: disposición (a, escena al costado; b, escena arriba). Cada una arma el título y los filtros del panel blanco, la escena (lo que va
+// en grande) y la lista. Con "peso", en cada tramo sube a la escena el renglón que más pesa. "punto" avisa en la pestaña que hay algo nuevo.
 const SECCIONES = {
   proyectos: {
-    corto: 'Proyectos', titulo: () => 'Proyectos de Leconte',
+    corto: 'Proyectos', d: 'b', titulo: () => `${proyectos().length} proyectos de Leconte`,
     acciones: () => {
-      const ps = proyectos(), grupo = (...ks) => `<div class="cuentas">${ks.map(b).join('')}</div>`, b = k => { const n = ps.filter(FILTROS[k][2]).length; return n ? boton('filtro', k, `<b>${n}</b> ${FILTROS[k][n === 1 ? 0 : 1]}`, filtro.proyectos === k) : ''; };
-      const f = filtro.proyectos, com = f.startsWith('com:') && f.slice(4);   // la comisión elegida en la columna, con su cruz para quitarla
-      return grupo('todos', 'aprob', 'media', 'pref', 'comision') + '<span class="raya"></span>' + grupo('Ley', 'Resolución', 'Declaración')
-        + (com ? boton('filtro', f, `<b>${ps.filter(pasaFiltro(f)).length}</b> ${com === SIN_COMISION ? 'sin comisión asignada' : 'en ' + esc(com)} <span aria-label="(quitar el filtro)">×</span>`, true) : '');
+      const ps = proyectos(), f = filtro.proyectos, com = f.startsWith('com:') && f.slice(4), n = k => ps.filter(pasaFiltro(k)).length, en = ps.filter(FILTROS.comision[2]), cs = {};
+      const b = k => n(k) ? boton('filtro', k, `${k in TIPOS ? bola(k) : ''}${n(k)} ${FILTROS[k][n(k) === 1 ? 0 : 1]}${f === k ? ' ' + CRUZ : ''}`, f === k) : '';
+      en.forEach(p => comisionesDe(p).forEach(c => { cs[c] = (cs[c] || 0) + 1; }));
+      return `<div class="cuentas">${b('aprob')}${b('media')}${b('pref')}
+        ${menu('comision', com ? `${n(f)} ${com === SIN_COMISION ? 'sin comisión asignada' : 'en ' + esc(com)}` : `${en.length} en comisión`, com || f === 'comision', [['filtro', 'comision', `Todos (${en.length})`, f === 'comision'], ...Object.entries(cs).sort((a, b) => b[1] - a[1]).map(([c, k]) => ['filtro', 'com:' + c, `${esc(c)} (${k})`, com === c]), ...(f === 'todos' ? [] : [['filtro', 'todos', `Ver los ${ps.length} proyectos`]])])}</div><div class="cuentas tipos">${Object.keys(TIPOS).map(b).join('')}</div>`;
+    },
+    peso: id => { const p = proyectos().find(x => clave(x) === id); return !p ? 0 : reciente(p) ? 9 : FILTROS.media[2](p) ? 8 : FILTROS.pref[2](p) ? 5 : p.tipo === 'Ley' ? 3 : 1; },
+    escena: id => {
+      const p = proyectos().find(x => clave(x) === id); if (!p) return cuadro(`<div>${ant('Proyectos de Leconte')}${tema('No hay ninguno en este grupo')}</div>`);
+      return cuadro(`<div>${ant(`${esc(p.tipo)}, ${p.expte ? 'Expte. ' + numExpte(p.expte) : 'todavía sin número'}`, (p.expte ? enlace(pdfExpte(p.expte), 'Abrir el proyecto') : '') + (reciente(p) ? `<small>Cambió el ${fecha(reciente(p))}</small>` : ''))}
+        ${tema(esc(comillas(p.tema)))}</div><div>${ruta(p, true)}<p class="com solo-movil">${esc(recorrido(p).frase)}</p></div>`);
     },
     hoja: () => {
-      const ps = proyectos(), nuevo = p => !p.expte || !!reciente(p);
-      const lista = [...ps.filter(nuevo), ...ps.filter(p => !nuevo(p))].filter(pasaFiltro(filtro.proyectos));
-      return avisoFuente('expedientes', 'El sitio de la Cámara') + (lista.length ? `<div class="grilla">${lista.map(tarjetaProyecto).join('')}</div>` : vacio('Ningún proyecto en este grupo.'));
-    },
-    lateral: () => {
-      const n = {}, enCom = proyectos().filter(FILTROS.comision[2]);
-      enCom.forEach(p => comisionesDe(p).forEach(c => { n[c] = (n[c] || 0) + 1; }));
-      const barras = Object.entries(n).sort((a, b) => b[1] - a[1]), max = barras[0]?.[1];
-      return [
-        W('Últimos movimientos', '', movimientos().slice(0, 5).map(m => renglon(fecha(m.f), `<b>${m.q}:</b> ${esc(comillas(m.p.tema))}`, pdfExpte(m.p.expte))).join(''), filtro.proyectos === 'todos' ? 'antes' : ''),   // en el teléfono va antes de la lista, salvo que se esté filtrando
-        W('En qué comisión están', plural(enCom.length, 'proyecto', 'proyectos'), barras.map(([c, k]) => `<button type="button" class="enlace medida" data-a="filtro" data-v="com:${esc(c)}" aria-pressed="${filtro.proyectos === 'com:' + c}"><span>${esc(c)}</span><b>${k}</b><i style="--p:${k / max * 100}%"></i></button>`).join('')),
-      ];
+      const xs = ordenados().filter(pasaFiltro(filtro.proyectos));
+      return avisoFuente('expedientes', 'El sitio de la Cámara') + (xs.map(p => fila('tb pr', `${bola(p.tipo)}<span class="n">${numExpte(p.expte)}</span><span class="t">${esc(comillas(p.tema))}</span>${ruta(p)}`, {id: clave(p), href: pdfExpte(p.expte)})).join('') || vacio('Ningún proyecto en este grupo.'));
     },
     punto: () => proyectos().some(p => ficha(p).cambio && faltan(ficha(p).cambio) >= -2),
   },
 
   od: {
-    corto: 'Orden del día',
-    titulo: () => {
-      const od = LIVE.hcd_od, f = fechaOD(od); if (!f) return 'Orden del día';
-      return `${mayus(nomSesion(od.rotulo))} <small>${conDia(f)}${horaOD(od)}</small> <span class="chip ${f >= hoyISO() ? 'ojo' : ''}">${f === hoyISO() ? 'Hoy' : f > hoyISO() ? 'Próxima' : 'Última'}</span>`;
+    corto: 'Orden del día', d: 'b',
+    titulo: () => 'Temario',
+    acciones: () => { const od = LIVE.hcd_od; return od ? enlace(od.pdf, 'Orden del día completo', 'boton') + (od.informe ? enlace(od.informe, 'Informe de la sesión', 'boton') : '') : ''; },
+    escena: () => {
+      const od = LIVE.hcd_od, f = fechaOD(od), n = f ? faltan(f) : 0, gs = gruposOD(od); if (!f) return cuadro(`<div>${ant('Cámara de Diputados')}${tema('Orden del día')}</div>`);
+      return cuadro(`<div>${ant(!n ? 'Hoy' : n === 1 ? 'Mañana' : n > 0 ? `Próxima sesión, faltan ${n} días` : 'Última sesión')}${tema(mayus(nomSesion(od.rotulo)), 4.6)}<p class="com">${mayus(conDia(f))}${horaOD(od)}</p></div>
+        <div class="cifras">${gs.slice(0, 5).map(([t, xs]) => `<button type="button" data-a="grupo" data-v="${esc(t)}"><b>${xs.length}</b>${gs.length === 1 ? 'asuntos ' : ''}${esc(minus(t).replace('de comisión', ''))}</button>`).join('')}</div>`);
     },
-    acciones: () => { const od = LIVE.hcd_od; return od ? enlace(od.pdf, 'Orden del día completo ↗') + (od.informe ? enlace(od.informe, 'Informe ↗') : '') : ''; },
     hoja: () => {
       const od = LIVE.hcd_od; if (!od) return vacio('Todavía no se pudo leer el orden del día.');
-      const aviso = avisoFuente('hcd_od', 'El sitio de la Cámara'), gs = gruposOD(od);
-      if (!gs.length) return aviso + vacio('Este orden del día no trae asuntos numerados: está completo en el PDF.');
-      return aviso + gs.map(([t, xs]) => {
-        const grilla = `<div class="grilla">${xs.map(tarjetaAsunto).join('')}</div>`;
-        // lo que ocupa mucho y se vota en bloque queda plegado
-        return /declaraci|comunicaci/i.test(t) && gs.length > 1 ? `<details data-g="${esc(t)}"${abiertos.has(t) ? ' open' : ''}><summary>${esc(t)} (${xs.length})</summary>${grilla}</details>`
-          : `<section class="grupo" data-g="${esc(t)}"><h2>${esc(t)} <small>${xs.length}</small></h2>${grilla}</section>`;
+      const gs = gruposOD(od), sen = (LIVE.senado_corrientes || []).slice(0, 6);
+      const cuerpo = gs.map(([t, xs]) => {
+        const lista = xs.map(renglonAsunto).join('');   // lo que ocupa mucho y se vota en bloque queda plegado
+        return /declaraci|comunicaci/i.test(t) && gs.length > 1 ? `<details data-g="${esc(t)}"${abiertos.has(t) ? ' open' : ''}><summary class="g" data-u>${esc(t)}</summary>${lista}</details>`
+          : gs.length > 1 ? `<section data-g="${esc(t)}">${grupo(esc(t))}${lista}</section>` : `<section data-g="${esc(t)}">${lista}</section>`;
       }).join('');
-    },
-    lateral: () => {
-      const od = LIVE.hcd_od, gs = od ? gruposOD(od) : [], sen = LIVE.senado_corrientes || [];
-      return [
-        gs.length > 1 ? W('Qué trae', `${od.asuntos.length} asuntos`, gs.map(([t, xs]) => `<button type="button" class="enlace renglon" data-a="grupo" data-v="${esc(t)}"><b>${xs.length}</b><span class="t">${esc(t)}</span></button>`).join(''), 'antes') : '',
-        W('Sesiones anteriores', '', (od?.anteriores || []).slice(0, 6).map(s => `<div class="renglon"><b>${fecha(isoDe(s.rotulo))}</b><span class="t">${enlace(s.pdf, mayus(nomSesion(s.rotulo)), '')}${s.informe ? ` · ${enlace(s.informe, 'informe', '')}` : ''}</span></div>`).join('')),
-        W('Senado de Corrientes', '', sen.slice(0, 3).map(o => renglon(fecha(o.fecha), 'Orden del día N.º ' + esc(o.numero), o.pdf)).join('')),
-      ];
+      const ses = (od.anteriores || []).slice(0, 6).map(s => ['', `<time>${fecha(isoDe(s.rotulo))}</time><b>${mayus(nomSesion(s.rotulo))}</b><small>${enlace(s.pdf, 'Orden del día')}${s.informe ? enlace(s.informe, 'Informe') : ''}</small>`]);
+      return avisoFuente('hcd_od', 'El sitio de la Cámara') + (cuerpo || vacio('Este orden del día no trae asuntos numerados: está completo en el PDF.'))
+        + enColumnas([[['dia', 'Sesiones anteriores'], ...ses], [['dia', 'Senado de Corrientes'], ...sen.map(o => ['', `<time>${fecha(o.fecha)}</time><b>Orden del día N.º ${esc(o.numero)}</b><small>${enlace(o.pdf, 'Abrir el PDF')}</small>`])]].filter(c => c.length > 1), 'extra');
     },
     punto: () => fechaOD(LIVE.hcd_od) >= hoyISO(),
   },
 
   comisiones: {
-    corto: 'Comisiones', titulo: () => 'Comisiones de la semana',
-    acciones: () => '',
-    hoja: () => {
-      const hoy = DIAS[new Date(hoyISO() + 'T12:00').getDay()], ya = minutos(horaAR(new Date())), cs = BASE.comisiones || [];
-      const dias = [...new Set(reuniones().map(c => c.dia))].sort((a, b) => (b === hoy) - (a === hoy));
-      const fila = c => `<div class="fila${c.leconte ? ' propio' : ''}${c.dia === hoy && minutos(c.hora) < ya - 90 ? ' paso' : ''}"><time>${c.hora}</time><div><b>${esc(c.nombre)}</b>
-        ${c.leconte ? '<span class="chip lila">Leconte</span>' : ''}${c.preside ? ` <small>preside ${esc(c.preside)}</small>` : ''}</div></div>`;
-      const nota = periodo().ordinario ? '' : '<div class="aviso">Son los días y horarios habituales. Fuera del período ordinario (del 1/3 al 30/11), confirmá antes con la comisión.</div>';
-      return cs.length ? nota + `<div class="dias">${dias.map(d => `<section><h2>${mayus(d)}${d === hoy ? ' <span class="chip ojo">Hoy</span>' : ''}</h2>${cs.filter(c => c.dia === d).sort((a, b) => a.hora.localeCompare(b.hora)).map(fila).join('')}</section>`).join('')}</div>`
-        : vacio('Sin comisiones cargadas.');
+    corto: 'Comisiones', d: 'b', titulo: () => `${(BASE.comisiones || []).length} comisiones permanentes`, acciones: () => '',
+    escena: () => {
+      const ord = periodo().ordinario, mias = (ord ? reuniones() : [...(BASE.comisiones || [])].sort((a, b) => DIAS.indexOf(a.dia) - DIAS.indexOf(b.dia) || a.hora.localeCompare(b.hora))).filter(c => c.leconte), c = mias[0];
+      const via = mias.length ? `<ol class="ruta varias" style="--n:${mias.length}">${mias.map((x, i) => `<li class="${ord && !i ? 'y' : ''}${i === mias.length - 1 ? ' fin' : ''}"><i></i>${mayus(ord ? cuandoEs(x) : x.dia)} ${x.hora}<small>${esc(x.nombre)}</small></li>`).join('')}</ol>` : '';
+      return cuadro(ord && c ? `<div>${ant(`Próxima de Leconte, ${cuandoEs(c)} a las ${c.hora}`)}${tema(esc(c.nombre))}<p class="com">${c.preside ? `Preside ${esc(c.preside)}` : ''}</p></div>${via}`
+        : `<div>${ant('Período ordinario, del 1/3 al 30/11')}${tema('Horarios habituales', 4.6)}<p class="com">Hasta que empiece, confirmar con cada comisión.</p></div><div class="cifras">${[[mias.length, 'integra Leconte, en amarillo'], [Math.min(...[0, 1].map(k => faltan(`${+hoyISO().slice(0, 4) + k}-03-01`)).filter(n => n > 0)), 'días para que empiece']].map(([n, t]) => `<div><b>${n}</b>${t}</div>`).join('')}</div>`);
     },
-    lateral: () => [
-      W('Las que integra Leconte', '', reuniones().filter(c => c.leconte).map(c => `<div class="renglon"><b>${c.hora}</b><span class="t">${esc(c.nombre)}<br><small>${mayus(periodo().ordinario ? cuandoEs(c) : c.dia)}${c.preside ? ' · preside ' + esc(c.preside) : ''}</small></span></div>`).join(''), 'antes solo-movil'),   // en la TV ya se ven resaltadas en la lista
-      W('Novedades de la Cámara', '', (LIVE.hcd_noticias || []).slice(0, 8).map(n => renglon(fecha(diaAR(new Date(n.fecha))), esc(comillas(n.titulo)), n.link)).join('')),
-    ],
+    hoja: () => {
+      const hoy = DIAS[new Date(hoyISO() + 'T12:00').getDay()], ya = minutos(horaAR(new Date())), cs = BASE.comisiones || [], ord = periodo().ordinario, cols = [[], []];
+      if (!cs.length) return vacio('Sin comisiones cargadas.');
+      for (const d of DIAS) {   // de lunes a viernes, repartidos en dos columnas parejas
+        const xs = cs.filter(c => c.dia === d).sort((a, b) => a.hora.localeCompare(b.hora)); if (!xs.length) continue;
+        cols[cols[0].length > cs.length / 2 ? 1 : 0].push(['dia', mayus(d) + (d === hoy && ord ? ', hoy' : '')], ...xs.map(c => [`${c.leconte ? 'propio' : ''}${ord && d === hoy && minutos(c.hora) < ya - 90 ? ' paso' : ''}`, `<time>${c.hora}</time><b>${esc(c.nombre)}</b><small>${c.preside ? `preside ${esc(c.preside)}` : ''}</small>`]));
+      }
+      return enColumnas(cols.filter(c => c.length));
+    },
   },
 
   boctes: {
-    corto: 'Boletín Oficial', titulo: () => 'Boletín Oficial de Corrientes',
-    acciones: () => enlace('https://boletin.corrientes.gob.ar/boletinoficial', 'Ir al sitio del Boletín ↗'),
-    hoja: () => {
-      const bo = LIVE.bo_corrientes, aviso = avisoFuente('bo_corrientes', 'El sitio del Boletín');
-      if (!bo?.items?.length) return aviso + vacio('Todavía no se pudo leer el Boletín.');
-      if (!bo.items[0].fecha) return aviso + `<div class="lista">${bo.items.slice(0, 10).map(i => caja(i.link, 'item', `<div class="linea">${esc(i.organismo)}</div><div class="t">${esc(i.detalle)}</div>`)).join('')}</div>`;   // formato anterior al 22/12
-      return aviso + `<div class="lista">${bo.items.map(tarjetaEdicion).join('')}</div>`;
+    corto: 'Boletín Oficial', d: 'a', titulo: () => { const es = ediciones(); return es.length > 1 ? `Boletines del ${fecha(es.at(-1).fecha).replace(es.at(-1).fecha.slice(0, 7) === es[0].fecha.slice(0, 7) ? /\/.*/ : /^$/, '')} al ${fecha(es[0].fecha)}` : 'Boletín Oficial'; },
+    acciones: () => enlace('https://boletin.corrientes.gob.ar/boletinoficial', 'Sitio del Boletín', 'boton'),
+    peso: id => { for (const e of ediciones()) for (const a of e.actos || []) if (idNorma(e, a) === id) return pesoNorma(a); return 0; },
+    escena: id => {
+      for (const e of ediciones()) for (const a of e.actos || []) if (idNorma(e, a) === id) return cuadro(`${ant(esc(a.norma), enlace(pdfNorma(e, a), 'Abrir el PDF'))}${tema(queNorma(a, 190), 6)}
+        <p class="com abajo">Boletín del ${conDia(e.fecha)}${e.numero ? `, N.º ${esc(e.numero)}` : ''}</p>`);
+      return cuadro(`${ant('Gobierno de Corrientes')}${tema('Boletín Oficial', 5.2)}`);
     },
-    lateral: () => [W('Leyes publicadas', 'últimas ediciones', (LIVE.bo_corrientes?.items || []).flatMap(e => (e.actos || []).filter(a => /^ley/i.test(a.norma)).map(a =>
-      renglon(fecha(e.fecha), `<b>${esc(a.norma)}.</b> ${queNorma(a)}`, (e.archivos || []).find(x => x.nombre.includes(a.norma))?.link || e.link))).join(''), 'largo')],
-    punto: () => LIVE.bo_corrientes?.items?.[0]?.fecha === hoyISO(),
+    hoja: () => {
+      const es = ediciones(), aviso = avisoFuente('bo_corrientes', 'El sitio del Boletín'); if (!es.length) return aviso + vacio('Todavía no se pudo leer el Boletín.');
+      const norma = (e, a, dia) => fila('fila', `<span class="t">${queNorma(a, 175)}</span><span class="m"><b>${esc(a.norma)}</b>${dia ? `, Boletín del ${fecha(e.fecha)}` : ''}</span>`, {id: idNorma(e, a), href: pdfNorma(e, a)});
+      const leyes = es.flatMap(e => aMostrar(e).filter(a => /^ley/i.test(a.norma)).map(a => norma(e, a, true))).join('');
+      return aviso + (leyes && grupo('Leyes') + leyes) + es.map(e => {
+        const as = aMostrar(e).filter(a => !/^ley/i.test(a.norma)), tram = (e.actos || []).filter(esTramite), mal = (e.actos || []).filter(a => !LEGIBLE.test(a.que)), temas = [...new Set(tram.map(claseTramite))];
+        const [comp, ...anexos] = e.archivos || [], notas = [tram.length && `${as.length ? 'Además, ' : ''}${plural(tram.length, 'norma de trámite', 'normas de trámite')} (${esc(enlista(tram.map(a => a.norma.replace(/^Decreto /, '').replace(/^Resolución /, 'Res. '))))}): ${enlista(temas)}.`,
+          mal.length && `El detalle de ${esc(enlista(mal.map(a => a.norma)))} está en el PDF.`, anexos.length && `Anexos: ${anexos.map(a => enlace(a.link, esc(a.nombre.replace(/^Anexo: /, '')))).join(', ')}.`].filter(Boolean);
+        return grupo(mayus(conDia(e.fecha)), enlace((comp || e).link, e.numero ? `N.º ${esc(e.numero)}` : 'Abrir la edición')) + as.map(a => norma(e, a)).join('') + (notas.length ? `<p class="nota" data-u>${mayus(notas.join(' '))}</p>` : '');
+      }).join('');
+    },
+    punto: () => ediciones()[0]?.fecha === hoyISO(),
   },
 
   noticias: {
-    corto: 'Noticias', titulo: () => 'Noticias',
-    acciones: () => Object.entries(ORIGENES).map(([k, [t, f]]) => k === 'todas' || f()?.length ? boton('filtro', k, t, filtro.noticias === k) : '').join(''),
-    hoja: () => {
-      const ns = noticias(); if (!ns.length) return vacio('Todavía no hay noticias.');
-      return `<div class="grilla">${ns.map(i => caja(i.link, `item${/leconte/i.test(i.titulo) ? ' propio' : ''}`,
-        `<div class="linea">${hace(i.fecha)}<span class="chip der">${esc(i.fuente || '')}</span></div><div class="t">${esc(comillas(i.titulo))}</div>`)).join('')}</div>`;
+    corto: 'Noticias', d: 'a', titulo: () => filtro.noticias === 'todas' ? 'Últimas noticias' : esc(ORIGENES[filtro.noticias][0]),
+    acciones: () => Object.entries(ORIGENES).map(([k, [t, f]]) => f().length ? boton('filtro', k, t, filtro.noticias === k) : '').join(''),
+    peso: id => { const n = noticias().find(i => i.link === id); return n ? pesoNoticia(n) : 0; },
+    escena: id => {
+      const n = noticias().find(i => i.link === id); if (!n) return cuadro(tema('Todavía no hay noticias', 5.2));
+      return cuadro(`${ant(esc(n.origen), enlace(n.link, 'Leer la nota'))}${tema(esc(corto(n.titulo, 190)), 6)}<p class="com abajo">${[n.fuente && n.fuente !== n.origen && esc(n.fuente), hace(n.fecha)].filter(Boolean).join(', ')}</p>`);
     },
-    lateral: () => [],
+    hoja: () => noticias().map(i => fila(`fila${/leconte/i.test(i.titulo) ? ' propio' : ''}`, `<span class="t">${esc(corto(i.titulo, 150))}</span><span class="m"><b>${esc(i.fuente || i.origen)}</b>, ${hace(i.fecha)}</span>`, {id: i.link, href: i.link})).join('') || vacio('Todavía no hay noticias.'),
   },
 
   mapa: {
-    corto: 'Cámara', titulo: () => `Cámara de Diputados <small>${(BASE.diputados || []).length} bancas · quórum ${Math.floor((BASE.diputados || []).length / 2) + 1}</small>`,
-    acciones: () => '', hoja: hemiciclo,
-    lateral: () => {
-      const d = (BASE.diputados || []).find(x => claveDip(x) === banca);
-      if (d) return fichaDiputado(d);
-      return [W('Bloques', 'tocá un nombre o una banca', bloques().map(b => `<div class="bloque"><i style="background:${colorBloque(b.nombre)}"></i><div><b>${esc(b.nombre)}</b> ${b.ds.length > 1 ? b.ds.length : ''}
-        <span class="quienes">${b.ds.map((x, i) => `<span class="junto"><button type="button" class="enlace" data-a="banca" data-v="${esc(claveDip(x))}">${esc(x.apellido + (repetido(x.apellido) ? ` ${x.nombre[0]}.` : ''))}${/^presid/i.test(x.cargo || '') ? ' (presidente)' : ''}</button>${b.ds[i + 1] ? ',' : ''}</span>`).join(' ')}</span></div></div>`).join(''), 'corre')];
+    corto: 'Cámara', d: 'a', titulo: () => elegida() ? esc(`${elegida().nombre} ${elegida().apellido}`) : `${bloques().length} bloques, quórum de ${Math.floor((BASE.diputados || []).length / 2) + 1}`,
+    acciones: () => elegida() ? boton('banca', '', 'Ver los bloques') : '',
+    escena: () => cuadro(hemiciclo(), 'lienzo'),
+    hoja: () => {
+      const d = elegida(); if (d) return fichaDiputado(d);
+      return bloques().map(b => `<div class="bloque" data-u><i style="background:${colorBloque(b.nombre)}"></i><div>${esc(b.nombre)}
+        <span class="quienes">${b.ds.map((x, i) => `<button type="button" class="enlace" data-a="banca" data-v="${esc(claveDip(x))}">${esc(x.apellido + (repetido(x.apellido) ? ` ${x.nombre[0]}.` : ''))}${/^presid/i.test(x.cargo || '') ? ' (presidente)' : ''}</button>${b.ds[i + 1] ? ', ' : ''}`).join('')}</span></div><b>${b.ds.length}</b></div>`).join('');
     },
   },
 
   electoral: {
-    corto: 'Mapa electoral', titulo: () => 'Mapa electoral', acciones: () => accionesElec(), hoja: () => hojaElec(), lateral: () => lateralElec(),
+    corto: 'Mapa electoral', d: 'a', titulo: () => elec().h, acciones: () => Object.entries(VISTAS).map(([k, t]) => boton('vista', k, t, EL.vista === k)).join('')
+      + menu('mas', MAS[EL.vista] || 'Más', MAS[EL.vista], Object.entries(MAS).map(([k, t]) => ['vista', k, t, EL.vista === k])),
+    escena: () => elec().e, hoja: () => elec().p,
   },
 };
 const IDS = Object.keys(SECCIONES);
 
 // ---------------------------------------------------------------- mapa electoral
 // Fechas a mano en data/elecciones.json; resultados en resultados.json; contornos del IGN en mapa-argentina.json.
+// Cada vista devuelve el título del panel (h), la escena (e: el mapa o los números en grande) y el detalle (p).
 let ELEC = null, GEO = null, RES = null, ENC = null, INT = null, SIM = null;
-const VISTAS = {calendario: 'Calendario 2027', comparar: 'Comparar elecciones', bancas: 'Bancas en juego'};
-const MAS = {lla: 'Evolución de LLA', encuestas: 'Encuestas', padron: 'Padrón y participación', intendencias: 'Intendencias', simulador: 'Simulador de bancas'};
-const EL = {vista: P.get('v') in {...VISTAS, ...MAS} ? P.get('v') : 'calendario', jur: 'nacional', ele: 'gen2025', ctes: false, lugar: '', muni: '', menu: false};
+const VISTAS = {calendario: 'Calendario', comparar: 'Comparar', bancas: 'Bancas en juego'};
+const MAS = {lla: 'Evolución de LLA', encuestas: 'Encuestas', padron: 'Participación', intendencias: 'Intendencias', simulador: 'Simulador'};
+const EL = {vista: P.get('v') in {...VISTAS, ...MAS} ? P.get('v') : 'calendario', jur: 'nacional', ele: 'gen2025', ctes: false, lugar: '', muni: ''};
 const ESTADOS = {   // [estado, color en el mapa, leyenda]
-  oficial: ['Fecha oficial', '#1fa971', 'Fecha oficial'], anunciada: ['Fecha anunciada en medios', '#d98a1f', 'Según medios'], nacional: ['Vota con la nacional', '#3f8ae0', 'Con la nacional'],
-  desdobla: ['Desdobla, sin fecha', '#c9569b', 'Desdobla, sin fecha'], sin: ['Sin definir', '#42506f', 'Sin definir'], ninguna: ['Sin elección provincial', 'url(#rayas)', 'No elige'],
+  oficial: ['Con fecha oficial', '#35c98c', 'Fecha oficial'], anunciada: ['Con fecha anunciada en medios', '#ffc23d', 'Según medios'], nacional: ['Vota con la nacional', '#5cb0f5', 'Con la nacional'],
+  desdobla: ['Desdobla, sin fecha', '#f28ac0', 'Desdobla, sin fecha'], sin: ['Sin definir', '#6b539f', 'Sin definir'], ninguna: ['Sin elección provincial', 'url(#rayas)', 'No elige'],
 };
-const RAYAS = '<defs><pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#1d2539"/><rect width="3" height="8" fill="#6d7a99"/></pattern></defs>';
-const muestra = c => c.startsWith('url') ? 'repeating-linear-gradient(45deg,#6d7a99 0 2px,#1d2539 2px 5px)' : c;
-const SIN_DATO = '#42506f';
-const insignia = t => t === 'oficial' ? ' <span class="chip bien">Oficial</span>' : t === 'medio' ? ' <span class="chip ojo">Medio</span>' : '';
-const fuente = (t, url) => url ? enlace(url, esc(t), '') : esc(t);
-const leyenda = (xs, clase = '') => `<div class="leyenda ${clase}">${xs.map(([c, t]) => `<span><i style="background:${muestra(c)}"></i>${esc(t)}</span>`).join('')}</div>`;
+const RAYAS = '<defs><pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#43247a"/><rect width="3" height="8" fill="#a991d6"/></pattern></defs>';
+const muestra = c => c.startsWith('url') ? 'repeating-linear-gradient(45deg,#a991d6 0 2px,#43247a 2px 5px)' : c;
+const SIN_DATO = '#54408a';
+const insignia = t => t === 'oficial' ? ' <b class="sello">Oficial</b>' : t === 'medio' ? ' <b class="sello medio">Según medios</b>' : '';
+const fuente = (t, url) => url ? enlace(url, esc(t)) : esc(t);
+const leyenda = xs => `<div class="leyenda${xs.length > 7 ? ' larga' : ''}">${xs.map(([c, t, n]) => `<span><i style="background:${muestra(c)}"></i>${esc(t)}${n ? `<b>${n}</b>` : ''}</span>`).join('')}</div>`;
 const esLLA = n => /libertad avanza|\bLLA\b|milei/i.test(n || '');
 const TILDES = {union: 'unión', civica: 'cívica', pais: 'país', soberania: 'soberanía'};
 const nomPartido = n => (n || '').toLowerCase().replace(/^alianza /, '').replace(/\b(union|civica|pais|soberania)\b/g, w => TILDES[w])
   .replace(/(^|[\s(/+-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\s(Por|La|El|De|Del|Y|Las|Los|En|Al)(?=\s)/g, w => w.toLowerCase()).replace(/\bla (Rioja|Pampa)\b/g, 'La $1').replace(/\bLla\b|\bPj\b|\bPro\b|\bMid\b/g, w => w.toUpperCase());
 // Un mismo color para cada espacio en todas las elecciones; el resto usa el oficial. Los muy oscuros se aclaran para que se vean.
-const COLORES = [[/libertad avanza|\bLLA\b|milei|fuerzas del cielo/i, '#9061e6'], [/uni[oó]n por la patria|fuerza patria|justicialista|\bPJ\b|frente de la victoria|limpiar corrientes|es ahora|merece m[aá]s|kicillof/i, '#2ea3e0'],
+const COLORES = [[/libertad avanza|\bLLA\b|milei|fuerzas del cielo/i, '#a577f7'], [/uni[oó]n por la patria|fuerza patria|justicialista|\bPJ\b|frente de la victoria|limpiar corrientes|es ahora|merece m[aá]s|kicillof/i, '#2ea3e0'],
   [/juntos por el cambio|\bPRO\b|buenos aires primero|bullrich/i, '#f0cf2b'], [/vamos corrientes/i, '#e5533f'], [/provincias unidas|unidos para cambiar/i, '#f28c28'], [/frente c[ií]vico/i, '#2fb36b'],
   [/encuentro por corrientes/i, '#8fd3ff'], [/concordia/i, '#1aa3a3'], [/por la vida/i, '#b0855b'], [/izquierda|bregman/i, '#f95461'], [/hacemos por nuestro|schiaretti/i, '#7d86e8'], [/massa/i, '#79c7ec']];
 function aclara(hex) {
-  const m = /^#(..)(..)(..)$/.exec(hex || ''); if (!m) return hex || '#8b98b5';
+  const m = /^#(..)(..)(..)$/.exec(hex || ''); if (!m) return hex || '#9d8fb5';
   const c = m.slice(1).map(x => parseInt(x, 16) / 255), mx = Math.max(...c), mn = Math.min(...c), d = mx - mn;
   const brillo = xs => { const [r, g, b] = xs.map(x => x <= .04 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4); return .2126 * r + .7152 * g + .0722 * b; };
-  if (brillo(c) >= .15) return hex;
+  if (brillo(c) >= .18) return hex;
   let l = (mx + mn) / 2; const s = d ? d / (1 - Math.abs(2 * l - 1)) : 0;
   const h = !d ? 0 : 60 * (mx === c[0] ? ((c[1] - c[2]) / d + 6) % 6 : mx === c[1] ? (c[2] - c[0]) / d + 2 : (c[0] - c[1]) / d + 4);
   const rgb = () => [0, 8, 4].map(n => { const k = (n + h / 30) % 12; return l - s * Math.min(l, 1 - l) * Math.max(-1, Math.min(k - 3, 9 - k, 1)); });
-  while (brillo(rgb()) < .15) l += .02;
+  while (brillo(rgb()) < .18) l += .02;
   return '#' + rgb().map(x => Math.round(x * 255).toString(16).padStart(2, '0')).join('');
 }
 const colorDe = (n, c) => COLORES.find(([r]) => r.test(n || ''))?.[1] || aclara(c);
 const mezcla = (a, b, t) => `rgb(${a.map((x, i) => Math.round(x + (b[i] - x) * Math.max(0, Math.min(1, t)))).join(',')})`;
-const NEUTRO = [66, 80, 111];
-const escalaCambio = d => d < 0 ? mezcla(NEUTRO, [240, 160, 60], -d / 15) : mezcla(NEUTRO, [166, 120, 250], d / 15);   // ±15 puntos es el color pleno
+const NEUTRO = [84, 64, 138];
+const escalaCambio = d => d < 0 ? mezcla(NEUTRO, [250, 165, 60], -d / 15) : mezcla(NEUTRO, [205, 180, 255], d / 15);   // ±15 puntos es el color pleno
 const conSigno = d => d == null ? '–' : (d > 0 ? '+' : '') + d.toLocaleString('es-AR', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 
 const nomJur = k => ELEC.jurisdicciones[k]?.nombre || k;
@@ -882,25 +994,28 @@ function mapaCtes(a, elegido, zonas, pinta) {   // departamentos o municipios, s
   return `<svg viewBox="${GEO.corrientes.viewBox}" role="group" aria-label="Mapa de Corrientes">${base}${Object.entries(zonas).sort((x, y) => (x[0] === elegido) - (y[0] === elegido))
     .map(([n, d]) => { const [c, t] = pinta(n); return trazo(a, n, d, c, ' dep', `${n}: ${t}`, n === elegido); }).join('')}</svg>`;
 }
-const hojaMapa = (izq, der, filas = '', clase = '') => `${filas}<div class="elec${filas ? ' con-filas' : ''}"><div class="lado-mapa ${clase}">${izq}</div><div class="det" aria-live="polite">${der}</div></div>`;
+const conMapa = (mapa, texto, ley, filas = '') => cuadro(`${filas}<div class="mapa">${mapa}<div class="lado"><div class="dato" aria-live="polite">${texto}</div>${ley}</div></div>`, 'lienzo');
 
 // Calendario 2027: tocar una provincia muestra sus fechas; tocarla otra vez vuelve a la elección nacional.
 function vistaCalendario() {
-  const J = ELEC.jurisdicciones, est = k => ESTADOS[J[k]?.estado] || ESTADOS.sin, cuantas = e => Object.keys(J).filter(k => k !== 'nacional' && J[k].estado === e).length;
-  const gen = (J.nacional?.hitos || []).find(h => h.etapa === 'generales' && h.fecha);
-  return hojaMapa(`${boton('jur', 'nacional', `Elección nacional${gen ? ': ' + fecha(gen.fecha, 1) : ''}`, EL.jur === 'nacional')}
-    ${mapaPais('jur', EL.jur, k => [est(k)[1], est(k)[0]])}${leyenda(Object.entries(ESTADOS).filter(([e]) => cuantas(e)).map(([e, [, c, t]]) => [c, `${t} (${cuantas(e)})`]), 'par')}`, detalleJur(EL.jur));
-}
-function detalleJur(k) {
-  const j = ELEC.jurisdicciones[k]; if (!j) return '';
-  const e = ESTADOS[j.estado] || ESTADOS.sin;
-  return `<h2>${esc(j.nombre)}</h2><span class="chip"><i style="display:inline-block;width:.7em;height:.7em;border-radius:.2em;background:${muestra(e[1])}"></i> ${esc(e[0])}</span>
-    <p class="res">${esc(j.resumen)}</p><p><b>Qué se elige:</b> ${esc(j.cargos)}</p>
-    ${ELEC.etapas.map(et => {
-      const hs = (j.hitos || []).filter(h => h.etapa === et.id);
-      if (!hs.length && et.id === 'ballotage') return '';   // balotaje: solo donde hay dato
-      return `<div class="item etapa"><h3>${esc(et.nombre)}</h3><div>${hs.map(h => `<div><strong>${esc(h.texto)}</strong>${insignia(h.tipo)}<div class="fte">${fuente(h.fuente, h.url)}${h.nota ? ' · ' + esc(h.nota) : ''}</div></div>`).join('') || '<em>Sin definir</em>'}</div></div>`;
-    }).join('')}${j.fuenteGeneral ? `<div class="fte">Fuente: ${fuente(j.fuenteGeneral.fuente, j.fuenteGeneral.url)}${insignia('medio')}</div>` : ''}`;
+  const J = ELEC.jurisdicciones, k = J[EL.jur] ? EL.jur : 'nacional', j = J[k], est = x => ESTADOS[J[x]?.estado] || ESTADOS.sin, cuantas = e => Object.keys(J).filter(x => x !== 'nacional' && J[x].estado === e).length;
+  const e = conMapa(mapaPais('jur', EL.jur, x => [est(x)[1], est(x)[0]]), ant(k === 'nacional' ? 'Elecciones 2027' : esc(est(k)[0])) + tema(k === 'nacional' ? 'Elección nacional' : esc(j.nombre), 3.8) + `<p class="com">${esc(j.resumen)}</p>`,
+    leyenda(Object.entries(ESTADOS).filter(([x]) => cuantas(x)).map(([x, [, c, t]]) => [c, t, cuantas(x)])));
+  const etapas = `<p class="nota" data-u><b>Qué se elige:</b> ${esc(minus(j.cargos))}.</p>` + ELEC.etapas.map(et => {
+    const hs = (j.hitos || []).filter(h => h.etapa === et.id);
+    if (!hs.length && et.id === 'ballotage') return '';   // balotaje: solo donde hay dato
+    return `<div class="etapa" data-u><h3>${esc(et.nombre)}</h3><div>${hs.map(h => `<div><strong>${esc(h.texto)}</strong>${insignia(h.tipo)}<div class="fte">${fuente(h.fuente, h.url)}${h.nota ? '. ' + esc(h.nota) : ''}</div></div>`).join('') || '<em>Sin definir</em>'}</div></div>`;
+  }).join('') + (j.fuenteGeneral ? `<p class="nota" data-u>Fuente: ${fuente(j.fuenteGeneral.fuente, j.fuenteGeneral.url)}</p>` : '');
+  // lo que viene, con los días que faltan, y los titulares del robot que hablan de convocatorias o de fechas
+  const hitos = Object.entries(J).flatMap(([x, v]) => (v.hitos || []).map(h => ({x, v, h}))), etapa = id => minus(ELEC.etapas.find(t => t.id === id)?.nombre || id);
+  const viene = hitos.filter(({h}) => h.fecha && faltan(h.fecha) >= 0).sort((a, b) => a.h.fecha.localeCompare(b.h.fecha)).slice(0, 10).map(({x, v, h}) =>
+    `<button type="button" class="co" data-u data-a="jur" data-v="${esc(x)}"><time>${fecha(h.fecha, 1)}</time><b>${esc(v.nombre)}: ${esc(etapa(h.etapa))}${/si se suspenden las PASO/.test(h.texto) ? ' sin PASO' : ''}</b><small>${enDias(faltan(h.fecha))}${h.tipo === 'medio' ? ', según medios' : ''}</small></button>`).join('');
+  const RX = /(convoc|fecha|cronograma|desdobl|cierre de listas|adelant).{0,60}(elecci|comicio|urnas)|(elecci|comicio).{0,40}(desdobl|convoc|fecha|cronograma)/i;
+  const nuevos = hitos.filter(({h}) => h.alta && faltan(h.alta) >= -7).map(({v, h}) => fila('fila', `<span class="t">${esc(v.nombre)}: ${esc(h.texto)}</span>`));
+  const notas = [...(LIVE.nacionales || []), ...(LIVE.noticias || [])].filter(n => RX.test(n.titulo)).slice(0, 3).map(n => fila('fila', `<span class="t">${esc(corto(n.titulo, 130))}</span><span class="m"><b>${esc(n.fuente)}</b>, ${hace(n.fecha)}</span>`, {href: n.link}));
+  const pie = `<p class="nota" data-u>Cargado a mano al ${fecha(ELEC.actualizado, 1)}. Oficial es lo que sale de una ley, un decreto o el cronograma de un tribunal.</p>`, novedades = [...nuevos, ...notas].join('');
+  return k === 'nacional' ? {h: 'Lo que viene', e, p: viene + (novedades && grupo('Novedades') + novedades) + grupo('Elección nacional') + etapas + pie}
+    : {h: `Fechas de ${esc(j.nombre)}`, e, p: etapas + grupo('Lo que viene en el país') + viene + pie};
 }
 
 // Resultados: provincia por código del IGN, 'pais' o 'd:Goya' para un departamento de Corrientes.
@@ -918,110 +1033,90 @@ function urlOficial(e, k, r) {
 }
 const nomLugar = k => k === 'pais' ? 'Argentina' : k.startsWith('d:') ? k.slice(2) : nomJur(k);
 const ganador = r => r?.partidos?.[0];
-const barras = ps => ps.map(p => `<div class="barra${esLLA(p.n) ? ' lla' : ''}"><div class="medida"><span>${esc(nomPartido(p.n))}</span><b>${pct(p.p)}</b><i style="--c:${colorDe(p.n, p.c)};--p:${Math.min(100, p.p)}%"></i></div>${p.v ? `<small>${num(p.v)} votos</small>` : ''}</div>`).join('');
+const anioDe = e => e.nombre.split(' · ')[0];
+const barras = ps => ps.map(p => `<div class="barra${esLLA(p.n) ? ' lla' : ''}" data-u><div class="medida"><span>${esc(nomPartido(p.n))}</span><b>${pct(p.p)}</b><i style="--c:${colorDe(p.n, p.c)};--pc:${Math.min(100, p.p)}%"></i></div>${p.v ? `<small>${num(p.v)} votos</small>` : ''}</div>`).join('');
 function vistaComparar() {
-  if (!RES) return vacio('No se pudieron leer los resultados.');
-  const e = eleccion(EL.ele) || RES.elecciones[0], hayDeps = !!(e.corrientes || e.corrientes_nombres), ctes = EL.ctes && hayDeps;
-  const pinta = k => { const g = ganador(resDe(e, k)); return g ? [colorDe(g.n, g.c), `${nomPartido(g.n)}, ${pct(g.p)}`] : [SIN_DATO, 'sin datos']; };
+  if (!RES) return {h: 'Resultados', e: cuadro(tema('Comparar elecciones')), p: vacio('No se pudieron leer los resultados.')};
+  const e = eleccion(EL.ele) || RES.elecciones[0], hayDeps = !!(e.corrientes || e.corrientes_nombres), ctes = EL.ctes && hayDeps, k = EL.lugar || (e.pais && !ctes ? 'pais' : '18');
+  const pinta = x => { const g = ganador(resDe(e, x)); return g ? [colorDe(g.n, g.c), `${nomPartido(g.n)}, ${pct(g.p)}`] : [SIN_DATO, 'sin datos']; };
   const claves = ctes ? Object.keys(GEO.corrientes.departamentos).map(n => 'd:' + n) : Object.keys(GEO.provincias), cuenta = {};
-  claves.forEach(k => { const g = ganador(resDe(e, k)), n = g ? nomPartido(g.n) : 'Sin datos'; cuenta[n] ||= [g ? colorDe(g.n, g.c) : SIN_DATO, 0]; cuenta[n][1]++; });
-  const filas = `<div class="acciones filas">${RES.elecciones.map(x => boton('eleccion', x.id, esc(x.nombre.split(' · ')[0]), x === e)).join('')}<span class="raya"></span>
-    ${boton('zona', '', 'Argentina', !ctes)}${hayDeps ? boton('zona', '1', 'Corrientes por departamento', ctes) : ''}</div>`;
+  claves.forEach(x => { const g = ganador(resDe(e, x)), n = g ? nomPartido(g.n) : 'Sin datos'; cuenta[n] ||= [g ? colorDe(g.n, g.c) : SIN_DATO, 0]; cuenta[n][1]++; });
+  const filas = `<div class="acciones">${RES.elecciones.map(x => boton('eleccion', x.id, esc(anioDe(x)), x === e)).join('')}</div><div class="acciones">${boton('zona', '', 'Argentina', !ctes)}${hayDeps ? boton('zona', '1', 'Corrientes por departamento', ctes) : ''}</div>`;
   const mapa = ctes ? mapaCtes('lugar', EL.lugar.replace('d:', ''), GEO.corrientes.departamentos, n => pinta('d:' + n)) : mapaPais('lugar', EL.lugar, pinta);
-  return hojaMapa(mapa + leyenda(Object.entries(cuenta).sort((a, b) => b[1][1] - a[1][1]).map(([n, [c, k]]) => [c, `${n} (${k})`])), detalleLugar(e, EL.lugar || (e.pais && !ctes ? 'pais' : '18')), filas, ctes ? '' : 'pais');
-}
-function detalleLugar(e, k) {
-  const r = resDe(e, k), dia = r?.fecha || e.fecha, url = r && urlOficial(e, k, r);
-  const comparada = RES.elecciones.map(x => { const y = resDe(x, k), g = ganador(y), l = y?.partidos.find(p => esLLA(p.n)); return y ? `<tr class="${x === e ? 'on' : ''}"><td><button type="button" class="enlace" data-a="eleccion" data-v="${x.id}">${esc(x.nombre.split(' · ')[0])}</button></td><td>${g ? `${esc(nomPartido(g.n))}, ${pct(g.p)}` : '–'}</td><td>${l ? pct(l.p) : '–'}</td></tr>` : ''; }).join('');
-  return `<h2>${esc(nomLugar(k))}</h2><p>${esc(e.nombre)}${dia ? ' · ' + fecha(dia, 1) : ''}${r?.cargo ? ' · ' + esc(r.cargo) : ''}</p>` + (!r ? '<p class="res">Sin resultados cargados para esta elección.</p>' : `
-    ${barras(r.partidos.slice(0, 6))}
-    <div class="fte">${[r.participacion && 'Participación ' + pct(r.participacion), r.mesas && num(r.mesas) + ' mesas', (r.recuento || e.recuento) && !/sin dato/.test(r.recuento) && 'Recuento ' + (r.recuento || e.recuento).toLowerCase()].filter(Boolean).join(' · ')}${insignia(r.tipo || 'oficial')}<br>
-    ${url ? enlace(url, 'Ver en la fuente oficial ↗', 'ruta') + ' · ' : ''}${r.url && r.url !== url ? fuente(r.fuente, r.url) : esc(r.fuente || RES.fuente)}${e.nota ? '<br>' + esc(e.nota) : ''}</div>`)
-    + (comparada ? `<div class="tabla"><table><thead><tr><th>Elección</th><th>Ganó</th><th>LLA</th></tr></thead><tbody>${comparada}</tbody></table></div>` : '')
-    + (EL.lugar ? `<div class="docs">${boton('lugar', '', `‹ Ver el total de ${EL.ctes ? 'Corrientes' : 'la elección'}`)}</div>` : '');
+  const r = resDe(e, k), g = ganador(r), dia = r?.fecha || e.fecha, url = r && urlOficial(e, k, r);
+  const texto = ant(`${esc(anioDe(e))}`) + tema(esc(nomLugar(k)), 3.8) + `<p class="com">${g ? `Ganó ${esc(nomPartido(g.n))} con el ${pct(g.p)}` : 'Sin resultados cargados'}</p>` + (EL.lugar ? boton('lugar', '', `Ver el total de ${ctes ? 'Corrientes' : 'la elección'}`) : '');
+  const comparada = RES.elecciones.map(x => { const y = resDe(x, k), w = ganador(y), l = y?.partidos.find(p => esLLA(p.n)); return y ? `<tr class="${x === e ? 'on' : ''}"><td><button type="button" class="enlace" data-a="eleccion" data-v="${x.id}">${esc(anioDe(x))}</button></td><td>${w ? `${esc(nomPartido(w.n))}, ${pct(w.p)}` : '–'}</td><td>${l ? pct(l.p) : '–'}</td></tr>` : ''; }).join('');
+  return {h: `${mayus(esc(r?.cargo || (e.nombre.split(' · ')[1] || 'Resultados')))}${dia ? `, ${fecha(dia, 1)}` : ''}`, e: conMapa(mapa, texto, leyenda(Object.entries(cuenta).sort((a, b) => b[1][1] - a[1][1]).slice(0, 9).map(([n, [c, x]]) => [c, n, x])), filas),
+    p: (r ? barras(r.partidos.slice(0, 6)) + `<p class="nota" data-u>${[r.participacion && 'Participación: ' + pct(r.participacion), r.mesas && num(r.mesas) + ' mesas', (r.recuento || e.recuento) && !/sin dato/.test(r.recuento) && 'Recuento ' + (r.recuento || e.recuento).toLowerCase()].filter(Boolean).join('. ')}.${insignia(r.tipo || 'oficial')}<br>
+      ${url ? enlace(url, 'Ver en la fuente oficial') + '. ' : ''}${r.url && r.url !== url ? fuente(r.fuente, r.url) : esc(r.fuente || RES.fuente)}${e.nota ? '. ' + esc(e.nota) : ''}</p>` : vacio('Sin resultados cargados para esta elección.'))
+      + (comparada ? `<div class="tabla" data-u><table><thead><tr><th>Elección</th><th>Ganó</th><th>LLA</th></tr></thead><tbody>${comparada}</tbody></table></div>` : '')};
 }
 
 // Corrientes por departamento: cómo cambió el voto de LLA y cuánta gente votó.
 const deps = () => Object.keys(GEO.corrientes.departamentos);
 const lla = (id, k) => { const r = resDe(eleccion(id), k); return r ? r.partidos.find(p => esLLA(p.n))?.p ?? 0 : null; };
 const cambioLLA = k => { const a = lla('gen2023', k), b = lla('gen2025', k); return a == null || b == null ? null : b - a; };
-const escala = (f, a, b, ta, tb) => `<div class="leyenda"><span>${ta}</span><i class="escala" style="background:linear-gradient(90deg,${f(a)},${f((a + b) / 2)},${f(b)})"></i><span>${tb}</span></div>`;
+const escala = (f, a, b, ta, tb) => `<div class="leyenda tono"><i class="escala" style="background:linear-gradient(90deg,${f(a)},${f((a + b) / 2)},${f(b)})"></i><span>${ta}</span><span>${tb}</span></div>`;
 const tablaDeps = (cols, filas, clase = '') => `<div class="tabla"><table class="der-t ${clase}"><thead><tr><th>Departamento</th>${cols.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${filas.map(([n, ...xs]) =>
-  `<tr><td><button type="button" class="enlace" data-a="depto" data-v="${esc(n)}">${esc(n)}</button></td>${xs.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  `<tr data-u><td><button type="button" class="enlace" data-a="depto" data-v="${esc(n)}">${esc(n)}</button></td>${xs.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 function vistaLLA() {
-  if (!RES) return vacio('No se pudieron leer los resultados.');
+  if (!RES) return {h: 'Resultados', e: cuadro(tema('La Libertad Avanza')), p: vacio('No se pudieron leer los resultados.')};
   const ids = ['gen2023', 'bal2023', 'gen2025'], filas = deps().map(n => [n, cambioLLA('d:' + n)]).sort((a, b) => (b[1] ?? -99) - (a[1] ?? -99));
-  return hojaMapa(mapaCtes('depto', '', GEO.corrientes.departamentos, n => { const d = cambioLLA('d:' + n); return d == null ? [SIN_DATO, 'sin datos'] : [escalaCambio(d), conSigno(d) + ' puntos']; })
-    + escala(escalaCambio, -15, 15, 'bajó 15 puntos', 'subió 15'),
-    `<h2>La Libertad Avanza en Corrientes</h2><p class="res">Pasó de ${pct(lla('gen2023', '18'))} en las generales de 2023 a ${pct(lla('gen2025', '18'))} en las legislativas de 2025 (${conSigno(cambioLLA('18'))} puntos).</p>
-     ${tablaDeps([...ids.map(i => esc(eleccion(i).corto)), 'Cambio'], filas.map(([n, d]) => [n, ...ids.map(i => pct(lla(i, 'd:' + n))), `<b>${conSigno(d)}</b>`]))}
-     <div class="fte">Cambio entre las generales de 2023 y las legislativas de 2025. Fuente: ${esc(RES.fuente)}.</div>`);
+  return {h: 'Por departamento', e: conMapa(mapaCtes('depto', '', GEO.corrientes.departamentos, n => { const d = cambioLLA('d:' + n); return d == null ? [SIN_DATO, 'sin datos'] : [escalaCambio(d), conSigno(d) + ' puntos']; }),
+    ant('La Libertad Avanza en Corrientes') + tema(`${conSigno(cambioLLA('18'))} puntos`, 4.6) + `<p class="com">Pasó del ${pct(lla('gen2023', '18'))} en las generales de 2023 al ${pct(lla('gen2025', '18'))} en las legislativas de 2025.</p>`, escala(escalaCambio, -15, 15, 'Bajó 15 puntos', 'Subió 15')),
+    p: tablaDeps([...ids.map(i => esc(eleccion(i).corto)), 'Cambio'], filas.map(([n, d]) => [n, ...ids.map(i => pct(lla(i, 'd:' + n))), `<b>${conSigno(d)}</b>`])) + `<p class="nota" data-u>Cambio entre las generales de 2023 y las legislativas de 2025. Fuente: ${esc(RES.fuente)}.</p>`};
 }
 function vistaPadron() {
-  if (!RES) return vacio('No se pudieron leer los resultados.');
+  if (!RES) return {h: 'Resultados', e: cuadro(tema('Padrón y participación')), p: vacio('No se pudieron leer los resultados.')};
   const es = RES.elecciones.filter(e => e.corrientes), u = es.at(-1), t = resDe(u, '18');
   const filas = deps().map(n => [n, resDe(u, 'd:' + n)]).sort((a, b) => (b[1]?.electores || 0) - (a[1]?.electores || 0));
   // la escala de color va del departamento con menos participación al de más, de a 5 puntos
-  const ps = filas.map(([, r]) => r?.participacion).filter(Boolean), a = Math.floor(Math.min(...ps) / 5) * 5, b = Math.ceil(Math.max(...ps) / 5) * 5;
-  const tono = p => mezcla([44, 60, 96], [116, 184, 255], (p - a) / (b - a));
-  return hojaMapa(mapaCtes('depto', '', GEO.corrientes.departamentos, n => { const p = resDe(u, 'd:' + n)?.participacion; return p ? [tono(p), 'votó el ' + pct(p)] : [SIN_DATO, 'sin datos']; })
-    + escala(tono, a, b, `votó el ${a} %`, `${b} %`),
-    `<h2>Padrón y participación en Corrientes</h2><p class="res">En ${/^balo/i.test(u.nombre) ? 'el' : 'las'} ${esc(u.nombre.split(' · ')[0].toLowerCase().replace(' ', ' de '))} votó el ${pct(t?.participacion)} de ${num(t?.electores)} electores.</p>
-     ${tablaDeps(['Electores', ...es.map(e => esc(e.corto)), 'No votaron'], filas.map(([n, r]) => [n, num(r?.electores), ...es.map(e => pct(resDe(e, 'd:' + n)?.participacion)), r ? num(r.electores - r.votantes) : '–']), 'padron')}
-     <div class="fte">Participación sobre las mesas escrutadas. Fuente: ${esc(RES.fuente)}.</div>`);
+  const ps = filas.map(([, r]) => r?.participacion).filter(Boolean), a = Math.floor(Math.min(...ps) / 5) * 5, b = Math.ceil(Math.max(...ps) / 5) * 5, tono = p => mezcla(NEUTRO, [236, 226, 250], (p - a) / (b - a));
+  return {h: 'Por departamento', e: conMapa(mapaCtes('depto', '', GEO.corrientes.departamentos, n => { const p = resDe(u, 'd:' + n)?.participacion; return p ? [tono(p), 'votó el ' + pct(p)] : [SIN_DATO, 'sin datos']; }),
+    ant('Participación en Corrientes') + tema(`Votó el ${pct(t?.participacion)}`, 4.6) + `<p class="com">De ${num(t?.electores)} electores, en ${/^balo/i.test(u.nombre) ? 'el' : 'las'} ${esc(anioDe(u).toLowerCase().replace(' ', ' de '))}.</p>`, escala(tono, a, b, `Votó el ${a} %`, `${b} %`)),
+    p: tablaDeps(['Electores', ...es.map(e => esc(e.corto)), 'No votaron'], filas.map(([n, r]) => [n, num(r?.electores), ...es.map(e => pct(resDe(e, 'd:' + n)?.participacion)), r ? num(r.electores - r.votantes) : '–']), 'padron') + `<p class="nota" data-u>Participación sobre las mesas escrutadas. Fuente: ${esc(RES.fuente)}.</p>`};
 }
 
 // Bancas que se renuevan en 2027, según el mandato de cada legislador en base.json.
 const vence = d => /-2027$/.test(d.mandato || '');
+const redondas = (c, n, libre) => `<i style="--c:${c}"${libre ? ' class="libre"' : ''}></i>`.repeat(n);
 function vistaBancas() {
-  const camara = (titulo, xs, color, pie) => {
-    const en = xs.filter(vence).length, g = {};
-    xs.forEach(d => (g[d.partido] ||= []).push(d));
-    const quienes = (t, ds) => ds.length ? `<div class="meta"><b>${t}:</b> ${ds.map(d => esc(d.apellido)).join(', ')}</div>` : '';
-    return `<section><h2>${titulo} <small>se renuevan ${en} de ${xs.length} bancas</small></h2><div class="lista">${Object.entries(g).sort((a, b) => b[1].filter(vence).length - a[1].filter(vence).length || b[1].length - a[1].length).map(([p, ds]) => {
-      const v = ds.filter(vence), s = ds.filter(d => !vence(d));
-      return `<div class="item"><div class="linea"><strong style="color:var(--texto)">${esc(p)}</strong><span class="der">${v.length ? `${plural(v.length, 'vence', 'vencen')} de ${ds.length}` : 'ninguna vence'}</span></div>
-        <div class="puntos" style="--c:${color(p)}">${'<i class="libre"></i>'.repeat(v.length)}${'<i></i>'.repeat(s.length)}</div>${quienes('Vencen', v)}${quienes('Siguen', s)}</div>`;
-    }).join('')}</div><div class="fte">${pie}</div></section>`;
-  };
-  const S = BASE.senadores || {lista: []};
-  return `<div class="leyenda" style="justify-content:flex-start;margin-bottom:.6rem"><span class="puntos" style="--c:var(--suave)"><i class="libre"></i> Vence en diciembre de 2027</span><span class="puntos" style="--c:var(--suave)"><i></i> Sigue hasta 2029 o 2031</span></div>
-    <div class="dias">${camara('Diputados', BASE.diputados || [], colorBloque, 'Fuente: mandatos de la ficha de cada diputado en el sitio de la Cámara.')}
-    ${camara('Senado', S.lista, p => aclara(S.colores?.[p]), `Fuente: ${fuente(S.fuente, S.url)}.`)}</div>`;
+  const S = BASE.senadores || {lista: []}, camaras = [['Diputados', BASE.diputados || [], colorBloque, 'Mandatos de la ficha de cada diputado en el sitio de la Cámara.'], ['Senado', S.lista, p => aclara(S.colores?.[p]), `Fuente: ${fuente(S.fuente, S.url)}.`]];
+  const g = xs => { const m = {}; xs.forEach(d => (m[d.partido] ||= []).push(d)); return Object.entries(m).sort((a, b) => b[1].filter(vence).length - a[1].filter(vence).length || b[1].length - a[1].length); };
+  return {h: 'Quiénes terminan en diciembre de 2027', e: cuadro(camaras.map(([t, xs, color]) => `<div>${ant(t)}${tema(`Se renuevan ${xs.filter(vence).length} de ${xs.length}`, 4.4)}<div class="puntos">${g(xs).map(([p, ds]) => redondas(color(p), ds.filter(vence).length)).join('')}${g(xs).map(([p, ds]) => redondas(color(p), ds.filter(d => !vence(d)).length, true)).join('')}</div></div>`).join('')
+      + '<p class="com abajo">Cada punto es una banca, con el color de su bloque. Las llenas se renuevan; las vacías siguen hasta 2029 o 2031.</p>', 'camaras'),
+    p: camaras.map(([t, xs, color, pie]) => grupo(t) + g(xs).filter(([, ds]) => ds.some(vence)).map(([p, ds]) => { const v = ds.filter(vence), s = ds.filter(d => !vence(d)); return `<div class="bloque" data-u><i style="background:${color(p)}"></i><div>${esc(p)}
+      <span class="m">${enlista(v.map(d => esc(d.apellido)))}${s.length ? `. ${s.length > 1 ? 'Siguen' : 'Sigue'} ${enlista(s.map(d => esc(d.apellido)))}` : ''}</span></div><b>${v.length} de ${ds.length}</b></div>`; }).join('')
+      + `<p class="nota" data-u>${(xs2 => xs2.length ? `Sin vencimientos: ${enlista(xs2.map(([p, ds]) => `${esc(p)} (${ds.map(d => esc(d.apellido)).join(', ')})`))}. ` : '')(g(xs).filter(([, ds]) => !ds.some(vence)))}${pie}</p>`).join('')};
 }
 
 // Encuestas con consultora identificada, siempre tomadas de medios.
 function vistaEncuestas() {
-  if (!ENC) return vacio('No se pudieron leer las encuestas.');
+  if (!ENC) return {h: 'Encuestas', e: cuadro(tema('Encuestas')), p: vacio('No se pudieron leer las encuestas.')};
   const promedio = xs => {
     const g = {}; xs.forEach(x => x.resultados.forEach(r => (g[r.n] ||= []).push(r.p)));
     return Object.entries(g).filter(([, v]) => v.length >= Math.max(2, xs.length / 2)).map(([n, v]) => ({n, p: v.reduce((a, b) => a + b) / v.length})).sort((a, b) => b.p - a.p);
   };
-  return [['nacional', 'Nación'], ['corrientes', 'Corrientes']].map(([k, t]) => {
-    const xs = (ENC.encuestas || []).filter(x => x.alcance === k).sort((a, b) => b.fecha.localeCompare(a.fecha));
-    if (!xs.length) return `<h2>${t}</h2><p class="fte">Todavía no hay encuestas publicadas con consultora identificada.</p>`;
-    const proms = ['primera vuelta', 'balotaje'].map(tp => [tp, xs.filter(x => x.tipo === tp)]).filter(([, v]) => v.length > 1)
-      .map(([tp, v]) => `<div class="item propio"><h3 class="sub">Promedio de ${v.length} encuestas de ${tp}</h3>${barras(promedio(v))}</div>`).join('');
-    return `<h2>${t}</h2><div class="grilla">${proms}${xs.map(x => `<div class="item"><div class="linea"><span class="n">${esc(x.consultora)}</span>${fecha(x.fecha, 1)}<span class="der">${enlace(x.url, 'Ver la nota ↗', 'ruta')}</span></div><div class="t">${esc(x.pregunta)}</div>
-      ${barras(x.resultados)}${x.muestra ? `<div class="meta">${esc(mayus(x.muestra))}</div>` : ''}</div>`).join('')}</div>`;
-  }).join('') + `<div class="fte">Promedio simple de las encuestas que miden a cada candidato: usan métodos y preguntas distintas. Fuente: la nota periodística de cada una, cargadas a mano al ${fecha(ENC.actualizado, 1)}.</div>`;
+  const de = k => (ENC.encuestas || []).filter(x => x.alcance === k).sort((a, b) => b.fecha.localeCompare(a.fecha)), nac = de('nacional');
+  const proms = ['primera vuelta', 'balotaje'].map(t => [t, nac.filter(x => x.tipo === t)]).filter(([, v]) => v.length > 1);
+  return {h: 'Las encuestas, una por una', e: cuadro(proms.map(([t, v]) => `<div>${ant(`Promedio de ${v.length} encuestas de ${t}`)}${barras(promedio(v))}</div>`).join('') + '<p class="com abajo">Promedio simple: usan métodos y preguntas distintas.</p>', 'camaras'),
+    p: [['nacional', 'Nación', nac], ['corrientes', 'Corrientes', de('corrientes')]].map(([, t, xs]) => grupo(t) + (xs.map(x => fila('fila', `<span class="t">${esc(x.consultora)}, ${fecha(x.fecha, 1)}</span><span class="m"><b>${x.resultados.map(r => `${esc(r.n)} ${pct(r.p)}`).join(', ')}</b></span><span class="m">${esc(x.pregunta)}${x.muestra ? `; ${esc(x.muestra)}` : ''}</span>`, {href: x.url})).join('')
+      || '<p class="nota" data-u>Todavía no hay encuestas publicadas con consultora identificada.</p>')).join('') + `<p class="nota" data-u>Tomadas de la nota periodística de cada una, cargadas a mano al ${fecha(ENC.actualizado, 1)}.</p>`};
 }
 
 // Intendencias (data/intendencias.json) sobre los municipios del IGN.
 function vistaIntendencias() {
-  if (!INT) return vacio('No se pudieron leer las intendencias.');
+  if (!INT) return {h: 'Intendencias', e: cuadro(tema('Intendencias')), p: vacio('No se pudieron leer las intendencias.')};
   const L = INT.municipios || {}, zonas = GEO.corrientes.municipios.paths, total = Object.keys(zonas).length, x = L[EL.muni], cuenta = {};
   Object.entries(L).forEach(([n, v]) => (cuenta[v.fuerza] ||= []).push(n));
-  const fuerzas = Object.entries(cuenta).sort((a, b) => b[1].length - a[1].length), sin = total - Object.keys(L).filter(k => zonas[k]).length;
-  const colores = {};   // en la leyenda, las que comparten color (las del PJ) van en un solo renglón
-  fuerzas.forEach(([f, ns]) => { const c = colores[colorDe(f)] ||= {fs: [], n: 0}; c.fs.push(f); c.n += ns.length; });
-  const det = EL.muni ? `<h2>${esc(EL.muni)}</h2>${x ? `<p class="res"><b>${esc(x.intendente)}</b></p><p><b>Espacio:</b> ${esc(x.fuerza)}</p>${x.partido ? `<p><b>Partido o alianza:</b> ${esc(x.partido)}</p>` : ''}<p><b>Mandato:</b> ${esc(x.mandato || INT.mandato)}</p>
-      <div class="fte">${fuente(x.fuente || INT.fuente, x.url || INT.url)}${insignia(x.tipo || INT.tipo)}${x.duda ? ' · ' + esc(x.duda) : ''}</div>` : '<p class="res">Sin dato cargado.</p>'}<div class="docs">${boton('muni', '', '‹ Ver el resumen')}</div>`
-    : `<h2>Intendencias de Corrientes</h2><p class="res">Intendentes elegidos el 31/8/2025. Tocá un municipio para ver quién lo gobierna.</p>
-      ${fuerzas.map(([f, ns]) => `<div class="bloque" style="margin-top:.5rem"><i style="background:${colorDe(f)}"></i><div><b>${esc(f)}</b> ${ns.length}${ns.length <= 6 ? ` <span class="quienes">${ns.map(esc).join(', ')}</span>` : ''}</div></div>`).join('')}
-      ${INT.resumen ? `<p class="fte">${esc(INT.resumen)}</p>` : ''}<div class="fte">Mandato ${esc(INT.mandato)}. Fuente: ${fuente(INT.fuente, INT.url)}${insignia(INT.tipo)}</div>`;
-  return hojaMapa(mapaCtes('muni', EL.muni, zonas, n => L[n] ? [colorDe(L[n].fuerza), `${L[n].intendente} (${L[n].fuerza})`] : [SIN_DATO, 'sin dato'])
-    + leyenda([...Object.entries(colores).map(([c, x]) => [c, `${x.fs.join(' y ')} (${x.n})`]), ...(sin ? [[SIN_DATO, `Sin dato (${sin})`]] : []), ['#1d2942', 'Fuera de los municipios']]), det);   // ese es el color de .base
+  const fuerzas = Object.entries(cuenta).sort((a, b) => b[1].length - a[1].length), sin = total - Object.keys(L).filter(k => zonas[k]).length, colores = {};
+  fuerzas.forEach(([f, ns]) => { const c = colores[colorDe(f)] ||= {fs: [], n: 0}; c.fs.push(f); c.n += ns.length; });   // en la leyenda, las que comparten color (las del PJ) van en un solo renglón
+  const texto = EL.muni ? ant(x ? esc(x.fuerza) : 'Sin dato') + tema(esc(EL.muni), 3.8) + `<p class="com">${x ? `Gobierna ${esc(x.intendente)}` : 'Todavía no se cargó quién gobierna.'}</p>${boton('muni', '', 'Ver toda la provincia')}` : ant('Intendencias de Corrientes') + tema(`${Object.keys(L).length} municipios`, 4.2) + '<p class="com">Elegidos el 31/8/2025.</p>';
+  const detalle = x ? `<div class="etapa" data-u><h3>Espacio</h3><div>${esc(x.fuerza)}${x.partido ? `<div class="fte">${esc(x.partido)}</div>` : ''}</div></div><div class="etapa" data-u><h3>Mandato</h3><div>${esc(x.mandato || INT.mandato)}<div class="fte">${fuente(x.fuente || INT.fuente, x.url || INT.url)}${insignia(x.tipo || INT.tipo)}${x.duda ? '. ' + esc(x.duda) : ''}</div></div></div>` : '';
+  return {h: x ? esc(x.intendente) : 'Quién gobierna cada municipio', e: conMapa(mapaCtes('muni', EL.muni, zonas, n => L[n] ? [colorDe(L[n].fuerza), `${L[n].intendente} (${L[n].fuerza})`] : [SIN_DATO, 'sin dato']), texto,
+    leyenda([...Object.entries(colores).map(([c, v]) => [c, v.fs.join(' y '), v.n]), ...(sin ? [[SIN_DATO, 'Sin dato', sin]] : [])])),
+    p: detalle + fuerzas.map(([f, ns]) => `<div class="bloque" data-u><i style="background:${colorDe(f)}"></i><div>${esc(f)}<span class="m">${ns.sort((a, b) => a.localeCompare(b)).map(n => `<button type="button" class="enlace" data-a="muni" data-v="${esc(n)}">${esc(n)}</button>`).join(', ')}</span></div><b>${ns.length}</b></div>`).join('')
+      + `<p class="nota" data-u>${esc(INT.resumen || '')} Mandato ${esc(INT.mandato)}. Fuente: ${fuente(INT.fuente, INT.url)}${insignia(INT.tipo)}</p>`};
 }
 
 // Simulador: porcentajes a mano y reparto D'Hondt con la provincia como distrito único.
@@ -1032,92 +1127,69 @@ function dhondt(fs, bancas, piso) {
 }
 function vistaSimulador() {
   SIM ||= {piso: ELEC.reparto?.piso ?? 3, fs: [...(resDe(eleccion('gen2025'), '18')?.partidos || []).slice(0, 5).map(p => ({n: nomPartido(p.n), p: p.p})), {n: 'Otra fuerza', p: 0}]};
-  const R = ELEC.reparto || {};
-  return `<p class="res" style="margin-bottom:.8rem">Cambiá los porcentajes y mirá cómo se repartirían por D’Hondt las bancas que se renuevan en 2027. Arranca con el resultado de 2025 en Corrientes.</p>
-    <div class="dias"><section class="sim">${SIM.fs.map((f, i) => `<label><input type="text" data-sim="n" data-i="${i}" name="fuerza${i}" autocomplete="off" value="${esc(f.n)}" aria-label="Nombre de la fuerza ${i + 1}">
-      <input type="number" inputmode="decimal" min="0" max="100" step="0.1" data-sim="p" data-i="${i}" name="voto${i}" autocomplete="off" value="${f.p}" aria-label="Porcentaje de ${esc(f.n)}">%</label>`).join('')}
-      <label><span>Piso para entrar en el reparto</span><input type="number" inputmode="decimal" min="0" max="20" step="0.5" data-sim="piso" name="piso" autocomplete="off" value="${SIM.piso}">%</label>
-      <div>${boton('simular', '', 'Volver al resultado de 2025')}</div></section><section id="reparto" aria-live="polite">${reparto()}</section></div>
-    <div class="fte">${esc(R.texto || '')}${R.fuente ? ' ' + enlace(R.fuente, 'Ver la norma ↗', 'ruta') : ''} Es un cálculo ilustrativo, no una proyección.</div>`;
-}
-function reparto() {
-  const total = SIM.fs.reduce((a, f) => a + (+f.p || 0), 0);
-  return [['Diputados', BASE.diputados], ['Senado', BASE.senadores?.lista]].map(([t, xs]) => {
+  const R = ELEC.reparto || {}, total = SIM.fs.reduce((a, f) => a + (+f.p || 0), 0);
+  const e = cuadro([['Diputados', BASE.diputados], ['Senado', BASE.senadores?.lista]].map(([t, xs]) => {
     const n = (xs || []).filter(vence).length;
-    return `<h2>${t} <small>${n} bancas</small></h2><div class="lista" style="margin-bottom:1rem">${dhondt(SIM.fs, n, SIM.piso).map(([f, b]) => `<div class="item"><div class="linea"><strong style="color:var(--texto)">${esc(f.n)}</strong><span class="der n">${b}</span></div><div class="puntos" style="--c:${colorDe(f.n)}">${'<i></i>'.repeat(b)}</div></div>`).join('') || '<p class="fte">Ninguna fuerza supera el piso.</p>'}</div>`;
-  }).join('') + (Math.abs(total - 100) > .5 ? `<p class="fte">Los porcentajes suman ${pct(total)}: el reparto usa las proporciones igual.</p>` : '');
+    return `<div>${ant(`${t}, ${n} bancas`)}${dhondt(SIM.fs, n, SIM.piso).map(([f, b]) => `<div class="reparto"><span>${esc(f.n)}</span><b>${b}</b><div class="puntos">${redondas(colorDe(f.n), b)}</div></div>`).join('') || '<p class="com">Ninguna fuerza supera el piso.</p>'}</div>`;
+  }).join('') + (Math.abs(total - 100) > .5 ? `<p class="com abajo">Los porcentajes suman ${pct(total)}: el reparto usa las proporciones igual.</p>` : ''), 'camaras');
+  return {h: 'Cambiá los porcentajes', e, p: `<p class="nota" data-u>Muestra cómo se repartirían por D’Hondt las bancas que se renuevan en 2027. Arranca con el resultado de 2025 en Corrientes.</p>
+    ${SIM.fs.map((f, i) => `<label class="sim" data-u><input type="text" data-sim="n" data-i="${i}" name="fuerza${i}" autocomplete="off" value="${esc(f.n)}" aria-label="Nombre de la fuerza ${i + 1}">
+      <input type="number" inputmode="decimal" min="0" max="100" step="0.1" data-sim="p" data-i="${i}" name="voto${i}" autocomplete="off" value="${f.p}" aria-label="Porcentaje de ${esc(f.n)}">%</label>`).join('')}
+    <label class="sim" data-u><span>Piso para entrar en el reparto</span><input type="number" inputmode="decimal" min="0" max="20" step="0.5" data-sim="piso" name="piso" autocomplete="off" value="${SIM.piso}">%</label>
+    <div data-u>${boton('simular', '', 'Volver al resultado de 2025')}</div>
+    <p class="nota" data-u>${esc(R.texto || '')}${R.fuente ? ' ' + enlace(R.fuente, 'Ver la norma') + '.' : ''} Es un cálculo ilustrativo, no una proyección.</p>`};
 }
 document.addEventListener('input', e => {
   const t = e.target; if (!t.dataset?.sim) return;
   if (t.dataset.sim === 'piso') SIM.piso = +t.value || 0; else SIM.fs[t.dataset.i][t.dataset.sim] = t.dataset.sim === 'p' ? +t.value || 0 : t.value;
-  $('reparto').innerHTML = reparto();
+  escena();
 });
-
-function hojaElec() {
-  if (!ELEC || !GEO) return completo ? vacio('No se pudieron leer los datos del mapa electoral. Se vuelve a intentar en unos minutos.') : esqueleto();
+function elec() {
+  if (!ELEC || !GEO) return {h: 'Mapa electoral', e: cuadro(ant('Elecciones 2027')), p: completo ? vacio('No se pudieron leer los datos del mapa electoral. Se vuelve a intentar en unos minutos.') : esqueleto()};
   return ({comparar: vistaComparar, bancas: vistaBancas, lla: vistaLLA, encuestas: vistaEncuestas, padron: vistaPadron, intendencias: vistaIntendencias, simulador: vistaSimulador}[EL.vista] || vistaCalendario)();
-}
-const accionesElec = () => Object.entries(VISTAS).map(([k, t]) => boton('vista', k, t, EL.vista === k)).join('')
-  + `<div class="menu"><button type="button" class="boton${MAS[EL.vista] ? ' on' : ''}" data-a="menu" data-v="" aria-expanded="${EL.menu}">${MAS[EL.vista] || 'Más'} ▾</button>
-    ${EL.menu ? `<div>${Object.entries(MAS).map(([k, t]) => `<button type="button" class="${EL.vista === k ? 'on' : ''}" data-a="vista" data-v="${k}">${t}</button>`).join('')}</div>` : ''}</div>`;
-// Al lado del calendario: lo que viene, con los días que faltan, y las novedades.
-function lateralElec() {
-  if (EL.vista !== 'calendario' || !ELEC) return [];
-  const J = Object.entries(ELEC.jurisdicciones), etapa = id => ELEC.etapas.find(e => e.id === id)?.nombre || id;
-  const prox = J.flatMap(([k, j]) => (j.hitos || []).filter(h => h.fecha && faltan(h.fecha) >= 0).map(h => ({k, j, h}))).sort((a, b) => a.h.fecha.localeCompare(b.h.fecha));
-  const nuevos = J.flatMap(([, j]) => (j.hitos || []).filter(h => h.alta && faltan(h.alta) >= -7).map(h => renglon('Nuevo', `${esc(j.nombre)}: ${esc(h.texto)}`)));
-  // titulares del robot que hablan de convocatorias o de fechas de elecciones
-  const RX = /(convoc|fecha|cronograma|desdobl|cierre de listas|adelant).{0,60}(elecci|comicio|urnas)|(elecci|comicio).{0,40}(desdobl|convoc|fecha|cronograma)/i;
-  const notas = [...(LIVE.nacionales || []), ...(LIVE.noticias || [])].filter(n => RX.test(n.titulo)).slice(0, 3).map(n => renglon('Medio', esc(comillas(n.titulo)), n.link));
-  return [
-    W('Lo que viene', 'con día cierto', prox.slice(0, 7).map(({k, j, h}) => { const n = faltan(h.fecha); return `<button type="button" class="enlace renglon" style="grid-template-columns:4rem minmax(0,1fr)" data-a="jur" data-v="${esc(k)}"><b>${fecha(h.fecha, 1)}</b>
-      <span class="t">${esc(j.nombre)}: ${esc(etapa(h.etapa).toLowerCase())}<br><small>${n ? 'faltan ' + plural(n, 'día', 'días') : 'es hoy'}${h.tipo === 'medio' ? ' · según medios' : ''}</small></span></button>`; }).join('')),
-    W('Novedades', '', [...nuevos, ...notas].join('')),
-    `<div class="fte">Cargado a mano al ${fecha(ELEC.actualizado, 1)}. Oficial: ley, decreto o cronograma de un tribunal. Medio: nota periodística, anuncio o trascendido.</div>`,
-  ];
 }
 
 // ---------------------------------------------------------------- pintar
 const hoja = $('hoja'), puesto = {};
-let vista = null;     // página a la vista: {el, html, tramos, i, resta, dura}
+let vista = null;     // la lista a la vista: {el, html, us: renglones, tramos, i, resta, dura, suelta}
 let libre = 0;        // hasta cuándo no se mueve nada porque alguien está usando el panel
 const poner = (id, html) => { if (puesto[id] !== html) $(id).innerHTML = puesto[id] = html; };
-const esqueleto = () => `<div class="grilla">${'<div class="item gris" style="height:5.2rem"></div>'.repeat(10)}</div>`;
-function arma(parte, si = '') {   // un dato raro en una sección no puede frenar el panel
-  try { return SECCIONES[actual][parte](); } catch (e) { console.error(actual, parte, e); return si; }
+const esqueleto = () => '<div class="gris"></div>'.repeat(8);
+function arma(parte, si = '', dato) {   // un dato raro en una sección no puede frenar el panel
+  try { return SECCIONES[actual][parte](dato); } catch (e) { console.error(actual, parte, e); return si; }
 }
 const contenido = () => arma('hoja', vacio('No se pudo mostrar esta sección.'));
-function marco() {   // pestañas, título, acciones y columna de la sección actual
-  const s = SECCIONES[actual];
-  document.body.dataset.s = actual;
-  for (const a of $('tabs').children) {
-    const on = a.dataset.v === actual, nuevo = !!SECCIONES[a.dataset.v].punto?.();
-    if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-    a.classList.toggle('punto', nuevo); a.title = nuevo ? 'Hay novedades' : '';
-    if (!on || modo !== 'rota') a.style.removeProperty('--avance');
-  }
+function marco() {   // pestañas, disposición, título y filtros de la sección actual
+  const s = SECCIONES[actual], n = IDS.indexOf(actual);
+  Object.assign(document.body.dataset, {s: actual, d: s.d});
+  [...$('tabs').children].forEach((a, i) => {
+    const nuevo = !!SECCIONES[a.dataset.v].punto?.();
+    if (i === n) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    a.classList.toggle('pasada', i < n); a.classList.toggle('punto', nuevo); a.title = nuevo ? 'Hay novedades' : '';
+    if (i !== n || modo !== 'rota') a.style.removeProperty('--avance');
+  });
   poner('titulo', arma('titulo', s.corto)); poner('acciones', arma('acciones'));
-  const lateral = arma('lateral', []).filter(Boolean).join('');
-  poner('lateral', lateral); document.body.classList.toggle('ancha', !lateral);
-  poner('control', modo === 'rota' ? '<span aria-hidden="true">❚❚</span> Pausar' : '<span aria-hidden="true">▶</span> Rotar');
+  poner('control', modo === 'rota' ? PAUSA + ' Pausar' : SIGUE + ' Rotar');
   $('control').classList.toggle('on', modo === 'rota');
-  document.title = `${s.corto} · Panel legislativo`;
-  ajustarLateral();
+  document.title = `${s.corto}, Panel legislativo`;
+}
+// Fundido corto entre una pantalla y la otra; si mientras tanto alguien pide otra cosa, vale lo último.
+let turno = 0;
+function fundir(donde, f) {
+  const va = ++turno; if (CALMA.matches || MOVIL.matches) return f();
+  donde.classList.add('cambia');
+  setTimeout(() => { if (va === turno) f(); requestAnimationFrame(() => document.querySelectorAll('.cambia').forEach(x => x.classList.remove('cambia'))); }, 220);
 }
 function mostrar(id, suave) {
-  actual = id; marco();
-  const el = document.createElement('div'), html = contenido(), viejas = [...hoja.children];
-  suave = suave && !MOVIL.matches && !CALMA.matches;
-  el.className = 'pagina' + (suave ? '' : ' ya ver'); el.innerHTML = html;
-  if (!suave) viejas.forEach(v => v.remove());
-  hoja.append(el);
-  if (suave) {
-    el.offsetTop; el.classList.add('ver');   // leer offsetTop hace que el fundido arranque
-    viejas.forEach(v => { v.classList.remove('ver'); setTimeout(() => v.remove(), 500); });
-  }
-  vista = {el, html}; medir();
-  const t = $('tabs'), a = t.querySelector('[aria-current]');
-  t.scrollTo({left: a.offsetLeft - (t.clientWidth - a.offsetWidth) / 2, behavior: CALMA.matches ? 'auto' : 'smooth'});
+  const pinta = () => {
+    marco();
+    const html = contenido(); hoja.innerHTML = `<div class="pagina ver">${html}</div>`;
+    vista = {el: hoja.firstElementChild, html, suelta: quieto()}; medir();
+    const t = $('tabs'), a = t.querySelector('[aria-current]');
+    t.scrollTo({left: a.offsetLeft - (t.clientWidth - a.offsetWidth) / 2, behavior: CALMA.matches ? 'auto' : 'smooth'});
+  };
+  actual = id; abierto = ''; vista = null;
+  if (suave) fundir($('main'), pinta); else { turno++; document.querySelectorAll('.cambia').forEach(x => x.classList.remove('cambia')); pinta(); }
 }
 function repintar(arriba) {   // vuelve a armar la sección sin perder el lugar ni el foco
   if (!vista) return;
@@ -1126,97 +1198,111 @@ function repintar(arriba) {   // vuelve a armar la sección sin perder el lugar 
   const html = contenido(), escribe = document.activeElement?.matches?.('#hoja input');   // no se le toca el simulador a quien está escribiendo
   if (html !== vista.html && !escribe) {
     const y = arriba ? 0 : vista.el.scrollTop, {i, resta} = vista;
-    vista.el.innerHTML = vista.html = html; vista.el.scrollTop = y;
-    medir(); if (!arriba && i < vista.tramos.length) Object.assign(vista, {i, resta}), cortar();
-  }
+    vista.el.innerHTML = vista.html = html; medir(arriba ? 0 : i);
+    if (!arriba) { vista.resta = Math.min(resta, vista.dura); if (vista.suelta) vista.el.scrollTop = y; }
+  } else escena();
   if (igual && !f.isConnected) document.querySelector(igual)?.focus({preventScroll: true});
 }
 function reiniciar() {   // al rotar, cada sección vuelve a su vista inicial
-  Object.assign(filtro, {proyectos: 'todos', noticias: 'todas'}); banca = null; abiertos.clear();
-  Object.assign(EL, {vista: 'calendario', jur: 'nacional', ctes: false, lugar: '', muni: '', menu: false});
+  Object.assign(filtro, {proyectos: 'todos', noticias: 'todas'}); banca = null; abierto = ''; abiertos.clear();
+  Object.assign(EL, {vista: 'calendario', jur: 'nacional', ctes: false, lugar: '', muni: ''});
 }
 function url() {   // la dirección refleja lo elegido: se puede guardar o compartir
   const q = new URLSearchParams(location.search), pon = (k, v) => v ? q.set(k, v) : q.delete(k), fijo = modo !== 'rota' || MOVIL.matches;
   pon('s', fijo && actual);
   pon('f', fijo && {proyectos: filtro.proyectos !== 'todos' && filtro.proyectos, noticias: filtro.noticias !== 'todas' && filtro.noticias}[actual]);
   pon('v', fijo && actual === 'electoral' && EL.vista !== 'calendario' && EL.vista);
-  history.replaceState(null, '', location.pathname + (q.size ?? [...q].length ? '?' + q : ''));
+  history.replaceState(null, '', location.pathname + ([...q].length ? '?' + q : ''));
 }
 
-// ---------------------------------------------------------------- rotación por tramos
-// En la TV rota sola. Si una sección no entra entera, avanza por tramos que empiezan siempre al borde de una tarjeta.
-// Con el mouse o el teclado en uso no se mueve nada; al rato sigue sola. En el teléfono no rota: se desplaza normal.
-const PIEZAS = '.item,.fila,.norma,.edicion .meta,.docs,.barra,.bloque,h2,summary,tr';
-function piezas(el) {
-  const y0 = el.getBoundingClientRect().top - el.scrollTop, em = parseFloat(getComputedStyle(document.documentElement).fontSize);
-  // un título no queda solo al pie, y una edición del Boletín se puede partir entre dos normas
-  const fin = n => n.matches('.edicion') ? n.querySelector('.norma,.meta,.docs') : n;
-  return [...el.querySelectorAll(PIEZAS)].map(n => ({n, a: n.getBoundingClientRect().top - y0, b: fin(n).getBoundingClientRect().bottom - y0 + (n.matches('h2') ? 4 * em : 0)}))
-    .filter(p => p.b > p.a && !p.n.closest('details:not([open]) > :not(summary)')).sort((p, q) => p.a - q.a);
-}
-function tramosDe(el) {
-  el.style.paddingBottom = '';
-  const alto = el.clientHeight, total = el.scrollHeight, ps = piezas(el), aire = 4;
-  if (total <= alto + 4) return [0];
-  const tope = total - alto, ultimo = (ps.find(p => p.a - aire >= tope)?.a - aire) || tope, ys = [0];
-  while (ys.at(-1) < ultimo - 2 && ys.length < 30) {
-    const y = ys.at(-1), corte = ps.find(p => p.a > y + aire + 2 && p.b > y + alto + 1);
-    ys.push(Math.min(ultimo, corte ? corte.a - aire : y + alto * .9));
-  }
-  el.style.paddingBottom = Math.max(0, ultimo + alto - total) + 'px';   // para que el último también empiece al borde de una tarjeta
-  return ys;
-}
-function medir() {
-  hoja.style.setProperty('--alto', hoja.clientHeight + 'px');
-  Object.assign(vista, {tramos: [0], i: 0, dura: SEG * 1000, resta: SEG * 1000});
-  if (MOVIL.matches) return;
-  const {el} = vista; el.style.right = ''; el.style.right = el.clientWidth - el.offsetWidth + 'px';   // la barra de desplazamiento va por fuera, así las tarjetas llegan al borde
-  vista.tramos = tramosDe(el);
-  if (vista.tramos.length > 1) vista.dura = vista.resta = Math.max(8, SEG * .7) * 1000;
-  cortar();
-}
+// ---------------------------------------------------------------- tramos
+// En la TV la lista no se desplaza: pasa por tramos, cada uno con los renglones que entran enteros y, en la escena, el que más pesa
+// de ese grupo. Con el mouse o el teclado en uso se ve la lista completa y no se mueve nada; al rato sigue sola. En el teléfono no rota.
 const quieto = () => modo === 'quieta' || Date.now() < libre;
-function cortar() {   // esconde lo que no entra entero en el tramo; si alguien está usando el panel, se ve todo
-  const {el, tramos, i} = vista, fin = tramos[i] + el.clientHeight, si = tramos.length > 1 && !quieto();
-  if (!si) return el.querySelectorAll('.cortada').forEach(n => n.classList.remove('cortada'));
-  piezas(el).forEach(p => p.n.classList.toggle('cortada', p.a < tramos[i] - 1 ? p.b > tramos[i] : p.b > fin + 1));
+function renglones(el) {   // los que están a la misma altura (dos columnas) pasan juntos
+  const us = [], y0 = el.getBoundingClientRect().top - el.scrollTop;
+  for (const n of el.querySelectorAll('[data-u]')) {
+    const r = n.getBoundingClientRect(); if (!r.height) continue;
+    const a = r.top - y0, u = n.closest('.par') && us.find(x => Math.abs(x.a - a) < 2);
+    if (u) { u.ns.push(n); u.h = Math.max(u.h, r.height); } else us.push({ns: [n], a, h: r.height, id: n.dataset.id || '', tit: n.matches('.g'), nota: n.matches('.nota'), extra: !!n.closest('.extra'), crece: n.matches('.tb,.fila,.bloque,.co')});
+  }
+  return us;
 }
-function irTramo(i) {
-  vista.i = Math.max(0, Math.min(i, vista.tramos.length - 1)); vista.resta = vista.dura; cortar();
-  vista.el.scrollTo({top: vista.tramos[vista.i], behavior: CALMA.matches ? 'auto' : 'smooth'});
+function repartir(el, us) {
+  const s = SECCIONES[actual], peso = s.peso && (u => { try { return u.id ? s.peso(u.id) : -1; } catch { return -1; } });
+  const fijo = el.lastElementChild ? el.lastElementChild.getBoundingClientRect().bottom - el.getBoundingClientRect().top + el.scrollTop - us.reduce((a, u) => a + u.h, 0) : 0;
+  const alto = MOVIL.matches ? Infinity : el.clientHeight - Math.max(0, fijo) + 1, tramos = [];
+  const mejor = (d, h) => peso && us.slice(d, h).reduce((m, u) => u.id && (!m || peso(u) > peso(m)) ? u : m, null);
+  const solos = xs => xs.filter((u, i) => !(u.tit && (!xs[i + 1] || xs[i + 1].tit)));   // un título sin renglones debajo no va
+  const cuelga = u => u.tit || u.ns.some(n => n.matches('.dia'));   // un título al final de la pantalla pasa a la siguiente
+  for (let d = 0; !tramos.length || (d < us.length && !us[d].extra);) {   // lo marcado extra rellena, pero no suma tramos
+    let h = 0, k = d, tope = us[d] && !us[d].tit && us.slice(0, d).reverse().find(u => u.tit), xs = tope ? [tope] : [];   // si el tramo empieza en medio de un grupo, repite su título
+    h = tope ? tope.h : 0;
+    const llenar = () => { while (k < us.length && h + us[k].h <= alto) { h += us[k].h; xs.push(us[k++]); } };
+    llenar(); if (k === d && us[k]) { h += us[k].h; xs.push(us[k++]); }
+    const t = mejor(d, k); if (t) { h -= t.h; xs.splice(xs.indexOf(t), 1); llenar(); }
+    while (xs.length > 1 && cuelga(xs.at(-1)) && k < us.length) { h -= xs.pop().h; k--; }
+    // el último tramo no queda medio vacío: completa con los renglones de antes
+    if (k >= us.length && tramos.length) for (let j = d - 1; j >= 0 && h + us[j].h <= alto && (us[j].crece || us[j].tit); j--) { if (us[j] === tope) continue; h += us[j].h; xs.splice(us[j].tit || !tope ? 0 : 1, 0, us[j]); }
+    xs = solos(xs); h = xs.reduce((a, u) => a + u.h, 0);
+    const crecen = xs.filter(u => u.crece).length, mas = MOVIL.matches || !crecen ? 0 : Math.max(0, Math.min((alto - 1 - h) / crecen, rem()));
+    if (!tramos.length || t || xs.some(u => !u.nota && !u.tit)) tramos.push({d, xs: new Set(xs), tema: t, mas});   // una pantalla con solo notas al pie no va
+    d = k;
+  }
+  return tramos;
+}
+const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize);
+function medir(i = 0) {
+  const {el} = vista;
+  el.style.removeProperty('--mas'); el.style.right = ''; el.querySelectorAll('.fuera').forEach(n => n.classList.remove('fuera'));
+  if (!MOVIL.matches) el.style.right = el.clientWidth - el.offsetWidth + 'px';   // la barra de desplazamiento va por fuera, así los renglones llegan al borde
+  vista.us = renglones(el); vista.tramos = repartir(el, vista.us); vista.i = Math.min(i, vista.tramos.length - 1);
+  vista.dura = vista.resta = (vista.tramos.length > 1 ? Math.max(8, SEG * .7) : SEG) * 1000;
+  tramo();
+}
+function tramo() {   // deja a la vista el tramo que toca; si alguien está usando el panel, la lista entera desde ahí
+  const {el, us, tramos, i} = vista, t = tramos[i], todo = MOVIL.matches || quieto();
+  vista.suelta = todo; el.style.setProperty('--mas', t.mas.toFixed(1) + 'px');
+  const huecos = us.filter((u, k) => u.tit && us[k + 1] === t.tema && (!us[k + 2] || us[k + 2].tit));   // el título de un grupo cuyo único renglón está en la escena
+  us.forEach(u => { const fuera = u === t.tema || (todo ? huecos.includes(u) : !t.xs.has(u)); u.ns.forEach(n => n.classList.toggle('fuera', fuera)); });
+  escena();
+  if (!MOVIL.matches) { el.scrollTop = 0; if (todo && i) { const u = us.slice(t.d).find(x => x !== t.tema); if (u) el.scrollTop = u.ns[0].getBoundingClientRect().top - el.getBoundingClientRect().top; } }
+}
+function escena() {   // lo que va en grande, con la letra más grande que entra
+  poner('escena', arma('escena', '', vista?.tramos?.[vista.i]?.tema?.id));
+  const c = $('escena').firstElementChild; if (!c || MOVIL.matches) return;
+  const ts = [...c.querySelectorAll('.tema')], fondo = c.clientHeight - parseFloat(getComputedStyle(c).paddingBottom);
+  const entra = () => [...c.children].every(x => x.offsetTop + x.offsetHeight <= fondo + 1) && c.scrollHeight <= c.clientHeight + 1 && c.scrollWidth <= c.clientWidth + 1;
+  for (let k = 1; ts.length && k > .4; k -= .04) {   // si con el tema más chico no alcanza, se achica también el texto que lo acompaña
+    ts.forEach(t => t.style.setProperty('--t', (t.dataset.max * k).toFixed(2))); c.style.setProperty('--c', Math.min(1, .55 + k * .6).toFixed(2)); if (entra()) break;
+  }
+}
+function irTramo(i, suave) {
+  const n = Math.max(0, Math.min(i, vista.tramos.length - 1)), v = vista;
+  const va = () => { if (vista !== v) return; v.i = n; v.resta = v.dura; tramo(); };
+  v.resta = v.dura; if (suave && (n !== v.i || v.suelta)) fundir(v.tramos.some(t => t.tema) ? $('main') : hoja, va); else va();
 }
 function usar(segundos) {
   libre = Math.max(libre, Date.now() + segundos * 1000);
-  if (vista && !vista.suelta) { vista.suelta = true; cortar(); }
+  if (vista && !vista.suelta && !MOVIL.matches) tramo();
 }
 let ultimo = performance.now();
 setInterval(() => {
   const t = performance.now(), dt = Math.min(1000, t - ultimo); ultimo = t;
   if (!vista || MOVIL.matches || document.hidden || quieto() || $('ayuda').open) return;
   if (vista.suelta) {   // nadie lo usa hace rato: retoma desde el tramo que quedó a la vista
-    vista.suelta = false; const y = vista.el.scrollTop + 4;
-    return irTramo(vista.tramos.filter(x => x <= y).length - 1);
+    const y = vista.el.getBoundingClientRect().top + 4, k = vista.us.findIndex(u => !u.ns[0].classList.contains('fuera') && u.ns[0].getBoundingClientRect().bottom > y);
+    if (abierto) { abierto = ''; marco(); }
+    return irTramo(vista.tramos.filter(x => x.d <= Math.max(0, k)).length - 1);
   }
   vista.resta -= dt;
   const n = Math.min(vista.tramos.length, modo === 'rota' ? 4 : 30);   // rotando, a lo sumo cuatro tramos por sección
   if (modo === 'rota') $('tabs').querySelector('[aria-current]').style.setProperty('--avance', Math.min(1, (vista.i + 1 - vista.resta / vista.dura) / n));
   if (vista.resta > 0) return;
-  if (vista.i + 1 < n) irTramo(vista.i + 1);
+  if (vista.i + 1 < n) irTramo(vista.i + 1, true);
   else if (modo === 'rota') { reiniciar(); mostrar(IDS[(IDS.indexOf(actual) + 1) % IDS.length], true); }
-  else if (n > 1) irTramo(0); else vista.resta = vista.dura;
+  else if (n > 1) irTramo(0, true); else vista.resta = vista.dura;
 }, 250);
-
-// En la columna, los renglones que no entran se ocultan enteros, de abajo hacia arriba: nunca medio renglón.
-function ajustarLateral() {
-  const l = $('lateral');
-  l.querySelectorAll('[hidden]').forEach(x => { x.hidden = false; });
-  if (MOVIL.matches || l.querySelector('.corre')) return;
-  const filas = [...l.querySelectorAll('.widget:not(.ficha-dip) > :not(h2), #lateral > .fte')];
-  while (l.scrollHeight > l.clientHeight + 1 && filas.length) {
-    const f = filas.pop(), w = f.closest('.widget'); f.hidden = true;
-    if (w && [...w.children].slice(1).every(x => x.hidden)) w.hidden = true;
-  }
-}
 // En el pie, las cotizaciones que no entran se ocultan enteras, de la menos a la más importante.
 function ajustarPie() {
   const c = $('cot'), xs = [...c.querySelectorAll('[data-p]')].sort((a, b) => a.dataset.p - b.dataset.p);
@@ -1226,32 +1312,28 @@ function ajustarPie() {
 
 // ---------------------------------------------------------------- encabezado y pie
 function reloj() {
-  const n = new Date(), larga = n.toLocaleDateString('es-AR', {timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long'}).replace(',', '');
-  poner('hora', horaAR(n)); poner('fecha', mayus(larga)); poner('fecha-breve', DIAS[new Date(hoyISO() + 'T12:00').getDay()].slice(0, 3) + ' ' + fecha(hoyISO()));
+  const n = new Date();
+  poner('hora', horaAR(n)); poner('fecha', mayus(n.toLocaleDateString('es-AR', {timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long'}).replace(',', '')));
 }
-function viene() {   // la próxima sesión, la próxima comisión de Leconte y en qué período estamos
-  const od = LIVE.hcd_od, f = fechaOD(od), hoy = hoyISO(), p = periodo(), xs = [];
-  if (f && f >= hoy) xs.push([`${f === hoy ? 'Hoy hay sesión' : `Sesión el ${conDia(f)}`}${horaOD(od)}`, f === hoy ? 'hoy' : 'va']);
-  const c = p.ordinario && reuniones().find(x => x.leconte);
-  if (c) xs.push([`${mayus(cuandoEs(c))}, ${c.hora} h: ${esc(comCorta(c.nombre))}`, c.k ? '' : 'hoy']);
-  if (!c) xs.push([p.t, '']);
-  poner('viene', xs.map(([t, k]) => `<span class="${k}">${t}</span>`).join('')); poner('viene-movil', xs.map(x => x[0]).join(' · '));
+function viene() {   // debajo de la fecha: la próxima sesión, la próxima comisión de Leconte o el período
+  const f = fechaOD(LIVE.hcd_od), hoy = hoyISO(), p = periodo(), c = p.ordinario && reuniones().find(x => x.leconte), h = horaOD(LIVE.hcd_od);
+  poner('viene', f && f >= hoy ? (f === hoy ? `Hoy hay sesión${h}` : `Sesión el ${conDia(f)}${h}`) : c ? `${mayus(cuandoEs(c))} ${c.hora}: ${esc(comCorta(c.nombre))}` : p.t);
+  $('viene').className = f === hoy || (c && !c.k && !(f > hoy)) ? 'hoy' : '';
 }
 let sinConexion = false;
-const GIRO = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 4v7h-7"/></svg>';
 function pie() {
   const al = f => diasDe(f) > 1 ? ` <small>al ${fecha(f.slice(0, 10))}</small>` : '';   // un dato de anteayer o más viejo va con su fecha
-  const dif = (v, a) => { const d = a ? (v / a - 1) * 100 : null; return d == null ? '' : ` <small>${Math.abs(d) < .05 ? 'sin cambios' : (d > 0 ? '▲ ' : '▼ ') + pct(Math.abs(d))}</small>`; };
+  const dif = (v, a) => { const d = a ? (v / a - 1) * 100 : null; return d == null || Math.abs(d) < .05 ? '' : ` <small>${d > 0 ? '+' : '−'}${pct(Math.abs(d))}</small>`; };
   const casas = {Oficial: ['Dólar oficial', 6], Blue: ['Blue', 5], Bolsa: ['MEP', 2], 'Contado con liquidación': ['CCL', 1]}, r = LIVE.riesgo_pais;
-  const xs = (LIVE.dolar || []).filter(d => casas[d.casa]).map(d => `<div data-p="${casas[d.casa][1]}"><span>${casas[d.casa][0]}</span> <b>$ ${num(d.venta)}</b>${al(d.fecha) || dif(d.venta, d.antes)}</div>`);
-  if (r) xs.push(`<div data-p="4"><span>Riesgo país</span> <b>${num(r.valor)}</b>${al(r.fecha) || dif(r.valor, r.antes)}</div>`);
+  const xs = (LIVE.dolar || []).filter(d => casas[d.casa]).map(d => `<div data-p="${casas[d.casa][1]}">${casas[d.casa][0]} <b>$ ${num(d.venta)}</b>${al(d.fecha) || dif(d.venta, d.antes)}</div>`);
+  if (r) xs.push(`<div data-p="4">Riesgo país <b>${num(r.valor)}</b>${al(r.fecha) || dif(r.valor, r.antes)}</div>`);
   // en el teléfono es una cinta que se desliza sola; el contenido va dos veces para que el giro no tenga cortes
   poner('cot', MOVIL.matches && !CALMA.matches && xs.length ? `<div class="pista"><div class="vuelta">${xs.join('')}</div><div class="vuelta" aria-hidden="true">${xs.join('')}</div></div>` : xs.join(''));
   const pista = $('cot').querySelector('.pista'); if (pista) pista.style.setProperty('--dur', Math.max(12, pista.scrollWidth / 70) + 's');
   // con más de 3 horas o una fuente caída, en ámbar; con más de 8 o sin conexión, en rojo
   const t = LIVE.actualizado && new Date(LIVE.actualizado), h = (Date.now() - t) / 36e5, n = Object.keys(FUENTES).filter(caida).length;
   $('act').className = 'act' + (sinConexion || h > 8 ? ' mal' : h > 3 || n ? ' ojo' : '');
-  poner('act', `<span class="porque">${sinConexion ? 'Sin conexión · ' : n ? plural(n, 'fuente caída', 'fuentes caídas') + ' · ' : ''}</span>Datos: ${!t ? 'sin leer' : (diaAR(t) === hoyISO() ? '' : fecha(diaAR(t)) + ' ') + horaAR(t)} ${GIRO}`);
+  poner('act', `<span class="porque">${sinConexion ? 'Sin conexión. ' : n ? plural(n, 'fuente caída', 'fuentes caídas') + '. ' : ''}</span>Datos: ${!t ? 'sin leer' : (diaAR(t) === hoyISO() ? '' : fecha(diaAR(t)) + ' ') + horaAR(t)} ${GIRO}`);
   ajustarPie();
 }
 let borrar;
@@ -1264,40 +1346,40 @@ function ayuda() {
   const teclas = {'← →': 'sección anterior o siguiente', '↑ ↓': 'subir o bajar', '1 a 7': 'ir directo a una sección', Espacio: 'pausar o seguir rotando', '+ −': 'tamaño de la letra', F: 'pantalla completa', R: 'volver a leer los datos'};
   d.innerHTML = `<div class="cierre"><h2 id="ayuda-t">Ayuda del panel</h2><button type="button" class="boton" data-a="ayuda">Cerrar</button></div>
     <div class="dos"><section><h3>Teclas</h3><dl>${Object.entries(teclas).map(([k, t]) => `<dt>${k}</dt><dd>${t}</dd>`).join('')}</dl></section>
-    <section><h3>Fuentes</h3><dl>${Object.entries(FUENTES).map(([k, t]) => { const f = falla(k); return `<dt>${t}</dt><dd>${f ? `<span class="chip ojo">${viejo(k) ? 'sin datos nuevos' : 'sin respuesta'} desde el ${fecha(diaAR(new Date(f)))}</span>` : 'al día'}</dd>`; }).join('')}</dl></section>
-    <section><h3>Datos cargados a mano</h3><dl>${[['Calendario electoral', ELEC], ['Encuestas', ENC], ['Intendencias', INT]].map(([t, d]) => `<dt>${t}</dt><dd>${!d?.actualizado ? 'sin leer' : diasDe(d.actualizado) > 30 ? `<span class="chip ojo">del ${fecha(d.actualizado, true)}: conviene revisarlo</span>` : 'del ' + fecha(d.actualizado, true)}</dd>`).join('')}</dl></section></div>
+    <section><h3>Fuentes</h3><dl>${Object.entries(FUENTES).map(([k, t]) => { const f = falla(k); return `<dt>${t}</dt><dd>${f ? `<span class="ojo">${viejo(k) ? 'sin datos nuevos' : 'sin respuesta'} desde el ${fecha(diaAR(new Date(f)))}</span>` : 'al día'}</dd>`; }).join('')}</dl></section>
+    <section><h3>Datos cargados a mano</h3><dl>${[['Calendario electoral', ELEC], ['Encuestas', ENC], ['Intendencias', INT]].map(([t, d]) => `<dt>${t}</dt><dd>${!d?.actualizado ? 'sin leer' : diasDe(d.actualizado) > 30 ? `<span class="ojo">del ${fecha(d.actualizado, true)}: conviene revisarlo</span>` : 'del ' + fecha(d.actualizado, true)}</dd>`).join('')}</dl></section></div>
     <p class="fte">Un robot gratuito de GitHub lee las fuentes cada media hora. Ni el panel ni el robot gastan tokens de Claude: solo se gastan al pedirle cambios en el chat.</p>`;
   d.showModal();
 }
 
 // ---------------------------------------------------------------- acciones (data-a, con su valor en data-v)
 const suave = () => CALMA.matches ? 'auto' : 'smooth';
-const alDetalle = () => { if (MOVIL.matches) (vista.el.querySelector('.det') || $('lateral').firstElementChild)?.scrollIntoView({block: 'start', behavior: suave()}); };
-const elec = cambios => { Object.assign(EL, {menu: false}, cambios); repintar(); };
-// en el teléfono, si ya se había bajado, vuelve al título de la sección (justo debajo de las pestañas, que quedan fijas)
-function alTitulo(behavior) { const top = $('main').offsetTop - $('tabs').offsetHeight; if (MOVIL.matches && scrollY > top) scrollTo({top, behavior}); }
+const alDetalle = () => { if (MOVIL.matches) ($('escena').querySelector('.dato') || document.querySelector('.panel')).scrollIntoView({block: 'start', behavior: suave()}); };
+const elige = (cambios, arriba = true) => { Object.assign(EL, cambios); abierto = ''; repintar(arriba); };
+// en el teléfono, si ya se había bajado, vuelve al comienzo de la sección (justo debajo de las pestañas, que quedan fijas)
+function alTitulo(behavior, el = $('main')) { const top = el.offsetTop - $('tabs').offsetHeight; if (MOVIL.matches && scrollY > top) scrollTo({top, behavior}); }
 const ACCIONES = {
   ir(id) { modo = 'fija'; mostrar(id, false); alTitulo('auto'); },   // tocar una pestaña deja fija esa sección hasta tocar "Rotar"
   rotar() {
-    if (modo === 'rota') { modo = 'quieta'; cortar(); return marco(); }
+    if (modo === 'rota') { modo = 'quieta'; tramo(); return marco(); }
     modo = 'rota'; libre = 0; reiniciar(); mostrar(IDS[(IDS.indexOf(actual) + 1) % IDS.length], true);
   },
-  filtro(k) { filtro[actual] = k === filtro[actual] ? Object.keys(actual === 'noticias' ? ORIGENES : FILTROS)[0] : k; repintar(true); alTitulo(suave()); },
+  filtro(k) { filtro[actual] = k === filtro[actual] ? Object.keys(actual === 'noticias' ? ORIGENES : FILTROS)[0] : k; abierto = ''; repintar(true); alTitulo(suave(), document.querySelector('.panel')); },
   grupo(k) {   // del resumen del orden del día a ese grupo de asuntos
     const g = vista.el.querySelector(`[data-g="${CSS.escape(k)}"]`); if (!g) return;
     if (g.matches('details')) g.open = true;
     g.scrollIntoView({block: 'start', behavior: suave()});
   },
-  banca(k) { banca = k === banca ? null : k || null; repintar(); if (banca) alDetalle(); },
-  menu() { EL.menu = !EL.menu; marco(); },
-  vista(k) { elec({vista: k, lugar: '', muni: ''}); vista.el.scrollTop = 0; medir(); },
-  jur(k) { elec({vista: 'calendario', jur: k === EL.jur ? 'nacional' : k}); alDetalle(); },
-  eleccion(k) { elec({vista: 'comparar', ele: k}); },
-  zona(k) { elec({ctes: !!k, lugar: ''}); },
-  lugar(k) { const v = k && EL.ctes ? 'd:' + k : k; elec({lugar: v === EL.lugar ? '' : v}); if (k) alDetalle(); },
-  depto(n) { elec({vista: 'comparar', ctes: true, lugar: 'd:' + n}); alDetalle(); },
-  muni(n) { elec({muni: n === EL.muni ? '' : n}); if (n) alDetalle(); },
-  simular() { SIM = null; vista.html = ''; repintar(); },
+  banca(k) { banca = k === banca ? null : k || null; repintar(true); if (banca && MOVIL.matches) document.querySelector('.panel').scrollIntoView({block: 'start', behavior: suave()}); },
+  menu(k) { abierto = abierto === k ? '' : k; marco(); },
+  vista(k) { elige({vista: k, lugar: '', muni: ''}); alTitulo(suave()); },
+  jur(k) { elige({vista: 'calendario', jur: k === EL.jur ? 'nacional' : k}); alDetalle(); },
+  eleccion(k) { elige({vista: 'comparar', ele: k}, false); },
+  zona(k) { elige({ctes: !!k, lugar: ''}); },
+  lugar(k) { const v = k && EL.ctes ? 'd:' + k : k; elige({lugar: v === EL.lugar ? '' : v}); if (k) alDetalle(); },
+  depto(n) { elige({vista: 'comparar', ctes: true, lugar: 'd:' + n}); alDetalle(); },
+  muni(n) { elige({muni: n === EL.muni ? '' : n}); if (n) alDetalle(); },
+  simular() { SIM = null; vista.html = ''; repintar(true); },
   letra(d) { letra(+d); },
   pantalla() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen?.().catch(() => {}); },
   ayuda, async refrescar() {
@@ -1309,7 +1391,7 @@ const ACCIONES = {
 };
 document.addEventListener('click', e => {
   const t = e.target.closest?.('[data-a]');
-  if (EL.menu && !e.target.closest?.('.menu')) { EL.menu = false; marco(); }
+  if (abierto && !e.target.closest?.('.menu')) { abierto = ''; marco(); }
   if (!t || (t.matches('a') && (e.ctrlKey || e.metaKey || e.shiftKey))) return;   // con Ctrl, la pestaña se abre aparte
   e.preventDefault(); usar(120);
   ACCIONES[t.dataset.a](t.dataset.v || ''); url();
@@ -1318,7 +1400,7 @@ document.addEventListener('keydown', e => {
   if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
   avivar();
   const k = e.key, t = e.target;
-  if (k === 'Escape' && EL.menu) { EL.menu = false; return marco(); }
+  if (k === 'Escape' && abierto) { abierto = ''; return marco(); }
   if (t.matches?.('input') || $('ayuda').open) return;
   if ((k === 'Enter' || k === ' ') && t.matches?.('path,g')) { e.preventDefault(); return t.dispatchEvent(new MouseEvent('click', {bubbles: true, cancelable: true})); }
   if (k === ' ' && t.closest?.('a,button,summary')) return;   // ahí el espacio es para ese control
@@ -1348,7 +1430,11 @@ function avivar() {   // el puntero y los controles se esconden solos a los 3 se
   if (b.contains('quieto')) { b.remove('quieto'); ajustarPie(); }
   esconder = setTimeout(() => { b.add('quieto'); ajustarPie(); }, 3000);
 }
-document.addEventListener('toggle', e => { const g = e.target.dataset?.g; if (!g) return; if (e.target.open) abiertos.add(g); else abiertos.delete(g); if (vista) { const {i} = vista; medir(); vista.i = Math.min(i, vista.tramos.length - 1); } }, true);
+document.addEventListener('toggle', e => {
+  const g = e.target.dataset?.g; if (!g || !vista) return;
+  if (e.target.open) abiertos.add(g); else abiertos.delete(g);
+  const y = vista.el.scrollTop; vista.html = contenido(); medir(vista.i); vista.el.scrollTop = y;
+}, true);
 $('cot').addEventListener('pointerdown', () => { $('cot').classList.add('toca'); setTimeout(() => $('cot').classList.remove('toca'), 15e3); });
 
 // Tamaño de letra de cada pantalla. Ctrl + y Ctrl − no sirven acá porque todo se mide por la ventana.
@@ -1360,7 +1446,9 @@ function letra(d) {
   if (d) { try { localStorage.setItem('panel-letra', Z); } catch { /* sin almacenamiento */ } globo(`Letra al ${Math.round(Z * 100)} %`); }
   acomodar();
 }
-function acomodar() { if (vista) { repintar(); medir(); } ajustarPie(); }
+function acomodar() {
+  const b = document.body.classList, t = $('tabs'); b.remove('justo'); b.toggle('justo', !MOVIL.matches && t.scrollWidth > t.clientWidth + 1); b.toggle('grande', innerWidth / rem() < 33.5);
+  if (vista) { const {i} = vista; repintar(); medir(i); } ajustarPie(); }
 let espera;
 addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(acomodar, 150); });
 MOVIL.addEventListener('change', () => { if (LIVE.actualizado) pie(); });
@@ -1404,8 +1492,8 @@ addEventListener('online', cargar); addEventListener('offline', () => { sinConex
 if (!IDS.includes(P.get('s'))) modo = 'rota';
 const F = P.get('f') || '';
 if (F in FILTROS || F.startsWith('com:')) filtro.proyectos = F; else if (F in ORIGENES) filtro.noticias = F;
-$('tabs').innerHTML = IDS.map(id => `<a href="?s=${id}" data-a="ir" data-v="${id}"><span>${SECCIONES[id].corto}</span></a>`).join('');
-hoja.innerHTML = `<div class="pagina ya ver">${esqueleto()}</div>`;
+$('tabs').innerHTML = IDS.map(id => `<a href="?s=${id}" data-a="ir" data-v="${id}"><i></i><span data-t="${SECCIONES[id].corto}">${SECCIONES[id].corto}</span></a>`).join('');
+hoja.innerHTML = `<div class="pagina ver">${esqueleto()}</div>`;
 letra(0); reloj(); despierto(); cargar(); revisarVersion();
 setInterval(reloj, 5000);
 setInterval(() => { if (BASE.proyectos) { viene(); pie(); } }, 6e4);

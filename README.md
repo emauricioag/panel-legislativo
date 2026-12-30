@@ -8,9 +8,9 @@ Es gratis de punta a punta: la página la sirve GitHub Pages y los datos los baj
 
 ## En dos minutos
 
-- **En la TV:** abrir la dirección, tocar la tecla **F** (pantalla completa) y dejarla. Pasa sola de una sección a otra. Si una no entra entera, la muestra por partes, sin cortar tarjetas por la mitad.
-- **En el teléfono:** abrir la dirección e instalarla como app ("Agregar a la pantalla de inicio"). No rota: cada pestaña muestra su sección completa.
-- **Para dejar fija una sección:** tocar su pestaña. "Rotar" vuelve al modo automático.
+- **En la TV:** abrir la dirección, tocar la tecla **F** (pantalla completa) y dejarla. Pasa sola de una sección a otra. Si una no entra entera, la muestra por partes, sin cortar ningún renglón.
+- **En el teléfono:** abrir la dirección e instalarla como app ("Agregar a la pantalla de inicio"). No rota: cada sección se ve completa.
+- **Para dejar fija una sección:** tocar su nombre arriba. "Rotar" vuelve al modo automático.
 - **Datos nuevos:** el robot los busca cada 25 minutos de día y cada 55 de noche; la página los relee cada 10 minutos. Tocar "Datos: hh:mm" abajo a la derecha (tecla **R**) los relee en el momento.
 - **Ayuda en pantalla:** tecla **?**. Muestra las teclas y si cada fuente está respondiendo.
 
@@ -19,7 +19,7 @@ Es gratis de punta a punta: la página la sirve GitHub Pages y los datos los baj
 | Documento | Qué tiene |
 |---|---|
 | [Uso](docs/uso.md) | Cómo se usa en la TV, en la computadora y en el teléfono; teclas, botones y parámetros de la dirección |
-| [Secciones](docs/secciones.md) | Qué muestra cada sección, su columna lateral y las vistas del Mapa electoral |
+| [Secciones](docs/secciones.md) | Qué muestra cada sección, qué va en grande y las vistas del Mapa electoral |
 | [App (PWA)](docs/pwa.md) | Cómo se instala, cómo funciona sin conexión y cómo se actualiza sola |
 | [Robot de datos](docs/robot.md) | El workflow de GitHub Actions, los scripts, las fuentes y qué hacer si una falla |
 | [Archivos de datos](docs/datos.md) | Cada archivo de `data/`, qué lo escribe y qué campos tiene |
@@ -31,7 +31,7 @@ Es gratis de punta a punta: la página la sirve GitHub Pages y los datos los baj
 index.html               toda la página: estilos, estructura y código (sin dependencias)
 manifest.webmanifest     datos de la app instalable
 sw.js                    service worker: copia para usar sin conexión
-assets/                  escudo, íconos de la app, logo de LLA, tipografía y fotos de los diputados
+assets/                  logos de la Cámara y de LLA, íconos de la app, tipografía y fotos de los diputados
 data/                    los datos que lee la página (ver docs/datos.md)
 scripts/actualizar.py    robot: dólar, riesgo país, Boletín Oficial, orden del día, noticias, expedientes
 scripts/boletin.py       robot: lee cada edición del Boletín Oficial y qué normas trae

@@ -39,7 +39,7 @@ Uno por proyecto de Leconte, del más nuevo al más viejo.
 {"expte": "20619", "tipo": "Ley", "tema": "Silencio positivo en las autorizaciones administrativas", "comision": "Asuntos Constitucionales y Legislación General", "estado": "En comisión"}
 ```
 
-- `expte`: número sin punto. Vacío (`""`) si todavía no tiene número; en ese caso agregar `"buscar"` con una palabra del asunto (expresión regular, sin distinguir mayúsculas). Cuando el robot trae la ficha nueva que coincide, la tarjeta se reemplaza sola.
+- `expte`: número sin punto. Vacío (`""`) si todavía no tiene número; en ese caso agregar `"buscar"` con una palabra del asunto (expresión regular, sin distinguir mayúsculas). Cuando el robot trae la ficha nueva que coincide, el renglón se reemplaza solo.
 - `tipo`: `Ley`, `Resolución` o `Declaración` (con tilde; así funcionan los filtros).
 - `comision`: si son varias, separadas con punto y coma. De acá sale el cuadro "En qué comisión están" y su filtro.
 - `estado`: texto libre. Lo que va después de un punto y coma se muestra abajo, en chico (por ejemplo, "Media sanción (18/11); pasa al Senado"). Los filtros lo leen por palabras: "aprob" o "sanci" (aprobado), "media sanci", "comisi" o "ingres" (en comisión), "prefer" (con preferencia, por ejemplo "Con preferencia para la próxima sesión"). Si la ficha de la Cámara muestra algo más nuevo, el panel lo usa en lugar de este texto.

@@ -44,15 +44,25 @@ Todo está en `index.html`: estilos al principio, estructura en el medio y códi
 
 | Parte | Qué hay |
 |---|---|
-| Datos y textos | Fechas, números, estados de los proyectos, armado de cada tarjeta |
-| `SECCIONES` | Una entrada por pestaña: `titulo`, `acciones` (botones de arriba), `hoja` (el contenido), `lateral` (la columna) y `punto` (cuándo avisa que hay algo nuevo) |
-| Mapa electoral | Las vistas a la vista están en `VISTAS` y las del botón Más, en `MAS`; cada una tiene su función `vista…()` |
-| Pintar y rotar | `mostrar()` cambia de sección, `repintar()` la vuelve a armar sin perder el lugar y `tramosDe()` decide dónde se corta |
+| Datos y textos | Fechas, números, estados de los proyectos, el recorrido de cada uno (`ruta()`) y el armado de cada renglón (`fila()`) |
+| `SECCIONES` | Una entrada por sección: `d` (disposición: `b`, violeta arriba; `a`, violeta a la izquierda), `titulo` y `acciones` (arriba de la lista), `escena` (lo que va en grande), `hoja` (la lista), `peso` (qué renglón sube a la escena) y `punto` (cuándo avisa que hay algo nuevo) |
+| Mapa electoral | Las vistas a mano están en `VISTAS` y las del botón Más, en `MAS`; cada una tiene su función `vista…()`, que devuelve el título, la escena y el detalle |
+| Pintar y rotar | `mostrar()` cambia de sección, `repintar()` la vuelve a armar sin perder el lugar, `repartir()` decide qué renglones van en cada tramo y `escena()` busca la letra más grande que entra |
 | `ACCIONES` | Lo que hace cada botón, según su atributo `data-a` |
 
-Los colores y las medidas están como variables al principio de los estilos (`:root`). Todo se mide en `rem`, que depende del tamaño de la pantalla y de A− / A+; no usar píxeles para letras ni márgenes.
+Los colores y las medidas están como variables al principio de los estilos (`:root`). Todo se mide en `rem`, que depende del tamaño de la pantalla; lo que va en la lista usa además `var(--p)`, que es la unidad que cambia con A− y A+. No usar píxeles para letras ni márgenes.
 
-La tipografía es Inter, guardada en `assets/inter.woff2` para que la página no dependa de otro sitio. Sale del paquete `@fontsource-variable/inter` (alfabeto latino) y tiene licencia libre SIL OFL 1.1.
+### Criterio del diseño
+
+Quedó elegido el 29/12/2026 entre varias propuestas. Al sumar algo, mantenerlo:
+
+- Un solo tema en grande por pantalla, sobre violeta; el resto, en una lista sobre blanco. El amarillo marca lo de hoy o lo de Leconte, y nada más.
+- Nada repetido: lo que está en grande no va también en la lista.
+- Nada cortado: ni puntos suspensivos ni renglones por la mitad. Un texto largo se corta donde termina una idea (`corto()`).
+- Colores planos: sin degradados, sombras, bordes redondeados, etiquetas con fondo ni tarjetas iguales en grilla.
+- El violeta es el de La Libertad Avanza. Celeste o amarillo a pantalla completa pueden leerse como otros partidos.
+
+La tipografía es Montserrat, guardada en `assets/montserrat.woff2` para que la página no dependa de otro sitio. Sale del paquete `@fontsource-variable/montserrat` (alfabeto latino) y tiene licencia libre SIL OFL 1.1. El logo de la Cámara (`assets/camara.svg`) está sacado en vectores del Reglamento oficial, edición de marzo de 2026.
 
 ### Pruebas automáticas
 
@@ -86,5 +96,5 @@ En la carpeta del repositorio, `python3 -m http.server 8000` y abrir `http://loc
 | La ayuda marca un dato cargado a mano con "conviene revisarlo" | Ese archivo (calendario electoral, encuestas o intendencias) tiene más de 30 días. Revisarlo y subir su `actualizado`. |
 | Una foto nueva no aparece en la app instalada | Falta subir `CACHE` en `sw.js`. |
 | El orden del día dice que no trae asuntos numerados | Puede ser una asamblea, que no los tiene. Si no, cambió el formato del PDF de la Cámara: revisar `ordenes.py`. |
-| El Boletín muestra "El detalle de las normas está en el PDF" | Esa edición vino escaneada o con otro formato: revisar `actos()` en `boletin.py`. |
+| El Boletín dice "El detalle de… está en el PDF" | Esa edición vino escaneada o con otro formato: revisar `actos()` en `boletin.py`. |
 | La letra se ve muy grande o muy chica | A− y A+ (se guarda en ese navegador) o `?z=` en la dirección. |
