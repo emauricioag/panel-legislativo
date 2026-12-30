@@ -100,3 +100,17 @@ Herramientas para las elecciones 2027. En el panel blanco hay tres vistas a mano
 | Más → **Simulador** | Se cargan porcentajes a mano y reparte las bancas de la Legislatura por D'Hondt. El piso de 3 % es de referencia y se puede cambiar. | `elecciones.json` (`reparto`) |
 
 Un mismo espacio lleva siempre el mismo color, en todas las elecciones.
+
+### El mapa en el teléfono
+
+En la TV y la computadora el mapa va a la izquierda y, a la derecha, el título con el dato arriba y las referencias abajo. En un teléfono (hasta 640 píxeles de ancho) el orden es otro, para que se sepa qué muestra el mapa sin bajar:
+
+1. Los botones para elegir elección, si la vista los tiene (Comparar).
+2. El título y el dato.
+3. El mapa. El de la Argentina es alto y angosto: ocupa media pantalla y lleva las referencias al costado, con los números alineados a la derecha. El de Corrientes ocupa todo el ancho y lleva las referencias debajo.
+
+Si la letra es muy grande o el teléfono muy angosto (cuando entran menos de 34 `rem` a lo ancho, que es cuando el cuerpo lleva la clase `grande`), el mapa de la Argentina también va a todo el ancho, con las referencias debajo.
+
+Al tocar una provincia, un departamento o un municipio cambia el título y la página se acomoda para que quede arriba; el mapa sigue a la vista y se puede tocar otro lugar. El detalle (fechas por etapa, resultados) está más abajo, en lo blanco.
+
+Entre 641 y 900 píxeles (una tableta de pie) el mapa va primero y el título debajo: entran los dos en la pantalla.

@@ -57,6 +57,7 @@ Con menos de 900 píxeles de ancho la página cambia de forma:
 - Las secciones quedan fijas arriba al bajar.
 - Lo que va en grande está arriba y la lista, abajo. En la Cámara, la ficha del diputado va debajo del hemiciclo.
 - En Proyectos, tocar un renglón lo abre ahí mismo con su recorrido; tocarlo otra vez lo cierra. El ojo y la flecha de cada proyecto están siempre a la vista.
+- En el Mapa electoral, primero van el título y el dato, y después el mapa. El de la Argentina ocupa media pantalla y lleva las referencias al costado, así entra todo sin bajar. Al tocar una provincia cambia el título y el mapa sigue a la vista, para tocar otra; sus fechas o sus resultados están más abajo, en lo blanco.
 - Los enlaces chicos ("Abrir el PDF", "Leer la nota", "Orden del día", el número de cada Boletín) se tocan en una zona de unos 40 píxeles de alto, más grande que su letra. No cambia lo que se ve.
 - Las cotizaciones del pie pasan como una cinta que se desliza sola. Al tocarla se frena un rato.
 
