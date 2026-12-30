@@ -1482,7 +1482,12 @@ const ACCIONES = {
     globo(sinConexion ? 'Sin conexión: se muestra lo último que se guardó.' : `${LIVE.actualizado === antes ? 'Ya estaba al día' : 'Hay datos nuevos'}: lo último es de las ${horaAR(new Date(LIVE.actualizado))}. Leerlos no gasta tokens.${mudas ? ` Sin respuesta: ${mudas}.` : ''}`);
   },
 };
+// Ver y descargar aparecen recién cuando alguien usa el panel. Si el toque empezó antes de que se vieran y cayó justo ahí, vale como toque en el renglón.
+let aLaVista = true;
+document.addEventListener('pointerdown', () => { aLaVista = MOVIL.matches || document.body.classList.contains('uso'); }, true);
 document.addEventListener('click', e => {
+  const op = e.detail && !aLaVista && e.target.closest?.('.op');
+  if (op) { e.preventDefault(); return op.closest('.pr')?.querySelector('.t').click(); }
   const t = e.target.closest?.('[data-a]');
   if (abierto && !e.target.closest?.('.menu')) { abierto = ''; marco(); }
   if (!t || (t.matches('a') && (e.ctrlKey || e.metaKey || e.shiftKey))) return;   // con Ctrl, la pestaña se abre aparte
