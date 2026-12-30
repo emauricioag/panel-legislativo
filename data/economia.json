@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-29T17:39-03:00",
- "informe": "261229 Informe Datos económicos B1.md",
+ "actualizado": "2026-12-30T00:19-03:00",
+ "informe": "261230 Informe Datos económicos B1.md",
  "firma": "[[\"ipc_nea\", \"2026-10-01\", \"1,5%\"], [\"ipc\", \"2026-10-01\", \"2,2%\"], [\"salarios\", \"2026-08-01\", \"+1,1%\"], [\"emae\", \"2026-08-01\", \"−1,7%\"], [\"reservas\", \"2026-12-24\", \"US$ 52.978 M\"], [\"dolar\", \"2026-12-29\", \"$ 1.629,97\"]]",
  "periodos": {
   "ipc_nea": "2026-10-01",
@@ -16,8 +16,8 @@
    "ipc": "2026-10-01",
    "salarios": "2026-08-01",
    "emae": "2026-08-01",
-   "reservas": "2026-12-23",
-   "dolar": "2026-12-28"
+   "reservas": "2026-12-24",
+   "dolar": "2026-12-29"
   }
  },
  "indicadores": [
@@ -190,7 +190,7 @@
    "x": "📈 Las reservas del BCRA llegaron a US$ 52.978 M (24/12/2026): +US$ 31.769 M desde diciembre de 2023. #LaLibertadAvanza",
    "diario": true,
    "nota": "Fuente: BCRA, API de estadísticas, variable 1 (reservas internacionales).",
-   "nuevo": true
+   "nuevo": false
   },
   {
    "clave": "dolar",
@@ -217,7 +217,7 @@
    "x": "💵 Dólar mayorista: $ 1.629,97 (29/12/2026), +1,8% en 30 días (BCRA). #LaLibertadAvanza",
    "diario": true,
    "nota": "Fuente: BCRA, API de estadísticas, variable 5 (tipo de cambio mayorista, Com. A 3500).",
-   "nuevo": true
+   "nuevo": false
   }
  ],
  "errores": []
