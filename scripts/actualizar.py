@@ -26,6 +26,7 @@ import ordenes
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIVE = os.path.join(RAIZ, "data", "live.json")
 BASE = os.path.join(RAIZ, "data", "base.json")
+TEXTOS = os.path.join(RAIZ, "textos")   # copia del PDF de cada proyecto de Leconte
 AR = dt.timezone(dt.timedelta(hours=-3))
 HOY = dt.datetime.now(AR)
 UA = "Mozilla/5.0"  # un UA de navegador completo dispara el desafío anti-bots del Senado
@@ -286,7 +287,7 @@ def expedientes_leconte(base, previo, visto=""):
             continue
         try:
             f = fichas.leer(limpio(texto(f"{HCD}/expedientes/{ex}/")))
-            reg = {"asunto": f["asunto"], "comision": f["comision"].rstrip("."), "tipo": f["tipo"]}
+            reg = {"asunto": f["asunto"], "comision": f["comision"].rstrip("."), "tipo": f["tipo"], "ingreso": _iso(f["ingreso"])}
         except Exception as e:  # noqa: BLE001
             print("expediente", ex, e)
             if ant:
@@ -304,6 +305,54 @@ def expedientes_leconte(base, previo, visto=""):
             reg["antes"] = ant.get("antes", "")
         estado[ex] = reg
     return estado, HOY.isoformat(timespec="minutes") if toca else visto
+
+
+def _iso(f):
+    """Pasa "18/11/2026" o "09-12-2026" a "2026-11-18"; si no hay una fecha, devuelve vacío."""
+    m = re.search(r"(\d{2})[/-](\d{2})[/-](\d{4})", f or "")
+    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else ""
+
+
+MAX_PDF = 15 * 1024 * 1024
+
+
+def pdf_expediente(n):
+    """El PDF del proyecto tal como lo publica la Cámara: el mismo que enlaza el orden del día."""
+    return get(f"https://www.hcdcorrientes.gov.ar/boletin/Expte%20{n}.pdf", 60)
+
+
+def textos_proyectos(numeros, carpeta=TEXTOS, bajar=pdf_expediente, pausa=0.3):
+    """Guarda en textos/ una copia del PDF de cada proyecto y devuelve los números que ya la tienen.
+
+    La página la usa para el botón de descargar: un navegador solo deja forzar la descarga de un
+    archivo que sale del mismo sitio que la página. Cada PDF se baja una sola vez. Si la Cámara
+    todavía no lo publicó (404), se vuelve a probar en la corrida siguiente; ante cualquier otra
+    falla no se pide ninguno más hasta la próxima, para no insistirle a un sitio que no responde.
+    """
+    numeros = [n for n in numeros if n.isdigit()]
+    os.makedirs(carpeta, exist_ok=True)
+    seguir = True
+    for n in numeros:
+        destino = os.path.join(carpeta, f"{n}.pdf")
+        if os.path.exists(destino) or not seguir:
+            continue
+        try:
+            datos = bajar(n)
+        except urllib.error.HTTPError as e:
+            print("texto", n, e)
+            seguir = e.code == 404
+            continue
+        except Exception as e:  # noqa: BLE001
+            print("texto", n, e)
+            seguir = False
+            continue
+        if datos[:5] == b"%PDF-" and len(datos) <= MAX_PDF:
+            with open(destino, "wb") as f:
+                f.write(datos)
+        else:
+            print("texto", n, "no es un PDF o pesa más de 15 MB")
+        time.sleep(pausa)  # la primera vez son todos juntos: de a uno y sin apuro
+    return sorted(n for n in numeros if os.path.exists(os.path.join(carpeta, f"{n}.pdf")))
 
 
 def noticias_corrientes():
@@ -406,6 +455,12 @@ def main():
         estado, live["expedientes_visto"] = expedientes_leconte(base, previo.get("expedientes", {}), previo.get("expedientes_visto", ""))
         return estado
     correr("expedientes", expedientes)
+
+    try:  # si falla, la página enlaza el PDF de la Cámara; no cuenta como fuente caída
+        numeros = [p["expte"] for p in base["proyectos"] if p["expte"]]
+        live["textos"] = textos_proyectos(numeros + [n for n in live.get("expedientes", {}) if n not in numeros])
+    except Exception as e:  # noqa: BLE001
+        print("[textos] falló:", e)
 
     live["errores"] = errores
     sin_hora = {k: v for k, v in live.items() if k != "actualizado"}

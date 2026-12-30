@@ -2,7 +2,7 @@
 
 [← Volver al README](../README.md)
 
-Todo lo que muestra el panel sale de los archivos de `data/`. Algunos los escribe el robot y otros se editan a mano.
+Todo lo que muestra el panel sale de los archivos de `data/`. Algunos los escribe el robot y otros se editan a mano. Aparte está la carpeta [`textos/`](#textos), con la copia del PDF de cada proyecto.
 
 | Archivo | Quién lo escribe | Para qué |
 |---|---|---|
@@ -82,7 +82,15 @@ Lo escribe el robot en cada corrida; **no se edita a mano** (se pisaría en la p
 - `bo_corrientes.items`: una entrada por edición, con `fecha`, `numero`, `link`, `archivos` (`nombre` y `link`) y `actos` (`norma`, `fecha` y `que`, el comienzo del artículo 1º). Una edición sin `actos` se vuelve a leer en la próxima corrida.
 - `dolar` y `riesgo_pais`: además del valor, `fecha` y `antes` (el valor del día hábil anterior).
 - `errores`: una entrada por fuente que falla, con `desde` (fecha y hora de la primera falla) y `detalle`. Vacío si anda todo. Si el detalle empieza con "la fuente responde", el sitio contesta pero con un dato atrasado, y `desde` es el día de ese dato.
+- `expedientes`: un objeto por número de expediente de Leconte, con lo que dice su ficha en la Cámara: `asunto`, `comision` (ahí figuran también la aprobación, la media sanción y el expediente del Senado), `tipo`, `ingreso` (fecha de ingreso a la Cámara, `AAAA-MM-DD`; vacío si la ficha no la trae), `nuevo` (está en la Cámara pero no en `base.json`), `visto` (cuándo se lo vio por primera vez), `cambio` (fecha del último cambio de asunto o de comisión) y `antes` (el asunto anterior).
 - `expedientes_visto`: fecha y hora de la última relectura de las fichas de los proyectos.
+- `textos`: los números de expediente que ya tienen su PDF guardado en `textos/`. La página usa esta lista para saber si la flecha de descargar baja la copia o abre el PDF de la Cámara.
+
+## `textos/`
+
+Una copia del PDF de cada proyecto de Leconte, tal como lo publica la Cámara: `textos/20619.pdf` es `hcdcorrientes.gov.ar/boletin/Expte 20619.pdf`. La escribe el robot y **no se edita a mano**. Existe para el botón de descargar (ver [Secciones](secciones.md#proyectos-sproyectos)); para ver el texto, la página enlaza siempre el PDF del sitio de la Cámara.
+
+Cada PDF se baja una sola vez. Si la Cámara reemplaza el de un proyecto, borrar ese archivo de `textos/` y el robot lo baja de nuevo en la corrida siguiente.
 
 ## `diputados.json`
 

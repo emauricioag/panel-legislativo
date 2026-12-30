@@ -10,7 +10,9 @@ import os
 import pathlib
 import re
 import sys
+import tempfile
 import unittest
+import urllib.error
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "scripts"))
@@ -62,6 +64,47 @@ class Datos(unittest.TestCase):
         sw = pathlib.Path(RAIZ, "sw.js").read_text(encoding="utf-8")
         for ruta in re.findall(r"'((?:assets|data)/[^']+|index\.html|manifest\.webmanifest)'", sw):
             self.assertTrue(os.path.exists(os.path.join(RAIZ, ruta)), ruta)
+
+
+class Textos(unittest.TestCase):
+    """La copia del PDF de cada proyecto (textos/), que usa el botón de descargar."""
+
+    def test_baja_cada_pdf_una_sola_vez(self):
+        pedidos = []
+
+        def bajar(n):
+            pedidos.append(n)
+            if n == "20002":  # la Cámara todavía no lo publicó
+                raise urllib.error.HTTPError("", 404, "Not Found", {}, None)
+            return b"<html>no es un PDF</html>" if n == "20003" else b"%PDF-1.4 texto"
+
+        with tempfile.TemporaryDirectory() as d:
+            lista = ["20001", "20002", "20003", "20004", "", "../20005"]
+            self.assertEqual(actualizar.textos_proyectos(lista, d, bajar, 0), ["20001", "20004"])
+            self.assertEqual(pedidos, ["20001", "20002", "20003", "20004"])
+            self.assertEqual(sorted(os.listdir(d)), ["20001.pdf", "20004.pdf"])
+            actualizar.textos_proyectos(["20001", "20004"], d, bajar, 0)
+            self.assertEqual(len(pedidos), 4, "lo que ya está guardado no se vuelve a pedir")
+
+    def test_si_la_camara_no_responde_no_insiste(self):
+        pedidos = []
+
+        def bajar(n):
+            pedidos.append(n)
+            raise TimeoutError("sin respuesta")
+
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(actualizar.textos_proyectos(["20001", "20002"], d, bajar, 0), [])
+        self.assertEqual(pedidos, ["20001"])
+
+    def test_lo_que_anuncia_live_esta_guardado(self):
+        for n in data("live").get("textos", []):
+            self.assertTrue(os.path.exists(os.path.join(RAIZ, "textos", n + ".pdf")), f"falta textos/{n}.pdf")
+
+    def test_fecha_de_ingreso(self):
+        self.assertEqual(actualizar._iso("18/11/2026"), "2026-11-18")
+        self.assertEqual(actualizar._iso("09-12-2026"), "2026-12-09")
+        self.assertEqual(actualizar._iso(""), "")
 
 
 class Fichas(unittest.TestCase):

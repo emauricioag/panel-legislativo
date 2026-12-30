@@ -26,6 +26,8 @@ El service worker usa dos reglas:
 1. **La página y los datos** (`index.html`, `manifest.webmanifest` y todo `data/*.json`): **primero la red**. Pide la versión publicada y guarda una copia. Si no hay conexión usa la copia, y también si la red tarda más de 5 segundos; en ese caso lo nuevo queda guardado igual cuando termina de llegar. Un JSON mal formado (un archivo editado a mano con un error) no se guarda ni se entrega: sigue valiendo la copia buena.
 2. **Fotos, íconos y tipografía**: **primero la copia**. Si ya los tiene, no los vuelve a bajar.
 
+Los PDF de los proyectos (`textos/`) no pasan por el service worker: se piden siempre a la red y no se guardan en el equipo, así que ver o descargar un texto necesita conexión.
+
 Al instalarse guarda de entrada lo básico: la página, el manifest, la tipografía, los dos logos, el ícono y los archivos de datos. Las fotos de los diputados se guardan la primera vez que se ven.
 
 Si no hay conexión, el pie se pone en rojo junto a la hora de los datos que se están viendo (en pantallas grandes dice además "Sin conexión"). Cuando vuelve, la página se actualiza sola.

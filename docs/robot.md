@@ -20,7 +20,7 @@ El cron (`7,37 * * * *`) queda solo para **rearrancar la cadena** si se corta. S
 1. Se fija si ya hay una cadena andando.
 2. Baja el repositorio e instala `pdftotext` (poppler-utils) y `pypdf`, para leer los PDF.
 3. Corre `scripts/actualizar.py`, `scripts/diputados.py` y `scripts/economia.py`, cada uno en su paso. Si uno falla, los demás siguen igual y la cadena no se corta.
-4. Si algo cambió, hace un commit con el mensaje "Datos dd/mm hh:mm" a nombre de `panel-bot` y lo sube a `main`.
+4. Si algo cambió en `data/`, en `informes/` o en `textos/`, hace un commit con el mensaje "Datos dd/mm hh:mm" a nombre de `panel-bot` y lo sube a `main`.
 5. Corre `scripts/avisos.py`: avisa si algo lleva más de un día fallando (ver [Avisos](#avisos-cuando-algo-falla)).
 6. Espera y lanza la próxima corrida.
 
@@ -35,7 +35,7 @@ Una corrida a mano con una cadena andando no la duplica: hace su trabajo y no la
 
 ## `scripts/actualizar.py`
 
-Escribe `data/live.json`. Usa la biblioteca estándar de Python, `pdftotext` y `pypdf`.
+Escribe `data/live.json` y guarda en `textos/` la copia del PDF de cada proyecto de Leconte. Usa la biblioteca estándar de Python, `pdftotext` y `pypdf`.
 
 Cada fuente va por separado: **si una falla, se conserva el último dato bueno** y el resto sigue. En `live.json` → `errores` queda desde cuándo falla y por qué. Si pasa más de un día, la página lo avisa: el pie se pone en ámbar ("1 fuente caída"), la sección muestra la fecha del último dato y la ayuda (tecla `?`) dice cuál es. Si nada cambió, no reescribe el archivo y no hay commit.
 
@@ -51,7 +51,8 @@ Cada fuente va por separado: **si una falla, se conserva el último dato bueno**
 | `nacionales` | Google Noticias, sección Nacional | Titulares |
 | `medios` | RSS de La Derecha Diario | Solo política y economía |
 | `finanzas_argy` | t.me/s/FinanzasArgy (canal público, sin cuenta) | Últimos mensajes |
-| `expedientes` | Ficha de cada expediente de Leconte en hcdcorrientes.gov.ar y el feed de expedientes a su nombre | Asunto, comisión y tipo; marca los nuevos y los que cambiaron (con fecha y el asunto anterior) |
+| `expedientes` | Ficha de cada expediente de Leconte en hcdcorrientes.gov.ar y el feed de expedientes a su nombre | Asunto, comisión, tipo y fecha de ingreso; marca los nuevos y los que cambiaron (con fecha y el asunto anterior) |
+| `textos` | El PDF de cada proyecto de Leconte (`hcdcorrientes.gov.ar/boletin/Expte N.pdf`) | Los números de expediente cuyo PDF ya está copiado en `textos/` |
 | `actualizado` | — | Fecha y hora de la última corrida con cambios |
 
 Detalles:
@@ -61,6 +62,7 @@ Detalles:
 - La variación diaria del dólar y del riesgo país sale de comparar con el valor guardado del día anterior: después de un corte largo, tarda un día hábil en volver a aparecer.
 - **Dato viejo.** Si la fuente del dólar o del riesgo país responde pero su último dato tiene cuatro días hábiles o más, se anota en `errores` como si estuviera caída ("la fuente responde, pero su último dato es del dd/mm"). El dato se muestra igual. Aparte, el pie de la página pone la fecha ("al 25/12") al lado de cualquier cotización que no sea de hoy o de ayer.
 - **Fichas de los proyectos de Leconte.** El feed de expedientes a su nombre se mira en cada corrida, así uno nuevo aparece enseguida. Las fichas ya conocidas se releen cada 3 horas (los miércoles, día de sesión, cada hora): `expedientes_visto` guarda la hora de la última lectura.
+- **Textos de los proyectos.** Después de las fichas, el robot copia a `textos/N.pdf` el PDF de cada proyecto de Leconte (los de `base.json` y los nuevos que aparecen en el feed) y anota en `textos` cuáles tiene. Sirve para el botón de descargar de la página: un navegador solo deja forzar la descarga de un archivo que sale del mismo sitio que la página, y la Cámara no da permiso para bajarlo desde otro. Cada PDF **se baja una sola vez**; lo que ya está guardado no se vuelve a pedir. Si la Cámara todavía no publicó el PDF (responde 404), se prueba de nuevo en la corrida siguiente. Ante cualquier otra falla no se pide ninguno más hasta la próxima corrida, para no insistirle a un sitio que no responde. Solo se guarda lo que es un PDF de hasta 15 MB. No cuenta como fuente: si falla no hay aviso, y mientras tanto la flecha de la página abre el PDF de la Cámara.
 - Ante un corte o una demora de la conexión, espera 4 segundos y prueba una vez más. Las dos búsquedas de Google Noticias van separadas por 3 segundos.
 - Usa un "User-Agent" corto a propósito: uno de navegador completo dispara el desafío anti-bots del Senado.
 - Un asunto que antes salía cortado y ahora sale completo no cuenta como cambio.

@@ -44,11 +44,11 @@ Todo está en `index.html`: estilos al principio, estructura en el medio y códi
 
 | Parte | Qué hay |
 |---|---|
-| Datos y textos | Fechas, números, estados de los proyectos, el recorrido de cada uno (`ruta()`) y el armado de cada renglón (`fila()`) |
+| Datos y textos | Fechas, números, estados de los proyectos, el recorrido de cada uno (`ruta()`), los enlaces para ver y descargar su texto (`verYBajar()`), el renglón de cada proyecto (`renglonProyecto()`) y el armado de los demás renglones (`fila()`) |
 | `SECCIONES` | Una entrada por sección: `d` (disposición: `b`, violeta arriba; `a`, violeta a la izquierda), `titulo` y `acciones` (arriba de la lista), `escena` (lo que va en grande), `hoja` (la lista), `peso` (qué renglón sube a la escena) y `punto` (cuándo avisa que hay algo nuevo) |
 | Mapa electoral | Las vistas a mano están en `VISTAS` y las del botón Más, en `MAS`; cada una tiene su función `vista…()`, que devuelve el título, la escena y el detalle |
 | Pintar y rotar | `mostrar()` cambia de sección, `repintar()` la vuelve a armar sin perder el lugar, `repartir()` decide qué renglones van en cada tramo y `escena()` busca la letra más grande que entra |
-| `ACCIONES` | Lo que hace cada botón, según su atributo `data-a` |
+| `ACCIONES` | Lo que hace cada botón, según su atributo `data-a`. `proyecto` elige un proyecto (`elegir()`): en la computadora lo sube a la escena y en el teléfono lo abre en la lista |
 
 Los colores y las medidas están como variables al principio de los estilos (`:root`). Todo se mide en `rem`, que depende del tamaño de la pantalla; lo que va en la lista usa además `var(--p)`, que es la unidad que cambia con A− y A+. No usar píxeles para letras ni márgenes.
 
@@ -70,7 +70,8 @@ Con cada cambio que no sea del robot, GitHub corre el workflow **Pruebas** (`.gi
 
 - que todos los JSON de `data/` estén bien formados y que `base.json` tenga lo que la página necesita;
 - los lectores de fichas, del orden del día y del Boletín, con textos guardados en `tests/datos/`;
-- la página en Chromium: cada sección en TV, notebook, tableta y teléfono, con la letra más chica y la más grande, sin errores de código, sin secciones vacías y sin nada que se salga por el costado.
+- la copia de los textos de los proyectos: que cada PDF se baje una sola vez y que lo que anuncia `live.json` esté guardado en `textos/`;
+- la página en Chromium: cada sección en TV, notebook, tableta y teléfono, con la letra más chica y la más grande, sin errores de código, sin secciones vacías y sin nada que se salga por el costado. En Proyectos, además, toca un renglón y comprueba que muestre su resumen, que tenga ver y descargar y que `Esc` lo cierre.
 
 A mano: `python3 -m unittest discover -s tests` y, con el servidor local andando, `node tests/pagina.mjs` (necesita `npm install playwright`).
 
@@ -95,6 +96,8 @@ En la carpeta del repositorio, `python3 -m http.server 8000` y abrir `http://loc
 | Llegó un mail o un issue "sin respuesta desde…" o "sin datos nuevos desde…" | Lo manda `avisos.py` cuando una fuente lleva más de un día sin datos. Se cierra solo cuando vuelve. Ver [Avisos](robot.md#avisos-cuando-algo-falla). |
 | La ayuda marca un dato cargado a mano con "conviene revisarlo" | Ese archivo (calendario electoral, encuestas o intendencias) tiene más de 30 días. Revisarlo y subir su `actualizado`. |
 | Una foto nueva no aparece en la app instalada | Falta subir `CACHE` en `sw.js`. |
+| La flecha de un proyecto abre el PDF en otra pestaña en vez de descargarlo | El robot todavía no guardó la copia de ese proyecto en `textos/` (tarda hasta la corrida siguiente) o la Cámara todavía no publicó el PDF. Se ve en `live.json` → `textos`. |
+| El texto descargado de un proyecto es viejo | La copia se baja una sola vez. Borrar `textos/N.pdf` y el robot lo baja de nuevo. |
 | El orden del día dice que no trae asuntos numerados | Puede ser una asamblea, que no los tiene. Si no, cambió el formato del PDF de la Cámara: revisar `ordenes.py`. |
 | El Boletín dice "El detalle de… está en el PDF" | Esa edición vino escaneada o con otro formato: revisar `actos()` en `boletin.py`. |
 | La letra se ve muy grande o muy chica | A− y A+ (se guarda en ese navegador) o `?z=` en la dirección. |
