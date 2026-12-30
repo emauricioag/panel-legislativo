@@ -30,7 +30,7 @@ Los proyectos del Dip. Leconte. Cada uno lleva su tipo (L, R o D en un círculo)
 | Ojo | Abre el PDF del proyecto en el sitio de la Cámara, en otra pestaña |
 | Flecha hacia abajo | Descarga el PDF al equipo, con un nombre que dice qué es ("Expte 20619 Silencio positivo en las autorizaciones administrativas regladas.pdf") |
 
-En el proyecto que está en grande dicen "Ver el texto" y "Descargar". En la computadora y en la TV aparecen cuando alguien usa el panel (mueve el mouse, toca una tecla o recorre con Tab) y se van cuando vuelve a andar solo, para que la pantalla quede limpia. En el teléfono están siempre. Si un toque cae justo donde van los íconos cuando todavía no se ven, vale como un toque en el renglón: nunca se abre un PDF sin querer. Un proyecto que todavía no tiene número no tiene texto publicado y no lleva íconos.
+En el proyecto que está en grande dicen "Ver el texto" y "Descargar". En la computadora y en la TV aparecen, sin demora, cuando alguien usa el panel (mueve el mouse, hace clic, toca la pantalla o recorre con `Tab`) y se van cuando vuelve a andar solo, para que la pantalla quede limpia. En el teléfono están siempre. Si un toque cae justo donde van los íconos cuando todavía no se ven, vale como un toque en el renglón: nunca se abre un PDF sin querer. Un proyecto que todavía no tiene número no tiene texto publicado y no lleva íconos.
 
 La descarga sale de la copia que el robot guarda en `textos/` (ver [Robot de datos](robot.md#scriptsactualizarpy)), porque un navegador solo deja forzar la descarga de un archivo del mismo sitio que la página. Si de un proyecto todavía no hay copia, la flecha abre el PDF de la Cámara, igual que el ojo.
 

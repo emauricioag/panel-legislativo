@@ -1,5 +1,6 @@
 // Prueba de la página: la abre en Chromium en cada sección y en cuatro pantallas, y falla si hay un error
 // de código, una sección vacía o algo que se sale por el costado. En Proyectos, además, toca un renglón.
+// Al final prueba el recorrido con Tab, el corte de los textos largos, el uso con el dedo y las zonas de toque del teléfono.
 // A mano:  python3 -m http.server 8000 &   y después   node tests/pagina.mjs
 import { createRequire } from 'module';
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -55,6 +56,57 @@ for (const [nombre, [width, height]] of Object.entries(PANTALLAS)) {
   await pagina.keyboard.press('?');
   await pagina.waitForSelector('dialog[open]', { timeout: 5000 }).catch(() => fallas.push(`${nombre}: la ayuda no abre`));
   for (const e of errores) fallas.push(`${nombre}: ${e}`);
+  await contexto.close();
+}
+
+// Con el teclado: al recorrer con Tab, ver y descargar del proyecto de la escena entran en el recorrido antes que la lista.
+{
+  const contexto = await navegador.newContext({ viewport: { width: 1366, height: 600 }, serviceWorkers: 'block' });
+  const pagina = await contexto.newPage();
+  await pagina.goto(`${BASE}?s=proyectos`);
+  await pagina.waitForSelector('.pagina.ver .pr:not(.fuera)');
+  let orden = '';
+  for (let i = 0; i < 14 && !/[LE]$/.test(orden); i++) {
+    await pagina.keyboard.press('Tab');
+    orden += await pagina.evaluate(() => { const a = document.activeElement; return a.closest('#escena') && a.matches('.op') ? 'E' : a.closest('#hoja') ? 'L' : '.'; });
+  }
+  if (await pagina.locator('#escena .op').count() && !orden.endsWith('E')) fallas.push(`teclado: Tab llega a la lista sin pasar por ver y descargar de la escena (${orden})`);
+  // un texto largo se corta donde cierra una idea, o no se corta
+  const cortes = await pagina.evaluate(() => [
+    corto('Determina que la designación del Dr. Farías, Eduardo Francisco, mediante Decreto N° 46 del 17/12/2025, se realizó a propuesta de la Fundación Cardiológica Correntina (FUN.CA.CORR.)', 120),
+    corto('El riesgo país cayó 155 puntos en dos días, impulsado por el respaldo del FMI, del Tesoro de EEUU, la suspensión de las PASO y datos favorables de inflación: pasó de los 971 del martes a cerrar en 816 este jueves.', 150),
+    corto('Rechaza el recurso interpuesto por la firma contra la Resolución Interna N° 1.513 del 19/8/2024, dictada a fs. 277 y vta. del expediente N° 123-06-05-08118/2019 agregado por cuerda separada, por la Dirección General de Rentas', 110),
+    corto('Un título corto queda igual', 150)]);
+  if (!/Correntina \(FUN\.CA\.CORR\.\)$/.test(cortes[0])) fallas.push(`corto: deja la frase sin su verbo: "${cortes[0]}"`);
+  if (!cortes[1].endsWith('datos favorables de inflación')) fallas.push(`corto: no cierra en los dos puntos: "${cortes[1]}"`);
+  if (/ fs$/.test(cortes[2])) fallas.push(`corto: corta en una abreviatura: "${cortes[2]}"`);
+  if (cortes[3] !== 'Un título corto queda igual') fallas.push(`corto: cambia un texto corto: "${cortes[3]}"`);
+  await contexto.close();
+}
+// Con el dedo en una pantalla ancha (tableta apaisada): tocar muestra los controles del pie.
+{
+  const contexto = await navegador.newContext({ viewport: { width: 1180, height: 820 }, hasTouch: true, serviceWorkers: 'block' });
+  const pagina = await contexto.newPage();
+  await pagina.goto(`${BASE}?s=proyectos`);
+  await pagina.waitForSelector('.pagina.ver .pr:not(.fuera)');
+  await pagina.waitForFunction(() => getComputedStyle(document.querySelector('.ctl')).display === 'none', null, { timeout: 8000 }).catch(() => fallas.push('dedo: los controles del pie no se esconden solos'));
+  await pagina.touchscreen.tap(500, 120);
+  await pagina.waitForFunction(() => getComputedStyle(document.querySelector('.ctl')).display !== 'none', null, { timeout: 3000 }).catch(() => fallas.push('dedo: tocar la pantalla no muestra los controles del pie'));
+  await contexto.close();
+}
+// En el teléfono, los enlaces chicos se tocan en una zona de 38 px de alto o más.
+{
+  const contexto = await navegador.newContext({ viewport: { width: 360, height: 740 }, hasTouch: true, isMobile: true, serviceWorkers: 'block' });
+  const pagina = await contexto.newPage();
+  for (const s of ['proyectos', 'od', 'boctes', 'noticias']) {
+    await pagina.goto(`${BASE}?s=${s}`);
+    await pagina.waitForFunction(() => !document.querySelector('[aria-busy]') && document.querySelector('.pagina.ver'));
+    const chicos = await pagina.evaluate(() => [...document.querySelectorAll('main :is(.ant a, .co small a, .g small a)')].map(a => {
+      const r = a.getBoundingClientRect(), d = getComputedStyle(a, '::after'), mas = d.content === 'none' ? 0 : -(parseFloat(d.top) || 0) - (parseFloat(d.bottom) || 0);
+      return r.height && r.height + mas < 38 ? `${a.textContent.trim()} (${Math.round(r.height + mas)} px)` : '';
+    }).filter(Boolean));
+    if (chicos.length) fallas.push(`telefono ${s}: enlaces difíciles de tocar: ${[...new Set(chicos)].slice(0, 4).join(', ')}`);
+  }
   await contexto.close();
 }
 await navegador.close();

@@ -1,0 +1,2 @@
+# Los textos de los proyectos son PDF: git no tiene que mostrarlos ni convertirlos como si fueran texto.
+*.pdf binary

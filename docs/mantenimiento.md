@@ -58,9 +58,16 @@ Quedó elegido el 29/12/2026 entre varias propuestas. Al sumar algo, mantenerlo:
 
 - Un solo tema en grande por pantalla, sobre violeta; el resto, en una lista sobre blanco. El amarillo marca lo de hoy o lo de Leconte, y nada más.
 - Nada repetido: lo que está en grande no va también en la lista.
-- Nada cortado: ni puntos suspensivos ni renglones por la mitad. Un texto largo se corta donde termina una idea (`corto()`).
+- Nada cortado: ni puntos suspensivos ni renglones por la mitad. Un texto largo se corta donde termina una idea (`corto()`, más abajo).
 - Colores planos: sin degradados, sombras, bordes redondeados, etiquetas con fondo ni tarjetas iguales en grilla.
 - El violeta es el de La Libertad Avanza. Celeste o amarillo a pantalla completa pueden leerse como otros partidos.
+
+**Cómo corta `corto(texto, largo)`.** La usan los títulos de las noticias y el detalle de las normas del Boletín.
+
+- Si el texto pasa el largo pedido por menos del 12 %, queda entero: por unas pocas letras no vale la pena cortar.
+- Si hay dos puntos, un punto o un punto y coma cerca del largo pedido, corta ahí. Si no, en la última coma que entre. Una coma puede caer en medio de una enumeración; por eso va segunda.
+- No corta en una coma cuando el verbo de la frase viene después ("Determina que la designación del Dr. Farías, Eduardo Francisco, mediante Decreto 46, se realizó a propuesta de…"), ni en el punto de una abreviatura ("fs. 277", "Dr. Ortega"), ni dentro de una cita entre comillas.
+- Si no encuentra dónde cortar, deja el texto entero: en la franja violeta la letra se achica hasta que entre y en la lista el renglón ocupa una línea más.
 
 La tipografía es Montserrat, guardada en `assets/montserrat.woff2` para que la página no dependa de otro sitio. Sale del paquete `@fontsource-variable/montserrat` (alfabeto latino) y tiene licencia libre SIL OFL 1.1. El logo de la Cámara (`assets/camara.svg`) está sacado en vectores del Reglamento oficial, edición de marzo de 2026.
 
@@ -71,7 +78,7 @@ Con cada cambio que no sea del robot, GitHub corre el workflow **Pruebas** (`.gi
 - que todos los JSON de `data/` estén bien formados y que `base.json` tenga lo que la página necesita;
 - los lectores de fichas, del orden del día y del Boletín, con textos guardados en `tests/datos/`;
 - la copia de los textos de los proyectos: que cada PDF se baje una sola vez y que lo que anuncia `live.json` esté guardado en `textos/`;
-- la página en Chromium: cada sección en TV, notebook, tableta y teléfono, con la letra más chica y la más grande, sin errores de código, sin secciones vacías y sin nada que se salga por el costado. En Proyectos, además, toca un renglón y comprueba que muestre su resumen, que tenga ver y descargar y que `Esc` lo cierre.
+- la página en Chromium: cada sección en TV, notebook, tableta y teléfono, con la letra más chica y la más grande, sin errores de código, sin secciones vacías y sin nada que se salga por el costado. En Proyectos, además, toca un renglón y comprueba que muestre su resumen, que tenga ver y descargar y que `Esc` lo cierre. Al final prueba que `Tab` pase por ver y descargar antes de entrar a la lista, que `corto()` corte donde cierra una idea, que tocar con el dedo una pantalla ancha muestre los botones del pie y que en el teléfono los enlaces chicos tengan una zona de toque de 38 píxeles o más.
 
 A mano: `python3 -m unittest discover -s tests` y, con el servidor local andando, `node tests/pagina.mjs` (necesita `npm install playwright`).
 
@@ -99,5 +106,7 @@ En la carpeta del repositorio, `python3 -m http.server 8000` y abrir `http://loc
 | La flecha de un proyecto abre el PDF en otra pestaña en vez de descargarlo | El robot todavía no guardó la copia de ese proyecto en `textos/` (tarda hasta la corrida siguiente) o la Cámara todavía no publicó el PDF. Se ve en `live.json` → `textos`. |
 | El texto descargado de un proyecto es viejo | La copia se baja una sola vez. Borrar `textos/N.pdf` y el robot lo baja de nuevo. |
 | El orden del día dice que no trae asuntos numerados | Puede ser una asamblea, que no los tiene. Si no, cambió el formato del PDF de la Cámara: revisar `ordenes.py`. |
+| Una noticia o una norma del Boletín quedó cortada y no se entiende | `corto()` en `index.html` eligió mal dónde cortar. Sumar el caso a la prueba de `tests/pagina.mjs` y ajustar sus reglas (ver "Cómo corta"). |
+| Un nombre del Boletín sale con una preposición en mayúscula ("Ante la Comisión") | Falta esa palabra en `CHICAS`, en `scripts/boletin.py`. Lo ya leído no se corrige: cambia en las ediciones siguientes. |
 | El Boletín dice "El detalle de… está en el PDF" | Esa edición vino escaneada o con otro formato: revisar `actos()` en `boletin.py`. |
 | La letra se ve muy grande o muy chica | A− y A+ (se guarda en ese navegador) o `?z=` en la dirección. |
