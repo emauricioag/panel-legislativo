@@ -11,6 +11,7 @@ Es gratis de punta a punta: la página la sirve GitHub Pages y los datos los baj
 - **En la TV:** abrir la dirección, tocar la tecla **F** (pantalla completa) y dejarla. Pasa sola de una sección a otra. Si una no entra entera, la muestra por partes, sin cortar ningún renglón.
 - **En el teléfono:** abrir la dirección e instalarla como app ("Agregar a la pantalla de inicio"). No rota: cada sección se ve completa.
 - **Para dejar fija una sección:** tocar su nombre arriba. "Rotar" vuelve al modo automático.
+- **Proyectos:** tocar uno muestra su estado y su recorrido. A su lado, el ojo abre el texto y la flecha lo descarga.
 - **Datos nuevos:** el robot los busca cada 25 minutos de día y cada 55 de noche; la página los relee cada 10 minutos. Tocar "Datos: hh:mm" abajo a la derecha (tecla **R**) los relee en el momento.
 - **Ayuda en pantalla:** tecla **?**. Muestra las teclas y si cada fuente está respondiendo.
 
@@ -33,7 +34,8 @@ manifest.webmanifest     datos de la app instalable
 sw.js                    service worker: copia para usar sin conexión
 assets/                  logos de la Cámara y de LLA, íconos de la app, tipografía y fotos de los diputados
 data/                    los datos que lee la página (ver docs/datos.md)
-scripts/actualizar.py    robot: dólar, riesgo país, Boletín Oficial, orden del día, noticias, expedientes
+textos/                  copia del PDF de cada proyecto de Leconte, para el botón de descargar (la guarda el robot)
+scripts/actualizar.py    robot: dólar, riesgo país, Boletín Oficial, orden del día, noticias, expedientes y textos de los proyectos
 scripts/boletin.py       robot: lee cada edición del Boletín Oficial y qué normas trae
 scripts/ordenes.py       robot: lee el PDF del orden del día y separa sus asuntos
 scripts/fichas.py        robot: lee la ficha de un expediente de la Cámara (la usan actualizar.py y diputados.py)

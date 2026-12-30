@@ -15,14 +15,32 @@ En el teléfono y en la tableta, lo violeta va arriba y la lista abajo.
 
 ## Proyectos (`?s=proyectos`)
 
-Los proyectos del Dip. Leconte. Cada uno lleva su tipo (L, R o D en un círculo), el número de expediente, el tema y su **recorrido**: Ingreso, Comisión, Diputados, Senado y Ley (las resoluciones y las declaraciones terminan en Diputados). La línea de color llega hasta donde está hoy; debajo de esa parada dice en qué comisión está, y si se aprobó, el número. Tocarlo abre el PDF del expediente en el sitio de la Cámara.
+Los proyectos del Dip. Leconte. Cada uno lleva su tipo (L, R o D en un círculo), el número de expediente, el tema y su **recorrido**: Ingreso, Comisión, Diputados, Senado y Ley (las resoluciones y las declaraciones terminan en Diputados). La línea de color llega hasta donde está hoy; debajo de esa parada dice en qué comisión está, y si se aprobó, el número.
 
-- **En grande** va el que cambió en la última semana; si no hay, el que tiene media sanción, el que tiene preferencia o una ley. En el recorrido grande se ven además las fechas y el número en el Senado.
+**Tocar un proyecto muestra su resumen**: el estado y el recorrido completo, con la fecha de ingreso, la comisión, la fecha de la aprobación o de la media sanción y el número en el Senado.
+
+- **En la computadora y en la TV** el proyecto sube a la franja violeta y deja su lugar en la lista; el que estaba en grande vuelve a la lista. Tocar otro lo cambia. La tecla `Esc` vuelve a poner en grande el de siempre, y lo mismo pasa sola cuando el panel retoma la marcha (a los dos minutos sin que nadie lo use), al cambiar de filtro y al rotar.
+- **En el teléfono y en la tableta** se abre ahí mismo, en la lista, como un bloque violeta con lo mismo que la franja de arriba. Tocarlo otra vez lo cierra. Al abrir otro, el anterior se cierra y el que se tocó no se mueve de su lugar.
+- El proyecto elegido queda en la dirección (`&p=20619`): ese enlace abre el panel con ese proyecto a la vista.
+
+**Ver y descargar el texto.** Junto a cada proyecto hay dos íconos:
+
+| Ícono | Qué hace |
+|---|---|
+| Ojo | Abre el PDF del proyecto en el sitio de la Cámara, en otra pestaña |
+| Flecha hacia abajo | Descarga el PDF al equipo, con un nombre que dice qué es ("Expte 20619 Silencio positivo en las autorizaciones administrativas regladas.pdf") |
+
+En el proyecto que está en grande dicen "Ver el texto" y "Descargar". En la computadora y en la TV aparecen cuando alguien usa el panel (mueve el mouse, toca una tecla o recorre con Tab) y se van cuando vuelve a andar solo, para que la pantalla quede limpia. En el teléfono están siempre. Si un toque cae justo donde van los íconos cuando todavía no se ven, vale como un toque en el renglón: nunca se abre un PDF sin querer. Un proyecto que todavía no tiene número no tiene texto publicado y no lleva íconos.
+
+La descarga sale de la copia que el robot guarda en `textos/` (ver [Robot de datos](robot.md#scriptsactualizarpy)), porque un navegador solo deja forzar la descarga de un archivo del mismo sitio que la página. Si de un proyecto todavía no hay copia, la flecha abre el PDF de la Cámara, igual que el ojo.
+
+- **En grande**, si nadie eligió uno, va el que cambió en la última semana; si no hay, el que tiene media sanción, el que tiene preferencia o una ley. En el recorrido grande se ven además las fechas y el número en el Senado.
 - **Filtros:** los números de arriba son también los botones: aprobados, con media sanción, con preferencia, en comisión, leyes, resoluciones y declaraciones. Tocar uno filtra la lista; tocarlo otra vez lo quita. "En comisión" abre un menú para ver los de una sola comisión.
 - **Orden:** primero lo que cambió en los últimos 7 días, después lo que tiene media sanción y el resto como está cargado.
 - **Proyectos nuevos solos**: si en la Cámara aparece un expediente nuevo de Leconte que no está en `base.json`, el panel lo suma con estado "Ingresado".
 - **Proyectos sin número**: se cargan en `base.json` con `"expte": ""` y un `"buscar"`. Cuando el robot trae la ficha nueva cuyo asunto coincide, el renglón "Sin N.º" se reemplaza solo por el del expediente.
 - **El estado** sale de `base.json`, salvo que la ficha de la Cámara muestre algo más nuevo: aprobación (con número de ley, resolución o declaración), media sanción o giro a comisión.
+- **La fecha de ingreso** sale de la ficha de la Cámara. Si el robot todavía no la leyó, la parada Ingreso va sin fecha.
 
 ## Orden del día (`?s=od`)
 

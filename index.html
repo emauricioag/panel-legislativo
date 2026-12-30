@@ -23,7 +23,7 @@
   --violeta:#341660; --raya:#6a4aa6; --lila:#d6caec; --amarillo:#ffc23d;
   --tinta:#231137; --suave:#5b4b73; --linea:#ddd3ec; --vivo:#5a2ea6; --bien:#0a6e45; --mal:#b3203a;
   --ley:#6c4c99; --res:#2fb5e6; --dec:#efb042;
-  --u:min(1vw,1.7778vh); --z:1; --ze:calc(1 + (var(--z) - 1)*.2); --p:calc(1rem*var(--z)/var(--ze)); --lado:3.4rem; --col:42%;
+  --u:min(1vw,1.7778vh); --z:1; --ze:calc(1 + (var(--z) - 1)*.2); --p:calc(1rem*var(--z)/var(--ze)); --lado:3.4rem; --col:42%; --ops:calc(5.2*var(--p));
 }
 @font-face{font-family:Montserrat;src:url(assets/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
 *,*::before,*::after{box-sizing:border-box}
@@ -76,6 +76,12 @@ main{display:grid;min-height:0}
 [data-d=b] main{grid-template-rows:min(var(--franja,17rem),44%) minmax(0,1fr)}
 [data-s=od]{--franja:14.5rem}
 [data-s=comisiones]{--franja:13.4rem}
+@media (min-width:901px){   /* en Proyectos el recorrido cede lugar a ver y descargar, y su letra se achica lo justo para que dos paradas nunca se toquen */
+  [data-s=proyectos]{--col:40%}
+  [data-s=proyectos] .cuadro .ruta{container-type:inline-size}
+  [data-s=proyectos] .cuadro .ruta li{font-size:1.6rem;font-size:min(1.6rem,(100cqw - var(--fin,5rem))/25)}
+  [data-s=proyectos] .cuadro .ruta small{font-size:1.22rem;font-size:min(1.22rem,(100cqw - var(--fin,5rem))/32)}
+}
 [data-s=electoral] main{grid-template-columns:minmax(0,1fr) minmax(0,46%)}
 
 /* escena */
@@ -89,7 +95,7 @@ main{display:grid;min-height:0}
 .ant a{font-size:1.45rem;font-weight:600;white-space:nowrap;text-underline-offset:.25em;color:var(--lila);transition:opacity .2s}
 .ant a:hover{color:#fff}
 .ant small{font-size:1.45rem;font-weight:600;color:#fff}
-body.quieto .ant a:not(:focus-visible){opacity:0}
+body.quieto .ant a:not(.op):not(:focus-visible){opacity:0}
 .tema{margin-top:.8rem;font-size:calc(var(--t,4)*1rem);font-weight:800;line-height:1.05;letter-spacing:-.034em;text-wrap:balance}
 [data-d=b] .tema{margin-top:.5rem}
 .com{font-size:calc(1.75rem*var(--c,1));line-height:1.38;color:var(--lila)}
@@ -166,9 +172,25 @@ body.quieto .pagina{scrollbar-color:transparent transparent}
 .tb,.fila,.bloque,.co{border-top:1px solid var(--linea);padding-block:calc((.5*var(--p)) + var(--mas,0px)/2)}
 .tb{display:grid;grid-template-columns:calc(2.5*var(--p)) calc(6.6*var(--p)) minmax(0,1fr) var(--col);align-items:center;gap:0 calc(1.2*var(--p));padding-block:calc((.32*var(--p)) + var(--mas,0px)/2);text-decoration:none}
 .tb.od{grid-template-columns:calc(8*var(--p)) minmax(0,1fr) auto;padding-block:calc((.5*var(--p)) + var(--mas,0px)/2)}
+/* proyectos: el título es el botón, y su zona de toque cubre el renglón; al costado, ver y descargar el texto */
+.tb.pr{position:relative;grid-template-columns:calc(2.5*var(--p)) calc(6.6*var(--p)) minmax(0,1fr) var(--ops) var(--col)}
+.pr .t{width:100%}
+.pr .t::after{content:"";position:absolute;inset:0}
+.pr .t:focus-visible{outline:0}
+.pr .t:focus-visible::after{outline:.25rem solid var(--vivo);outline-offset:-.25rem}
+.pr:hover .t{color:var(--vivo)}
+.ops{position:relative;z-index:1;display:flex;justify-content:flex-end;transition:opacity .2s,visibility .2s}
+.op{display:inline-flex;align-items:center;justify-content:center;gap:.4em;text-decoration:none;white-space:nowrap}
+.ops .op{width:calc(2.6*var(--p));height:calc(2.5*var(--p));font-size:calc(1.7*var(--p));color:var(--suave);transition:color .15s,background-color .15s}
+.ops .op:hover{color:var(--vivo);background:#efe9f8}
+.acc{display:flex;gap:1.8rem}
+.ant .op{transition:opacity .2s,visibility .2s,color .15s}
+.ant .op .ico{font-size:1.25em}
+body:not(.uso) :is(.ops,.ant .op):not(:focus-within){opacity:0;visibility:hidden}   /* ver y descargar aparecen cuando alguien usa el panel */
+.cierra,.resumen{display:none}
 .n{font-size:calc(1.55*var(--p));font-weight:700;color:var(--vivo);white-space:nowrap;font-variant-numeric:tabular-nums}
 .t{display:block;font-size:calc(1.58*var(--p));font-weight:700;line-height:1.18;letter-spacing:-.012em;text-wrap:balance;overflow-wrap:break-word}
-.m{display:block;margin-top:calc(.2*var(--p));font-size:calc(1.32*var(--p));font-weight:500;line-height:1.3;letter-spacing:0;color:var(--suave);text-wrap:wrap}
+.m{display:block;margin-top:calc(.2*var(--p));font-size:calc(1.32*var(--p));font-weight:500;line-height:1.3;letter-spacing:0;color:var(--suave);text-wrap:wrap;overflow-wrap:anywhere}   /* un medio que firma con su dirección web no cabe en un renglón */
 .m b{font-weight:700;color:var(--vivo)}
 .der{font-size:calc(1.4*var(--p));font-weight:600;text-align:right;color:var(--suave)}
 .der.bien{color:var(--bien)}
@@ -385,14 +407,15 @@ dialog .fte{margin-top:1.4rem}
   [data-d=b] .cuadro>*{margin-block:0}
   .ant{flex-wrap:wrap;gap:.1rem 1.6rem;font-size:1.7rem}
   .ant a{padding:.5rem 0;font-size:1.45rem}
+  .acc{flex-wrap:wrap;gap:0 1.8rem}   /* con la letra grande, descargar baja a otro renglón */
   body.quieto .ant a:not(:focus-visible){opacity:1}
   .tema,[data-d=b] .tema{margin-top:.4rem;font-size:3.1rem;line-height:1.09;overflow-wrap:break-word}
   .tema.largo,[data-d=b] .tema.largo{font-size:2.35rem;line-height:1.16;letter-spacing:-.025em}
   .com{font-size:1.5rem}
-  .cuadro .ruta{--fin:2.6rem;margin-top:2rem}
-  .cuadro .ruta li{padding-top:3.3rem;font-size:1.22rem}
-  .cuadro .ruta:not(.varias) small{display:none}
-  .grande .cuadro .ruta:not(.varias) li:not(.y){font-size:0}   /* con la letra muy grande, solo el nombre de la parada de hoy */
+  :is(.cuadro,.resumen) .ruta{--fin:2.6rem;margin-top:2rem}
+  :is(.cuadro,.resumen) .ruta li{padding-top:3.3rem;font-size:1.22rem}
+  :is(.cuadro,.resumen) .ruta:not(.varias) small{display:none}
+  .grande :is(.cuadro,.resumen) .ruta:not(.varias) li:not(.y){font-size:0}   /* con la letra muy grande, solo el nombre de la parada de hoy */
   .cuadro .ruta.varias{grid-template-columns:repeat(var(--n),minmax(0,1fr))}
   .ruta small{font-size:1.28rem}
   .ruta+.com{margin-top:1.4rem}
@@ -412,9 +435,24 @@ dialog .fte{margin-top:1.4rem}
   .menu>div button{padding:1.2rem 1.4rem}
   .pagina{position:static;overflow:visible;padding-bottom:2rem}
   .tb{grid-template-columns:2.5rem minmax(0,1fr);gap:.6rem 1.1rem;align-items:start;padding-block:1.2rem}
-  .tb.pr .t{grid-column:2;grid-row:1}
-  .tb.pr .n{grid-column:2;grid-row:2;font-size:1.4rem}
-  .tb.pr .via{grid-column:2;grid-row:3;--fin:1.7rem}
+  .tb.pr{grid-template-columns:2.5rem minmax(0,1fr) auto}
+  .tb.pr .t{grid-column:2/-1;grid-row:1}
+  .tb.pr .n{grid-column:2;grid-row:2;align-self:center;font-size:1.4rem}
+  .tb.pr .ops{grid-column:3;grid-row:2;gap:.5rem;margin:-1.3rem -1rem -1.3rem 0}
+  .ops .op{width:4.4rem;height:4.4rem;font-size:2.1rem}
+  .tb.pr .via,.resumen{grid-column:2/-1;grid-row:3;--fin:1.7rem}
+  /* el proyecto que se toca se abre ahí mismo, con lo mismo que la escena */
+  .pr.abierto{display:block;margin-inline:calc(-1*var(--lado));padding:1.9rem var(--lado) 2.2rem;border-color:transparent;background:var(--violeta);color:#fff;color-scheme:dark}
+  .pr.abierto+*{border-top-color:transparent}
+  .pr.abierto .n{display:block;padding-right:3.4rem;font-size:1.5rem;line-height:1.3;white-space:normal;color:var(--amarillo)}
+  .pr.abierto .ops{justify-content:flex-start;flex-wrap:wrap;gap:0 1.8rem;margin:-.2rem 0 -.5rem}
+  .pr.abierto .op{width:auto;height:auto;padding-block:1.1rem;font-size:1.45rem;font-weight:600;color:var(--lila)}
+  .pr.abierto .op .ico{font-size:1.25em}
+  .pr.abierto .op:hover{color:#fff;background:none}
+  .pr.abierto .t{display:block;margin-top:.5rem;font-size:2.25rem;font-weight:800;line-height:1.14;letter-spacing:-.025em;color:#fff}
+  .pr.abierto .t:focus-visible::after{outline-color:var(--amarillo)}
+  .pr.abierto .cierra{display:block;position:absolute;top:1.7rem;right:var(--lado);font-size:2.1rem;line-height:1;color:var(--lila)}
+  .pr.abierto .resumen{display:block}
   .donde{margin-left:max(0px,min((100% - var(--fin))/4*var(--k) - .3rem,100% - 13.8rem));font-size:1.4rem}   /* debajo de su parada, pero siempre con lugar para la palabra más larga */
   .tb.od{grid-template-columns:minmax(0,1fr) auto;gap:.3rem 1.2rem}
   .tb.od .n{grid-column:1}
@@ -557,6 +595,7 @@ const enlace = (href, txt, clase = '') => `<a${clase && ` class="${clase}"`} hre
 const boton = (a, v, txt, on) => `<button type="button" class="boton${on ? ' on' : ''}" data-a="${a}" data-v="${esc(v)}" aria-pressed="${!!on}">${txt}</button>`;
 const vacio = t => `<p class="vacio">${t}</p>`;
 const icono = d => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const OJO = icono('M2 12s3.6-6.8 10-6.8S22 12 22 12s-3.6 6.8-10 6.8S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z'), BAJAR = icono('M12 4v11M7 10.5l5 5 5-5M5 20h14');
 const ABAJO = icono('M6 9l6 6 6-6'), GIRO = icono('M20 11a8 8 0 1 0-2.3 6.3M20 4v7h-7'), PAUSA = icono('M8 5v14M16 5v14'), SIGUE = icono('M8 5l11 7-11 7z'), CRUZ = icono('M6 6l12 12M18 6L6 18');
 
 // Piezas. data-u marca lo que en la TV pasa entero de un tramo al otro; con id, el renglón puede subir a la escena.
@@ -574,6 +613,7 @@ const menu = (id, texto, on, opciones) => `<div class="menu"><button type="butto
 let BASE = {}, LIVE = {}, DIPS = {};
 let completo = false;   // ya se pidió todo: lo que falte es porque no se pudo leer
 let actual = null, banca = null, abierto = '';   // sección a la vista, diputado elegido en el hemiciclo y menú desplegado
+let elegido = P.get('p') || '';             // proyecto que se tocó para ver su resumen (?p=20440)
 let modo = P.get('s') ? 'fija' : 'rota';    // rota: pasa por todas · fija: una sección, tramo por tramo · quieta: pausada
 const filtro = {proyectos: 'todos', noticias: 'todas'};
 
@@ -658,21 +698,46 @@ function recorrido(p) {
   const media = FILTROS.media[2](p), aprob = FILTROS.aprob[2](p), ley = p.tipo === 'Ley', tablas = /tablas/i.test(p.comision), en = media ? 4 : aprob ? (ley ? 5 : 3) : /ingres/i.test(e) ? 1 : 2;
   const acto = aprob ? (/\((.+?)\)/.exec(e)?.[1] || '').replace(' ', '\u00a0') : '', cuando = dia(media ? /Media Sanci[oó]n[^:]*:\s*(\S+)/i : /Aprobaci[oó]n:\s*(\S+)/i) || (/(\d+\/\d+)/.exec(media ? e : '') || [])[1];
   const hs = /Expediente H\.?S\.?:\s*(\d+)/i.exec(c)?.[1], com = tablas || en === 1 ? '' : partes(p.comision).join(', '), suelto = !ley && resto ? '' : resto;
-  const det = [en === 1 && /present/i.test(p.comision) ? minus(p.comision) : '', [com, en === 2 && !/comisi/i.test(e) && minus(e), en === 2 && suelto].filter(Boolean).join('; '),
+  const ing = ficha(p).ingreso, entro = ing ? `el\u00a0${fecha(ing, ing.slice(0, 4) !== hoyISO().slice(0, 4))}` : '', pres = en === 1 && /present/i.test(p.comision) ? minus(p.comision) : '';
+  const det = [pres || entro, [com, en === 2 && !/comisi/i.test(e) && minus(e), en === 2 && suelto].filter(Boolean).join('; '),
     media ? `media sanción${cuando ? ` el\u00a0${cuando}` : ''}` : aprob && !ley ? [tablas ? 'sobre tablas' : 'aprobada', cuando && `el\u00a0${cuando}`].filter(Boolean).join(' ') + (acto && !/^\d/.test(acto) ? `, ${acto}` : '') : '',
     media && hs ? `${ficha(p).cambio ? `desde el\u00a0${fecha(ficha(p).cambio)}, ` : ''}Expte.\u00a0${hs}` : '', en === 5 ? acto : ''];
-  const frase = {1: mayus(det[0]) || 'Ingresado', 2: `En comisión: ${det[1] || 'sin asignar'}`, 3: mayus(det[2]), 4: `${mayus(det[2])}. En el Senado ${det[3]}`, 5: `Es ley: ${acto}`}[en];
-  return {en, det, acto, frase, salta: tablas, fin: ley ? 5 : 3};
+  const frase = {1: mayus(pres) || (entro ? `Ingresó ${entro}, todavía sin comisión` : 'Ingresado'), 2: `${entro ? `Ingresó ${entro}. ` : ''}En comisión: ${det[1] || 'sin asignar'}`, 3: mayus(det[2]), 4: `${mayus(det[2])}. En el Senado ${det[3]}`, 5: `Es ley: ${acto}`}[en];
+  return {en, det, acto, frase, salta: tablas, fin: ley ? 5 : 3, donde: {1: pres || 'sin comisión asignada', 2: det[1], 4: det[3] || det[2]}[en]};
 }
 function ruta(p, grande) {
-  const {en, fin, salta, det, acto, frase} = recorrido(p);
+  const {en, fin, salta, det, acto, frase, donde} = recorrido(p);
   const lis = PARADAS.map((x, i) => {
     const k = i + 1, c = [k > fin ? 'no' : k < en ? 'h' : k === en ? 'y' : '', k === fin ? 'fin' : '', k === en && en === fin ? 'ok' : '', salta && k === 2 ? 'sal' : ''].filter(Boolean).join(' ');
-    return `<li${c && ` class="${c}"`}><i></i>${grande ? x + (det[i] && (k > 2 || k === en) ? `<small${k === en ? ` style="--libre:${Math.max(1, 5 - en)}"` : ''}>${esc(det[i])}</small>` : '') : k === en && en === fin ? `<em>${esc(acto)}</em>` : ''}</li>`;
+    return `<li${c && ` class="${c}"`}><i></i>${grande ? x + (det[i] && (k !== 2 || k === en) ? `<small${k === en ? ` style="--libre:${Math.max(1, 5 - en)}"` : ''}>${esc(det[i])}</small>` : '') : k === en && en === fin ? `<em>${esc(acto)}</em>` : ''}</li>`;
   }).join('');
   if (grande) return `<ol class="ruta" aria-label="Recorrido del proyecto">${lis}</ol>`;
-  const donde = {1: det[0] || 'sin comisión asignada', 2: det[1], 4: det[3] || det[2]}[en];
   return `<span class="via"><ol class="ruta chica ${tipo(p.tipo)[1]}" role="img" aria-label="${esc(frase)}">${lis}</ol>${donde ? `<span class="donde" style="--k:${en - 1}">${esc(mayus(donde))}</span>` : ''}</span>`;
+}
+
+// Ver y descargar el texto. El ojo abre el PDF en el sitio de la Cámara. La flecha baja la copia que el robot guarda en textos/: un navegador
+// solo deja forzar la descarga de un archivo que sale del mismo sitio que la página. Si todavía no hay copia, también abre el de la Cámara.
+function nombrePdf(p) {   // "Expte 20635 De interés la 2ª Jornada de Enfermedades Poco Frecuentes.pdf": sin signos que un sistema rechace y sin cortar palabras
+  let t = p.tema.replace(/[\\/:*?"“”<>|]/g, '').replace(/\s+/g, ' ').trim();
+  if (t.length > 70) t = t.replace(/\s*\([^)]*\)/g, '').trim();
+  if (t.length > 70) t = t.slice(0, 71).replace(/\s+\S*$/, '').replace(/(\s+(de|del|la|las|el|los|al|a|y|en|por|para|con|un|una))+$/i, '');
+  return `Expte ${p.expte} ${t.replace(/[\s,;.]+$/, '')}.pdf`;
+}
+function verYBajar(p, rotulos) {
+  if (!p.expte) return '';
+  const de = ` del Expte. ${numExpte(p.expte)}`, fuera = `href="${pdfExpte(p.expte)}" target="_blank" rel="noopener"`, copia = (LIVE.textos || []).includes(p.expte);
+  const a = (ats, t, dibujo, corto) => `<a class="op" ${ats} title="${t}" aria-label="${t}${de}">${dibujo}${rotulos ? ' ' + corto : ''}</a>`;
+  return a(fuera, 'Ver el texto', OJO, 'Ver el texto') + a(copia ? `href="textos/${p.expte}.pdf" download="${esc(nombrePdf(p))}"` : fuera, 'Descargar el texto', BAJAR, 'Descargar');
+}
+const rotulo = p => `${esc(p.tipo)}, ${p.expte ? 'Expte.\u00a0' + numExpte(p.expte) : 'todavía sin número'}`;
+// En la computadora y la TV, el proyecto que se toca sube a la escena. En el teléfono se abre ahí mismo, en la lista, con el mismo resumen.
+function renglonProyecto(p) {
+  const k = clave(p), abre = MOVIL.matches && k === elegido;
+  const t = `<button type="button" class="t" data-a="proyecto" data-v="${esc(k)}"${MOVIL.matches ? ` aria-expanded="${abre}"` : ''}>${esc(comillas(p.tema))}</button>`;
+  return `<div class="tb pr${abre ? ' abierto' : ''}" data-u data-id="${esc(k)}">` + (abre
+    ? `<span class="n">${rotulo(p)}</span><span class="ops">${verYBajar(p, true)}</span>${t}<span class="cierra" aria-hidden="true">${CRUZ}</span>
+      <div class="resumen">${ruta(p, true)}<p class="com">${esc(recorrido(p).frase)}</p></div>`
+    : `${bola(p.tipo)}<span class="n">${numExpte(p.expte)}</span>${t}<span class="ops">${verYBajar(p)}</span>${ruta(p)}`) + '</div>';
 }
 
 // ---------------------------------------------------------------- orden del día
@@ -828,12 +893,12 @@ const SECCIONES = {
     peso: id => { const p = proyectos().find(x => clave(x) === id); return !p ? 0 : reciente(p) ? 9 : FILTROS.media[2](p) ? 8 : FILTROS.pref[2](p) ? 5 : p.tipo === 'Ley' ? 3 : 1; },
     escena: id => {
       const p = proyectos().find(x => clave(x) === id); if (!p) return cuadro(`<div>${ant('Proyectos de Leconte')}${tema('No hay ninguno en este grupo')}</div>`);
-      return cuadro(`<div>${ant(`${esc(p.tipo)}, ${p.expte ? 'Expte. ' + numExpte(p.expte) : 'todavía sin número'}`, (p.expte ? enlace(pdfExpte(p.expte), 'Abrir el proyecto') : '') + (reciente(p) ? `<small>Cambió el ${fecha(reciente(p))}</small>` : ''))}
+      return cuadro(`<div>${ant(rotulo(p), `<span class="acc">${verYBajar(p, true)}</span>` + (reciente(p) ? `<small>Cambió el ${fecha(reciente(p))}</small>` : ''))}
         ${tema(esc(comillas(p.tema)))}</div><div>${ruta(p, true)}<p class="com solo-movil">${esc(recorrido(p).frase)}</p></div>`);
     },
     hoja: () => {
       const xs = ordenados().filter(pasaFiltro(filtro.proyectos));
-      return avisoFuente('expedientes', 'El sitio de la Cámara') + (xs.map(p => fila('tb pr', `${bola(p.tipo)}<span class="n">${numExpte(p.expte)}</span><span class="t">${esc(comillas(p.tema))}</span>${ruta(p)}`, {id: clave(p), href: pdfExpte(p.expte)})).join('') || vacio('Ningún proyecto en este grupo.'));
+      return avisoFuente('expedientes', 'El sitio de la Cámara') + (xs.map(renglonProyecto).join('') || vacio('Ningún proyecto en este grupo.'));
     },
     punto: () => proyectos().some(p => ficha(p).cambio && faltan(ficha(p).cambio) >= -2),
   },
@@ -1205,7 +1270,7 @@ function repintar(arriba) {   // vuelve a armar la sección sin perder el lugar 
   if (igual && !f.isConnected) document.querySelector(igual)?.focus({preventScroll: true});
 }
 function reiniciar() {   // al rotar, cada sección vuelve a su vista inicial
-  Object.assign(filtro, {proyectos: 'todos', noticias: 'todas'}); banca = null; abierto = ''; abiertos.clear();
+  Object.assign(filtro, {proyectos: 'todos', noticias: 'todas'}); banca = null; abierto = elegido = ''; abiertos.clear();
   Object.assign(EL, {vista: 'calendario', jur: 'nacional', ctes: false, lugar: '', muni: ''});
 }
 function url() {   // la dirección refleja lo elegido: se puede guardar o compartir
@@ -1213,6 +1278,7 @@ function url() {   // la dirección refleja lo elegido: se puede guardar o compa
   pon('s', fijo && actual);
   pon('f', fijo && {proyectos: filtro.proyectos !== 'todos' && filtro.proyectos, noticias: filtro.noticias !== 'todas' && filtro.noticias}[actual]);
   pon('v', fijo && actual === 'electoral' && EL.vista !== 'calendario' && EL.vista);
+  pon('p', fijo && actual === 'proyectos' && elegido);
   history.replaceState(null, '', location.pathname + ([...q].length ? '?' + q : ''));
 }
 
@@ -1261,16 +1327,22 @@ function medir(i = 0) {
   vista.dura = vista.resta = (vista.tramos.length > 1 ? Math.max(8, SEG * .7) : SEG) * 1000;
   tramo();
 }
-function tramo() {   // deja a la vista el tramo que toca; si alguien está usando el panel, la lista entera desde ahí
-  const {el, us, tramos, i} = vista, t = tramos[i], todo = MOVIL.matches || quieto();
+// En Proyectos, mientras alguien usa el panel, el proyecto que se tocó va a la escena en lugar del que más pesa.
+const subido = () => (actual === 'proyectos' && elegido && vista?.suelta && !MOVIL.matches && vista.us.find(u => u.id === elegido)) || null;
+function tramo(sigue) {   // deja a la vista el tramo que toca; si alguien está usando el panel, la lista entera desde ahí (o donde estaba, con sigue)
+  const {el, us, tramos, i} = vista, t = tramos[i], todo = MOVIL.matches || quieto(), y = el.scrollTop;
   vista.suelta = todo; el.style.setProperty('--mas', t.mas.toFixed(1) + 'px');
-  const huecos = us.filter((u, k) => u.tit && us[k + 1] === t.tema && (!us[k + 2] || us[k + 2].tit));   // el título de un grupo cuyo único renglón está en la escena
-  us.forEach(u => { const fuera = u === t.tema || (todo ? huecos.includes(u) : !t.xs.has(u)); u.ns.forEach(n => n.classList.toggle('fuera', fuera)); });
+  document.body.classList.toggle('uso', todo); $('escena').setAttribute('aria-live', todo ? 'polite' : 'off');   // los cambios de la escena se anuncian solo si los pidió alguien
+  const arriba = subido() || t.tema;
+  const huecos = us.filter((u, k) => u.tit && us[k + 1] === arriba && (!us[k + 2] || us[k + 2].tit));   // el título de un grupo cuyo único renglón está en la escena
+  us.forEach(u => { const fuera = u === arriba || (todo ? huecos.includes(u) : !t.xs.has(u)); u.ns.forEach(n => n.classList.toggle('fuera', fuera)); });
   escena();
-  if (!MOVIL.matches) { el.scrollTop = 0; if (todo && i) { const u = us.slice(t.d).find(x => x !== t.tema); if (u) el.scrollTop = u.ns[0].getBoundingClientRect().top - el.getBoundingClientRect().top; } }
+  if (MOVIL.matches) return;
+  el.scrollTop = 0;
+  if (sigue) el.scrollTop = y; else if (todo && i) { const u = us.slice(t.d).find(x => x !== arriba); if (u) el.scrollTop = u.ns[0].getBoundingClientRect().top - el.getBoundingClientRect().top; }
 }
 function escena() {   // lo que va en grande, con la letra más grande que entra
-  poner('escena', arma('escena', '', vista?.tramos?.[vista.i]?.tema?.id));
+  poner('escena', arma('escena', '', (subido() || vista?.tramos?.[vista.i]?.tema)?.id));
   const c = $('escena').firstElementChild; if (!c || MOVIL.matches) return;
   const ts = [...c.querySelectorAll('.tema')], fondo = c.clientHeight - parseFloat(getComputedStyle(c).paddingBottom);
   const entra = () => [...c.children].every(x => x.offsetTop + x.offsetHeight <= fondo + 1) && c.scrollHeight <= c.clientHeight + 1 && c.scrollWidth <= c.clientWidth + 1;
@@ -1294,6 +1366,7 @@ setInterval(() => {
   if (vista.suelta) {   // nadie lo usa hace rato: retoma desde el tramo que quedó a la vista
     const y = vista.el.getBoundingClientRect().top + 4, k = vista.us.findIndex(u => !u.ns[0].classList.contains('fuera') && u.ns[0].getBoundingClientRect().bottom > y);
     if (abierto) { abierto = ''; marco(); }
+    if (elegido) { elegido = ''; url(); }   // el resumen que se pidió queda mientras se usa el panel; después vuelve el destacado
     return irTramo(vista.tramos.filter(x => x.d <= Math.max(0, k)).length - 1);
   }
   vista.resta -= dt;
@@ -1344,7 +1417,7 @@ function globo(t) {
 }
 function ayuda() {
   const d = $('ayuda'); if (d.open) return d.close();
-  const teclas = {'← →': 'sección anterior o siguiente', '↑ ↓': 'subir o bajar', '1 a 7': 'ir directo a una sección', Espacio: 'pausar o seguir rotando', '+ −': 'tamaño de la letra', F: 'pantalla completa', R: 'volver a leer los datos'};
+  const teclas = {'← →': 'sección anterior o siguiente', '↑ ↓': 'subir o bajar', '1 a 7': 'ir directo a una sección', Espacio: 'pausar o seguir rotando', '+ −': 'tamaño de la letra', F: 'pantalla completa', R: 'volver a leer los datos', Esc: 'cerrar un menú o soltar el proyecto elegido'};
   d.innerHTML = `<div class="cierre"><h2 id="ayuda-t">Ayuda del panel</h2><button type="button" class="boton" data-a="ayuda">Cerrar</button></div>
     <div class="dos"><section><h3>Teclas</h3><dl>${Object.entries(teclas).map(([k, t]) => `<dt>${k}</dt><dd>${t}</dd>`).join('')}</dl></section>
     <section><h3>Fuentes</h3><dl>${Object.entries(FUENTES).map(([k, t]) => { const f = falla(k); return `<dt>${t}</dt><dd>${f ? `<span class="ojo">${viejo(k) ? 'sin datos nuevos' : 'sin respuesta'} desde el ${fecha(diaAR(new Date(f)))}</span>` : 'al día'}</dd>`; }).join('')}</dl></section>
@@ -1359,13 +1432,32 @@ const alDetalle = () => { if (MOVIL.matches) ($('escena').querySelector('.dato')
 const elige = (cambios, arriba = true) => { Object.assign(EL, cambios); abierto = ''; repintar(arriba); };
 // en el teléfono, si ya se había bajado, vuelve al comienzo de la sección (justo debajo de las pestañas, que quedan fijas)
 function alTitulo(behavior, el = $('main')) { const top = el.offsetTop - $('tabs').offsetHeight; if (MOVIL.matches && scrollY > top) scrollTo({top, behavior}); }
+let toque = -1e4;
+const renglon = k => [...document.querySelectorAll('.pr')].find(x => x.dataset.id === k);
+function elegir(k) {
+  const antes = renglon(k || elegido), y = antes?.getBoundingClientRect().top; elegido = k;
+  if (MOVIL.matches) {   // se abre en la lista; el renglón tocado queda donde estaba aunque más arriba se cierre otro
+    repintar(); const ahora = renglon(k || antes?.dataset.id);
+    if (ahora && y != null) scrollBy(0, ahora.getBoundingClientRect().top - y);
+    return ahora?.querySelector('.t').focus({preventScroll: true});
+  }
+  fundir($('main'), () => {   // sube a la escena y deja su lugar en la lista: el foco pasa al renglón que sigue
+    const conFoco = document.activeElement === antes?.querySelector('.t'); tramo(true);
+    const filas = [...vista.el.querySelectorAll('.pr')], n = filas.indexOf(antes), ve = f => !f.classList.contains('fuera');
+    if (conFoco && k) (filas.slice(n + 1).find(ve) || filas.slice(0, n).reverse().find(ve))?.querySelector('.t').focus({preventScroll: true});
+  });
+}
 const ACCIONES = {
   ir(id) { modo = 'fija'; mostrar(id, false); alTitulo('auto'); },   // tocar una pestaña deja fija esa sección hasta tocar "Rotar"
   rotar() {
     if (modo === 'rota') { modo = 'quieta'; tramo(); return marco(); }
     modo = 'rota'; libre = 0; reiniciar(); mostrar(IDS[(IDS.indexOf(actual) + 1) % IDS.length], true);
   },
-  filtro(k) { filtro[actual] = k === filtro[actual] ? Object.keys(actual === 'noticias' ? ORIGENES : FILTROS)[0] : k; abierto = ''; repintar(true); alTitulo(suave(), document.querySelector('.panel')); },
+  filtro(k) { filtro[actual] = k === filtro[actual] ? Object.keys(actual === 'noticias' ? ORIGENES : FILTROS)[0] : k; abierto = elegido = ''; repintar(true); alTitulo(suave(), document.querySelector('.panel')); },
+  proyecto(k) {   // tocar un proyecto muestra su estado y su recorrido; el texto se abre con el ojo
+    if (performance.now() - toque < 500) return;   // el segundo clic de un doble clic no cuenta
+    toque = performance.now(); elegir(k === elegido ? '' : k);
+  },
   grupo(k) {   // del resumen del orden del día a ese grupo de asuntos
     const g = vista.el.querySelector(`[data-g="${CSS.escape(k)}"]`); if (!g) return;
     if (g.matches('details')) g.open = true;
@@ -1390,7 +1482,12 @@ const ACCIONES = {
     globo(sinConexion ? 'Sin conexión: se muestra lo último que se guardó.' : `${LIVE.actualizado === antes ? 'Ya estaba al día' : 'Hay datos nuevos'}: lo último es de las ${horaAR(new Date(LIVE.actualizado))}. Leerlos no gasta tokens.${mudas ? ` Sin respuesta: ${mudas}.` : ''}`);
   },
 };
+// Ver y descargar aparecen recién cuando alguien usa el panel. Si el toque empezó antes de que se vieran y cayó justo ahí, vale como toque en el renglón.
+let aLaVista = true;
+document.addEventListener('pointerdown', () => { aLaVista = MOVIL.matches || document.body.classList.contains('uso'); }, true);
 document.addEventListener('click', e => {
+  const op = e.detail && !aLaVista && e.target.closest?.('.op');
+  if (op) { e.preventDefault(); return op.closest('.pr')?.querySelector('.t').click(); }
   const t = e.target.closest?.('[data-a]');
   if (abierto && !e.target.closest?.('.menu')) { abierto = ''; marco(); }
   if (!t || (t.matches('a') && (e.ctrlKey || e.metaKey || e.shiftKey))) return;   // con Ctrl, la pestaña se abre aparte
@@ -1402,6 +1499,7 @@ document.addEventListener('keydown', e => {
   avivar();
   const k = e.key, t = e.target;
   if (k === 'Escape' && abierto) { abierto = ''; return marco(); }
+  if (k === 'Escape' && elegido && actual === 'proyectos' && !$('ayuda').open) { elegir(''); return url(); }
   if (t.matches?.('input') || $('ayuda').open) return;
   if ((k === 'Enter' || k === ' ') && t.matches?.('path,g')) { e.preventDefault(); return t.dispatchEvent(new MouseEvent('click', {bubbles: true, cancelable: true})); }
   if (k === ' ' && t.closest?.('a,button,summary')) return;   // ahí el espacio es para ese control
@@ -1467,7 +1565,7 @@ async function cargar() {
     hoja.innerHTML = vacio('Sin conexión. Se vuelve a intentar en un minuto…'); setTimeout(cargar, 6e4); return;
   }
   viene(); pie(); hoja.removeAttribute('aria-busy');
-  if (actual) repintar(); else mostrar(IDS.includes(P.get('s')) ? P.get('s') : IDS[0], false);
+  if (actual) repintar(); else { mostrar(IDS.includes(P.get('s')) ? P.get('s') : IDS[0], false); if (MOVIL.matches) document.querySelector('.pr.abierto')?.scrollIntoView({block: 'center'}); }
   const [d, e, g, r, n, i] = (await resto).map(x => x.value);
   DIPS = d || DIPS; ELEC = e || ELEC; GEO = g || GEO; RES = r || RES; ENC = n || ENC; INT = i || INT; completo = true;
   if (actual === 'mapa' || actual === 'electoral') repintar();
@@ -1495,6 +1593,7 @@ const F = P.get('f') || '';
 if (F in FILTROS || F.startsWith('com:')) filtro.proyectos = F; else if (F in ORIGENES) filtro.noticias = F;
 $('tabs').innerHTML = IDS.map(id => `<a href="?s=${id}" data-a="ir" data-v="${id}"><i></i><span data-t="${SECCIONES[id].corto}">${SECCIONES[id].corto}</span></a>`).join('');
 hoja.innerHTML = `<div class="pagina ver">${esqueleto()}</div>`;
+if (elegido) usar(120);   // quien abre un enlace a un proyecto lo quiere ver: queda quieto dos minutos
 letra(0); reloj(); despierto(); cargar(); revisarVersion();
 setInterval(reloj, 5000);
 setInterval(() => { if (BASE.proyectos) { viene(); pie(); } }, 6e4);

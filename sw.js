@@ -1,6 +1,7 @@
 // Service worker del panel: permite instalarlo como app y abrirlo sin conexión con los últimos datos.
 // La página y los datos se piden siempre a la red primero (así revisarVersion() ve el HTML nuevo). Si no hay conexión, o si la
 // red tarda más de 5 segundos, se usa la copia guardada. Fotos, íconos y tipografía salen directamente de la copia.
+// Los PDF de textos/ no pasan por acá.
 const CACHE = 'panel-v9';   // subirlo cuando cambie algo de assets/
 const ESPERA = 5000;
 const BASICO = ['./', 'index.html', 'manifest.webmanifest', 'assets/montserrat.woff2', 'assets/camara.svg', 'assets/lla.svg', 'assets/icono-192.png',
@@ -24,6 +25,7 @@ const guardar = (clave, resp) => {
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET' || u.origin !== location.origin) return;
+  if (/\.pdf$/i.test(u.pathname)) return;   // los textos de los proyectos (textos/) van directo a la red: no se guardan ni se reemplazan por la página
   const clave = u.origin + u.pathname;   // sin el ?v= que agrega la página
   if (r.mode === 'navigate' || /(\.(html|json|webmanifest)|\/)$/.test(u.pathname)) {
     const copia = () => caches.match(clave).then(m => m || (r.mode === 'navigate' ? caches.match('index.html') : undefined));

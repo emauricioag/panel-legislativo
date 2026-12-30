@@ -1,5 +1,5 @@
 // Prueba de la página: la abre en Chromium en cada sección y en cuatro pantallas, y falla si hay un error
-// de código, una sección vacía o algo que se sale por el costado.
+// de código, una sección vacía o algo que se sale por el costado. En Proyectos, además, toca un renglón.
 // A mano:  python3 -m http.server 8000 &   y después   node tests/pagina.mjs
 import { createRequire } from 'module';
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -30,6 +30,26 @@ for (const [nombre, [width, height]] of Object.entries(PANTALLAS)) {
       if (await pagina.evaluate(() => /No se pudieron leer|Sin conexión/.test(document.body.innerText))) fallas.push(`${nombre} ${s}: no pudo leer los datos`);
     }
   }
+  // Proyectos: cada renglón tiene ver y descargar, y al tocarlo muestra su resumen (arriba en la computadora, ahí mismo en el teléfono)
+  await pagina.goto(`${BASE}?s=proyectos`);
+  await pagina.waitForSelector('.pagina.ver .pr:not(.fuera)');
+  await pagina.mouse.move(width / 2, height / 2);
+  await pagina.mouse.move(width / 2 + 9, height / 2 + 9);   // alguien lo está usando: aparecen los íconos
+  const fila = pagina.locator('.pagina.ver .pr:not(.fuera)').filter({ has: pagina.locator('.ops .op') }).first();
+  const expte = await fila.getAttribute('data-id');
+  const iconos = fila.locator('.ops .op:visible');
+  await iconos.nth(1).waitFor({ timeout: 5000 }).catch(() => {});   // aparecen con una transición: hay que darles un instante
+  if (await iconos.count() !== 2) fallas.push(`${nombre}: el proyecto ${expte} no muestra ver y descargar`);
+  await fila.locator('.t').click();
+  await pagina.waitForFunction(k => new URLSearchParams(location.search).get('p') === k && (MOVIL.matches
+    ? document.querySelector('.pr.abierto')?.dataset.id === k && document.querySelector('.pr.abierto .resumen .ruta')
+    : document.querySelector('.cuadro .ant')?.textContent.includes(numExpte(k)) && document.querySelector('.cuadro .ruta')), expte, { timeout: 5000 })
+    .catch(() => fallas.push(`${nombre}: tocar el proyecto ${expte} no muestra su resumen`));
+  const ancho = await pagina.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  if (ancho > 2) fallas.push(`${nombre}: con un proyecto abierto se sale ${ancho} px por el costado`);
+  await pagina.keyboard.press('Escape');
+  await pagina.waitForFunction(() => !new URLSearchParams(location.search).get('p'), null, { timeout: 5000 })
+    .catch(() => fallas.push(`${nombre}: Escape no cierra el proyecto`));
   await pagina.goto(`${BASE}?s=${secciones[0]}`);
   await pagina.waitForSelector('.pagina.ver');
   await pagina.keyboard.press('?');

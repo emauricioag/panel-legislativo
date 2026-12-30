@@ -14,6 +14,8 @@ En el encabezado, además de la fecha y la hora, va lo próximo: la sesión que 
 
 **Si alguien lo está usando, no se mueve nada** y la lista se ve entera, para bajar con la rueda. Con un clic, la rueda del mouse o el teclado, la pantalla queda quieta dos minutos y después sigue sola desde donde quedó. Con solo mover el mouse, espera unos segundos.
 
+En **Proyectos**, tocar un renglón sube ese proyecto a la franja violeta, con su estado y su recorrido, y al lado de cada uno aparecen el ojo (ver el texto) y la flecha (descargarlo). `Esc` vuelve al de siempre. El detalle está en [Secciones](secciones.md#proyectos-sproyectos).
+
 El puntero y los botones del pie se esconden a los 3 segundos de no usarlos. La página le pide al sistema que no apague la pantalla mientras está a la vista.
 
 ### Botones del pie
@@ -37,6 +39,7 @@ Aparecen al mover el mouse o tocar una tecla.
 | `Inicio` y `Fin` | Va al principio o al final de la sección. |
 | `1` a `7` | Va directo a esa sección y la deja fija. |
 | `Tab` y `Enter` | Recorre y abre todo lo que se puede tocar, también las bancas y las provincias. |
+| `Esc` | Cierra el menú o la ayuda que esté abierta. En Proyectos, suelta el proyecto elegido. |
 
 Ctrl + y Ctrl − del navegador no sirven para la letra, porque todo se mide por el tamaño de la pantalla: hay que usar A− y A+.
 
@@ -53,6 +56,7 @@ Con menos de 900 píxeles de ancho la página cambia de forma:
 - No rota. Cada sección se ve completa y se baja con el dedo.
 - Las secciones quedan fijas arriba al bajar.
 - Lo que va en grande está arriba y la lista, abajo. En la Cámara, la ficha del diputado va debajo del hemiciclo.
+- En Proyectos, tocar un renglón lo abre ahí mismo con su recorrido; tocarlo otra vez lo cierra. El ojo y la flecha de cada proyecto están siempre a la vista.
 - Las cotizaciones del pie pasan como una cinta que se desliza sola. Al tocarla se frena un rato.
 
 Para instalarla como app, ver [App (PWA)](pwa.md).
@@ -65,12 +69,13 @@ Se agregan después de la dirección, por ejemplo `https://emauricioag.github.io
 |---|---|---|
 | `s` | `?s=od` | Abre con esa sección fija. Valores: `proyectos`, `od`, `comisiones`, `boctes`, `noticias`, `mapa` (Cámara), `electoral`. |
 | `f` | `?s=proyectos&f=media` | Filtro. En Proyectos: `aprob`, `media`, `pref`, `comision`, `Ley`, `Resolución`, `Declaración` o una comisión (`com:Hacienda`). En Noticias: `corrientes`, `camara`, `nacionales`, `finanzas`, `derecha`. |
+| `p` | `?s=proyectos&p=20619` | Abre Proyectos con ese proyecto elegido (el número de expediente, sin punto). En la computadora va en grande; en el teléfono se abre en la lista y la página baja hasta él. |
 | `v` | `?s=electoral&v=comparar` | Vista del Mapa electoral: `comparar`, `bancas`, `lla`, `encuestas`, `padron`, `intendencias`, `simulador`. |
 | `t` | `?t=30` | Segundos por sección en la rotación (mínimo 5; por defecto 20). |
 | `z` | `?z=1.3` | Tamaño de letra al abrir (de 0.8 a 1.6). |
 | `bancas` | `?s=mapa&bancas` | Muestra el número de cada banca (sirve para cargar dónde se sienta cada uno). |
 
-La dirección se actualiza sola al elegir una sección, un filtro o una vista, así que se puede copiar y compartir tal cual.
+La dirección se actualiza sola al elegir una sección, un filtro, una vista o un proyecto, así que se puede copiar y compartir tal cual.
 
 ## Actualización sola
 

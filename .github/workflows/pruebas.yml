@@ -12,6 +12,7 @@ on:
       - "data/cache-diputados.json"
       - "data/economia.json"
       - "informes/**"
+      - "textos/**"
   workflow_dispatch: {}
 
 permissions:
