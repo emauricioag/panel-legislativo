@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T10:29-03:00",
+ "actualizado": "2026-12-29T22:54-03:00",
  "desde": "2025-12-10",
  "sesiones": 23,
  "ultima_sesion": "2026-12-01",
@@ -12,14 +12,14 @@
     "2026-06-03",
     "2026-07-08"
    ],
-   "presentados": 31,
-   "aprobados": 23,
-   "en_comision": 8,
-   "solo": 25,
+   "presentados": 35,
+   "aprobados": 25,
+   "en_comision": 10,
+   "solo": 29,
    "tipos": {
     "Declaración": 21,
-    "Ley": 7,
-    "Resolución": 3
+    "Ley": 9,
+    "Resolución": 5
    },
    "ultimos": [
     {
@@ -55,14 +55,14 @@
     "2026-09-23",
     "2026-10-28"
    ],
-   "presentados": 81,
+   "presentados": 97,
    "aprobados": 25,
-   "en_comision": 56,
-   "solo": 6,
+   "en_comision": 72,
+   "solo": 11,
    "tipos": {
-    "Resolución": 40,
-    "Ley": 13,
-    "Declaración": 28
+    "Resolución": 51,
+    "Ley": 17,
+    "Declaración": 29
    },
    "ultimos": [
     {
@@ -98,14 +98,14 @@
     "2026-06-03",
     "2026-09-23"
    ],
-   "presentados": 100,
-   "aprobados": 32,
-   "en_comision": 68,
+   "presentados": 114,
+   "aprobados": 33,
+   "en_comision": 81,
    "solo": 0,
    "tipos": {
-    "Declaración": 35,
-    "Resolución": 51,
-    "Ley": 14
+    "Declaración": 36,
+    "Resolución": 59,
+    "Ley": 19
    },
    "ultimos": [
     {
@@ -182,14 +182,14 @@
     "2026-07-08",
     "2026-09-23"
    ],
-   "presentados": 91,
-   "aprobados": 84,
-   "en_comision": 7,
-   "solo": 12,
+   "presentados": 95,
+   "aprobados": 86,
+   "en_comision": 9,
+   "solo": 16,
    "tipos": {
     "Ley": 7,
     "Declaración": 83,
-    "Resolución": 1
+    "Resolución": 5
    },
    "ultimos": [
     {
@@ -399,14 +399,14 @@
     "2026-10-14",
     "2026-12-01"
    ],
-   "presentados": 198,
-   "aprobados": 107,
-   "en_comision": 91,
+   "presentados": 248,
+   "aprobados": 120,
+   "en_comision": 128,
    "solo": 0,
    "tipos": {
-    "Declaración": 109,
-    "Resolución": 51,
-    "Ley": 38
+    "Declaración": 121,
+    "Resolución": 79,
+    "Ley": 48
    },
    "ultimos": [
     {
@@ -485,14 +485,14 @@
    "ultimas_ausencias": [
     "2026-09-23"
    ],
-   "presentados": 202,
-   "aprobados": 109,
-   "en_comision": 93,
+   "presentados": 252,
+   "aprobados": 122,
+   "en_comision": 130,
    "solo": 0,
    "tipos": {
-    "Declaración": 112,
-    "Resolución": 53,
-    "Ley": 37
+    "Declaración": 124,
+    "Resolución": 80,
+    "Ley": 48
    },
    "ultimos": [
     {
@@ -528,13 +528,13 @@
     "2026-03-11",
     "2026-09-23"
    ],
-   "presentados": 68,
-   "aprobados": 22,
-   "en_comision": 46,
-   "solo": 58,
+   "presentados": 70,
+   "aprobados": 23,
+   "en_comision": 47,
+   "solo": 60,
    "tipos": {
     "Resolución": 27,
-    "Declaración": 24,
+    "Declaración": 26,
     "Ley": 17
    },
    "ultimos": [
@@ -615,14 +615,14 @@
     "2026-09-23",
     "2026-12-01"
    ],
-   "presentados": 205,
-   "aprobados": 110,
-   "en_comision": 95,
+   "presentados": 256,
+   "aprobados": 123,
+   "en_comision": 133,
    "solo": 0,
    "tipos": {
-    "Declaración": 112,
-    "Resolución": 55,
-    "Ley": 38
+    "Declaración": 124,
+    "Resolución": 83,
+    "Ley": 49
    },
    "ultimos": [
     {
@@ -783,14 +783,14 @@
    "ultimas_ausencias": [
     "2026-09-23"
    ],
-   "presentados": 103,
-   "aprobados": 32,
-   "en_comision": 71,
+   "presentados": 119,
+   "aprobados": 33,
+   "en_comision": 86,
    "solo": 3,
    "tipos": {
-    "Declaración": 35,
-    "Resolución": 54,
-    "Ley": 14
+    "Declaración": 37,
+    "Resolución": 64,
+    "Ley": 18
    },
    "ultimos": [
     {
@@ -912,14 +912,14 @@
    "ultimas_ausencias": [
     "2026-09-23"
    ],
-   "presentados": 68,
+   "presentados": 74,
    "aprobados": 17,
-   "en_comision": 51,
+   "en_comision": 57,
    "solo": 2,
    "tipos": {
-    "Declaración": 21,
-    "Resolución": 35,
-    "Ley": 12
+    "Declaración": 22,
+    "Resolución": 38,
+    "Ley": 14
    },
    "ultimos": [
     {
@@ -997,12 +997,12 @@
    "ultimas_ausencias": [
     "2026-05-06"
    ],
-   "presentados": 4,
-   "aprobados": 3,
+   "presentados": 5,
+   "aprobados": 4,
    "en_comision": 1,
    "solo": 3,
    "tipos": {
-    "Declaración": 2,
+    "Declaración": 3,
     "Resolución": 1,
     "Ley": 1
    },
@@ -1082,12 +1082,12 @@
     "2026-04-29",
     "2026-06-03"
    ],
-   "presentados": 90,
-   "aprobados": 77,
+   "presentados": 91,
+   "aprobados": 78,
    "en_comision": 13,
    "solo": 6,
    "tipos": {
-    "Declaración": 76,
+    "Declaración": 77,
     "Ley": 12,
     "Resolución": 2
    },
@@ -1240,14 +1240,14 @@
     "2026-09-23",
     "2026-12-01"
    ],
-   "presentados": 106,
-   "aprobados": 30,
-   "en_comision": 76,
-   "solo": 11,
+   "presentados": 124,
+   "aprobados": 31,
+   "en_comision": 93,
+   "solo": 12,
    "tipos": {
-    "Declaración": 32,
-    "Resolución": 56,
-    "Ley": 18
+    "Declaración": 34,
+    "Resolución": 67,
+    "Ley": 23
    },
    "ultimos": [
     {
