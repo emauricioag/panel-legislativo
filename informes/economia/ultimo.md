@@ -1,6 +1,6 @@
 # Datos económicos · Despacho del Dip. Leconte
 
-Jueves 31 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.gob.ar) y BCRA. Informe automático: revisá cada dato antes de publicar.
+Viernes 1 de enero de 2027 · Fuentes oficiales: INDEC (vía API de datos.gob.ar) y BCRA. Informe automático: revisá cada dato antes de publicar.
 
 ## Lo nuevo y qué hacer
 
@@ -12,11 +12,11 @@ Jueves 31 de diciembre de 2026 · Fuentes oficiales: INDEC (vía API de datos.go
 
 | Día | Qué | Formato |
 |---|---|---|
-| Viernes 1 de enero | 1. Reservas del BCRA | Carrusel «Cuentas en orden» |
+| Hoy, viernes 01/01 | 1. Reservas del BCRA | Carrusel «Cuentas en orden» |
 
 ## Textos para publicar
 
-### 1. Reservas del BCRA · Viernes 1 de enero
+### 1. Reservas del BCRA · Hoy, viernes 01/01
 
 **Por qué:** Las reservas subieron US$ 4.059 M en los últimos 30 días.
 
